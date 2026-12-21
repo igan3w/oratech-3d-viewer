@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 16:56:17 KST",
+  "updatedAt": "2026-12-21 18:15:07 KST",
   "note": "외관 비교 전용 카탈로그 · 설치/가공용 CAD 아님 · 2D 픽셀 비교 ≠ 3D 물리 계측",
   "models": [
     {
@@ -2643,6 +2643,1145 @@
           "ora_drawing.jpg (600×540 px) · hoistjakarta_du300a.jpg (사양 비교)",
           "duke_hupsheng_du300as.jpg (2000×2000 px, DU-300AS 참고 — 금속 소켓·테더 고리 제외)",
           "GLB SHA-256: 7722bf69dc7dbf046850b16bfd7bccc748f4a9e4f930b6b854c36578da2a5a45",
+          "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
+        ]
+      }
+    },
+    {
+      "id": "CP-300",
+      "source": "AGY",
+      "brand": "COMEUP",
+      "name": "CP-300",
+      "subtitle": "단상 소형 전동 윈치 · 300 kg · 1.1 kW × 4P (Ø6 × 30 m)",
+      "headerMeta": "COMEUP CP-300 · 단상 1.1 kW × 4P · 감속비 43:1 · Ø6 × 30 m · 10/15 m/min · AGY Round 2",
+      "cadMini": "본체 576 × 210 × 241 mm · 부속품 포함 629.9 × 470.7 × 241 mm",
+      "family": "전동윈치",
+      "badges": [
+        {
+          "label": "AGY",
+          "kind": "agy"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "DWG",
+          "gold": false
+        },
+        {
+          "label": "R2",
+          "gold": false
+        }
+      ],
+      "keywords": "comeup cp 300 cp300 컴업 단상 소형 전동 윈치 300kg 1.1kw 30m chw-0031 hob-213 agy",
+      "thumb": "assets/CP-300/thumb.jpg",
+      "glb": "models/CP-300.glb",
+      "glbBytes": 2085440,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              -0.441,
+              0.826,
+              1.028
+            ],
+            "t": [
+              0,
+              0.115,
+              0.093
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0,
+              0.115,
+              1.245
+            ],
+            "t": [
+              0,
+              0.115,
+              0.093
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              1.167,
+              0.115,
+              0.093
+            ],
+            "t": [
+              0,
+              0.115,
+              0.093
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -1.167,
+              0.115,
+              0.093
+            ],
+            "t": [
+              0,
+              0.115,
+              0.093
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0,
+              0.22,
+              -1.085
+            ],
+            "t": [
+              0,
+              0.115,
+              0.093
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면",
+            "p": [
+              0,
+              1.29,
+              0.094
+            ],
+            "t": [
+              0,
+              0.115,
+              0.093
+            ]
+          },
+          {
+            "key": "bottom",
+            "label": "하면",
+            "p": [
+              0,
+              -1.06,
+              0.094
+            ],
+            "t": [
+              0,
+              0.115,
+              0.093
+            ]
+          }
+        ],
+        "focus": [
+          {
+            "key": "brake",
+            "label": "01　브레이크",
+            "p": [
+              -0.64,
+              0.26,
+              0.236
+            ],
+            "t": [
+              -0.212,
+              0.11,
+              0
+            ]
+          },
+          {
+            "key": "drum",
+            "label": "02　드럼",
+            "p": [
+              -0.151,
+              0.299,
+              0.464
+            ],
+            "t": [
+              -0.067,
+              0.12,
+              0
+            ]
+          },
+          {
+            "key": "motor",
+            "label": "03　단자함",
+            "p": [
+              0.34,
+              0.58,
+              0.192
+            ],
+            "t": [
+              0.161,
+              0.167,
+              0
+            ]
+          },
+          {
+            "key": "hook",
+            "label": "04　중량 훅",
+            "p": [
+              -0.188,
+              0.52,
+              0.45
+            ],
+            "t": [
+              -0.087,
+              0.06,
+              0.2
+            ]
+          },
+          {
+            "key": "pendant",
+            "label": "05　조작 스위치",
+            "p": [
+              -0.115,
+              0.413,
+              0.444
+            ],
+            "t": [
+              0.103,
+              0.03,
+              0.275
+            ]
+          }
+        ],
+        "fov": 29,
+        "minDist": 0.15,
+        "maxDist": 4.8,
+        "groundY": 0.0
+      },
+      "hudDims": [
+        "본체 576 × 210 × 241 mm",
+        "전체 629.9 × 470.7 × 241 mm",
+        "모터 294 mm (CP-250 대비 +28)",
+        "접합부: 504/504 양수",
+        "68,944 tris · 1.99 MB",
+        "데칼 6종 CLAMP_TO_EDGE"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "COMEUP 공식 (CP-250 판본 보정)",
+          "iou": "92.33%",
+          "p95": "20.00 px",
+          "mean": "6.07 px",
+          "existingNote": "전체 82.36% · 원길이 본체 88.90% / 전체 79.30%",
+          "realLabel": "COMEUP 공식 사진 (실물 CP-250)",
+          "agyLabel": "AGY CP-300 (R2 고정 시점)",
+          "ovLabel": "실물 · 3D 윤곽 오차",
+          "real": "assets/CP-300/real.jpg",
+          "agy": "assets/CP-300/agy.jpg",
+          "ov": "assets/CP-300/ov.jpg"
+        },
+        {
+          "key": "pair",
+          "name": "실물 비교 시트",
+          "sheetOnly": true,
+          "real": "assets/CP-300/pair.jpg",
+          "realLabel": "CP-300 AGY 실물 비교판"
+        }
+      ],
+      "comparisonTitle": "실물 사진(CP-250) vs AGY CP-300 (Round 2)",
+      "comparisonLead": "comeup_cp300_official.jpg의 뒤집힌 명판은 CP-250(모터 266 / 전장 548 mm)으로 CP-300(294 / 576 mm)보다 28 mm 짧습니다. 길이 보정 마스크 지표와 원길이 지표를 함께 표기합니다.",
+      "comparisonNotes": [
+        "본체 길이보정 IoU 92.33% (P95 20.00 / Mean 6.07 px) · 전체 IoU 82.36% (P95 26.83 / Mean 8.40 px).",
+        "원길이(미제외) 본체 IoU 88.90% · 전체 IoU 79.30%.",
+        "DXF 6-Ø10.5와 카탈로그 p.03 8-Ø10.5가 불일치하며, 카탈로그 142×142 · 142×94 패턴(8홀)을 적용했습니다.",
+        "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. ② 영상 깊이 검증: 보류."
+      ],
+      "cad": {
+        "overlay": "assets/CP-300/cad_overlay.jpg",
+        "overlayLead": "cp300.dxf (블록 A$C4E327C8D) 직교 투영 겹침 · 본체 576 × 210 × 241 mm · 주요 DXF 기준점 최대 편차 +0.0196 mm",
+        "raw": null,
+        "s360": "assets/CP-300/s360.jpg",
+        "closeup": "assets/CP-300/closeup.jpg",
+        "backface": "assets/CP-300/backface.jpg",
+        "backfaceLead": "XYZ 병합 264 솔리드 · inv=0 · open=0 · 접합부 504/504 양수 교차체적 · GTX 1660 Ti D3D11 정투영 8방향 strict/soft 0/0 · 정투영·원근 AA-off 전 8방향 0/0 px (원근 front_AA_tight 317 px는 y=634 모터 하단 접선 4× MSAA 블렌딩).",
+        "dimRows": [
+          [
+            "본체 외형 (X × Z × Y)",
+            "576.00 × 209.98 × 241.01",
+            "576.00 × 210.00 × 241.00",
+            "발판 폭 +0.0196 mm / 높이 -0.0089 mm"
+          ],
+          [
+            "부속품 포함 (X × Z × Y)",
+            "별도 (CHW-0031·HOB-213)",
+            "629.92 × 470.71 × 241.00",
+            "바닥 min Y = 0.0 m"
+          ],
+          [
+            "드럼 / 플랜지",
+            "Ø94 × 110 (보조선 108.87) / Ø154",
+            "Ø94 × 110 / Ø154",
+            "표기 치수 110 mm 우선 적용"
+          ],
+          [
+            "설치 홀 패턴",
+            "DXF 6-Ø10.5 / 카탈로그 8-Ø10.5",
+            "8-Ø10.5 (142×142; 142×94)",
+            "카탈로그 p.03 대칭 8홀 적용"
+          ],
+          [
+            "메시 / 위상",
+            "inv=0 / open=0",
+            "68,944 tris / 264 solids",
+            "GLB 1.99 MB · uint16 · CLAMP_TO_EDGE"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "HOB-213 조작 스위치 Round 2 확대 검증 (단일 명판·흰 ↑↓ 화살표)",
+            "src": "assets/CP-300/hob213_r2.jpg"
+          },
+          {
+            "title": "정투영 · 원근 마젠타 좌표 진단",
+            "src": "assets/CP-300/mag_perspective.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "COMEUP CP-300 주요 제원 (카탈로그 p.03 · p.16 기준)",
+          "headers": null,
+          "rows": [
+            [
+              "정격 하중 / 감속비",
+              "300 kg · 43 : 1"
+            ],
+            [
+              "모터 / 전원",
+              "1.1 kW × 4P (단상, 1 PH)"
+            ],
+            [
+              "권상 속도",
+              "10 / 15 m/min"
+            ],
+            [
+              "와이어 로프",
+              "Ø6 mm × 30 m (정격 기준)"
+            ],
+            [
+              "순중량",
+              "38 kg"
+            ],
+            [
+              "부속품",
+              "CHW-0031 웨이트 훅 · HOB-213 2버튼 조작 스위치"
+            ],
+            [
+              "발판 볼트 패턴",
+              "142 × 142 mm ; 142 × 94 mm (카탈로그 8-Ø10.5 / DXF 6-Ø10.5 표기 차이)"
+            ]
+          ],
+          "note": "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·카탈로그 사진",
+            "적용",
+            "pass",
+            "comeup_cp300_official.jpg(실물 CP-250 명판 판별) 및 COMEUP AC 카탈로그 p.03·p.16"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)"
+          ],
+          [
+            "③ 도면·형상·백페이스",
+            "PASS",
+            "pass",
+            "576×210×241 mm · 264 솔리드 inv=0/open=0 · 접합 504/504 양수 · D3D11 정투영·원근 AA-off 8방향 0 px"
+          ],
+          [
+            "④ 실루엣 비교 (R2)",
+            "PASS",
+            "pass",
+            "본체 IoU 92.33% (P95 20.00 / Mean 6.07 px) · 전체 IoU 82.36%"
+          ]
+        ],
+        "reviews": [
+          [
+            "독립 검수자 A",
+            "PASS",
+            "Round 2 통과: HOB-213 UV 역변환·CLAMP_TO_EDGE·원근 bottom_noAA_tight 0 px(8방향 AA-off 전수 0 px)·504쌍 양수·IoU 92.33%/82.36%. 차단 0건."
+          ],
+          [
+            "독립 검수자 B",
+            "PASS",
+            "Round 2 통과: HOB-213 단일 명판·검정 버튼 흰 ↑↓ 화살표·라임그린 CP-300 명판·리터럴 \\n 0건·금지어 9종 0건·푸터 1회·noindex·details open 2개. 차단 0건."
+          ]
+        ],
+        "sources": [
+          "cp300.dxf (블록 A$C4E327C8D) · COMEUP AC 카탈로그 p.03 / p.16",
+          "comeup_cp300_official.jpg (실물 CP-250 라벨 — 모터 28 mm 차이 반영)",
+          "GLB SHA-256: 7b9aaace1fe650c8098f560ddaf6a0387d07d20052e62813bcaee2b60c67a1f6",
+          "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
+        ]
+      }
+    },
+    {
+      "id": "FU-1100",
+      "source": "AGY",
+      "brand": "종혁산업",
+      "name": "FU-1100",
+      "subtitle": "삼상 전동 윈치 (Power-UP) · Ø12 mm × 100 m",
+      "headerMeta": "종혁산업 Power-UP FU-1100 · 삼상 (FU-1100S 단상 분리) · Ø12 mm × 100 m · 미확인 정격 생략 · AGY Round 2",
+      "cadMini": "본체 1080 × 470 × 570 mm · 제어함 포함 1080 × 550 × 570 mm · DXF 13기준점 0.000 mm",
+      "family": "전동윈치",
+      "badges": [
+        {
+          "label": "AGY",
+          "kind": "agy"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "DWG",
+          "gold": false
+        },
+        {
+          "label": "R2",
+          "gold": false
+        }
+      ],
+      "keywords": "power up power-up fu 1100 fu1100 종혁산업 삼상 전동 윈치 파워업 12mm 100m agy",
+      "thumb": "assets/FU-1100/thumb.jpg",
+      "glb": "models/FU-1100.glb",
+      "glbBytes": 2391460,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              1.839042,
+              1.142756,
+              -1.70659
+            ],
+            "t": [
+              -0.023,
+              0.28,
+              -0.03
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              -0.023,
+              0.28,
+              -2.68
+            ],
+            "t": [
+              -0.023,
+              0.28,
+              -0.03
+            ]
+          },
+          {
+            "key": "right",
+            "label": "제동측",
+            "p": [
+              1.977,
+              0.28,
+              -0.03
+            ],
+            "t": [
+              -0.023,
+              0.28,
+              -0.03
+            ]
+          },
+          {
+            "key": "left",
+            "label": "모터측",
+            "p": [
+              -2.023,
+              0.28,
+              -0.03
+            ],
+            "t": [
+              -0.023,
+              0.28,
+              -0.03
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              -0.023,
+              0.28,
+              2.62
+            ],
+            "t": [
+              -0.023,
+              0.28,
+              -0.03
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              -0.023,
+              2.93,
+              -0.030463
+            ],
+            "t": [
+              -0.023,
+              0.28,
+              -0.03
+            ]
+          },
+          {
+            "key": "back",
+            "label": "후방 사선",
+            "p": [
+              -1.655236,
+              1.315437,
+              1.782781
+            ],
+            "t": [
+              -0.023,
+              0.28,
+              -0.03
+            ]
+          }
+        ],
+        "focus": [
+          {
+            "key": "brake",
+            "label": "전자 브레이크",
+            "p": [
+              1.411999,
+              0.595791,
+              -0.381815
+            ],
+            "t": [
+              0.36,
+              0.32,
+              -0.04
+            ]
+          },
+          {
+            "key": "motor",
+            "label": "삼상 모터",
+            "p": [
+              -1.123136,
+              0.901108,
+              0.867548
+            ],
+            "t": [
+              -0.36,
+              0.32,
+              0.02
+            ]
+          },
+          {
+            "key": "drum",
+            "label": "권선",
+            "p": [
+              0.30983,
+              0.811815,
+              -1.078408
+            ],
+            "t": [
+              0,
+              0.34,
+              -0.065
+            ]
+          },
+          {
+            "key": "rail",
+            "label": "베이스",
+            "p": [
+              0.652567,
+              0.280883,
+              -0.914291
+            ],
+            "t": [
+              0.24,
+              0.1,
+              -0.17
+            ]
+          },
+          {
+            "key": "panel",
+            "label": "제어함",
+            "p": [
+              -0.626895,
+              0.509172,
+              -1.165648
+            ],
+            "t": [
+              -0.35,
+              0.24,
+              -0.2
+            ]
+          }
+        ],
+        "fov": 29,
+        "minDist": 0.25,
+        "maxDist": 6.5,
+        "groundY": 0.0
+      },
+      "hudDims": [
+        "본체 1080 × 470 × 570 mm",
+        "제어함 포함 1080 × 550 × 570 mm",
+        "DXF 13기준점 편차 0.000 mm",
+        "접합부: 462/462 양수",
+        "68,556 tris · 2.28 MB",
+        "삼상 (단상 FU-1100S 배제)"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "삼상 실물 사진 (R2)",
+          "iou": "92.20%",
+          "p95": "32.01 px",
+          "mean": "11.51 px",
+          "existingNote": "전체 IoU 87.09% · P95 57.26 / Mean 15.25 px",
+          "realLabel": "noble_fu1100_3p.jpg (삼상)",
+          "agyLabel": "AGY FU-1100 (R2 고정 시점)",
+          "ovLabel": "실물 · 3D 윤곽 오차",
+          "real": "assets/FU-1100/real.jpg",
+          "agy": "assets/FU-1100/agy.jpg",
+          "ov": "assets/FU-1100/ov.jpg"
+        },
+        {
+          "key": "pair",
+          "name": "실물 비교 시트",
+          "sheetOnly": true,
+          "real": "assets/FU-1100/pair.jpg",
+          "realLabel": "FU-1100 AGY 실물 비교판"
+        }
+      ],
+      "comparisonTitle": "삼상 실물 사진 vs AGY FU-1100 (Round 2)",
+      "comparisonLead": "단상 FU-1100S 색상·정격(220V/3.0HP/260kg)을 완전히 분리한 삼상 Power-UP FU-1100 모델입니다. DXF에 누락된 제어함은 공식 삼상 사진 기준으로 추가했습니다.",
+      "comparisonNotes": [
+        "본체 ROI IoU 92.20% (P95 32.01 / Mean 11.51 px) · 전체 IoU 87.09% (P95 57.26 / Mean 15.25 px).",
+        "도면 vs 사진 차이: 외향 C채널(도면) vs 용접 귀 박스 레일(사진), 단자함 9시 vs 12시, 보조 보스 약 1:30–1:45 vs 10:30–11시, 상단 삼각·타이로드 3개 vs 사다리꼴·상부 2개(총 4개).",
+        "OEM 참고 PDF p.7(인쇄 p.6)의 드럼폭 140 mm는 오기이며 유효폭 315 mm를 적용했습니다. 미확인 삼상 kW/V/Hz/속도/중량은 생략했습니다.",
+        "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. ② 영상 깊이 검증: 보류."
+      ],
+      "cad": {
+        "overlay": "assets/FU-1100/cad_overlay.jpg",
+        "overlayLead": "FU-1100.dxf 본체 1080 × 470 × 570 mm 직교 투영 겹침 · 제어함(원본 DXF 누락) 및 브레이크 리드선은 겹침도에서 제외",
+        "raw": null,
+        "s360": "assets/FU-1100/s360.jpg",
+        "closeup": "assets/FU-1100/closeup.jpg",
+        "backface": "assets/FU-1100/backface.jpg",
+        "backfaceLead": "XYZ 병합 264/264 폐합체 · inv=0 · open=0 · 접합부 462쌍 전원 양수(최소 14.20 mm³) · GTX 1660 Ti D3D11 정밀 8방위 strict 0 / soft 0 · 좌·우 원근 AA-off 정밀 0/0 px · float64 5,121표본 back 0.",
+        "dimRows": [
+          [
+            "본체 외형 (X × Z × Y)",
+            "1080 × 470 × 570",
+            "1080 × 470 × 570",
+            "DXF 13기준점 편차 0.000 mm"
+          ],
+          [
+            "제어함·래치 포함 폭",
+            "DXF 누락 (사진 추가)",
+            "1080 × 550 × 570",
+            "제어함 180 × 150 × 250 mm 외관 추정"
+          ],
+          [
+            "드럼 코어 / 유효폭 / 플랜지",
+            "Ø139.8 × 315 / Ø320",
+            "Ø139.8 × 315 / Ø320",
+            "매뉴얼 p.7(인쇄 p.6) 140 mm 오기 제외"
+          ],
+          [
+            "베이스 레일 / 하부 홀",
+            "920 / 4-Ø19 (620 × 425)",
+            "920 / 4-Ø19 (620 × 425)",
+            "8개 X·Z 측정값 모두 19.000 mm"
+          ],
+          [
+            "메시 / 위상",
+            "inv=0 / open=0",
+            "68,556 tris / 264 solids",
+            "GLB 2.28 MB · uint16 · Badge CLAMP_TO_EDGE"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "Round 1 정밀 좌표 오버레이 · Round 2 D3D11 정밀 백페이스 진단",
+            "src": "assets/FU-1100/mag_debug.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "종혁산업 Power-UP FU-1100 (삼상) 확인 범위 사양",
+          "headers": null,
+          "rows": [
+            [
+              "구분 / 판본",
+              "삼상 FU-1100 (단상 FU-1100S 정격·색상 미혼용)"
+            ],
+            [
+              "와이어 로프",
+              "Ø12 mm × 100 m (외관 권선 표현)"
+            ],
+            [
+              "드럼 치수",
+              "코어 Ø139.8 mm · 유효폭 315 mm · 플랜지 Ø320 mm"
+            ],
+            [
+              "설치 홀",
+              "4-Ø19 mm · 피치 620 × 425 mm · 레일 길이 920 mm"
+            ],
+            [
+              "본체 / 전체 크기",
+              "1080 × 470 × 570 mm / 제어함 포함 1080 × 550 × 570 mm"
+            ],
+            [
+              "미확인 항목",
+              "삼상 정격 kW / V / Hz / 속도 / 중량 (임의 창작 없이 생략)"
+            ]
+          ],
+          "note": "명판·데칼 세부 문구는 미확인 정격 임의 표기 방지를 위해 선으로 단순화했습니다. 외관 비교 전용 ≠ 설치·가공용 CAD."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진",
+            "적용",
+            "pass",
+            "noble_fu1100_3p.jpg(삼상) 채택 · 단상 FU-1100S 배제"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)"
+          ],
+          [
+            "③ 도면·형상·백페이스",
+            "PASS",
+            "pass",
+            "DXF 13기준점 0.000 mm · 264/264 inv=0/open=0 · D3D11 정밀 8방위·좌우 AA-off 0/0 · float64 5,121표본 back 0 (SwiftShader 별도 기록)"
+          ],
+          [
+            "④ 실루엣 비교 (R2)",
+            "PASS",
+            "pass",
+            "본체 IoU 92.20% (P95 32.01 / Mean 11.51 px) · 전체 IoU 87.09%"
+          ]
+        ],
+        "reviews": [
+          [
+            "독립 검수자 A",
+            "PASS",
+            "Round 2 통과: D3D11 정밀 전 10뷰 strict 0/soft 0/mag_gt60 0·float64 5,121표본 back 0·Door_258 평면 노멀·BrakeLead 제외·Badge CLAMP_TO_EDGE·IoU 92.20%/87.09%. 차단 0건."
+          ],
+          [
+            "독립 검수자 B",
+            "PASS",
+            "Round 2 통과: 삼상 팔레트/단상 배제·미확인 정격 창작 0·Power-up 정방향·제어함 DXF 누락/도면 차이 명시·금지어 9종 0건·푸터 1회·noindex·details open 2개. 차단 0건."
+          ]
+        ],
+        "sources": [
+          "FU-1100.dxf (X 26350…28280, Y −11320…−10480) · Manual_FU.pdf (PDF p.7 = 인쇄 p.6 오기 확인)",
+          "noble_fu1100_3p.jpg (삼상 실물 참고 · 단상 FU-1100S 미혼용)",
+          "GLB SHA-256: 4401d6d5b70a28d25afd129cc00ceee2b56f34f966aa482e1e3c5c27e7f5d1d1",
+          "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
+        ]
+      }
+    },
+    {
+      "id": "LT-1S",
+      "source": "AGY",
+      "brand": "LK HOIST",
+      "name": "LT-1S",
+      "subtitle": "전기 체인 호이스트 · 1 ton (CONNECTOR TYPE 단품 · 1FALL)",
+      "headerMeta": "LK HOIST LT-1S · CONNECTOR TYPE 단품 · 1 ton · Ø7.1×21 (1FALL) · 50 m · 1.8/1.2 kW · AGY Round 2",
+      "cadMini": "본체 A 535 × D 336 × H 410 mm · 전체 535 × 444.5 × 745 mm (2점식 펜던트)",
+      "family": "체인호이스트",
+      "badges": [
+        {
+          "label": "AGY",
+          "kind": "agy"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "DWG",
+          "gold": false
+        },
+        {
+          "label": "R2",
+          "gold": false
+        }
+      ],
+      "keywords": "lk hoist lt 1s lt-1s lt1s 엘케이 호이스트 전기 체인 호이스트 1톤 1ton connector type 2점식 agy",
+      "thumb": "assets/LT-1S/thumb.jpg",
+      "glb": "models/LT-1S.glb",
+      "glbBytes": 1907620,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.923175,
+              0.202483,
+              1.350663
+            ],
+            "t": [
+              0,
+              0.376,
+              -0.018
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.0,
+              0.376,
+              1.532
+            ],
+            "t": [
+              0,
+              0.376,
+              -0.018
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              1.55,
+              0.376,
+              -0.018
+            ],
+            "t": [
+              0,
+              0.376,
+              -0.018
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -1.55,
+              0.376,
+              -0.018
+            ],
+            "t": [
+              0,
+              0.376,
+              -0.018
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.0,
+              0.376,
+              -1.568
+            ],
+            "t": [
+              0,
+              0.376,
+              -0.018
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면",
+            "p": [
+              0.0,
+              1.699998,
+              0.002094
+            ],
+            "t": [
+              0,
+              0.5,
+              0
+            ]
+          },
+          {
+            "key": "bottom",
+            "label": "하면",
+            "p": [
+              0.0,
+              -1.259998,
+              0.002758
+            ],
+            "t": [
+              0,
+              0.32,
+              0
+            ]
+          }
+        ],
+        "focus": [
+          {
+            "key": "lug",
+            "label": "01　연결판",
+            "p": [
+              0.152482,
+              0.767499,
+              0.342481
+            ],
+            "t": [
+              0,
+              0.66,
+              0
+            ]
+          },
+          {
+            "key": "motor",
+            "label": "02　모터와 팬",
+            "p": [
+              -0.711632,
+              0.658081,
+              0.334728
+            ],
+            "t": [
+              -0.15,
+              0.54,
+              -0.03
+            ]
+          },
+          {
+            "key": "cover",
+            "label": "03　감속기 커버",
+            "p": [
+              0.802533,
+              0.43206,
+              0.298752
+            ],
+            "t": [
+              0.19,
+              0.54,
+              0
+            ]
+          },
+          {
+            "key": "hook",
+            "label": "04　체인과 훅",
+            "p": [
+              0.343511,
+              0.339795,
+              0.182648
+            ],
+            "t": [
+              0,
+              0.367,
+              0
+            ]
+          },
+          {
+            "key": "pendant",
+            "label": "05　조작기",
+            "p": [
+              0.359787,
+              0.138748,
+              0.377821
+            ],
+            "t": [
+              0.192,
+              0.09,
+              0.018
+            ]
+          }
+        ],
+        "fov": 28,
+        "minDist": 0.2,
+        "maxDist": 4.8,
+        "groundY": 0.0
+      },
+      "hudDims": [
+        "A 535 · B 262 · C 273 mm",
+        "D 336 · E 145 · F 191 mm",
+        "H 410 mm (I=265 적용)",
+        "접합부: 902건 양수",
+        "58,740 tris · 1.82 MB",
+        "CONNECTOR TYPE 단품"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "카탈로그 참고 (트롤리 제외)",
+          "iou": "91.45%",
+          "p95": "29.00 px",
+          "mean": "9.40 px",
+          "existingNote": "정량 수치는 DXF 정면 실루엣 기준 (단품 실물 사진 부재)",
+          "realLabel": "lk_lt_ld_catalog.jpg (전동트롤리 참고)",
+          "agyLabel": "AGY LT-1S (CONNECTOR TYPE 단품)",
+          "ovLabel": "참고 중첩 (시각 전용)",
+          "real": "assets/LT-1S/real.jpg",
+          "agy": "assets/LT-1S/agy.jpg",
+          "ov": "assets/LT-1S/ov.jpg"
+        },
+        {
+          "key": "pair",
+          "name": "참고 비교 시트",
+          "sheetOnly": true,
+          "real": "assets/LT-1S/pair.jpg",
+          "realLabel": "LT-1S AGY 비교판 (시각 참고)"
+        }
+      ],
+      "comparisonTitle": "DXF 기준 정면 실루엣 & 카탈로그 참고 (Round 2)",
+      "comparisonLead": "LT-1S.dxf(CONNECTOR TYPE 호이스트 단품) 기준으로 제작했습니다. 전동 트롤리·노란 LOAD LIMITER·4점 펜던트 및 DA-2S 요소는 제외했으며, 위 정량 지표는 DXF 정면 외곽 기준입니다.",
+      "comparisonNotes": [
+        "DXF 정면 실루엣(2 px/mm): IoU 91.45% · P95 29.00 px · Mean 9.395 px.",
+        "비축척 도면(SCALE: N S) 충돌: H=410 mm 우선 적용 시 표기 I=326 mm는 훅 공간이 84 mm에 불과해 도해 환산(약 262.7 mm)에 맞춰 I=265 mm(편차 −61 mm)를 적용했습니다.",
+        "CONNECTOR TYPE 단품 실물 사진이 없어 정량 사진 비교가 불가하며, lk_lt_ld_catalog.jpg는 색상·명판·마감 참고용입니다.",
+        "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. ② 영상 깊이 검증: 보류."
+      ],
+      "cad": {
+        "overlay": "assets/LT-1S/cad_overlay.jpg",
+        "overlayLead": "LT-1S.dxf (CONNECTOR TYPE) 정면 실루엣 겹침 · A/B/C/D/E/F/H/J/K/L 편차 0.0 mm · H 410 기준 도해 I 약 262.7 mm (적용 265 mm)",
+        "raw": null,
+        "s360": "assets/LT-1S/s360.jpg",
+        "closeup": "assets/LT-1S/closeup.jpg",
+        "backface": "assets/LT-1S/backface.jpg",
+        "backfaceLead": "분할 전 306 솔리드 / 최종 XYZ 병합 298 컴포넌트 · inv=0 · open=0 · 양의 교차 902건(단일 연결) · GTX 1660 Ti D3D11 8방위 strict/soft 0/0 · 좌우 1024² AA-off 0/0 px · MSAA 잔여 2 px 정밀 재검사 0 px.",
+        "dimRows": [
+          [
+            "폭 A (B / C)",
+            "535 (262 / 273)",
+            "535 (262 / 273)",
+            "0.0 mm 정확 일치"
+          ],
+          [
+            "깊이 D (E / F)",
+            "336 (145 / 191)",
+            "336 (145 / 191)",
+            "0.0 mm 정확 일치"
+          ],
+          [
+            "헤드룸 H",
+            "410",
+            "410",
+            "0.0 mm (우선 기준)"
+          ],
+          [
+            "핀–레일 I",
+            "326 (비축척 충돌)",
+            "265",
+            "−61.0 mm (도해 약 262.7 mm 기준)"
+          ],
+          [
+            "커넥터 러그 J / K / L",
+            "25 / 35 / 24",
+            "25 / 35 / 24",
+            "0.0 mm 정확 일치"
+          ],
+          [
+            "전체 조립 (X × Z × Y)",
+            "펜던트 포함",
+            "535 × 444.5 × 745",
+            "GLB 1.82 MB · 58,740 tris · uint16"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "AA-on MSAA 잔여 좌표 진단 (정밀 재검사 0 px)",
+            "src": "assets/LT-1S/mag_debug.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "LK HOIST LT-1S (CONNECTOR TYPE) 주요 제원",
+          "headers": null,
+          "rows": [
+            [
+              "정격 하중 / 시험 하중",
+              "1 ton / 1.25 ton (DXF 사양표 참고)"
+            ],
+            [
+              "전원 (DXF 표 참고)",
+              "AC 220 / 380 / 440 / 460 / 480 V, 3상 60 Hz"
+            ],
+            [
+              "모터 출력 / 권상 속도",
+              "1.8 kW (4P) / 1.2 kW (6P) · 8.2 / 5.4 m/min"
+            ],
+            [
+              "로드 체인 / 양정",
+              "Ø7.1 × 21 mm (1FALL, 밝은 은색 아연) · 표기 50 m"
+            ],
+            [
+              "중량 / 조작기",
+              "106 kg · PUSH BUTTON 2POINT (오렌지 2점식 + 비상정지)"
+            ],
+            [
+              "제외 구성",
+              "전동 트롤리 · 노란 LOAD LIMITER · 4점 펜던트 · HOOK TYPE 상부 훅"
+            ]
+          ],
+          "note": "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. 개별 출고품의 결선이나 시험 결과는 확인하지 않았습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식 도면·PDF",
+            "적용",
+            "pass",
+            "LT-1S.dxf · lk_lt_1t_official.pdf p.1/p.3 (CONNECTOR TYPE) · 단품 실물 사진 부재 명시"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)"
+          ],
+          [
+            "③ 도면·형상·백페이스",
+            "PASS",
+            "pass",
+            "A/B/C/D/E/F/H/J/K/L 0.0 mm · I=265 mm · inv=0/open=0 · 양의 교차 902건 · D3D11 8방위/좌우/정밀 0 px"
+          ],
+          [
+            "④ 정면 DXF 실루엣",
+            "PASS",
+            "pass",
+            "IoU 91.45% · P95 29.00 px · Mean 9.395 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "독립 검수자 A",
+            "PASS",
+            "Round 2 통과: Return_Chain 체인백 전면 관통 해소·Forge/Bucket 대비·Caution 가독성·데칼 3종 33071/Cast 10497·IoU 91.45%·D3D11 0 px. 차단 0건."
+          ],
+          [
+            "독립 검수자 B",
+            "PASS",
+            "Round 2 통과: 약 글리프 깨짐 해소·명판/펜던트 정방향·트롤리/DA-2S 배제·금지어 9종 0건·푸터 1회·noindex·details open 2개. 차단 0건."
+          ]
+        ],
+        "sources": [
+          "LT-1S.dxf · lk_lt_1t_official.pdf (p.1, p.3 CONNECTOR TYPE)",
+          "lk_lt_ld_catalog.jpg (색상·마감·명판 배치 참고 전용)",
+          "GLB SHA-256: e277736617fc65729f0371e4090d6a4339584b836d13063ed0dd0d7f29c5202c",
           "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
         ]
       }

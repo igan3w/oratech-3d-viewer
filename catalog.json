@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 14:37:02 KST",
+  "updatedAt": "2026-12-21 16:05:29 KST",
   "note": "외관 비교 전용 카탈로그 · 설치/가공용 CAD 아님 · 2D 픽셀 비교 ≠ 3D 물리 계측",
   "models": [
     {
@@ -5612,6 +5612,3576 @@
           "제조사 매뉴얼 p.2: UG_PCA-1273_1274_1275_1283_R00.pdf",
           "제조사 exact SKU 사진: PCA-1274.png",
           "GLB SHA-256: 81baa069110e9818c97528652e0aa8063405089c11a94b402109aac5c37fb5b4",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "DHC-1600",
+      "source": "GPT",
+      "brand": "COMEUP",
+      "family": "전동윈치",
+      "name": "DHC-1600",
+      "subtitle": "차량용 호이스트 DC 윈치 · 12V (726 kg / 1,600 lb)",
+      "headerMeta": "COMEUP DHC-1600 · 12V DC 인양 겸용 호이스트 윈치 · GPT R2 원본 수록 · 외관 비교 전용",
+      "cadMini": "공표 외형/CAD 미대조 · GLB 내 로프 권취본 (롤러 페어리드 미장착)",
+      "keywords": "dhc 1600 comeup dc 호이스트 윈치 12v 차량용 726kg 1600lb gpt",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "R2",
+          "gold": false
+        }
+      ],
+      "glb": "models/DHC-1600.glb",
+      "glbBytes": 762288,
+      "thumb": "assets/DHC-1600/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.8691,
+              0.418,
+              0.8178
+            ],
+            "t": [
+              0.2302,
+              0.0808,
+              0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.2302,
+              0.2145,
+              0.952
+            ],
+            "t": [
+              0.2302,
+              0.0808,
+              0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.9919,
+              0.1878,
+              0.0
+            ],
+            "t": [
+              0.2302,
+              0.0808,
+              0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.5316,
+              0.1878,
+              0.0
+            ],
+            "t": [
+              0.2302,
+              0.0808,
+              0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.2302,
+              0.2481,
+              -0.9491
+            ],
+            "t": [
+              0.2302,
+              0.0808,
+              0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.2348,
+              1.0385,
+              0.0668
+            ],
+            "t": [
+              0.2302,
+              0.0808,
+              0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.207,
+        "maxDist": 2.762,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 460.3 mm",
+        "GLB Y: 161.5 mm",
+        "GLB Z: 159.0 mm",
+        "폴리곤: 38,508 tris · 49 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 49 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (DHC-1600 R2)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (DHC-1600 R2)",
+          "real": "assets/DHC-1600/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (DHC-1600 R2)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
+      "comparisonNotes": [
+        "오른쪽 엔드캡은 단차 원형 리세스로 표현되어 있으며, 페어리드·제어함·배선은 수록 GLB 외형에서 생략되어 있습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
+        "raw": null,
+        "s360": "assets/DHC-1600/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 9/9개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 49 comps · inverted=0 · open=1.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "460.3 × 161.5 × 159.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "49 메시 / 38,508 tris",
+            "용량 0.73 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "49 comps · inv=0 · open=1",
+            "doubleSided 머티리얼 9/9개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (DHC-1600 R2)",
+            "src": "assets/DHC-1600/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "DHC-1600 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "DHC-1600 · GPT DHC-1600-12V_R2 원본"
+            ],
+            [
+              "제조사 / 분류",
+              "COMEUP (대만) · 차량용 호이스트 DC 윈치 (12V 사양)"
+            ],
+            [
+              "정격 / 와이어 (카탈로그 참고)",
+              "726 kg (1,600 lb) · Ø6 mm × 19.8 m · 900 W"
+            ],
+            [
+              "GLB 수록 범위",
+              "모터·감속기·드럼 와이어·타이바·장착 발 포함 (롤러 페어리드·후크 미포함)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=0 · open=1",
+            "hold",
+            "원본 무편집 수록 · 49 comps · inv=0 · open=1 · doubleSided 머티리얼 9/9개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 49 comps · inv=0 · open=1 · doubleSided 머티리얼 9/9개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > DHC-1600 원본 (DHC-1600-12V_R2.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > DHC-1600 (ID: 1VyeuWc37815aOmaDBSOhVUmZ_0b8RZYK)",
+          "GLB 파일: DHC-1600-12V_R2.glb (762,288 B)",
+          "GLB SHA-256: 9ac0d105fdf400bf6d25d3fb48a6124564b8b2c8f0564f1a1937cff95bccda15",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "EWH-100U",
+      "source": "GPT",
+      "brand": "Runva",
+      "family": "전동윈치",
+      "name": "EWH-100U",
+      "subtitle": "차량용 DC 호이스트 · 국내 12V 적색판",
+      "headerMeta": "Runva EWH-100U · 국내 12V 적색 · GPT 원본 수록 · 외관 비교 전용",
+      "cadMini": "원도면 미대조 · 상부 검은 제어함(Runva 로고)·적색 본체 (페어리드 미장착)",
+      "keywords": "ewh 100u runva 런바 차량용 호이스트 dc 12v 적색 gpt",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "glb": "models/EWH-100U.glb",
+      "glbBytes": 5476172,
+      "thumb": "assets/EWH-100U/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.5428,
+              0.3741,
+              0.7332
+            ],
+            "t": [
+              -0.0165,
+              0.0789,
+              0.0173
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0165,
+              0.1924,
+              0.8249
+            ],
+            "t": [
+              -0.0165,
+              0.0789,
+              0.0173
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.6733,
+              0.1759,
+              0.0173
+            ],
+            "t": [
+              -0.0165,
+              0.0789,
+              0.0173
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.7063,
+              0.1759,
+              0.0173
+            ],
+            "t": [
+              -0.0165,
+              0.0789,
+              0.0173
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0165,
+              0.2209,
+              -0.7881
+            ],
+            "t": [
+              -0.0165,
+              0.0789,
+              0.0173
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0125,
+              0.8887,
+              0.0738
+            ],
+            "t": [
+              -0.0165,
+              0.0789,
+              0.0173
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.172,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 383.0 mm",
+        "GLB Y: 157.8 mm",
+        "GLB Z: 160.6 mm",
+        "폴리곤: 213,588 tris · 105 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 117 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (EWH-100U)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (EWH-100U)",
+          "real": "assets/EWH-100U/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (EWH-100U)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
+      "comparisonNotes": [
+        "GPT 원본 candidate GLB를 수정 없이 수록했습니다. 클러치 노브·하부 베이스 슬롯 치수는 설치용으로 사용할 수 없습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
+        "raw": null,
+        "s360": "assets/EWH-100U/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 14/14개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 117 comps · inverted=0 · open=4.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "383.0 × 157.8 × 160.6",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "105 메시 / 213,588 tris",
+            "용량 5.22 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "117 comps · inv=0 · open=4",
+            "doubleSided 머티리얼 14/14개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (EWH-100U)",
+            "src": "assets/EWH-100U/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "EWH-100U 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "EWH-100U · GPT EWH-100U_국내12V적색_candidate 원본"
+            ],
+            [
+              "제조사 / 분류",
+              "Runva (런바) · 차량용 DC 호이스트 (국내 12V 적색판)"
+            ],
+            [
+              "외형 구성",
+              "적색 모터·기어박스·평판 베이스, 상부 검은 제어함(Runva 표기), 타이바, 와이어 드럼"
+            ],
+            [
+              "수록 한계",
+              "페어리드·배선·후크 미포함 · 제원 수치와 실물 체결부 미대조"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=0 · open=4",
+            "hold",
+            "원본 무편집 수록 · 117 comps · inv=0 · open=4 · doubleSided 머티리얼 14/14개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 117 comps · inv=0 · open=4 · doubleSided 머티리얼 14/14개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > EWH-100U 원본 (EWH-100U_국내12V적색_candidate.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > EWH-100U (ID: 1IBTWOU3XV3kBEQEXDXHccDrFkR7znj0q)",
+          "GLB 파일: EWH-100U_국내12V적색_candidate.glb (5,476,172 B)",
+          "GLB SHA-256: 9b295ae98dd80c8ab82d27dc88b9f7471c38f62947da5ea33247d76f11325987",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "RKEX-5000U",
+      "source": "GPT",
+      "brand": "Runva",
+      "family": "전동윈치",
+      "name": "RKEX-5000U",
+      "subtitle": "차량용 DC 윈치 · 국내 회청/흑색 12V (4롤러 페어리드)",
+      "headerMeta": "Runva RKEX-5000U · 국내 회청색 12V · 4롤러 페어리드 포함 · GPT 원본",
+      "cadMini": "원도면 미대조 · 상부 제어함 'Runva KOREA' · 4롤러 페어리드 장착",
+      "keywords": "rkex 5000u runva 런바 차량용 dc 윈치 12v 회청색 흑색 페어리드 gpt",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "glb": "models/RKEX-5000U.glb",
+      "glbBytes": 4403124,
+      "thumb": "assets/RKEX-5000U/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.5623,
+              0.3919,
+              0.757
+            ],
+            "t": [
+              -0.0185,
+              0.0853,
+              0.0135
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0185,
+              0.2033,
+              0.8531
+            ],
+            "t": [
+              -0.0185,
+              0.0853,
+              0.0135
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.7272,
+              0.1901,
+              0.0135
+            ],
+            "t": [
+              -0.0185,
+              0.0853,
+              0.0135
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.7643,
+              0.1901,
+              0.0135
+            ],
+            "t": [
+              -0.0185,
+              0.0853,
+              0.0135
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0185,
+              0.233,
+              -0.824
+            ],
+            "t": [
+              -0.0185,
+              0.0853,
+              0.0135
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0144,
+              0.9333,
+              0.0727
+            ],
+            "t": [
+              -0.0185,
+              0.0853,
+              0.0135
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.179,
+        "maxDist": 2.5,
+        "groundY": -0.0027
+      },
+      "hudDims": [
+        "GLB X: 398.2 mm",
+        "GLB Y: 176.0 mm",
+        "GLB Z: 165.0 mm",
+        "폴리곤: 173,536 tris · 115 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 151 comps · inv=6"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (RKEX-5000U)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (RKEX-5000U)",
+          "real": "assets/RKEX-5000U/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (RKEX-5000U)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+      "comparisonNotes": [
+        "이번 묶음의 Runva 계열 중 유일하게 전면 4롤러 페어리드가 포함된 모델입니다. 설치 치수는 별도 도면을 확인하세요.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/RKEX-5000U/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 14/14개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 151 comps · inverted=6 · open=7.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "398.2 × 176.0 × 165.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "115 메시 / 173,536 tris",
+            "용량 4.20 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "151 comps · inv=6 · open=7",
+            "doubleSided 머티리얼 14/14개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (RKEX-5000U)",
+            "src": "assets/RKEX-5000U/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "RKEX-5000U 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "RKEX-5000U · GPT RKEX-5000U_국내회청색12V_candidate 원본"
+            ],
+            [
+              "제조사 / 분류",
+              "Runva (런바) · 차량용 DC 윈치 (12V, -H 호이스트판 제외)"
+            ],
+            [
+              "외형 구성",
+              "무광 흑/회청 본체, 상부 Runva KOREA 제어함, 클러치 노브, 전면 4롤러 페어리드"
+            ],
+            [
+              "자료 한계",
+              "candidate 외관 모델 · 6 comps 반전/7 open 포함 (양면 머티리얼로 렌더링)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=6 · open=7",
+            "hold",
+            "원본 무편집 수록 · 151 comps · inv=6 · open=7 · doubleSided 머티리얼 14/14개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 151 comps · inv=6 · open=7 · doubleSided 머티리얼 14/14개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > RKEX-5000U 원본 (RKEX-5000U_국내회청색12V_candidate.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > RKEX-5000U (ID: 1r0zrZ6vMPyHpVOf3TGI0HupHQP0_4eSy)",
+          "GLB 파일: RKEX-5000U_국내회청색12V_candidate.glb (4,403,124 B)",
+          "GLB SHA-256: 0f1b46a44028643428eb4fe82e31c65505bee65ee9c667a26c7e65aefff2bc15",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "RKEX-6000U",
+      "source": "GPT",
+      "brand": "Runva",
+      "family": "전동윈치",
+      "name": "RKEX-6000U",
+      "subtitle": "차량용 DC 윈치 · 국내 적색판 (-H 제외)",
+      "headerMeta": "Runva RKEX-6000U · 국내 적색판 · GPT 원본 수록 · 외관 비교 전용",
+      "cadMini": "원도면 미대조 · 상부 제어함 'Runva KOREA' · 페어리드 미장착",
+      "keywords": "rkex 6000u runva 런바 차량용 dc 윈치 12v 적색 빨간색 gpt",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "glb": "models/RKEX-6000U.glb",
+      "glbBytes": 4352916,
+      "thumb": "assets/RKEX-6000U/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.8127,
+              0.4054,
+              0.8178
+            ],
+            "t": [
+              0.2013,
+              0.0827,
+              0.0352
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.2013,
+              0.2049,
+              0.9043
+            ],
+            "t": [
+              0.2013,
+              0.0827,
+              0.0352
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.93,
+              0.1851,
+              0.0352
+            ],
+            "t": [
+              0.2013,
+              0.0827,
+              0.0352
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.5274,
+              0.1851,
+              0.0352
+            ],
+            "t": [
+              0.2013,
+              0.0827,
+              0.0352
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.2013,
+              0.2355,
+              -0.8315
+            ],
+            "t": [
+              0.2013,
+              0.0827,
+              0.0352
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.2055,
+              0.9452,
+              0.0953
+            ],
+            "t": [
+              0.2013,
+              0.0827,
+              0.0352
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.184,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 408.3 mm",
+        "GLB Y: 165.5 mm",
+        "GLB Z: 188.3 mm",
+        "폴리곤: 122,254 tris · 113 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 145 comps · inv=7"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (RKEX-6000U)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (RKEX-6000U)",
+          "real": "assets/RKEX-6000U/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (RKEX-6000U)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+      "comparisonNotes": [
+        "호이스트판(-H)이 아닌 국내 적색 차량용 윈치 외관 후보본입니다. 장착 홀·배선 길이는 실물 확인이 필요합니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/RKEX-6000U/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 15/15개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 145 comps · inverted=7 · open=14.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "408.3 × 165.5 × 188.3",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "113 메시 / 122,254 tris",
+            "용량 4.15 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "145 comps · inv=7 · open=14",
+            "doubleSided 머티리얼 15/15개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (RKEX-6000U)",
+            "src": "assets/RKEX-6000U/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "RKEX-6000U 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "RKEX-6000U · GPT RKEX-6000U_국내적색_candidate 원본 (-H 제외)"
+            ],
+            [
+              "제조사 / 분류",
+              "Runva (런바) · 차량용 DC 윈치 (국내 적색판)"
+            ],
+            [
+              "외형 구성",
+              "적색 모터·기어박스·슬롯 베이스 플레이트, 검은 제어함(Runva KOREA), 와이어 드럼"
+            ],
+            [
+              "자료 한계",
+              "페어리드·후크 미포함 · 7 inv / 14 open 포함 (doubleSided 렌더링)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=7 · open=14",
+            "hold",
+            "원본 무편집 수록 · 145 comps · inv=7 · open=14 · doubleSided 머티리얼 15/15개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 145 comps · inv=7 · open=14 · doubleSided 머티리얼 15/15개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > RKEX-6000U 원본 (RKEX-6000U_국내적색_candidate.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > RKEX-6000U (ID: 1A4hpq3JPvPp9QKuWoZq7DJeNOLORhgYx)",
+          "GLB 파일: RKEX-6000U_국내적색_candidate.glb (4,352,916 B)",
+          "GLB SHA-256: 2e38f6f2a1bd8c277a5e085f3daf31af1f3c2ac67135160c454871c4caba409a",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "RKEXC-10000F",
+      "source": "GPT",
+      "brand": "Runva",
+      "family": "전동윈치",
+      "name": "RKEXC-10000F",
+      "subtitle": "차량용 DC 윈치 · 국내 검정판 (브릿지 제어함형)",
+      "headerMeta": "Runva RKEXC-10000F · 국내 검정판 · GPT 원본 수록 · 외관 비교 전용",
+      "cadMini": "원도면 미대조 · 상부 아치 브릿지 'Runva KOREA' · 페어리드 미장착",
+      "keywords": "rkexc 10000f runva 런바 차량용 dc 윈치 검정 브릿지 10000 gpt",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "glb": "models/RKEXC-10000F.glb",
+      "glbBytes": 5543540,
+      "thumb": "assets/RKEXC-10000F/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.7969,
+              0.5471,
+              1.0192
+            ],
+            "t": [
+              -0.0001,
+              0.1264,
+              -0.0009
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0001,
+              0.2971,
+              1.2133
+            ],
+            "t": [
+              -0.0001,
+              0.1264,
+              -0.0009
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              1.089,
+              0.2795,
+              -0.0009
+            ],
+            "t": [
+              -0.0001,
+              0.1264,
+              -0.0009
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -1.0892,
+              0.2795,
+              -0.0009
+            ],
+            "t": [
+              -0.0001,
+              0.1264,
+              -0.0009
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0001,
+              0.34,
+              -1.2121
+            ],
+            "t": [
+              -0.0001,
+              0.1264,
+              -0.0009
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.006,
+              1.3833,
+              0.0868
+            ],
+            "t": [
+              -0.0001,
+              0.1264,
+              -0.0009
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.267,
+        "maxDist": 3.563,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 593.8 mm",
+        "GLB Y: 252.9 mm",
+        "GLB Z: 170.4 mm",
+        "폴리곤: 221,504 tris · 114 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 131 comps · inv=4"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (RKEXC-10000F)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (RKEXC-10000F)",
+          "real": "assets/RKEXC-10000F/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (RKEXC-10000F)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+      "comparisonNotes": [
+        "GPT 원본 candidate GLB를 무편집 수록했습니다. 실제 하중·설치 볼트 규격은 제조사 공식 도면을 확인하세요.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/RKEXC-10000F/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 13/13개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 131 comps · inverted=4 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "593.8 × 252.9 × 170.4",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "114 메시 / 221,504 tris",
+            "용량 5.29 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "131 comps · inv=4 · open=0",
+            "doubleSided 머티리얼 13/13개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (RKEXC-10000F)",
+            "src": "assets/RKEXC-10000F/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "RKEXC-10000F 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "RKEXC-10000F · GPT RKEXC-10000F_국내검정_candidate 원본"
+            ],
+            [
+              "제조사 / 분류",
+              "Runva (런바) · 대형 차량용 DC 윈치 (국내 검정판)"
+            ],
+            [
+              "외형 구성",
+              "무광 흑색 본체, 드럼 상부 통합 아치형 제어 브릿지(Runva KOREA), 리브형 감속기"
+            ],
+            [
+              "자료 한계",
+              "페어리드·후크 미포함 · 4 inv / 0 open (doubleSided 렌더링)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=4 · open=0",
+            "hold",
+            "원본 무편집 수록 · 131 comps · inv=4 · open=0 · doubleSided 머티리얼 13/13개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 131 comps · inv=4 · open=0 · doubleSided 머티리얼 13/13개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > RKEXC-10000F 원본 (RKEXC-10000F_국내검정_candidate.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > RKEXC-10000F (ID: 1Sv8eEm6k31B-5PhtrIy9nFsmbOdDN6J5)",
+          "GLB 파일: RKEXC-10000F_국내검정_candidate.glb (5,543,540 B)",
+          "GLB SHA-256: 763f1726fea99e239c689ef64a9dbbc37e234351e73f85c72fc59fde87364aec",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PCA-1290",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "family": "전동윈치",
+      "name": "PCA-1290",
+      "subtitle": "통나무·산림 견인 콘 본품 (키트 제외)",
+      "headerMeta": "Portable Winch PCA-1290 · 스키딩 콘 본품 · GPT 복구 후보 원본 수록",
+      "cadMini": "원도면 미대조 · 단일 폴리머 셸 (655×508×646 mm GLB) · 키트 부속 제외",
+      "keywords": "pca 1290 portable winch 견인 콘 스키딩 콘 고깔 산림 원목 통나무 gpt",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "glb": "models/PCA-1290.glb",
+      "glbBytes": 1102268,
+      "thumb": "assets/PCA-1290/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              1.3625,
+              0.7178,
+              1.7409
+            ],
+            "t": [
+              0.0023,
+              0,
+              0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.0023,
+              0.2447,
+              1.7412
+            ],
+            "t": [
+              0.0023,
+              0,
+              0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              1.7512,
+              0.2458,
+              0.0
+            ],
+            "t": [
+              0.0023,
+              0,
+              0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -1.7465,
+              0.2458,
+              0.0
+            ],
+            "t": [
+              0.0023,
+              0,
+              0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.0024,
+              0.3146,
+              -1.784
+            ],
+            "t": [
+              0.0023,
+              0,
+              0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0115,
+              1.8819,
+              0.1313
+            ],
+            "t": [
+              0.0023,
+              0,
+              0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.295,
+        "maxDist": 3.932,
+        "groundY": -0.254
+      },
+      "hudDims": [
+        "GLB X: 655.3 mm",
+        "GLB Y: 508.0 mm",
+        "GLB Z: 646.0 mm",
+        "폴리곤: 55,040 tris · 1 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 1 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (PCA-1290)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (PCA-1290)",
+          "real": "assets/PCA-1290/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (PCA-1290)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(PCA-1290_comparison.jpg)입니다.",
+      "comparisonNotes": [
+        "기본 썸네일 시점에서 넓은 개구부가 반대쪽을 향하므로 3D 화면에서 회전해 확인하세요. 표면 음영이 옅은 편입니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(PCA-1290_comparison.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/PCA-1290/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 0/1개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 1 comps · inverted=0 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "655.3 × 508.0 × 646.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "1 메시 / 55,040 tris",
+            "용량 1.05 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "1 comps · inv=0 · open=0",
+            "doubleSided 머티리얼 0/1개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (PCA-1290)",
+            "src": "assets/PCA-1290/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCA-1290 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "PCA-1290 · GPT PCA-1290_recovery_candidate 원본"
+            ],
+            [
+              "제조사 / 분류",
+              "Portable Winch · 산림/통나무 견인 콘(스키딩 콘) 본품"
+            ],
+            [
+              "카탈로그 참고",
+              "직경 50 cm 원목 통과용 고강도 폴리머 (키트·초커체인·로프 제외)"
+            ],
+            [
+              "위상 감사",
+              "1 comp · inv=0 · open=0 · single-sided 0 px"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "폐곡면 정상",
+            "pass",
+            "원본 무편집 수록 · 1 comps · inv=0 · open=0 · doubleSided 머티리얼 0/1개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "PASS",
+            "원본 무편집 수록 · 1 comps · inv=0 · open=0 · doubleSided 머티리얼 0/1개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > PCA-1290 원본 (PCA-1290_recovery_candidate.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > PCA-1290 (ID: 1lLEucmW5VXib2xGNx5-YMu2gim4nRKO9)",
+          "GLB 파일: PCA-1290_recovery_candidate.glb (1,102,268 B)",
+          "GLB SHA-256: 2c725d22adbddc2d046baf6fa175365458a218876b531c03713ac98d835e8f83",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "RBW-1200F",
+      "source": "GPT",
+      "brand": "오라테크 수록",
+      "family": "전동윈치",
+      "name": "RBW-1200F",
+      "subtitle": "수동 핸드윈치 · 기어·크랭크형",
+      "headerMeta": "RBW-1200F · 수동 핸드윈치 · GPT R5 원본 수록",
+      "cadMini": "원도면 미대조 · 적색 프레임·대형 스퍼기어·크랭크 핸들 · inv=0 / open=0",
+      "keywords": "rbw 1200f 수동 핸드윈치 핸드 윈치 크랭크 기어 gpt r5",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "R5",
+          "gold": false
+        }
+      ],
+      "glb": "models/RBW-1200F.glb",
+      "glbBytes": 3339600,
+      "thumb": "assets/RBW-1200F/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.5387,
+              0.3402,
+              0.6591
+            ],
+            "t": [
+              0.0324,
+              0.073,
+              0.011
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.0324,
+              0.1585,
+              0.6194
+            ],
+            "t": [
+              0.0324,
+              0.073,
+              0.011
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.6425,
+              0.1587,
+              0.011
+            ],
+            "t": [
+              0.0324,
+              0.073,
+              0.011
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.5777,
+              0.1587,
+              0.011
+            ],
+            "t": [
+              0.0324,
+              0.073,
+              0.011
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.0324,
+              0.18,
+              -0.5958
+            ],
+            "t": [
+              0.0324,
+              0.073,
+              0.011
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0358,
+              0.7773,
+              0.0601
+            ],
+            "t": [
+              0.0324,
+              0.073,
+              0.011
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.114,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 252.7 mm",
+        "GLB Y: 146.0 mm",
+        "GLB Z: 254.0 mm",
+        "폴리곤: 77,466 tris · 55 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 52 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (RBW-1200F R5)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (RBW-1200F R5)",
+          "real": "assets/RBW-1200F/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (RBW-1200F R5)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(RBW1200F_외형비교_R5.jpg)입니다.",
+      "comparisonNotes": [
+        "외관 비교 전용 GPT R5 원본을 무편집 수록했습니다. 휠·기어 치형은 가공용 데이터가 아닙니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(RBW1200F_외형비교_R5.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/RBW-1200F/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 9/9개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 52 comps · inverted=0 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "252.7 × 146.0 × 254.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "55 메시 / 77,466 tris",
+            "용량 3.18 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "52 comps · inv=0 · open=0",
+            "doubleSided 머티리얼 9/9개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (RBW-1200F R5)",
+            "src": "assets/RBW-1200F/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "RBW-1200F 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "RBW-1200F · GPT RBW1200F-R5 원본"
+            ],
+            [
+              "분류 / 외형",
+              "수동 핸드윈치 · 적색 강판 프레임, 대형 은색 스퍼기어, 래칫, 크랭크 암 및 흑색 그립"
+            ],
+            [
+              "위상 감사",
+              "52 comps · inv=0 · open=0 (doubleSided 9/9 머티리얼)"
+            ],
+            [
+              "자료 한계",
+              "정격 하중·기어비·장착 홀 피치는 별도 카탈로그/실물 확인 필요"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "폐곡면 정상",
+            "pass",
+            "원본 무편집 수록 · 52 comps · inv=0 · open=0 · doubleSided 머티리얼 9/9개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "PASS",
+            "원본 무편집 수록 · 52 comps · inv=0 · open=0 · doubleSided 머티리얼 9/9개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > RBW-1200F 원본 (RBW1200F-R5.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > RBW-1200F (ID: 1xv8uxHabFpXa5z7GoQzVr_3hmqbNfrTu)",
+          "GLB 파일: RBW1200F-R5.glb (3,339,600 B)",
+          "GLB SHA-256: b69015f749a39c0f0b3d916419e0ab62b60f240db419f0fb97f3ca203ae66156",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "GR2D1",
+      "source": "GPT",
+      "brand": "쌍용리프트",
+      "family": "전동윈치",
+      "name": "GR2D1",
+      "subtitle": "윈치용 롤러·다이 세트 (부속품 키트)",
+      "headerMeta": "쌍용리프트 GR2D1 · 롤러·다이 브래킷 세트 · GPT R4 원본 수록",
+      "cadMini": "원도면 미대조 · 황색 크로메이트 도금 풀리 2종·절곡 브래킷·체결볼트 세트",
+      "keywords": "gr2d1 쌍용리프트 롤러 다이 세트 윈치 부속 브래킷 풀리 gpt r4",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "R4",
+          "gold": false
+        }
+      ],
+      "glb": "models/GR2D1.glb",
+      "glbBytes": 1611096,
+      "thumb": "assets/GR2D1/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.5511,
+              0.3565,
+              0.6941
+            ],
+            "t": [
+              -0.004,
+              0.0635,
+              -0.0164
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.004,
+              0.167,
+              0.7204
+            ],
+            "t": [
+              -0.004,
+              0.0635,
+              -0.0164
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.5782,
+              0.1453,
+              -0.0164
+            ],
+            "t": [
+              -0.004,
+              0.0635,
+              -0.0164
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.5862,
+              0.1453,
+              -0.0164
+            ],
+            "t": [
+              -0.004,
+              0.0635,
+              -0.0164
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.004,
+              0.193,
+              -0.7507
+            ],
+            "t": [
+              -0.004,
+              0.0635,
+              -0.0164
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0006,
+              0.7613,
+              0.0323
+            ],
+            "t": [
+              -0.004,
+              0.0635,
+              -0.0164
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.149,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 331.0 mm",
+        "GLB Y: 127.0 mm",
+        "GLB Z: 219.3 mm",
+        "폴리곤: 59,798 tris · 51 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 51 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (GR2D1 R4)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (GR2D1 R4)",
+          "real": "assets/GR2D1/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (GR2D1 R4)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
+      "comparisonNotes": [
+        "구성품 배치 참고용 키트 모델이며, 실제 볼트 규격·구멍 피치는 실물 확인이 필요합니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
+        "raw": null,
+        "s360": "assets/GR2D1/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 4/4개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 51 comps · inverted=0 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "331.0 × 127.0 × 219.3",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "51 메시 / 59,798 tris",
+            "용량 1.54 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "51 comps · inv=0 · open=0",
+            "doubleSided 머티리얼 4/4개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (GR2D1 R4)",
+            "src": "assets/GR2D1/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "GR2D1 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "GR2D1 · GPT GR2D1_R4 원본"
+            ],
+            [
+              "공급사 / 분류",
+              "쌍용리프트 · 윈치용 롤러·다이 세트 (수동윈치/장비 부속품)"
+            ],
+            [
+              "외형 구성",
+              "풀리/시브 하우징 2개, 절곡·거셋 장착 브래킷 1개, 전면 육각볼트·체결구 배열"
+            ],
+            [
+              "위상 감사",
+              "51 comps · inv=0 · open=0 (doubleSided 4/4 머티리얼)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "폐곡면 정상",
+            "pass",
+            "원본 무편집 수록 · 51 comps · inv=0 · open=0 · doubleSided 머티리얼 4/4개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "PASS",
+            "원본 무편집 수록 · 51 comps · inv=0 · open=0 · doubleSided 머티리얼 4/4개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > GR2D1 원본 (GR2D1_R4.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > GR2D1 (ID: 17WuxBBv5UX64rcZZRTSS-ve0-mt37Yl4)",
+          "GLB 파일: GR2D1_R4.glb (1,611,096 B)",
+          "GLB SHA-256: 38df65342cd80c963c29480484847b85a55524de6892dd9263d6a5a297ff8515",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "YII-25",
+      "source": "GPT",
+      "brand": "ELEPHANT",
+      "family": "체인호이스트",
+      "name": "YⅡ-25",
+      "subtitle": "초소형 레바블럭 Y2-K2510 (YⅡ-25)",
+      "headerMeta": "ELEPHANT YⅡ-25 (Y2-K2510) · 초소형 레바블럭 · GPT R8 원본 수록",
+      "cadMini": "원도면 미대조 · GLB 크기 88.4×335×91.3 mm · V4-R8",
+      "keywords": "y2 yii 25 yⅡ 25 k2510 elephant 엘레판트 엘레펀트 레바블럭 체인호이스트 gpt r8",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "R8",
+          "gold": false
+        }
+      ],
+      "glb": "models/YII-25.glb",
+      "glbBytes": 4076144,
+      "thumb": "assets/YII-25/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.5524,
+              0.2406,
+              0.738
+            ],
+            "t": [
+              -0.0086,
+              -0.0555,
+              0.0199
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0086,
+              0.0675,
+              0.8948
+            ],
+            "t": [
+              -0.0086,
+              -0.0555,
+              0.0199
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.864,
+              0.0672,
+              0.0199
+            ],
+            "t": [
+              -0.0086,
+              -0.0555,
+              0.0199
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.8812,
+              0.0672,
+              0.0199
+            ],
+            "t": [
+              -0.0086,
+              -0.0555,
+              0.0199
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0086,
+              0.0994,
+              -0.8587
+            ],
+            "t": [
+              -0.0086,
+              -0.0555,
+              0.0199
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0065,
+              0.3846,
+              0.0506
+            ],
+            "t": [
+              -0.0086,
+              -0.0555,
+              0.0199
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.151,
+        "maxDist": 2.5,
+        "groundY": -0.22296
+      },
+      "hudDims": [
+        "GLB X: 88.4 mm",
+        "GLB Y: 335.0 mm",
+        "GLB Z: 91.3 mm",
+        "폴리곤: 103,468 tris · 99 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 97 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (YⅡ-25 R8)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (YⅡ-25 R8)",
+          "real": "assets/YII-25/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (YⅡ-25 R8)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(YII-25_외형비교_R8.jpg)입니다.",
+      "comparisonNotes": [
+        "원본 폴더명 YⅡ-25의 URL 안전 식별자로 YII-25를 사용했습니다. 체인 길이는 전시용 단축 표현입니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(YII-25_외형비교_R8.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/YII-25/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 13/13개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 97 comps · inverted=0 · open=1.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "88.4 × 335.0 × 91.3",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "99 메시 / 103,468 tris",
+            "용량 3.89 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "97 comps · inv=0 · open=1",
+            "doubleSided 머티리얼 13/13개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (YⅡ-25 R8)",
+            "src": "assets/YII-25/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "YⅡ-25 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "YⅡ-25 (Y2-K2510) · GPT Y2-K2510-V4-R8 원본"
+            ],
+            [
+              "제조사 / 분류",
+              "ELEPHANT (일본) · 초소형 수동 레버 호이스트 (레바블럭)"
+            ],
+            [
+              "외형 구성",
+              "주황 상·하부 스위블 후크(은색 래치), 연회/진회색 주물 본체, 고무 그립 레버, 로드체인"
+            ],
+            [
+              "위상 감사",
+              "97 comps · inv=0 · open=1 (doubleSided 13/13 머티리얼)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=0 · open=1",
+            "hold",
+            "원본 무편집 수록 · 97 comps · inv=0 · open=1 · doubleSided 머티리얼 13/13개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 97 comps · inv=0 · open=1 · doubleSided 머티리얼 13/13개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > YⅡ-25 원본 (Y2-K2510-V4-R8.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > YⅡ-25 (ID: 1rOzzYhHn8AJN69pG47KsEYUzYwYiOFq8)",
+          "GLB 파일: Y2-K2510-V4-R8.glb (4,076,144 B)",
+          "GLB SHA-256: c1d4c0c7b9d59ef900dd1d6c8a3547a0162c65092208cfad80476181d79b1d07",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PML-600",
+      "source": "GPT",
+      "brand": "오라테크 공식공급",
+      "family": "호이스트·리프트",
+      "name": "PML-600",
+      "subtitle": "네오디뮴 영구자석 리프터 · 600 kg (무전원)",
+      "headerMeta": "PML-600 · 600 kg 영구자석 리프터 · GPT R3 원본 수록",
+      "cadMini": "원도면 미대조 · 황색 측면 명판 'PML-600 / 600kg' · inv=0 / open=0",
+      "keywords": "pml 600 영구자석 리프터 마그네틱 리프터 네오디뮴 600kg 무전원 gpt r3",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "R3",
+          "gold": false
+        }
+      ],
+      "glb": "models/PML-600.glb",
+      "glbBytes": 1258500,
+      "thumb": "assets/PML-600/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.4956,
+              0.3564,
+              0.5716
+            ],
+            "t": [
+              -0.0028,
+              0.0933,
+              -0.0664
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0028,
+              0.1843,
+              0.5807
+            ],
+            "t": [
+              -0.0028,
+              0.0933,
+              -0.0664
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.628,
+              0.182,
+              -0.0664
+            ],
+            "t": [
+              -0.0028,
+              0.0933,
+              -0.0664
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.6337,
+              0.182,
+              -0.0664
+            ],
+            "t": [
+              -0.0028,
+              0.0933,
+              -0.0664
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0028,
+              0.2103,
+              -0.7298
+            ],
+            "t": [
+              -0.0028,
+              0.0933,
+              -0.0664
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0007,
+              0.8059,
+              -0.0167
+            ],
+            "t": [
+              -0.0028,
+              0.0933,
+              -0.0664
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.111,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 226.4 mm",
+        "GLB Y: 186.7 mm",
+        "GLB Z: 246.2 mm",
+        "폴리곤: 22,546 tris · 41 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 38 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (PML-600 R3)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (PML-600 R3)",
+          "real": "assets/PML-600/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (PML-600 R3)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(PML-600_comparison.jpg)입니다.",
+      "comparisonNotes": [
+        "상부 흑색 손잡이와 후방 밝은 회색 레버가 함께 표현되어 있어(흰 배경 대비 저대비), 실제 작동 레버 구조와 대조가 필요합니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(PML-600_comparison.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/PML-600/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 7/7개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 38 comps · inverted=0 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "226.4 × 186.7 × 246.2",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "41 메시 / 22,546 tris",
+            "용량 1.20 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "38 comps · inv=0 · open=0",
+            "doubleSided 머티리얼 7/7개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (PML-600 R3)",
+            "src": "assets/PML-600/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PML-600 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "PML-600 · GPT PML-600_legacy_exterior_R3 원본"
+            ],
+            [
+              "분류 / 사양 참고",
+              "무전원 네오디뮴 영구자석 리프터 · 정격 600 kg (안전율 3.5배 표기 참고)"
+            ],
+            [
+              "외형 구성",
+              "황색 블록 본체, 상부 흑색 곡선 손잡이, 후방 연회색 직립 레버, 하부 측면 축 돌기"
+            ],
+            [
+              "위상 감사",
+              "38 comps · inv=0 · open=0 (doubleSided 7/7 머티리얼)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "폐곡면 정상",
+            "pass",
+            "원본 무편집 수록 · 38 comps · inv=0 · open=0 · doubleSided 머티리얼 7/7개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "PASS",
+            "원본 무편집 수록 · 38 comps · inv=0 · open=0 · doubleSided 머티리얼 7/7개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > PML-600 원본 (PML-600_legacy_exterior_R3.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > PML-600 (ID: 1ZbuRSp5RdaWTYGeJrwbucwVrO2tnOxWu)",
+          "GLB 파일: PML-600_legacy_exterior_R3.glb (1,258,500 B)",
+          "GLB SHA-256: e5bafab5529fa81cfc952654173c3773827f99932a6aedfe5284cb3a6a3c5a28",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "MT-1",
+      "source": "GPT",
+      "brand": "쌍용리프트",
+      "family": "호이스트·리프트",
+      "name": "MT-1",
+      "subtitle": "윈치용 매뉴얼 트롤리 · 1T (I빔 수동 주행)",
+      "headerMeta": "쌍용리프트 MT-1 · 1T 매뉴얼 트롤리 · GPT R4 원본 수록",
+      "cadMini": "원도면 미대조 · 측면 명판 'MT-1 (1T)' · 4휠 흑색 강판 본체",
+      "keywords": "mt 1 mt1 쌍용리프트 매뉴얼 트롤리 1t 1톤 i빔 gpt r4",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "R4",
+          "gold": false
+        }
+      ],
+      "glb": "models/MT-1.glb",
+      "glbBytes": 4389860,
+      "thumb": "assets/MT-1/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.5985,
+              0.4384,
+              0.7661
+            ],
+            "t": [
+              0,
+              0.1225,
+              0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.0,
+              0.2346,
+              0.7977
+            ],
+            "t": [
+              0,
+              0.1225,
+              0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.7895,
+              0.2335,
+              0.0
+            ],
+            "t": [
+              0,
+              0.1225,
+              0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.7895,
+              0.2335,
+              0.0
+            ],
+            "t": [
+              0,
+              0.1225,
+              0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.0,
+              0.2661,
+              -0.8145
+            ],
+            "t": [
+              0,
+              0.1225,
+              0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0038,
+              0.9067,
+              0.0547
+            ],
+            "t": [
+              0,
+              0.1225,
+              0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.117,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 250.0 mm",
+        "GLB Y: 245.0 mm",
+        "GLB Z: 260.0 mm",
+        "폴리곤: 110,782 tris · 53 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 52 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (MT-1 R4)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (MT-1 R4)",
+          "real": "assets/MT-1/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (MT-1 R4)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(MT-1_외형비교_R4-evidence-V2.jpg)입니다.",
+      "comparisonNotes": [
+        "외관 참고용 GPT R4 원본이며 하부 링크 8개 파트는 비폐곡면(open=8)으로 감사되었습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(MT-1_외형비교_R4-evidence-V2.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/MT-1/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 8/8개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 52 comps · inverted=0 · open=8.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "250.0 × 245.0 × 260.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "53 메시 / 110,782 tris",
+            "용량 4.19 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "52 comps · inv=0 · open=8",
+            "doubleSided 머티리얼 8/8개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (MT-1 R4)",
+            "src": "assets/MT-1/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "MT-1 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "MT-1 · GPT MT-1_exterior_R4 원본"
+            ],
+            [
+              "공급사 / 분류",
+              "쌍용리프트 · 윈치용 매뉴얼 트롤리 (1T)"
+            ],
+            [
+              "외형 구성",
+              "무광 흑색 측면 플레이트 2매, 플랜지 휠 4개, 쓰레드 축·너트, 하부 드롭링크·클레비스"
+            ],
+            [
+              "수록 한계",
+              "I빔 적합 폭·핀 강도·체결 공차는 별도 실물·카탈로그 확인 필요"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=0 · open=8",
+            "hold",
+            "원본 무편집 수록 · 52 comps · inv=0 · open=8 · doubleSided 머티리얼 8/8개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 52 comps · inv=0 · open=8 · doubleSided 머티리얼 8/8개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > MT-1 원본 (MT-1_exterior_R4.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > MT-1 (ID: 127jJCV6r4QQuMO-DY0-nRj9q5KiWPPqn)",
+          "GLB 파일: MT-1_exterior_R4.glb (4,389,860 B)",
+          "GLB SHA-256: 3f9df72f0778cac36fc8f8aa58d9312a55796585bda2e29e3d944c364b52a4e1",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "SED-3016",
+      "source": "GPT",
+      "brand": "쌍용리프트",
+      "family": "호이스트·리프트",
+      "name": "SED-3016",
+      "subtitle": "상하 전동 드럼 스태커 · 드럼리프트",
+      "headerMeta": "쌍용리프트 SED-3016 · 상하 전동 드럼 스태커 · GPT R5 원본 수록",
+      "cadMini": "원도면 미대조 · GLB 크기 1230×1980×950 mm · 주황 마스트·황색 파워팩",
+      "keywords": "sed 3016 쌍용리프트 드럼리프트 드럼 스태커 전동 리프트 gpt r5",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "R5",
+          "gold": false
+        }
+      ],
+      "glb": "models/SED-3016.glb",
+      "glbBytes": 3837344,
+      "thumb": "assets/SED-3016/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              3.8523,
+              3.0231,
+              4.9308
+            ],
+            "t": [
+              0,
+              0.99,
+              -0.0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.0,
+              1.7639,
+              5.5067
+            ],
+            "t": [
+              0,
+              0.99,
+              -0.0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              5.7353,
+              1.796,
+              0.0
+            ],
+            "t": [
+              0,
+              0.99,
+              -0.0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -5.7353,
+              1.796,
+              0.0
+            ],
+            "t": [
+              0,
+              0.99,
+              -0.0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.0,
+              1.9701,
+              -5.5585
+            ],
+            "t": [
+              0,
+              0.99,
+              -0.0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0175,
+              4.5745,
+              0.25
+            ],
+            "t": [
+              0,
+              0.99,
+              -0.0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.891,
+        "maxDist": 11.88,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 1230.0 mm",
+        "GLB Y: 1980.0 mm",
+        "GLB Z: 950.0 mm",
+        "폴리곤: 87,660 tris · 317 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 317 comps · inv=2"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (SED-3016 R5)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (SED-3016 R5)",
+          "real": "assets/SED-3016/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (SED-3016 R5)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+      "comparisonNotes": [
+        "중간 흑색 캐리지는 개방 튜블러 프레임으로 표현되어 있습니다. 실제 최대 양고·포크 폭은 카탈로그를 확인하세요.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/SED-3016/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 13/13개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 317 comps · inverted=2 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "1230.0 × 1980.0 × 950.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "317 메시 / 87,660 tris",
+            "용량 3.66 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "317 comps · inv=2 · open=0",
+            "doubleSided 머티리얼 13/13개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (SED-3016 R5)",
+            "src": "assets/SED-3016/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "SED-3016 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "SED-3016 · GPT SED-3016_R5 원본"
+            ],
+            [
+              "공급사 / 분류",
+              "쌍용리프트 · 상하 전동 드럼 스태커 (드럼리프트)"
+            ],
+            [
+              "외형 구성",
+              "주황 마스트·U형 캐스터 레그, 흑색 개방형 포크/캐리지 프레임, 후면 황색 파워 유닛"
+            ],
+            [
+              "위상 감사",
+              "317 comps · inv=2 · open=0 (doubleSided 13/13 머티리얼)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=2 · open=0",
+            "hold",
+            "원본 무편집 수록 · 317 comps · inv=2 · open=0 · doubleSided 머티리얼 13/13개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 317 comps · inv=2 · open=0 · doubleSided 머티리얼 13/13개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > SED-3016 원본 (SED-3016_R5.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > SED-3016 (ID: 1sYRLflNAONcrfWJEHRwKaoGasE4mbTtT)",
+          "GLB 파일: SED-3016_R5.glb (3,837,344 B)",
+          "GLB SHA-256: 6ab0c7b81d523469145414f5741e208f8c7a5b0fabc8b4ec3749bee6ca4f4b9d",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "T-E10",
+      "source": "GPT",
+      "brand": "종혁산업",
+      "family": "호이스트·리프트",
+      "name": "T-E10",
+      "subtitle": "전동 견인트랙터 · DC 납산형 (LI 제외)",
+      "headerMeta": "종혁산업 T-E10 · 전동 견인트랙터 (납산형, LI 제외) · GPT 원본 수록",
+      "cadMini": "원도면 미대조 · GLB 크기 1025×1225×490 mm · 주황 배터리함·틸러 핸들",
+      "keywords": "t e10 te10 종혁산업 전동 견인트랙터 납산 dc 트랙터 gpt",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "glb": "models/T-E10.glb",
+      "glbBytes": 3995868,
+      "thumb": "assets/T-E10/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              2.5089,
+              1.9023,
+              3.128
+            ],
+            "t": [
+              0.065,
+              0.6125,
+              0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.065,
+              1.0801,
+              3.3272
+            ],
+            "t": [
+              0.065,
+              0.6125,
+              0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              3.829,
+              1.1415,
+              0.0
+            ],
+            "t": [
+              0.065,
+              0.6125,
+              0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -3.699,
+              1.1415,
+              0.0
+            ],
+            "t": [
+              0.065,
+              0.6125,
+              0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.065,
+              1.2036,
+              -3.3521
+            ],
+            "t": [
+              0.065,
+              0.6125,
+              0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0776,
+              3.1885,
+              0.1797
+            ],
+            "t": [
+              0.065,
+              0.6125,
+              0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.551,
+        "maxDist": 7.35,
+        "groundY": -0.0
+      },
+      "hudDims": [
+        "GLB X: 1025.0 mm",
+        "GLB Y: 1225.0 mm",
+        "GLB Z: 490.0 mm",
+        "폴리곤: 98,796 tris · 242 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 250 comps · inv=8"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (T-E10 납산형)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (T-E10 납산형)",
+          "real": "assets/T-E10/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (T-E10 납산형)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+      "comparisonNotes": [
+        "리튬이온(T-E10LI)이 아닌 납산형 외관 후보본입니다. 실제 회전 반경·견인 능력은 사양표를 확인하세요.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/T-E10/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 15/15개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 250 comps · inverted=8 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "1025.0 × 1225.0 × 490.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "242 메시 / 98,796 tris",
+            "용량 3.81 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "250 comps · inv=8 · open=0",
+            "doubleSided 머티리얼 15/15개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (T-E10 납산형)",
+            "src": "assets/T-E10/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "T-E10 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "T-E10 · GPT T-E10_납산_candidate 원본 (T-E10LI 리튬형 제외)"
+            ],
+            [
+              "공급사 / 분류",
+              "종혁산업 · 보행식 전동 견인트랙터 (DC 납산형)"
+            ],
+            [
+              "외형 구성",
+              "주황 배터리/모터 박스, 각도형 틸러 핸들·적/흑 제어 헤드, 구동 타이어·스위블 캐스터, 히치"
+            ],
+            [
+              "자료 한계",
+              "8 inv / 0 open (doubleSided 15/15 머티리얼) · 배선·커플러 세부는 참고용"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=8 · open=0",
+            "hold",
+            "원본 무편집 수록 · 250 comps · inv=8 · open=0 · doubleSided 머티리얼 15/15개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 250 comps · inv=8 · open=0 · doubleSided 머티리얼 15/15개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > T-E10 원본 (T-E10_납산_candidate.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > T-E10 (ID: 190G7oDK2LQpKzs6JBUAYvnB_eKrOelqO)",
+          "GLB 파일: T-E10_납산_candidate.glb (3,995,868 B)",
+          "GLB SHA-256: a9c7a62679a2bb294dfc866e9f47d66f609ed90fdf977f0a501b0412f6c372bf",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "TC-1000",
+      "source": "GPT",
+      "brand": "쌍용리프트",
+      "family": "호이스트·리프트",
+      "name": "TC-1000",
+      "subtitle": "차량용 중형 크레인 (지브 붐 본체)",
+      "headerMeta": "쌍용리프트 TC-1000 · 차량용 중형 크레인 · 국내 현행 · GPT 원본 수록",
+      "cadMini": "원도면 미대조 · GLB 크기 1291×1370.5×311.5 mm · 호이스트 미장착",
+      "keywords": "tc 1000 쌍용리프트 차량용 중형 크레인 지브 리프트 gpt",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "glb": "models/TC-1000.glb",
+      "glbBytes": 2758980,
+      "thumb": "assets/TC-1000/thumb.jpg",
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              3.1605,
+              2.0917,
+              3.3353
+            ],
+            "t": [
+              0.4955,
+              0.6852,
+              -0.0758
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.4955,
+              1.1812,
+              3.4533
+            ],
+            "t": [
+              0.4955,
+              0.6852,
+              -0.0758
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              4.8243,
+              1.2936,
+              -0.0758
+            ],
+            "t": [
+              0.4955,
+              0.6852,
+              -0.0758
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -3.8333,
+              1.2936,
+              -0.0758
+            ],
+            "t": [
+              0.4955,
+              0.6852,
+              -0.0758
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.4955,
+              1.3094,
+              -3.6153
+            ],
+            "t": [
+              0.4955,
+              0.6852,
+              -0.0758
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.5108,
+              3.8317,
+              0.1437
+            ],
+            "t": [
+              0.4955,
+              0.6852,
+              -0.0758
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.617,
+        "maxDist": 8.223,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 1291.0 mm",
+        "GLB Y: 1370.5 mm",
+        "GLB Z: 311.5 mm",
+        "폴리곤: 63,952 tris · 57 메시",
+        "제작 출처: GPT (신규 15개 묶음 01 무편집)",
+        "위상: 57 comps · inv=6"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 대비 외형 비교 (TC-1000 국내 현행)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 대비 외형 비교 (TC-1000 국내 현행)",
+          "real": "assets/TC-1000/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 대비 외형 비교 (TC-1000 국내 현행)",
+      "comparisonLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+      "comparisonNotes": [
+        "구조 외관 후보본이며, 차량 장착부 강도·베이스 홀 피치는 절대 CAD 기준으로 사용할 수 없습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선 > 신규 15개 · 묶음 01' 폴더의 GPT 원본 GLB 및 비교판을 수정 없이 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
+        "raw": null,
+        "s360": "assets/TC-1000/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 6/6개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 57 comps · inverted=6 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "1291.0 × 1370.5 × 311.5",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "57 메시 / 63,952 tris",
+            "용량 2.63 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "57 comps · inv=6 · open=0",
+            "doubleSided 머티리얼 6/6개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 대비 외형 비교 (TC-1000 국내 현행)",
+            "src": "assets/TC-1000/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "TC-1000 주요 사양 및 자료 범위 (GPT 원본 수록)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "TC-1000 · GPT TC-1000_국내현행_candidate 원본"
+            ],
+            [
+              "공급사 / 분류",
+              "쌍용리프트 · 차량용 중형 크레인 (지브 붐 구조체 본체)"
+            ],
+            [
+              "외형 구성",
+              "주황 사각 플랜지 베이스·거셋 기둥, 상부 원통 피벗 칼라, 박스형 수평 붐 암·끝단 러그"
+            ],
+            [
+              "자료 한계",
+              "호이스트·체인·앵커볼트 미포함 · 6 inv / 0 open (doubleSided 렌더링)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류",
+            "hold",
+            "묶음 01 원본 내 별도 영상 검증 기록 미수록"
+          ],
+          [
+            "③ 공식 도면/CAD 대조",
+            "미적용 (원도 미대조)",
+            "hold",
+            "GPT 외관 모델 무편집 수록 · 현장 설치 치수 사용 불가"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "inv=6 · open=0",
+            "hold",
+            "원본 무편집 수록 · 57 comps · inv=6 · open=0 · doubleSided 머티리얼 6/6개 · single-sided 마젠타 0 px"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 무편집 수록 · 57 comps · inv=6 · open=0 · doubleSided 머티리얼 6/6개 · single-sided 마젠타 0 px"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > TC-1000 원본 (TC-1000_국내현행_candidate.glb)"
+          ]
+        ],
+        "sources": [
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > 신규 15개 · 묶음 01 > TC-1000 (ID: 15tW7DbP0vxTprBH-YT_sHgqbZFN_sJY_)",
+          "GLB 파일: TC-1000_국내현행_candidate.glb (2,758,980 B)",
+          "GLB SHA-256: 3a6e33f2c996f99a93a102a17181d5dee9f87bbe61810bdba9daeb77150759ae",
           "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
         ]
       }

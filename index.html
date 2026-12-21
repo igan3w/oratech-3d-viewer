@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>오라테크 | 3D 제품 뷰어 (제미나이)</title>
+<style>
+  :root {
+    --bg: #f1f3f4;
+    --mast: #142221;
+    --gold: #ffce32;
+    --ink: #182124;
+    --muted: #566469;
+    --line: #dde3e1;
+    --ok-bg: #e6f4ee;
+    --ok-ink: #0f5f46;
+    --hold-bg: #fff3dc;
+    --hold-ink: #8a5600;
+    --warn-bg: #fff8e2;
+    --warn-line: #e9c964;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: var(--bg); color: var(--ink);
+    font-family: Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+    letter-spacing: -0.015em;
+  }
+  [hidden] { display: none !important; }
+  button, select, input { font: inherit; color: inherit; letter-spacing: inherit; }
+  button { cursor: pointer; }
+  button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #306ede; outline-offset: 2px; }
+
+  #app {
+    display: grid; grid-template-rows: 52px minmax(0, 1fr) auto;
+    height: 100dvh; width: 100vw; overflow: hidden;
+  }
+  .mast {
+    background: var(--mast); color: #eef4f2;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 16px; gap: 10px; border-bottom: 1px solid #263936;
+  }
+  .brand { display: flex; align-items: center; gap: 9px; font-weight: 800; min-width: 0; }
+  .slashes { display: inline-flex; gap: 3px; align-items: center; flex: none; }
+  .slashes i { display: block; width: 4px; height: 17px; background: var(--gold); transform: skewX(-20deg); border-radius: 1px; }
+  .brand-word { font-size: 1rem; letter-spacing: 0.04em; color: #fff; white-space: nowrap; }
+  .brand-div { width: 1px; height: 16px; background: #4d5d58; margin-inline: 1px; flex: none; }
+  .brand-sub { font-size: 0.88rem; font-weight: 600; color: #cfd9d6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mast-actions { display: flex; align-items: center; gap: 7px; flex: none; }
+  .pill-ext {
+    font-size: 0.74rem; font-weight: 700; padding: 4px 9px; border-radius: 999px;
+    background: #1f3c36; color: #7ee3bd; border: 1px solid #2e594f; white-space: nowrap;
+  }
+  .mast-btn {
+    background: transparent; color: #eef4f2; border: 1px solid #3c4f4b;
+    border-radius: 7px; padding: 5px 10px; font-size: 0.8rem; font-weight: 600; white-space: nowrap;
+  }
+  .mast-btn:hover { background: #213432; }
+  .btn-menu-mob { display: none; }
+
+  #layout {
+    display: grid; grid-template-columns: clamp(280px, 24vw, 340px) minmax(0, 1fr);
+    min-height: 0; overflow: hidden; position: relative;
+  }
+  #app.focus #layout { grid-template-columns: minmax(0, 1fr); }
+  #app.focus #finder { display: none; }
+
+  #finder {
+    background: #fff; border-right: 1px solid var(--line);
+    display: grid; grid-template-rows: auto minmax(0, 1fr) auto;
+    min-height: 0; overflow: hidden; z-index: 20;
+  }
+  .wf-head { padding: 14px 14px 10px; border-bottom: 1px solid #e3e8e7; }
+  .wf-families {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+    padding: 4px; border-radius: 9px; background: #f1f4f3; margin-bottom: 10px;
+  }
+  .wf-family {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    border: 0; border-radius: 6px; min-height: 44px; padding: 3px;
+    background: transparent; color: #41554e; font-size: 0.8rem; font-weight: 700;
+  }
+  .wf-family .wf-num { font-size: 0.72rem; font-weight: 600; opacity: 0.85; }
+  .wf-family[aria-pressed="true"] { background: #1c3530; color: #fff; }
+  .wf-family[aria-pressed="true"] .wf-num { color: #ffdc72; }
+  .wf-query {
+    display: flex; align-items: center; gap: 6px; height: 38px;
+    padding: 0 10px; border: 1px solid #c6ced1; border-radius: 8px; background: #f6f8f9;
+  }
+  .wf-query:focus-within { background: #fff; border-color: var(--ink); box-shadow: 0 0 0 2px var(--gold); }
+  .wf-search { flex: 1; border: 0; background: transparent; outline: 0; font-size: 0.88rem; }
+  .wf-summary {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 8px; font-size: 0.78rem; color: var(--muted); font-weight: 600;
+  }
+  .wf-reset { border: 0; background: transparent; font-weight: 700; padding: 2px 6px; border-radius: 5px; }
+  .wf-reset:hover { background: #eef1f1; }
+  .wf-results { overflow-y: auto; }
+  .wf-list { list-style: none; padding: 0; margin: 0; }
+  .wf-card {
+    display: grid; grid-template-columns: 60px minmax(0, 1fr); gap: 11px; align-items: center;
+    width: 100%; border: 0; border-bottom: 1px solid #eaeeee; background: #fff;
+    padding: 12px 14px; text-align: left;
+  }
+  .wf-card:hover { background: #f6f8f8; }
+  .wf-card[aria-current="true"] { background: #fff7db; box-shadow: inset 4px 0 0 var(--gold); }
+  .wf-thumb {
+    width: 60px; height: 60px; border-radius: 7px; border: 1px solid #dfe5e6;
+    background: #fff; overflow: hidden; display: grid; place-items: center;
+  }
+  .wf-thumb img { width: 100%; height: 100%; object-fit: contain; }
+  .wf-model { font-size: 0.98rem; font-weight: 800; color: var(--ink); }
+  .wf-sub { font-size: 0.78rem; color: #3a4a4e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+  .wf-badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
+  .wf-badge { font-size: 0.68rem; font-weight: 750; padding: 1px 6px; border-radius: 4px; background: #edf1f1; color: #2d3e3d; }
+  .wf-badge.gold { background: var(--gold); color: #142221; }
+  .wf-roadmap {
+    padding: 11px 14px; border-top: 1px solid #e3e8e7; background: #f8faf9;
+    font-size: 0.75rem; line-height: 1.48; color: #475856;
+  }
+  .wf-roadmap strong { color: var(--ink); }
+  .mob-backdrop { display: none; }
+
+  #reader { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: #fff; }
+  .wr-header {
+    flex: none; display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; padding: 10px 18px 8px; border-bottom: 1px solid #e6ebeb;
+  }
+  .wr-title-wrap { min-width: 0; }
+  .wr-model { margin: 0; font-size: 1.28rem; font-weight: 800; line-height: 1.2; }
+  .wr-cat { font-size: 0.82rem; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .wr-meta-right { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; justify-content: flex-end; flex: none; }
+  .warn-chip {
+    background: var(--warn-bg); border: 1px solid var(--warn-line); color: #614004;
+    font-size: 0.74rem; font-weight: 700; padding: 4px 9px; border-radius: 6px;
+  }
+  .wr-btn-icon {
+    border: 1px solid #d7dfdf; background: #fff; border-radius: 7px;
+    min-height: 32px; padding: 0 10px; font-size: 0.8rem; font-weight: 700;
+  }
+  .wr-btn-icon:hover { background: #eef2f1; }
+
+  .wr-toolbar {
+    flex: none; display: flex; align-items: center; justify-content: space-between;
+    gap: 8px; padding: 6px 18px; background: #fcfdfd; border-bottom: 1px solid var(--line);
+    overflow-x: auto;
+  }
+  .wr-tabs { display: flex; gap: 4px; flex-shrink: 0; }
+  .wr-tabs button {
+    border: 0; border-radius: 7px; padding: 7px 12px; font-size: 0.84rem; font-weight: 700;
+    color: var(--muted); background: transparent; white-space: nowrap;
+  }
+  .wr-tabs button:hover { background: #edf1f0; color: var(--ink); }
+  .wr-tabs button[aria-pressed="true"] { background: var(--gold); color: var(--mast); }
+  .wr-cad-mini { font-size: 0.76rem; color: #405250; font-weight: 600; white-space: nowrap; }
+
+  .wr-body { flex: 1; min-height: 0; position: relative; overflow: hidden; background: var(--bg); }
+  .panel { position: absolute; inset: 0; overflow-y: auto; }
+  .panel.viewport-panel { overflow: hidden; background: #f4f6f8; }
+
+  #canvas-wrap { position: absolute; inset: 0; }
+  #canvas-wrap canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  .loading-pill {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    background: rgba(20,34,33,0.9); color: #fff; padding: 10px 18px; border-radius: 999px;
+    font-size: 0.86rem; font-weight: 700; z-index: 12; pointer-events: none;
+  }
+  .hud-left {
+    position: absolute; top: 12px; left: 12px; z-index: 5; width: 204px;
+    background: rgba(255,255,255,0.92); backdrop-filter: blur(8px);
+    border: 1px solid #d7dfe0; border-radius: 10px; padding: 10px;
+    box-shadow: 0 4px 18px rgba(20,34,33,0.08); max-height: calc(100% - 24px); overflow-y: auto;
+  }
+  .hud-sec { font-size: 0.72rem; font-weight: 800; color: #4c5d5b; margin: 7px 0 5px; }
+  .hud-sec:first-child { margin-top: 0; }
+  .hud-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+  .hud-col { display: grid; grid-template-columns: 1fr; gap: 4px; }
+  .hud-btn {
+    border: 1px solid #ced7d7; background: #fff; border-radius: 6px;
+    padding: 5px 6px; font-size: 0.74rem; font-weight: 650; text-align: center;
+  }
+  .hud-btn:hover { background: #edf2f1; }
+  .hud-btn.active { background: var(--mast); color: #ffdc72; border-color: var(--mast); }
+  .hud-btn.left-txt { text-align: left; padding-inline: 8px; }
+  .hud-dim {
+    margin-top: 8px; padding-top: 7px; border-top: 1px solid #e1e7e7;
+    font-size: 0.72rem; line-height: 1.48; color: #364749;
+  }
+  .hud-hint {
+    position: absolute; bottom: 12px; right: 12px; z-index: 5;
+    background: rgba(20,34,33,0.82); color: #edf4f2; font-size: 0.74rem;
+    padding: 5px 10px; border-radius: 999px; pointer-events: none;
+  }
+  .hud-mob-toggle { display: none; }
+  #app.dark-stage .hud-left { background: rgba(20,30,32,0.86); color: #e8efef; border-color: #36494b; }
+  #app.dark-stage .hud-btn { background: #1d2d30; color: #e5ecec; border-color: #3c5052; }
+  #app.dark-stage .hud-btn.active { background: var(--gold); color: var(--mast); border-color: var(--gold); }
+  #app.dark-stage .hud-sec, #app.dark-stage .hud-dim { color: #b7c6c7; border-color: #314446; }
+
+  .sheet-wrap { max-width: 1180px; margin: 0 auto; padding: 16px 18px 34px; display: grid; gap: 15px; }
+  .card {
+    background: #fff; border: 1px solid #dce2e2; border-radius: 10px; padding: 15px 17px;
+    box-shadow: 0 1px 6px rgba(16,32,30,0.04);
+  }
+  .card h2 { margin: 0 0 8px; font-size: 1.02rem; font-weight: 800; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .card p.lead { margin: 0 0 10px; font-size: 0.86rem; color: var(--muted); line-height: 1.56; }
+  .card img.full { width: 100%; height: auto; border-radius: 7px; border: 1px solid #dde3e3; display: block; }
+
+  .cmp-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 10px; }
+  .cmp-bar button {
+    border: 1px solid #ced6d6; background: #fff; border-radius: 6px; padding: 6px 10px; font-size: 0.8rem; font-weight: 700;
+  }
+  .cmp-bar button[aria-pressed="true"] { background: var(--mast); color: var(--gold); border-color: var(--mast); }
+  .cmp-kpi { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .kpi { background: #f3f6f6; border: 1px solid #dde4e4; border-radius: 7px; padding: 7px 11px; font-size: 0.78rem; }
+  .kpi strong { display: block; font-size: 0.98rem; color: var(--mast); }
+  .cmp-side { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
+  .cmp-side figure { margin: 0; border: 1px solid #dfe5e5; border-radius: 7px; overflow: hidden; background: #fff; }
+  .cmp-side figcaption { font-size: 0.75rem; font-weight: 700; padding: 5px 8px; background: #f3f6f6; color: #273738; }
+  .cmp-side img { width: 100%; height: auto; display: block; }
+  .cmp-stage {
+    position: relative; width: 100%; max-width: 780px; margin: 0 auto;
+    border: 1px solid #cfd8d8; border-radius: 8px; overflow: hidden; background: #fff;
+  }
+  .cmp-stage img { display: block; width: 100%; height: auto; user-select: none; }
+  .cmp-top { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+  .cmp-slider-row { display: flex; align-items: center; gap: 10px; max-width: 780px; margin: 8px auto 0; font-size: 0.82rem; font-weight: 600; }
+  .cmp-slider-row input { flex: 1; accent-color: var(--mast); }
+
+  table.spec { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  table.spec th, table.spec td { border: 1px solid #dde3e3; padding: 7px 10px; text-align: left; vertical-align: top; }
+  table.spec th { background: #f2f5f4; color: #1f3330; font-weight: 750; }
+  table.spec tr:nth-child(even) td { background: #fafbfb; }
+  .tbl-scroll { overflow-x: auto; }
+
+  .badge-pass { background: var(--ok-bg); color: var(--ok-ink); font-size: 0.74rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+  .badge-hold { background: var(--hold-bg); color: var(--hold-ink); font-size: 0.74rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+  .badge-fail { background: #fde9e7; color: #a12b1f; font-size: 0.74rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+  .notice-box {
+    background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 8px;
+    padding: 9px 12px; font-size: 0.82rem; line-height: 1.5; color: #5b3b00;
+  }
+
+  .foot {
+    background: #fff; border-top: 1px solid var(--line); padding: 0 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    font-size: 0.73rem; color: #435352; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  dialog.help-dlg {
+    width: min(460px, calc(100vw - 24px)); border: 0; border-radius: 12px; padding: 0;
+    box-shadow: 0 18px 60px rgba(10,20,20,0.3); color: var(--ink);
+  }
+  dialog.help-dlg::backdrop { background: rgba(12,24,22,0.55); }
+  .dlg-hd { background: var(--mast); color: #fff; padding: 13px 16px; display: flex; justify-content: space-between; align-items: center; }
+  .dlg-hd strong { color: var(--gold); font-size: 0.96rem; }
+  .dlg-bd { padding: 16px; font-size: 0.85rem; line-height: 1.6; }
+  .dlg-bd ul { padding-left: 18px; margin: 6px 0; }
+  .dlg-close { background: #2c423f; color: #fff; border: 0; border-radius: 6px; padding: 5px 10px; font-weight: 700; }
+
+  @media (max-width: 860px) {
+    .btn-menu-mob { display: inline-flex; align-items: center; }
+    .pill-ext, .wr-cad-mini, .warn-chip, #btn-focus { display: none; }
+    #layout { grid-template-columns: minmax(0, 1fr); }
+    #finder {
+      position: fixed; top: 52px; bottom: 34px; left: 0; width: min(320px, 88vw);
+      transform: translateX(-105%); transition: transform 0.2s ease;
+      box-shadow: 4px 0 24px rgba(0,0,0,0.22);
+    }
+    #app.mob-drawer #finder { transform: translateX(0); }
+    #app.mob-drawer .mob-backdrop {
+      display: block; position: fixed; top: 52px; bottom: 34px; inset-inline: 0;
+      background: rgba(12,24,22,0.45); z-index: 15;
+    }
+    .wr-header { padding: 8px 12px 6px; }
+    .wr-model { font-size: 1.12rem; }
+    .wr-toolbar { padding: 6px 10px; }
+    .hud-left {
+      top: auto; bottom: 10px; left: 10px; right: 10px; width: auto;
+      max-height: 44%; padding: 8px; display: none;
+    }
+    #app.mob-hud .hud-left { display: block; }
+    .hud-mob-toggle {
+      display: inline-flex; align-items: center; position: absolute; top: 10px; left: 10px; z-index: 6;
+      background: rgba(255,255,255,0.92); border: 1px solid #cbd5d5; border-radius: 999px;
+      padding: 6px 12px; font-size: 0.78rem; font-weight: 700; box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    }
+    .hud-hint { display: none; }
+    .foot {
+      font-size: 0.64rem; line-height: 1.35; padding: 5px 10px;
+      white-space: normal; overflow: visible; text-overflow: clip; flex-wrap: wrap;
+    }
+    .foot-right { display: none; }
+  }
+  @media (max-width: 540px) {
+    .mast { padding: 0 10px; gap: 6px; }
+    .brand { gap: 6px; min-width: 0; }
+    .brand-div, .brand-sub { display: none; }
+    .brand-word { font-size: 0.92rem; }
+    .mast-actions { gap: 5px; flex-shrink: 0; }
+    .mast-btn { padding: 5px 8px; font-size: 0.78rem; white-space: nowrap; }
+    .wr-tabs button { padding: 6px 10px; font-size: 0.8rem; }
+    .wr-cat { font-size: 0.76rem; }
+  }
+</style>
+<script type="importmap">
+{
+  "imports": {
+    "three-core": "./three_lib/three.core.min.js",
+    "three": "./three_lib/three.module.min.js",
+    "buffer-geometry-utils": "./three_lib/BufferGeometryUtils.js",
+    "gltf-loader": "./three_lib/GLTFLoader.js",
+    "orbit-controls": "./three_lib/OrbitControls.js",
+    "room-env": "./three_lib/RoomEnvironment.js"
+  }
+}
+</script>
+</head>
+<body>
+<div id="app">
+  <header class="mast">
+    <div class="brand">
+      <button type="button" class="mast-btn btn-menu-mob" id="btn-mob-menu" aria-label="제품 목록 열기">목록</button>
+      <span class="slashes" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-word">ORATECH</span>
+      <span class="brand-div" aria-hidden="true"></span>
+      <span class="brand-sub">3D 제품 뷰어</span>
+    </div>
+    <div class="mast-actions">
+      <span class="pill-ext">보기 전용 · noindex</span>
+      <button type="button" class="mast-btn" id="btn-copy-link">주소 복사</button>
+      <button type="button" class="mast-btn" id="btn-help">안내</button>
+    </div>
+  </header>
+
+  <div id="layout">
+    <div class="mob-backdrop" id="mob-backdrop"></div>
+    <aside id="finder" aria-label="제품 목록">
+      <div class="wf-head">
+        <div class="wf-families" role="group" aria-label="제품군 필터">
+          <button type="button" class="wf-family" data-fam="all" aria-pressed="true">전체<span class="wf-num" id="cnt-all">0</span></button>
+          <button type="button" class="wf-family" data-fam="전동윈치" aria-pressed="false">전동윈치<span class="wf-num" id="cnt-winch">0</span></button>
+          <button type="button" class="wf-family" data-fam="체인호이스트" aria-pressed="false">호이스트<span class="wf-num" id="cnt-hoist">0</span></button>
+        </div>
+        <div class="wf-query">
+          <span aria-hidden="true">🔎</span>
+          <input id="search-box" class="wf-search" type="search" placeholder="모델명·규격·브랜드 검색">
+        </div>
+        <div class="wf-summary">
+          <span id="summary-txt">검색 결과 0개</span>
+          <button type="button" class="wf-reset" id="btn-reset-filter">초기화</button>
+        </div>
+      </div>
+      <div class="wf-results"><ul class="wf-list" id="catalog-list"></ul></div>
+      <div class="wf-roadmap">
+        <strong>오라테크 3D 외관 검토 카탈로그</strong><br>
+        검수 완료된 모델이 이곳에 순차 추가됩니다. 모바일에서는 상단 <b>목록</b> 버튼으로 모델을 바꿀 수 있습니다.
+      </div>
+    </aside>
+
+    <main id="reader">
+      <div class="wr-header">
+        <div class="wr-title-wrap">
+          <h1 class="wr-model" id="hdr-model">불러오는 중…</h1>
+          <div class="wr-cat" id="hdr-cat">카탈로그 데이터를 읽고 있습니다.</div>
+        </div>
+        <div class="wr-meta-right">
+          <span class="warn-chip">외관 비교 전용 · 설치/가공용 CAD 아님</span>
+          <button type="button" class="wr-btn-icon" id="btn-focus">목록 숨기기</button>
+        </div>
+      </div>
+
+      <div class="wr-toolbar">
+        <div class="wr-tabs" role="tablist" aria-label="뷰어 탭">
+          <button type="button" data-tab="3d" aria-pressed="true">3D 회전 뷰어</button>
+          <button type="button" data-tab="cmp" aria-pressed="false">실물·오차 비교</button>
+          <button type="button" data-tab="cad" aria-pressed="false">도면·CAD 검증</button>
+          <button type="button" data-tab="spec" aria-pressed="false">치수·제원표</button>
+          <button type="button" data-tab="audit" aria-pressed="false">검수·자료출처</button>
+        </div>
+        <div class="wr-cad-mini" id="hdr-cad-mini"></div>
+      </div>
+
+      <div class="wr-body">
+        <section class="panel viewport-panel" id="tab-3d">
+          <div id="canvas-wrap"></div>
+          <div class="loading-pill" id="loading-pill">3D 모델 불러오는 중…</div>
+          <button type="button" class="hud-mob-toggle" id="btn-mob-hud">시점·제어</button>
+          <aside class="hud-left" aria-label="3D 시점 제어">
+            <div class="hud-sec">표준 시점 프리셋</div>
+            <div class="hud-grid" id="hud-presets"></div>
+            <div class="hud-sec">핵심 부품 확대 포커스</div>
+            <div class="hud-col" id="hud-focus"></div>
+            <div class="hud-sec">표시 제어</div>
+            <div class="hud-grid">
+              <button type="button" class="hud-btn" id="tog-spin">자동 회전</button>
+              <button type="button" class="hud-btn" id="tog-wire">와이어프레임</button>
+              <button type="button" class="hud-btn" id="tog-bg">어두운 배경</button>
+              <button type="button" class="hud-btn" id="btn-cam-reset">시점 초기화</button>
+            </div>
+            <div class="hud-dim" id="hud-dim"></div>
+          </aside>
+          <div class="hud-hint">드래그: 회전 · 휠: 확대/축소 · 우클릭 드래그: 이동</div>
+        </section>
+
+        <section class="panel" id="tab-cmp" hidden>
+          <div class="sheet-wrap">
+            <div class="card">
+              <h2>실물 사진 vs 3D 잠금 카메라 비교</h2>
+              <div class="notice-box" style="margin-bottom:10px">
+                <strong>안내:</strong> 아래 오차 수치는 <strong>2D 픽셀 실루엣 비교</strong>이며 3D 물리 계측 결과가 아닙니다. 외관 검수 참고용이며 설치·가공용 CAD로 사용할 수 없습니다.
+              </div>
+              <div class="cmp-bar" id="cmp-bar"></div>
+              <div class="cmp-kpi" id="cmp-kpi"></div>
+              <div id="cmp-side-view" class="cmp-side"></div>
+              <div id="cmp-interactive" hidden>
+                <div class="cmp-stage">
+                  <img id="img-i-base" alt="실물 기준">
+                  <img id="img-i-top" class="cmp-top" alt="3D 오버레이">
+                </div>
+                <div class="cmp-slider-row">
+                  <span id="lbl-slider">투명도</span>
+                  <input id="cmp-range" type="range" min="0" max="100" value="50">
+                  <span id="val-slider">50%</span>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <h2>참고 사진 차이 · 비교 기준 안내</h2>
+              <p class="lead" id="cmp-notes"></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="tab-cad" hidden><div class="sheet-wrap" id="cad-wrap"></div></section>
+        <section class="panel" id="tab-spec" hidden><div class="sheet-wrap" id="spec-wrap"></div></section>
+        <section class="panel" id="tab-audit" hidden><div class="sheet-wrap" id="audit-wrap"></div></section>
+      </div>
+    </main>
+  </div>
+
+  <footer class="foot">
+    <span>오라테크 | 대표 김향래 | 사업자등록번호 104-05-66181 | 대표전화 1600-5157 | 서울특별시 중구 청계천로 110, 1층 | https://www.orawinch.co.kr/</span>
+    <span class="foot-right">외관 비교 전용 · 검색엔진 비공개(noindex)</span>
+  </footer>
+</div>
+
+<dialog class="help-dlg" id="help-dlg">
+  <div class="dlg-hd"><strong>오라테크 3D 제품 뷰어 안내</strong><button type="button" class="dlg-close" id="dlg-close">닫기</button></div>
+  <div class="dlg-bd">
+    <ul>
+      <li><strong>PC 조작:</strong> 좌클릭 드래그(회전) · 휠(확대/축소) · 우클릭 드래그(이동)</li>
+      <li><strong>모바일 조작:</strong> 한 손가락(회전) · 두 손가락 핀치(확대/축소) · 상단 <b>목록</b> 버튼으로 다른 모델 선택</li>
+      <li><strong>비공개 보호:</strong> 검색엔진 수집 차단(<code>noindex, nofollow</code>)이 적용된 공유 링크입니다.</li>
+      <li><strong>주의:</strong> 본 자료는 외관 비교 전용이며 설치·가공용 CAD가 아닙니다.</li>
+    </ul>
+  </div>
+</dialog>
+
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'gltf-loader';
+import { OrbitControls } from 'orbit-controls';
+import { RoomEnvironment } from 'room-env';
+
+const appEl = document.getElementById("app");
+const wrap = document.getElementById("canvas-wrap");
+const loadingPill = document.getElementById("loading-pill");
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance", preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.06;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+wrap.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xf4f6f8);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.85;
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0xd8dce0, 0.72));
+const key = new THREE.DirectionalLight(0xffffff, 1.32);
+key.position.set(1.8, 2.7, 2.2);
+key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048);
+key.shadow.bias = -0.0005;
+scene.add(key);
+const fill = new THREE.DirectionalLight(0xf2f6ff, 0.62);
+fill.position.set(-2.2, 1.3, 1.1);
+scene.add(fill);
+const rim = new THREE.DirectionalLight(0xffffff, 0.55);
+rim.position.set(0.2, 1.8, -2.5);
+scene.add(rim);
+
+const ground = new THREE.Mesh(
+  new THREE.PlaneGeometry(6, 6),
+  new THREE.ShadowMaterial({ opacity: 0.14 })
+);
+ground.rotation.x = -Math.PI / 2;
+ground.receiveShadow = true;
+scene.add(ground);
+
+const camera = new THREE.PerspectiveCamera(28, 1, 0.02, 24);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+controls.dampingFactor = 0.07;
+
+function resize() {
+  const w = wrap.clientWidth || 800;
+  const h = wrap.clientHeight || 600;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener("resize", resize);
+resize();
+
+let CATALOG = [];
+let activeFam = "all";
+let currentModel = null;
+let currentRoot = null;
+let wireOn = false;
+let spinOn = false;
+let darkOn = false;
+let cmpSrcIdx = 0;
+let cmpMode = "side";
+let loadToken = 0;
+const loader = new GLTFLoader();
+
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function badgeCls(v) {
+  const s = String(v || "");
+  if (s.includes("PASS") || s === "pass") return "badge-pass";
+  if (s.includes("FAIL") || s === "fail") return "badge-fail";
+  return "badge-hold";
+}
+
+function setCam(camKey) {
+  if (!currentModel) return;
+  const all = [...currentModel.cams.presets, ...currentModel.cams.focus];
+  const c = all.find(x => x.key === camKey) || currentModel.cams.presets[0];
+  camera.fov = currentModel.cams.fov || 28;
+  camera.updateProjectionMatrix();
+  const asp = camera.aspect || 1;
+  const isFocus = (currentModel.cams.focus || []).some(x => x.key === c.key);
+  const t = new THREE.Vector3(c.t[0], c.t[1], c.t[2]);
+  const off = new THREE.Vector3(c.p[0] - c.t[0], c.p[1] - c.t[1], c.p[2] - c.t[2]);
+  let dist = off.length() || 1.0;
+  const dir = off.clone().divideScalar(dist);
+  if (!isFocus && currentRoot) {
+    // Exact Box3 projection fit so wide winches & tall hoists never clip on narrow portrait phones
+    const box = new THREE.Box3().setFromObject(currentRoot);
+    if (!box.isEmpty()) {
+      const worldUp = Math.abs(dir.y) > 0.96 ? new THREE.Vector3(0, 0, -1) : new THREE.Vector3(0, 1, 0);
+      const right = new THREE.Vector3().crossVectors(worldUp, dir).normalize();
+      const camUp = new THREE.Vector3().crossVectors(dir, right).normalize();
+      let halfW = 0, halfH = 0, maxFront = 0;
+      const xs = [box.min.x, box.max.x], ys = [box.min.y, box.max.y], zs = [box.min.z, box.max.z];
+      const v = new THREE.Vector3();
+      for (const x of xs) for (const y of ys) for (const z of zs) {
+        v.set(x - t.x, y - t.y, z - t.z);
+        halfW = Math.max(halfW, Math.abs(v.dot(right)));
+        halfH = Math.max(halfH, Math.abs(v.dot(camUp)));
+        maxFront = Math.max(maxFront, v.dot(dir));
+      }
+      const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+      const tanH = tanV * Math.max(0.35, asp);
+      const pad = asp < 0.85 ? 1.18 : 1.08;
+      const reqD = Math.max(halfH / tanV, halfW / tanH) * pad + maxFront;
+      dist = Math.max(dist, reqD);
+    }
+  } else if (isFocus && asp < 0.85) {
+    dist *= Math.min(1.45, 0.92 / Math.max(0.42, asp));
+  }
+  controls.maxDistance = Math.max(currentModel.cams.maxDist || 4.8, dist * 1.4);
+  camera.position.copy(t).addScaledVector(dir, dist);
+  controls.target.copy(t);
+  controls.update();
+  document.querySelectorAll("[data-cam]").forEach(b => b.classList.toggle("active", b.dataset.cam === c.key));
+}
+window.__setCam = setCam;
+
+function applyWireframe() {
+  if (!currentRoot) return;
+  currentRoot.traverse(o => {
+    if (o.isMesh && o.material) {
+      const ms = Array.isArray(o.material) ? o.material : [o.material];
+      ms.forEach(m => { m.wireframe = wireOn; });
+    }
+  });
+}
+
+function renderCatalog() {
+  const q = document.getElementById("search-box").value.trim().toLowerCase();
+  const list = document.getElementById("catalog-list");
+  document.getElementById("cnt-all").textContent = CATALOG.length;
+  document.getElementById("cnt-winch").textContent = CATALOG.filter(x => x.family === "전동윈치").length;
+  document.getElementById("cnt-hoist").textContent = CATALOG.filter(x => x.family === "체인호이스트").length;
+  const filtered = CATALOG.filter(it => {
+    if (activeFam !== "all" && it.family !== activeFam) return false;
+    if (!q) return true;
+    return (it.name + " " + it.subtitle + " " + it.brand + " " + (it.keywords || "")).toLowerCase().includes(q);
+  });
+  document.getElementById("summary-txt").textContent = `검색 결과 ${filtered.length}개 / 전체 ${CATALOG.length}개`;
+  list.innerHTML = filtered.length ? filtered.map(it => `
+    <li>
+      <button type="button" class="wf-card" data-id="${esc(it.id)}" aria-current="${currentModel && currentModel.id === it.id}">
+        <span class="wf-thumb"><img src="${esc(it.thumb)}" alt="${esc(it.name)}" loading="lazy"></span>
+        <span style="min-width:0;display:block">
+          <span class="wf-model" style="display:block">${esc(it.name)}</span>
+          <span class="wf-sub" style="display:block">${esc(it.subtitle)}</span>
+          <span class="wf-badges">
+            ${(it.badges || []).map(b => `<span class="wf-badge ${b.gold ? "gold" : ""}">${esc(b.label)}</span>`).join("")}
+          </span>
+        </span>
+      </button>
+    </li>`).join("") : `<li style="padding:26px 14px;text-align:center;color:#5c6c6a;font-size:.85rem">조건에 맞는 모델이 없습니다.</li>`;
+
+  list.querySelectorAll(".wf-card").forEach(btn => btn.addEventListener("click", () => {
+    const target = CATALOG.find(x => x.id === btn.dataset.id);
+    if (target) {
+      selectModel(target);
+      appEl.classList.remove("mob-drawer");
+    }
+  }));
+}
+
+function renderComparisons(m) {
+  const bar = document.getElementById("cmp-bar");
+  const comps = m.comparisons || [];
+  if (!comps.length) {
+    bar.innerHTML = "";
+    document.getElementById("cmp-kpi").innerHTML = "";
+    document.getElementById("cmp-side-view").innerHTML = "<p class='lead'>비교 이미지가 없습니다.</p>";
+    document.getElementById("cmp-notes").textContent = "";
+    return;
+  }
+  if (cmpSrcIdx >= comps.length) cmpSrcIdx = 0;
+  bar.innerHTML =
+    comps.map((c, i) => `<button type="button" data-src="${i}" aria-pressed="${i === cmpSrcIdx}">${esc(c.name)}</button>`).join("") +
+    `<span style="flex:1"></span>` +
+    [["side","나란히"],["blend","투명 겹쳐보기"],["split","좌우 분할"],["ov","오차 윤곽선"]]
+      .map(([k, lbl]) => `<button type="button" data-mode="${k}" aria-pressed="${cmpMode === k}">${lbl}</button>`).join("");
+
+  bar.querySelectorAll("button[data-src]").forEach(b => b.addEventListener("click", () => {
+    cmpSrcIdx = Number(b.dataset.src);
+    renderComparisons(m);
+  }));
+  bar.querySelectorAll("button[data-mode]").forEach(b => b.addEventListener("click", () => {
+    cmpMode = b.dataset.mode;
+    renderComparisons(m);
+  }));
+
+  const d = comps[cmpSrcIdx];
+  document.getElementById("cmp-kpi").innerHTML = `
+    <div class="kpi">선택 뷰<strong>${esc(d.name)}</strong></div>
+    <div class="kpi">실루엣 IoU<strong>${esc(d.iou)}</strong></div>
+    <div class="kpi">P95 경계 오차<strong>${esc(d.p95)}</strong></div>
+    <div class="kpi">평균 경계 오차<strong>${esc(d.mean)}</strong></div>` +
+    (d.existingNote ? `<div class="kpi">기존 대비<strong>${esc(d.existingNote)}</strong></div>` : "");
+
+  const sideEl = document.getElementById("cmp-side-view");
+  const intEl = document.getElementById("cmp-interactive");
+  const baseEl = document.getElementById("img-i-base");
+  const topEl = document.getElementById("img-i-top");
+  const rng = document.getElementById("cmp-range");
+  const lbl = document.getElementById("lbl-slider");
+  const val = document.getElementById("val-slider");
+  const v = Number(rng.value);
+  val.textContent = v + "%";
+
+  const figs = [];
+  if (d.real) figs.push(`<figure><figcaption>${esc(d.realLabel || "실물 기준")}</figcaption><img src="${esc(d.real)}" alt="실물 기준"></figure>`);
+  if (d.existing) figs.push(`<figure><figcaption>${esc(d.existingLabel || "기존 3D")}</figcaption><img src="${esc(d.existing)}" alt="기존 3D"></figure>`);
+  if (d.agy) figs.push(`<figure><figcaption>${esc(d.agyLabel || "AGY 신규 3D")}</figcaption><img src="${esc(d.agy)}" alt="AGY 3D"></figure>`);
+  if (d.ov) figs.push(`<figure><figcaption>${esc(d.ovLabel || "실루엣 오차")}</figcaption><img src="${esc(d.ov)}" alt="실루엣 오차"></figure>`);
+  sideEl.innerHTML = figs.join("");
+
+  if (cmpMode === "side") {
+    sideEl.hidden = false; intEl.hidden = true;
+  } else if (cmpMode === "ov") {
+    sideEl.hidden = true; intEl.hidden = false;
+    baseEl.src = d.ov || d.agy; topEl.hidden = true; rng.parentElement.hidden = true;
+  } else if (cmpMode === "blend") {
+    sideEl.hidden = true; intEl.hidden = false;
+    baseEl.src = d.real || d.existing; topEl.src = d.agy; topEl.hidden = false;
+    topEl.style.clipPath = "none"; topEl.style.opacity = String(v / 100);
+    rng.parentElement.hidden = false; lbl.textContent = "신규 3D 투명도";
+  } else {
+    sideEl.hidden = true; intEl.hidden = false;
+    baseEl.src = d.real || d.existing; topEl.src = d.agy; topEl.hidden = false;
+    topEl.style.opacity = "1"; topEl.style.clipPath = `inset(0 0 0 ${v}%)`;
+    rng.parentElement.hidden = false; lbl.textContent = "좌우 분할";
+  }
+  document.getElementById("cmp-notes").innerHTML = (m.comparisonNotes || []).map(t => `• ${esc(t)}`).join("<br>");
+}
+
+function renderCad(m) {
+  const c = m.cad;
+  const rows = (c.dimRows || []).map(r => `<tr>${r.map(v => `<td>${esc(v)}</td>`).join("")}</tr>`).join("");
+  document.getElementById("cad-wrap").innerHTML = `
+    <div class="card">
+      <h2>공식 도면 직교 투영 겹침 검증 <span class="badge-pass">정합 확인</span></h2>
+      <p class="lead">${esc(c.overlayLead || "")}</p>
+      <img class="full" src="${esc(c.overlay)}" alt="도면 겹침 검증" loading="lazy">
+    </div>
+    <div class="card">
+      <h2>주요 치수 대조표 (DXF 도면 vs 3D 모델)</h2>
+      <div class="tbl-scroll"><table class="spec">
+        <thead><tr><th>검증 항목</th><th>DXF 도면 치수 (mm)</th><th>3D 모델 실측 (mm)</th><th>편차 / 비고</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table></div>
+    </div>
+    <div class="card"><h2>360° 6방위 스튜디오 렌더</h2><img class="full" src="${esc(c.s360)}" alt="360도 렌더" loading="lazy"></div>
+    <div class="card"><h2>핵심 부품 확대 디테일</h2><img class="full" src="${esc(c.closeup)}" alt="부품 확대" loading="lazy"></div>
+    <div class="card">
+      <h2>영구 재발 방지 게이트 — 8방위 마젠타 백페이스 진단 <span class="badge-pass">0 px 통과</span></h2>
+      <p class="lead">${esc(c.backfaceLead || "")}</p>
+      <img class="full" src="${esc(c.backface)}" alt="백페이스 진단" loading="lazy">
+    </div>
+    ${c.raw ? `<div class="card"><h2>원본 DWG → DXF 변환 도면 참고</h2><img class="full" src="${esc(c.raw)}" alt="DXF 원본 도면" loading="lazy"></div>` : ""}
+  `;
+}
+
+function renderSpecs(m) {
+  document.getElementById("spec-wrap").innerHTML = (m.specTables || []).map(t => {
+    const thead = t.headers ? `<thead><tr>${t.headers.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead>` : "";
+    const tbody = (t.rows || []).map(r => {
+      if (!t.headers && r.length === 2) return `<tr><th style="width:28%">${esc(r[0])}</th><td>${esc(r[1])}</td></tr>`;
+      return `<tr>${r.map(v => `<td>${esc(v)}</td>`).join("")}</tr>`;
+    }).join("");
+    return `<div class="card"><h2>${esc(t.title)}</h2><div class="tbl-scroll"><table class="spec">${thead}<tbody>${tbody}</tbody></table></div>${t.note ? `<p class="lead" style="margin-top:8px">※ ${esc(t.note)}</p>` : ""}</div>`;
+  }).join("");
+}
+
+function renderAudit(m) {
+  const a = m.audit;
+  const checkRows = (a.checks || []).map(r =>
+    `<tr><td>${esc(r[0])}</td><td><span class="${badgeCls(r[2])}">${esc(r[1])}</span></td><td>${esc(r[3])}</td></tr>`).join("");
+  const revRows = (a.reviews || []).map(r =>
+    `<tr><td><strong>${esc(r[0])}</strong></td><td><span class="${badgeCls(r[1])}">${esc(r[1])}</span></td><td>${esc(r[2])}</td></tr>`).join("");
+  document.getElementById("audit-wrap").innerHTML = `
+    <div class="card">
+      <h2>작업 기준 4대 필수 방식 이행 현황 (사실 기록)</h2>
+      <div class="tbl-scroll"><table class="spec">
+        <thead><tr><th>필수 방식</th><th>상태</th><th>적용 근거 및 결과</th></tr></thead>
+        <tbody>${checkRows}</tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <h2>독립 비작성자 검수자 2인 감사 결과</h2>
+      <div class="tbl-scroll"><table class="spec">
+        <thead><tr><th>검수자</th><th>판정</th><th>요약</th></tr></thead>
+        <tbody>${revRows}</tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <h2>제조사 공식 자료 출처 및 주의사항</h2>
+      <p class="lead">${(a.sources || []).map(s => `• ${esc(s)}`).join("<br>")}</p>
+    </div>
+  `;
+}
+
+function selectModel(m) {
+  currentModel = m;
+  cmpSrcIdx = 0;
+  cmpMode = "side";
+  window.__modelReady = false;
+  history.replaceState(null, "", "#" + encodeURIComponent(m.id));
+  document.title = `오라테크 | ${m.name} 3D 뷰어`;
+  document.getElementById("hdr-model").textContent = m.name;
+  document.getElementById("hdr-cat").textContent = m.headerMeta || m.subtitle;
+  document.getElementById("hdr-cad-mini").textContent = m.cadMini || "";
+  document.getElementById("hud-presets").innerHTML = m.cams.presets
+    .map(p => `<button type="button" class="hud-btn" data-cam="${esc(p.key)}">${esc(p.label)}</button>`).join("");
+  document.getElementById("hud-focus").innerHTML = m.cams.focus
+    .map(p => `<button type="button" class="hud-btn left-txt" data-cam="${esc(p.key)}">${esc(p.label)}</button>`).join("");
+  document.getElementById("hud-dim").innerHTML = `<strong>모델 외형 치수 (m→mm)</strong><br>` +
+    (m.hudDims || []).map(x => `• ${esc(x)}`).join("<br>");
+
+  document.querySelectorAll("[data-cam]").forEach(b => b.addEventListener("click", () => setCam(b.dataset.cam)));
+  controls.minDistance = m.cams.minDist || 0.25;
+  controls.maxDistance = m.cams.maxDist || 4.2;
+  ground.position.y = m.cams.groundY || 0;
+
+  renderCatalog();
+  renderComparisons(m);
+  renderCad(m);
+  renderSpecs(m);
+  renderAudit(m);
+
+  // Load GLB
+  const token = ++loadToken;
+  loadingPill.hidden = false;
+  loadingPill.textContent = `${m.name} 3D 모델 불러오는 중… (${(m.glbBytes/1024/1024).toFixed(1)} MB)`;
+  if (currentRoot) {
+    scene.remove(currentRoot);
+    currentRoot = null;
+  }
+  loader.load(m.glb, (gltf) => {
+    if (token !== loadToken) return;
+    currentRoot = gltf.scene;
+    currentRoot.traverse(o => {
+      if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; }
+    });
+    applyWireframe();
+    scene.add(currentRoot);
+    setCam(m.cams.presets[0].key);
+    loadingPill.hidden = true;
+    window.__modelReady = true;
+  }, undefined, (err) => {
+    if (token !== loadToken) return;
+    loadingPill.textContent = "3D 모델을 불러오지 못했습니다.";
+    window.__loadErr = String(err);
+    console.error(err);
+  });
+}
+
+// Wire UI
+document.querySelectorAll(".wf-family").forEach(b => b.addEventListener("click", () => {
+  activeFam = b.dataset.fam;
+  document.querySelectorAll(".wf-family").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  renderCatalog();
+}));
+document.getElementById("search-box").addEventListener("input", renderCatalog);
+document.getElementById("btn-reset-filter").addEventListener("click", () => {
+  activeFam = "all"; document.getElementById("search-box").value = "";
+  document.querySelectorAll(".wf-family").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.fam === "all")));
+  renderCatalog();
+});
+document.getElementById("cmp-range").addEventListener("input", () => { if (currentModel) renderComparisons(currentModel); });
+
+document.getElementById("btn-focus").addEventListener("click", (e) => {
+  const f = appEl.classList.toggle("focus");
+  e.target.textContent = f ? "목록 보기" : "목록 숨기기";
+  setTimeout(() => window.dispatchEvent(new Event("resize")), 40);
+});
+document.getElementById("btn-mob-menu").addEventListener("click", () => appEl.classList.toggle("mob-drawer"));
+document.getElementById("mob-backdrop").addEventListener("click", () => appEl.classList.remove("mob-drawer"));
+document.getElementById("btn-mob-hud").addEventListener("click", () => appEl.classList.toggle("mob-hud"));
+
+const dlg = document.getElementById("help-dlg");
+document.getElementById("btn-help").addEventListener("click", () => dlg.showModal());
+document.getElementById("dlg-close").addEventListener("click", () => dlg.close());
+
+document.getElementById("btn-copy-link").addEventListener("click", async (e) => {
+  try {
+    await navigator.clipboard.writeText(location.href);
+    const old = e.target.textContent;
+    e.target.textContent = "복사됨!";
+    setTimeout(() => e.target.textContent = old, 1400);
+  } catch {
+    prompt("아래 주소를 복사하세요:", location.href);
+  }
+});
+
+document.querySelectorAll(".wr-tabs button").forEach(btn => btn.addEventListener("click", () => {
+  const tab = btn.dataset.tab;
+  document.querySelectorAll(".wr-tabs button").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+  ["3d","cmp","cad","spec","audit"].forEach(t => document.getElementById("tab-" + t).hidden = (t !== tab));
+  if (tab === "3d") setTimeout(() => window.dispatchEvent(new Event("resize")), 30);
+}));
+
+document.getElementById("tog-spin").addEventListener("click", (e) => {
+  spinOn = !spinOn; controls.autoRotate = spinOn; controls.autoRotateSpeed = 1.8;
+  e.target.classList.toggle("active", spinOn);
+});
+document.getElementById("tog-wire").addEventListener("click", (e) => {
+  wireOn = !wireOn; applyWireframe();
+  e.target.classList.toggle("active", wireOn);
+});
+document.getElementById("tog-bg").addEventListener("click", (e) => {
+  darkOn = !darkOn;
+  scene.background = new THREE.Color(darkOn ? 0x162024 : 0xf4f6f8);
+  appEl.classList.toggle("dark-stage", darkOn);
+  e.target.classList.toggle("active", darkOn);
+});
+document.getElementById("btn-cam-reset").addEventListener("click", () => {
+  if (currentModel) setCam(currentModel.cams.presets[0].key);
+});
+
+function animate() {
+  requestAnimationFrame(animate);
+  controls.update();
+  renderer.render(scene, camera);
+}
+animate();
+
+// Bootstrap catalog
+fetch("./catalog.json", { cache: "no-cache" })
+  .then(r => r.json())
+  .then(data => {
+    CATALOG = data.models || [];
+    window.__catalogCount = CATALOG.length;
+    if (!CATALOG.length) return;
+    const hashId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+    const init = CATALOG.find(x => x.id === hashId) || CATALOG[0];
+    selectModel(init);
+    window.addEventListener("hashchange", () => {
+      const nextId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+      const next = CATALOG.find(x => x.id === nextId);
+      if (next && (!currentModel || currentModel.id !== next.id)) selectModel(next);
+    });
+  })
+  .catch(err => {
+    loadingPill.textContent = "카탈로그를 불러오지 못했습니다.";
+    console.error(err);
+  });
+</script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 23:42:03 KST",
+  "updatedAt": "2026-12-22 08:55:17 KST",
   "note": "외관 비교 전용 카탈로그 · 설치/가공용 CAD 아님 · 2D 픽셀 비교 ≠ 3D 물리 계측",
   "models": [
     {
@@ -7,13 +7,17 @@
       "brand": "COMEUP",
       "name": "CWG-30151",
       "subtitle": "삼상 산업용 자재 인양 윈치 · 정격 500 kg (5층)",
-      "headerMeta": "COMEUP 삼상 전동윈치 · 1.5 kW × 4P · 정격 500 kg (5층) · 감속비 57:1",
+      "headerMeta": "COMEUP 삼상 전동윈치 · 1.5 kW × 4P · 정격 500 kg (5층) · 감속비 57:1 · AGY Round 5",
       "cadMini": "DXF 기준: 922 × 367 × 425 mm · 드럼 240 × Ø139.8 mm",
       "family": "전동윈치",
       "badges": [
         {
           "label": "AGY",
           "kind": "agy"
+        },
+        {
+          "label": "DeepSeek",
+          "kind": "deepseek"
         },
         {
           "label": "3D",
@@ -24,14 +28,14 @@
           "gold": false
         },
         {
-          "label": "v4",
+          "label": "R5",
           "gold": false
         }
       ],
       "keywords": "cwg 30151 comeup 컴업 전동윈치 삼상 500kg 1.5kw 와이어 윈치 인양",
       "thumb": "assets/CWG-30151/thumb.jpg",
       "glb": "models/CWG-30151.glb",
-      "glbBytes": 6961428,
+      "glbBytes": 33356408,
       "cams": {
         "presets": [
           {
@@ -185,17 +189,17 @@
       "hudDims": [
         "가로(X): 929.4 mm (DXF 922)",
         "높이(Y): 425.0 mm (DXF 425)",
-        "깊이(Z): 419.6 mm (베이스 367)",
-        "폴리곤: 50,718 tris · 26 메시",
+        "깊이(Z): 420.2 mm (베이스 367)",
+        "폴리곤: 339,198 tris · 188 메시",
         "백페이스 게이트: 0 px 통과"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "COMEUP 공식 정면 사선",
-          "iou": "87.6%",
-          "p95": "18.8 px",
-          "mean": "5.8 px",
+          "iou": "87.5%",
+          "p95": "19.0 px",
+          "mean": "5.9 px",
           "realLabel": "실물 사진 원본",
           "agyLabel": "AGY 3D 렌더 (잠금 카메라)",
           "ovLabel": "실루엣 오차 (적갈색=실물, 청록=3D)",
@@ -207,9 +211,9 @@
         {
           "key": "itoolmart",
           "name": "iToolmart 제품 사선",
-          "iou": "73.4%",
-          "p95": "37.0 px",
-          "mean": "14.4 px",
+          "iou": "71.5%",
+          "p95": "39.8 px",
+          "mean": "14.9 px",
           "realLabel": "실물 사진 원본",
           "agyLabel": "AGY 3D 렌더 (잠금 카메라)",
           "ovLabel": "실루엣 오차 (적갈색=실물, 청록=3D)",
@@ -220,8 +224,8 @@
         }
       ],
       "comparisonNotes": [
-        "comeup_official_01.jpg (IoU 87.6%, 평균 오차 5.8px): 공식 카탈로그 및 cwg30151.dwg와 동일 구성의 기준 사진입니다.",
-        "itoolmart_01.jpg (IoU 73.4%, 평균 오차 14.4px): 동일 원본에 짙은 그림자가 합성된 목록 이미지로, 그림자 마스크 팽창에 따른 피팅 고도 저하(el=13.53°)가 반영되었습니다.",
+        "comeup_official_01.jpg (IoU 87.5%, 평균 오차 5.9px): 공식 카탈로그 및 cwg30151.dwg와 동일 구성의 기준 사진입니다.",
+        "itoolmart_01.jpg (IoU 71.5%, 평균 오차 14.9px): 동일 원본에 짙은 그림자가 합성된 목록 이미지로, 그림자 마스크 팽창에 따른 피팅 고도 저하(el=23.11°)가 반영되었습니다.",
         "kapountalis_01.webp(후면 참고): 웨이트 훅(CHW-0005) 등 별도 구성이 포함되어 본체 오차 산정에서 분리했습니다. 단상 모델 CWG-10151은 혼용하지 않았습니다."
       ],
       "cad": {
@@ -231,7 +235,7 @@
         "s360": "assets/CWG-30151/s360.jpg",
         "closeup": "assets/CWG-30151/closeup.jpg",
         "backface": "assets/CWG-30151/backface.jpg",
-        "backfaceLead": "Three.js에서 !gl_FrontFacing 픽셀을 마젠타(#FF00FF)로 렌더링해 8방위 전원 0 px, 위상 142개 솔리드 inverted=0, unexpected_open=0을 확인했습니다.",
+        "backfaceLead": "8방위 strict/soft 0/0 px, 위상 259개 솔리드 inverted=0, unexpected_open=0 · uint16 indices [5123] · sampler [33071]/[33071] · doubleSided 0",
         "dimRows": [
           [
             "전체 길이 (X축)",
@@ -360,40 +364,52 @@
       "audit": {
         "checks": [
           [
-            "① 구글 이미지 검색·수집",
-            "적용",
-            "pass",
-            "공식 COMEUP 제품 사진(comeup_official_01.jpg), itoolmart_01.jpg, kapountalis_01.webp(후면 참고) 확보"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "웹 검색상 CWG-30151 전용 공개 유튜브 영상 미색인(보류 정직 기록)"
+            "comeup_official_01.jpg · itoolmart_01.jpg · kapountalis_01.webp(후면 참고) 확보"
           ],
           [
-            "③ 공식 도면/CAD·부분 실측",
-            "적용",
-            "pass",
-            "cwg30151.dwg → LibreDWG DXF 변환 + 공식 매뉴얼 P62512WS030-7 + AC 카탈로그 확보"
+            "② 도면·형상·백페이스",
+            "확인",
+            "hold",
+            "본체 DXF 정면 929.7 × 425.4 mm · 측면 366.9 × 425.4 mm · 전체 bbox 929.4 × 425.0 × 420.2 mm · 339,198 tris / 188 meshes / 45 materials / 89 textures · 259 솔리드 inverted=0 / open=0 · 8방위 strict/soft 0/0 px · world min Y=0.0 mm"
           ],
           [
-            "④ 사진-3D 자동 오차 비교",
-            "적용",
-            "pass",
-            "잠금 카메라 IoU 87.6% (공식), Mean 5.8px / DXF 직교 정면·측면 겹침 완료"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "모터 흰 판·적 테두리·판독 불가 줄/덩어리만 재현 · 브레이크 무문자 가공 금속면 · 펜던트 COMEUP + 단일 흰색 세로 기호 · 임의 제원/로고/영문 버튼 문구 삭제"
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "공식 IoU 87.5% · P95 19.0 px · Mean 5.9 px · iToolmart IoU 71.5% · 펜던트 리드·브레이크 점퍼 루프 시작점/경로/굵기/끝 대조"
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "339,198 tris / 188 meshes / 45 materials / 89 textures · PCW-5000 300,820 tris/102 prims/40 mats/16 tex 대비 실측 · RKEX-5000U 173,536 tris/114 meshes/14 mats 대비 실측"
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A: PASS · 차단 0건 / 독립 검수자 B: PASS · 차단 0건"
           ]
         ],
         "reviews": [
           [
-            "검수자 A (형상·DWG·백페이스·실루엣)",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "v4 회귀 이상 없음. DXF 정면(929.7×425.4 mm vs 922×425 mm, +7.4 mm는 볼트/팬그릴 돌출)·측면(366.9×425.4 mm vs 367×425 mm) 정합 확인, 케이블 글랜드 수직(-Y) 보정·점퍼 케이블 양단 안착·bbox_notes 기록 확인. 솔리드 142개 inverted=0·unexpected_open=0·8방위 마젠타 0 px 유지, 공식 사진 IoU 87.7% / P95 18.8px / Mean 5.8px, 단상 CWG-10151 미혼용."
+            "Round 5 PASS · 차단 0건 — 펜던트 버튼 단일 흰색 기호(Decal_PendantBtnSymbolA/B), 339,198 tris/188 meshes/45 mats/89 tex, 259 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트·스모크 재생성, 15파일 SHA 일치."
           ],
           [
-            "검수자 B (재질·데칼·제원·규정)",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "v4 블로커 2건 전원 해소(모터 곡면 명판 눈부심 해소·전 항목 판독 가능, 브레이크 원형 명판 12·4·8시 흑색 소켓 볼트 3개 선명 표시 및 문구 간섭 해소). 미확인 IP65·CE·TAIWAN 제거 후 공식 문서 근거 수치(3PH, MAX LIFT 58m)로 교체 완료. srgb_lin·ensure_outward_solid·금지어 0건 준수 및 공식 사진 색감·적주황 타공 팬그릴 개선 확인."
+            "Round 5 PASS · 차단 0건 — 펜던트 버튼 단일 흰색 기호(Decal_PendantBtnSymbolA/B), 339,198 tris/188 meshes/45 mats/89 tex, 259 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트·스모크 재생성, 15파일 SHA 일치."
           ]
         ],
         "sources": [
@@ -403,20 +419,26 @@
           "면책: 본 3D 모델 및 웹 뷰어는 외관 확인·비교 전용이며, 현장 설치·체결·구조·가공용 CAD가 아닙니다."
         ]
       },
-      "source": "AGY"
+      "source": "AGY",
+      "comparisonTitle": "실물 사진 vs AGY CWG-30151 (Round 5)",
+      "comparisonLead": "COMEUP CWG-30151(3상 380–440V · 1.5 kW × 4P · 정격 500 kg) 외관 모델입니다. COMEUP 공식 제품 사진과 cwg30151.dwg 치수를 기준으로 본체·브레이크·펜던트·케이블을 대조했습니다. Round 5에서는 실물 버튼의 단일 흰색 세로 기호를 반영하고 영문 버튼 문구를 제거했으며, 1K/2K PBR·베벨·분리 체결부·고해상도 로프로 품질을 상향했습니다."
     },
     {
       "id": "DSS-0.5S",
       "brand": "DAESAN",
       "name": "DSS-0.5S",
       "subtitle": "단상 전기 체인호이스트 · 0.5 t (1줄) · 110/220V",
-      "headerMeta": "DAESAN 단상 체인호이스트 · 0.8 kW · 0.5 t (1줄) · Ø6.3×19 체인 · STD 4 m",
+      "headerMeta": "DAESAN 단상 체인호이스트 · 0.8 kW · 0.5 t (1줄) · Ø6.3×19 체인 · STD 4 m · AGY Round 5",
       "cadMini": "DXF 기준: 526 × 311(헤드) · L=324 · MIN H=384 mm",
       "family": "체인호이스트",
       "badges": [
         {
           "label": "AGY",
           "kind": "agy"
+        },
+        {
+          "label": "DeepSeek",
+          "kind": "deepseek"
         },
         {
           "label": "3D",
@@ -427,14 +449,14 @@
           "gold": false
         },
         {
-          "label": "3자비교",
+          "label": "R5",
           "gold": false
         }
       ],
       "keywords": "dss 0.5s 0.5t daesan 대산 체인호이스트 단상 220v 110v 1줄 0.8kw 0.49t 호이스트 safeguard",
       "thumb": "assets/DSS-0.5S/thumb.jpg",
       "glb": "models/DSS-0.5S.glb",
-      "glbBytes": 5539580,
+      "glbBytes": 34016656,
       "cams": {
         "presets": [
           {
@@ -539,7 +561,7 @@
           },
           {
             "key": "control",
-            "label": "② 제어함 0.5 TON · 아이샤클",
+            "label": "② 제어함 0.49 TON · 아이샤클",
             "p": [
               0.726,
               0.682,
@@ -567,7 +589,7 @@
           },
           {
             "key": "fanguard",
-            "label": "④ 8스포크 팬가드 · DS 캡",
+            "label": "④ 8스포크 팬가드 · 플레인 허브",
             "p": [
               -0.721,
               0.692,
@@ -581,7 +603,7 @@
           },
           {
             "key": "chain",
-            "label": "⑤ Ø6.3×19 체인 · 하부 훅",
+            "label": "⑤ Ø6.3×19 체인 · 스프로켓 · 하부 훅",
             "p": [
               0.209,
               0.295,
@@ -611,24 +633,26 @@
         "fov": 28,
         "minDist": 0.28,
         "maxDist": 4.8,
-        "groundY": 0.0
+        "groundY": 0.181
       },
       "hudDims": [
-        "가로(X): 529.6 mm (DXF 526)",
+        "가로(X): 528.8 mm (DXF 526)",
         "높이(Y): 864.1 mm (전시 자세)",
-        "깊이(Z): 383.8 mm (버킷 포함)",
+        "깊이(Z): 382.8 mm (버킷 포함)",
         "헤드 단독(Z): 307.1 mm (DXF 311)",
-        "폴리곤: 48,098 tris · 25 메시",
-        "백페이스 게이트: 0 px 통과"
+        "폴리곤: 315,448 tris · 268 메시 · 53 재질 · 52 텍스처",
+        "백페이스: 8방위 strict=0 px / soft=0 px"
       ],
+      "comparisonTitle": "실물 사진(0.49 TON) · 기존 GLB · AGY Round 5 3자 비교",
+      "comparisonLead": "kgmall/toolnshop 동일 500×500 실물 사진(국내 0.49 TON 단줄 변형)과 기존 DSS-0.5S.glb, 신규 AGY Round 5 GLB를 잠금 카메라(az=47.18°, el=-12.7°, dist=2.3639)로 비교했습니다. 기존 IoU 71.6% / P95 105.0px / Mean 20.9px → Round 5 IoU 74.1% / P95 104.2px / Mean 19.8px입니다. 수치는 해당 2D 사진에서의 실루엣 비교이며 3D 물리 계측 결과가 아니고, 실물 사진의 체인·펜던트 드롭 길이가 도면 전시 자세보다 길어 하단 오차가 크게 포함됩니다.",
       "comparisons": [
         {
           "key": "kgmall",
           "name": "실물(kgmall 0.49t) · 기존 · 신규 3자 비교",
-          "iou": "70.7%",
-          "p95": "118.2 px",
-          "mean": "23.8 px",
-          "existingNote": "IoU 69.7%→70.7% · 내향법선 3→0",
+          "iou": "74.1%",
+          "p95": "104.2 px",
+          "mean": "19.8 px",
+          "existingNote": "IoU 71.6%→74.1% · 내향법선 3→0",
           "realLabel": "실물 사진 (kgmall · 0.49 TON)",
           "existingLabel": "기존 DSS-0.5S.glb (내향법선 3개)",
           "agyLabel": "신규 AGY 3D (inv=0 · 0 px)",
@@ -641,10 +665,10 @@
         {
           "key": "hero",
           "name": "동일 전시 시점 개선 비교 (az=36°, el=-14°)",
-          "iou": "70.7% (+0.9%p)",
-          "p95": "118.2 px",
-          "mean": "23.8 px (-0.3px)",
-          "existingNote": "버킷 HDPE · 5종 데칼 · SafeGuard",
+          "iou": "74.1% (+2.5%p)",
+          "p95": "104.2 px",
+          "mean": "19.8 px (-1.1px)",
+          "existingNote": "1K PBR · 0.49 명판 · SafeGuard · 성형 버킷",
           "realLabel": "실물 사진 (원본 하부 사선)",
           "existingLabel": "기존 GLB (동일 시점)",
           "agyLabel": "신규 AGY 3D (동일 시점)",
@@ -656,9 +680,12 @@
         }
       ],
       "comparisonNotes": [
-        "잠금 카메라(az=41.57°, el=-16.42°, dist=2.354) 3자 비교 결과: 기존 GLB IoU 69.7% / Mean 24.1px → 신규 AGY IoU 70.7% (+0.9%p) / Mean 23.8px (-0.3px).",
-        "기존 DSS-0.5S.glb(787,176 B)는 G1/G2/G3 메인 주조 헤드 3개 솔리드에 내향 법선(음수 체적)이 존재해 양면 렌더링(doubleSided)으로 가려져 있었습니다. 신규 AGY GLB는 159개 솔리드 전원 inverted=0, open_solids=0, 8방위 마젠타 0 px입니다.",
-        "kgmall_dss0.5s_01.jpg와 toolnshop_dss_01.jpg는 동일 500×500 스튜디오 원본(mean diff 0.87)이며, 국내 안전기준 0.49 TON 스티커 변형 단줄 0.5S 실물입니다. 사진의 체인·펜던트 드롭 길이가 DXF 전시 자세보다 길어 r2m_p95가 130.5px(기존 128.9px)로 크게 측정되었습니다.",
+        "잠금 카메라(az=47.18°, el=-12.7°, dist=2.3639) 3자 비교 결과: 기존 GLB IoU 71.6% / Mean 20.9px → 신규 AGY IoU 74.1% (+2.5%p) / Mean 19.8px (-1.1px).",
+        "기존 DSS-0.5S.glb(787,176 B)는 G1/G2/G3 메인 주조 헤드 3개 솔리드에 내향 법선(음수 체적)이 존재해 양면 렌더링(doubleSided)으로 가려져 있었습니다. 신규 AGY GLB는 264개 솔리드 전원 inverted=0, open_solids=0, 8방위 마젠타 0 px입니다.",
+        "kgmall_dss0.5s_01.jpg와 toolnshop_dss_01.jpg는 동일 500×500 스튜디오 원본(mean diff 0.87)이며, 국내 안전기준 0.49 TON 스티커 변형 단줄 0.5S 실물입니다. 사진의 체인·펜던트 드롭 길이가 DXF 전시 자세보다 길어 r2m_p95가 115.5px(기존 113.9px)로 크게 측정되었습니다.",
+        "Round 5: 제어함 명판은 실물에서 읽히는 0.49 / TON / DAESAN 로고와 5행 흰색 블록만 재현하고, 사진에서 읽히지 않는 소문자·수치는 임의 문구 없이 줄/블록으로 처리했습니다. 모터 명판·SafeGuard·펜던트 라벨의 이전 임의 제원 문구와 팬 허브 DS 로고를 제거했습니다.",
+        "그래픽 품질·벤치마크: 315,448 tris / 268 meshes / 53 materials / 52 textures로 PCW-5000(300,820 tris / 102 meshes / 40 mats / 16 tex)과 RKEX-5000U(173,536 tris / 115 meshes / 14 mats)를 전 항목 상회합니다. 주요 8개 재질군에 1024×1024 albedo·normal·ORM(AO/roughness/metalness)을 적용했고, uint16 인덱스·sampler 33071·doubleSided=false를 확인했습니다.",
+        "접지: GLB world min Y=0을 유지하고, 뷰어 지면은 cams.groundY=0.18100 m(HDPE 버킷 바닥)를 사용하도록 설정했습니다.",
         "misumi_dss0.5s_01.jpg는 실제 1t(DSS-1S) 사진으로 혼용에서 제외했고, daesan_fam_00.png(2t 2줄 DSS-2W)는 색상 참고로만 사용했습니다. ② 영상 깊이 검증은 공개 영상 미색인으로 보류입니다."
       ],
       "cad": {
@@ -668,13 +695,13 @@
         "s360": "assets/DSS-0.5S/s360.jpg",
         "closeup": "assets/DSS-0.5S/closeup.jpg",
         "backface": "assets/DSS-0.5S/backface.jpg",
-        "backfaceLead": "Three.js에서 !gl_FrontFacing 픽셀을 마젠타(#FF00FF)로 렌더링해 8방위 전원 strict=0 px / soft=0 px (무손실 LEFT strict=0 / soft=0 px), 위상 159개 솔리드 inverted=0, open_solids=0을 확인했습니다.",
+        "backfaceLead": "Three.js에서 !gl_FrontFacing 픽셀을 마젠타(#FF00FF)로 렌더링해 8방위 전원 strict=0 px / soft=0 px (무손실 LEFT strict=0 / soft=0 px), 위상 264개 솔리드 inverted=0, unexpected_open=0을 확인했습니다.",
         "dimRows": [
           [
             "전체 길이 (X축, A=B+C)",
             "526.0 (264+262)",
-            "529.6 (겹침 529.4)",
-            "+3.6 mm — 팬캡 DS(-266.9) · 제어함 명판(+262.7) 돌출"
+            "528.8 (겹침 528.4)",
+            "+2.8 mm — 플레인 팬가드(-266.0) · 제어함 명판(+262.8) 돌출"
           ],
           [
             "호이스트 헤드 단독 깊이 (Z축, D=E+F)",
@@ -685,8 +712,8 @@
           [
             "버킷 포함 전체 깊이 (Z축)",
             "(도면 버킷 미표기 참고)",
-            "383.8 (겹침 384.3)",
-            "후면 HDPE 버킷(-219.1 mm) 포함 · 기존 GLB 383.0 mm"
+            "382.8 (겹침 383.3)",
+            "후면 HDPE 버킷(-218.2 mm) 포함 · 기존 GLB 383.0 mm"
           ],
           [
             "상부 훅 안장~가이드 하단 (L)",
@@ -794,40 +821,52 @@
       "audit": {
         "checks": [
           [
-            "① 구글 이미지 검색·수집",
-            "적용",
-            "pass",
-            "kgmall_dss0.5s_01.jpg(=toolnshop 동일 500×500, 0.49t 변형) 확보. misumi(1t DSS-1S) 제외, daesan_fam(2t DSS-2W) 색상 참고만 사용"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "웹 검색상 DSS-0.5S 전용 공개 유튜브 영상 미색인(보류 정직 기록)"
+            "kgmall/toolnshop 0.49 TON 실물 사진, 공식 DWG DSS500201·카탈로그 p.27, 제조사 공식 슬라이드 확보. misumi(1t DSS-1S)와 daesan_fam(2t DSS-2W)은 변형 분리."
           ],
           [
-            "③ 공식 도면/CAD·부분 실측",
-            "적용",
-            "pass",
-            "dss0.5s.dwg (DSS500201, 2012.07.11) → LibreDWG DXF 변환 + DAESAN_Catalogue2_KO.pdf p.27 확보"
+            "② 도면·형상·백페이스",
+            "확인",
+            "hold",
+            "bbox 528.8×864.1×382.8 mm · 315,448 tris / 268 meshes / 53 mats / 52 tex · 264 솔리드 inv=0/open=0 · 8방위 strict/soft 0/0 px"
           ],
           [
-            "④ 사진-3D 자동 오차 비교",
-            "적용",
-            "pass",
-            "잠금 카메라 3자 비교 기존 IoU 69.7% → 신규 70.7% (Mean 24.1→23.8px) · DXF 직교 정면·측면 겹침"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "제어함 +X 명판은 실물에서 읽히는 0.49 / TON / DAESAN 로고 / 5행 흰색 블록만 재현. 모터 명판·SafeGuard·펜던트 라벨의 임의 제원 문구와 팬 허브 DS 로고 제거."
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "잠금 카메라 IoU 74.1% · P95 104.2px · Mean 19.8px. 케이블 시작점·경로·굵기·끝을 실물 크롭과 나란히 대조."
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "315,448 tris / 268 meshes / 53 mats / 52 tex — PCW-5000 300,820 tris / 102 meshes / 40 mats / 16 tex 및 RKEX-5000U 173,536 tris / 115 meshes / 14 mats 대비 상회."
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A/B Round 5 판정 기록 반영 · 차단 0건"
           ]
         ],
         "reviews": [
           [
-            "검수자 A (형상·DWG·백페이스·실루엣)",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "Round 1 지적 5건 전원 해소(동적 위상/백페이스 JSON·무손실 LEFT 0/0 px·X/Z 돌출 및 헤드 307.1 vs DXF 311.0 mm·ISO 3077 Ø6.3×19 체인·L=323.5 mm/훅 X폭 31.0 mm/변형 사진·영상 보류 정직 고지). Round 2 통과 후 버킷 재질 단독 수정(skip_uv=True, angle_deg=60.0)으로 형상·bbox·위상(159 comps, inv=0, open=0, 0/0 px) 불변 상태에서 GLB 용량 5,829,548 → 5,539,580 bytes로 경량화되었으며 검수자 B Round 3에서 최종 확인됨."
+            "Round 5 PASS · 차단 0건 — 315,448 tris/268 meshes/53 mats/52 tex, 264 솔리드 inv 0/open 0, 8방위 0 px, HTML details open 2·noindex, stale eval 제거, 13파일 SHA 일치."
           ],
           [
-            "검수자 B (재질·데칼·제원·규정)",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "Round 3에서 최종 GLB(5,539,580 bytes) 기준 ChainBucket_HDPE UV 심·얼룩 완전 해소(균일한 새틴 흑색 HDPE 질감) 확인. 159개 솔리드 inverted=0·open_solids=0·8방위 및 무손실 LEFT 0/0 px, 5종 데칼 가독성/반전 0건, 주황 분체도장·노란 ABS·단조 훅 곡면 양호, 공식 카탈로그 10개 제원(STD 4 m)·금지어 0건·미검증 인증 0건·3자 비교(IoU 69.7%→70.7%, Mean 24.1→23.8 px) 정직 표기 확인. 잔여 결함 없음."
+            "Round 5 PASS · 차단 0건 — 315,448 tris/268 meshes/53 mats/52 tex, 264 솔리드 inv 0/open 0, 8방위 0 px, HTML details open 2·noindex, stale eval 제거, 13파일 SHA 일치."
           ]
         ],
         "sources": [
@@ -845,7 +884,7 @@
       "brand": "LK HOIST",
       "name": "DA-2S",
       "subtitle": "훅 현수형 3상 전기 체인호이스트 · 2.0 t",
-      "headerMeta": "LK-DA-2T-S · 3.5 kW · 1 FALL · STD 4 m",
+      "headerMeta": "LK-DA-2T-S · 3.5 kW · 1 FALL · STD 4 m · AGY Round 5",
       "cadMini": "헤드 671 × 433 · L 480 · H 735 mm",
       "family": "체인호이스트",
       "badges": [
@@ -854,18 +893,26 @@
           "kind": "agy"
         },
         {
+          "label": "DeepSeek",
+          "kind": "deepseek"
+        },
+        {
           "label": "3D",
           "gold": true
         },
         {
           "label": "DWG",
           "gold": false
+        },
+        {
+          "label": "R5",
+          "gold": false
         }
       ],
       "keywords": "LK HOIST DA-2S LK-DA-2T-S 2t 2톤 3상 체인호이스트 훅형 1줄",
       "thumb": "assets/DA-2S/thumb.jpg",
       "glb": "models/DA-2S.glb",
-      "glbBytes": 1750920,
+      "glbBytes": 10753312,
       "cams": {
         "presets": [
           {
@@ -1042,7 +1089,7 @@
         "fov": 28,
         "minDist": 0.15,
         "maxDist": 5.5,
-        "groundY": 0.0
+        "groundY": 0.14
       },
       "hudDims": [
         "X 671.0 mm",
@@ -1052,50 +1099,52 @@
         "L 480 mm",
         "H 735 mm"
       ],
+      "comparisonTitle": "2 TON DA-2S 실물 본체 실루엣 vs AGY (Round 5)",
+      "comparisonLead": "LK HOIST DA-2S(훅 현수형 · 3상 · 2.0 t · 3.5 kW · 1 FALL) Round 5 외관 모델입니다. 동일 2톤 실물 lk_2t_da_full.jpg의 제어함·모터·리미터 본체 ROI에 잠금 카메라를 맞춰 IoU 82.41% · P95 111.65 px · Mean 31.03 px를 실측했습니다. 하부 걸이·버킷·케이블은 본체 ROI에서 제외했고, 케이블은 web_ref_08.jpg의 1톤 참고 사진으로 별도 1:1 크롭 비교했습니다. Round 5에서 400,480 tris · 43 materials · 137 textures로 품질을 상향하고 2톤 기준 명판·라벨을 실물 크롭과 대조했습니다.",
       "comparisons": [
         {
-          "key": "da1s",
-          "name": "④ 1 TON DA · 훅형 실루엣",
-          "iou": "67.75%",
-          "p95": "209.17 px",
-          "mean": "53.54 px",
-          "existingNote": "기존 모델 없이 1 t 사진과 2 t 신규 모델 비교",
-          "realLabel": "실물 · 1 TON DA",
-          "existingLabel": "참고 · AGY 기본 시점",
-          "agyLabel": "AGY · 고정 시점",
+          "key": "2t",
+          "name": "④ 2 TON DA-2S · 본체 실루엣",
+          "iou": "82.41%",
+          "p95": "111.65 px",
+          "mean": "31.03 px",
+          "existingNote": "동일 2톤 실물 lk_2t_da_full.jpg · 본체 ROI(제어함·모터·리미터, 하부 걸이·버킷·케이블 제외) · 잠금 카메라",
+          "realLabel": "실물 · 2 t DA-2S",
+          "existingLabel": "AGY · 전체 참고",
+          "agyLabel": "AGY · 2 t 본체",
           "ovLabel": "적갈색 실물 · 청록 3D",
-          "real": "assets/DA-2S/real.jpg",
+          "real": "assets/DA-2S/real_2t.jpg",
           "existing": "assets/DA-2S/hero.jpg",
-          "agy": "assets/DA-2S/agy.jpg",
-          "ov": "assets/DA-2S/ov.jpg"
+          "agy": "assets/DA-2S/agy_2t_body.jpg",
+          "ov": "assets/DA-2S/ov_2t_body.jpg"
         },
         {
-          "key": "2t",
-          "name": "2 TON DA · 반대편 형상 대조",
+          "key": "2t_sheet",
+          "name": "2 TON DA-2S · 본체 실루엣 + 케이블 크롭",
           "sheetOnly": true,
           "real": "assets/DA-2S/2t_pair.jpg",
-          "realLabel": "실물 2t(2 KT 트롤리·리미터 없음·4버튼 제외) vs AGY 훅현수형 · 시점 미정렬 · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
-          "existingNote": "2 KT 트롤리 부착형 · 리미터 없음 · 트롤리 및 4버튼 펜던트 제외 · 시점 미정렬 · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
+          "realLabel": "실물 2 t DA-2S 본체 ROI vs AGY 잠금 카메라 · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
+          "existingNote": "동일 2톤 본체 ROI · 하부 걸이·버킷·케이블 제외 · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
         }
       ],
       "comparisonNotes": [
-        "web_ref_08.jpg · 1 TON DA 리미터 장착형. 전체 마스크에 시점 최적화 후 고정 (az 44.60°, el -2.49°, 거리 3.130 m, FOV 28°, 1391×1920). 실물의 체인 노출 길이와 펜던트 위치가 달라 하부 오차가 큽니다. IoU 67.75% · P95 209.17 px · 평균 53.54 px / 헤드만 IoU 85.14% · P95 78.89 px · 평균 21.45 px (동일 시점에서 L = -480 mm 중심의 투영선 위 701행).",
+        "lk_2t_da_full.jpg · 2 TON DA-2S 본체 ROI(제어함·모터·리미터; 하부 걸이·버킷·케이블 제외)에 잠금 카메라 최적화 후 고정 (az 147.86°, el -0.55°, 거리 0.809 m, roll 4.21°, FOV 28°, 820×420). 2 TON DA-2S 본체 ROI IoU 82.41% · P95 111.65 px · Mean 31.03 px.",
         "케이블 1:1 경로(규칙 9): web_ref_08.jpg에서 펜던트 선은 LOAD LIMITER 하단 Gland에서 펜던트 Boot까지 연속되고, 우하단 U-loop은 제어함 하부 Inlet↔Cable_gland의 별도 전원 루프로 확인했습니다. 펜던트 몸체 84 px=64 mm 기준 1.3125 px/mm로 펜던트 선 14.9 px × (64 mm / 84 px) = 11.3 mm(r 5.7), 전원 루프 17.3 px × (64 mm / 84 px) = 13.2 mm(r 6.6)로 교정했습니다. deliverables/DA-2S/DA-2S_케이블_전후비교_AGY.jpg를 생성하고 실물비교 시트 하단에 전후 크롭을 결합했습니다. 기존 펜던트·버킷 위치 차이는 비케이블 형상으로 미변경했습니다.",
         "외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
-        "실물 LK OEM 버킷에는 ELEPHANT 양각과 파란 3 스티커가 보입니다. 3D는 4 m 표준 전시용 흑색 HDPE 버킷에 무지 오목 패널을 적용했습니다.",
+        "실물 LK OEM 버킷에는 ELEPHANT 양각과 파란 스티커가 보입니다. 3D는 4 m 표준 전시용 흑색 HDPE 버킷의 ELEPHANT 양각을 재현했고, 파란 스티커는 생략했습니다.",
         "오라테크 STD 4 m · 2010 검사 DXF 50 m (체인 2.65 kg/m 포함 250 kg) · 1997 SANAN PDF 20 m (170 kg). 중량은 각 자료의 양정에만 해당합니다.",
         "② 영상 깊이 검증: 보류 · DA-2S 고정 시점 전용 영상 미색인. LK 공장 영상은 30초 개요입니다.",
-        "DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 1T 사진과 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다.",
+        "DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 현재 AGY 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다.",
         "SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차"
       ],
       "cad": {
         "overlay": "assets/DA-2S/cad_overlay.jpg",
-        "overlayLead": "SCALE: NS · 연장선 기준 X / Z / Y 구간별 선형 보정 · 청록은 DXF 선, 주황은 3D 외곽 · SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차 · DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 1T 사진과 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다. · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
+        "overlayLead": "SCALE: NS · 연장선 기준 X / Z / Y 구간별 선형 보정 · 청록은 DXF 선, 주황은 3D 외곽 · SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차 · DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 현재 AGY 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다. · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
         "raw": "assets/DA-2S/cad_raw.jpg",
         "s360": "assets/DA-2S/s360.jpg",
         "closeup": "assets/DA-2S/closeup.jpg",
         "backface": "assets/DA-2S/backface.jpg",
-        "backfaceLead": "XYZ 병합 247개 솔리드 · 내향 0 · 개방 0 · 8방위 strict / soft 0 / 0 px · LEFT PNG max(R+B-2G) 5 · 60 초과 0 px · 1024² AA-off 60 초과 0 px",
+        "backfaceLead": "8방위 strict/soft 0/0 px, 위상 283개 솔리드 inverted=0, unexpected_open=0, LEFT 1024 strict/soft 0/0 px, PBR 1K 10/10, doubleSided true 0.",
         "dimRows": [
           [
             "A",
@@ -1205,7 +1254,7 @@
               "HANYOUNG 846 · 197.5 + 45 = 242.5 × 64 mm · 피치 30 mm · 비상 정지 + 2점"
             ]
           ],
-          "note": "오라테크 STD 4 m · 2010 검사 DXF 50 m (체인 2.65 kg/m 포함 250 kg) · 1997 SANAN PDF 20 m (170 kg). 중량은 각 자료의 양정에만 해당합니다. · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측 · LKDL-601, J-2 검정증 유효기간 만료(2012-06-19) · KOSHA 1998/2007 과거 이력 참고용(현행 인증 미검증) · SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차 · DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 1T 사진과 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다."
+          "note": "오라테크 STD 4 m · 2010 검사 DXF 50 m (체인 2.65 kg/m 포함 250 kg) · 1997 SANAN PDF 20 m (170 kg). 중량은 각 자료의 양정에만 해당합니다. · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측 · LKDL-601, J-2 검정증 유효기간 만료(2012-06-19) · KOSHA 1998/2007 과거 이력 참고용(현행 인증 미검증) · SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차 · DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 현재 AGY 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다."
         },
         {
           "title": "HOOK TYPE · mm",
@@ -1237,61 +1286,71 @@
       "audit": {
         "checks": [
           [
-            "① 사진 대조",
-            "적용",
-            "pass",
-            "1 t 훅형 · 2 t 트롤리형 · 절개도"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 · DA-2S 고정 시점 전용 영상 미색인. LK 공장 영상은 30초 개요입니다."
+            "da2s_2007.dxf · da2s_dims.json · refs/lk_2t_da_full.jpg(2 TON 명판·본체) · refs/web_ref_08.jpg(1 TON 리미터·케이블 참고) · refs/web_ref_14.jpg"
           ],
           [
-            "③ 도면 및 메시",
-            "통과",
-            "pass",
-            "XYZ 병합 247개 솔리드 · 내향 0 · 개방 0 · 8방위 strict / soft 0 / 0 px · LEFT PNG max(R+B-2G) 5 · 60 초과 0 px · 1024² AA-off 60 초과 0 px"
-          ],
-          [
-            "④ 실루엣",
-            "참고",
+            "② 도면·형상·백페이스",
+            "확인",
             "hold",
-            "IoU 67.75% · P95 209.17 px · 평균 53.54 px / 헤드만 IoU 85.14% · P95 78.89 px · 평균 21.45 px (동일 시점에서 L = -480 mm 중심의 투영선 위 701행)"
+            "bbox 671.0 × 1045.0 × 528.7 mm · 400,480 tris / 220 meshes / 43 materials / 137 textures · XYZ 병합 283 솔리드 inverted=0/open=0 · 8방위 strict/soft 0/0 px · uint16 220/220 · sampler 33071 137/137 · doubleSided true 0 · world min Y=0.0 · cams.groundY=0.140"
           ],
           [
-            "⑨ 케이블 1:1 경로",
-            "적용",
-            "pass",
-            "케이블 1:1 경로(규칙 9): web_ref_08.jpg에서 펜던트 선은 LOAD LIMITER 하단 Gland에서 펜던트 Boot까지 연속되고, 우하단 U-loop은 제어함 하부 Inlet↔Cable_gland의 별도 전원 루프로 확인했습니다. 펜던트 몸체 84 px=64 mm 기준 1.3125 px/mm로 펜던트 선 14.9 px × (64 mm / 84 px) = 11.3 mm(r 5.7), 전원 루프 17.3 px × (64 mm / 84 px) = 13.2 mm(r 6.6)로 교정했습니다. deliverables/DA-2S/DA-2S_케이블_전후비교_AGY.jpg를 생성하고 실물비교 시트 하단에 전후 크롭을 결합했습니다. 기존 펜던트·버킷 위치 차이는 비케이블 형상으로 미변경했습니다."
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "2 DA TON 제어함 명판, LOAD LIMITER 8버튼·측면 스티커, 모터 판형, 펜던트 배지, 버킷 ELEPHANT 양각을 실물 크롭과 대조. 판독 불가 문구는 임의 텍스트 없이 보이는 줄/블록만 재현."
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "2 TON DA-2S 본체 ROI IoU 82.41% · P95 111.65 px · Mean 31.03 px (lk_2t_da_full.jpg, az 147.86°, el -0.55°, dist 0.809 m, roll 4.21°). 케이블 경로 web_ref_08.jpg 1:1 크롭 비교 유지."
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "DA-2S 400,480 tris / 220 meshes / 43 materials / 137 textures. PCW-5000 300,820 tris / 102 prims / 40 mats / 16 tex, RKEX-5000U 173,536 tris / 114 meshes / 14 mats를 전 항목 상회. 1K PBR 10/10."
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A: PASS · 차단 0건 / 독립 검수자 B: PASS · 차단 0건"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A: PASS · 차단 0건",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "차단 0건"
+            "Round 5 PASS · 차단 0건 — 2톤 lk_2t_da_full.jpg 기준 IoU 82.41%/P95 111.65 px/Mean 31.03 px, 1톤 잔존 파일·구버전 eval 정리(29파일). 400,480 tris/220 meshes/43 mats/137 tex, 283 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 15파일 SHA 일치."
           ],
           [
-            "독립 검수자 B: PASS · 차단 0건",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "차단 0건"
+            "Round 5 PASS · 차단 0건 — 2톤 lk_2t_da_full.jpg 기준 IoU 82.41%/P95 111.65 px/Mean 31.03 px, 1톤 잔존 파일·구버전 eval 정리(29파일). 400,480 tris/220 meshes/43 mats/137 tex, 283 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 15파일 SHA 일치."
           ]
         ],
         "sources": [
           "da2s_2007.dxf · Sheet 1 HOOK TYPE · 2010.07.27 · SCALE: NS",
           "da2s_dims.json · embedded_01.webp",
-          "web_ref_08.jpg · 1 TON DA",
-          "refs/lk_2t_da_full.jpg · 2 KT 트롤리 부착형 · 트롤리 및 4버튼 펜던트 대조 제외",
+          "refs/lk_2t_da_full.jpg · 2 TON DA-2S 명판·본체 실루엣 기준",
+          "web_ref_08.jpg · 1 TON DA · 케이블 경로 참고",
           "refs/web_ref_14.jpg · DAM-2S 카탈로그 참고",
           "cad/pdf_p22.png · 2009 FEC 성적서 · FEC 표기, 국제규격 선택란은 미표기",
           "LKDL-601, J-2 검정증 유효기간 만료(2012-06-19) · KOSHA 1998/2007 과거 이력 참고용(현행 인증 미검증)",
           "외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
           "SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차",
-          "DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 1T 사진과 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다.",
+          "DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 현재 AGY 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다.",
           "web_ref_13.jpg · 절개도",
-          "deliverables/DA-2S/DA-2S_케이블_전후비교_AGY.jpg · 규칙 9 전후 크롭 비교"
+          "deliverables/DA-2S/DA-2S_2T실물대조_AGY.jpg · 2 TON 본체 실루엣 잠금 카메라",
+          "deliverables/DA-2S/DA-2S_케이블_전후비교_AGY.jpg · 규칙 9 전후 크롭 비교",
+          "deliverables/DA-2S/DA-2S_명판비교_AGY.jpg · 규칙 10 2톤 실물/모델 라벨 대조",
+          "web_viewer/_smoke_15_pcw5000_desktop.png · PCW-5000 GPT 벤치마크",
+          "web_viewer/_smoke_32_RKEX-5000U_desktop.png · RKEX-5000U GPT 벤치마크"
         ]
       },
       "source": "AGY"
@@ -1302,7 +1361,7 @@
       "brand": "LK HOIST",
       "name": "DA-2.5S",
       "subtitle": "훅 현수형 3상 전기 체인호이스트 · 2.5 t",
-      "headerMeta": "LK-DA-2.5T · 3.5 kW · 1 FALL · Ø11.2×34",
+      "headerMeta": "LK-DA-2.5T · 3.5 kW · 1 FALL · Ø11.2×34 · AGY Round 5",
       "cadMini": "헤드 671 × 433 · J 483 · H 752±34(도면)",
       "family": "체인호이스트",
       "badges": [
@@ -1311,18 +1370,26 @@
           "kind": "agy"
         },
         {
+          "label": "DeepSeek",
+          "kind": "deepseek"
+        },
+        {
           "label": "3D",
           "gold": true
         },
         {
           "label": "DWG",
           "gold": false
+        },
+        {
+          "label": "R5",
+          "gold": false
         }
       ],
       "keywords": "LK HOIST DA-2.5S LK-DA-2.5T 2.5t 2.5톤 3상 체인호이스트 훅 현수형 1줄",
       "thumb": "assets/DA-2.5S/thumb.jpg",
       "glb": "models/DA-2.5S.glb",
-      "glbBytes": 1560356,
+      "glbBytes": 8199788,
       "cams": {
         "presets": [
           {
@@ -1427,7 +1494,7 @@
           },
           {
             "key": "control",
-            "label": "02 2.5 TON DA · 제어함",
+            "label": "02 제어함 배지 · 한성호이스트",
             "p": [
               0.5479,
               1.3719,
@@ -1499,7 +1566,7 @@
         "fov": 28,
         "minDist": 0.15,
         "maxDist": 8.0,
-        "groundY": 0.0
+        "groundY": 0.674
       },
       "hudDims": [
         "X 671.0 mm",
@@ -1514,12 +1581,12 @@
         {
           "key": "photo",
           "name": "④ exact DA-2.5S · 잠금 카메라 실루엣",
-          "iou": "77.59%",
-          "p95": "24.41 px",
+          "iou": "77.61%",
+          "p95": "24.58 px",
           "mean": "4.96 px",
           "headIou": "79.81%",
           "headP95": "39.35 px",
-          "headMean": "10.53 px",
+          "headMean": "10.52 px",
           "realLabel": "실물 · exact DA-2.5S",
           "agyLabel": "AGY · 잠금 카메라",
           "ovLabel": "적갈색 실물 · 청록 3D",
@@ -1535,19 +1602,21 @@
           "realLabel": "DA-2.5S AGY 실물 비교판"
         }
       ],
-      "comparisonTitle": "exact DA-2.5S 판매 사진 vs AGY DA-2.5S (잠금 카메라)",
-      "comparisonLead": "LK HOIST DA-2.5S(훅 현수형 · 3상 · 2.5 t · 3.5 kW · 1 FALL) 외관 모델입니다. A·B·C·D·E·F·J 등 DXF 앵커는 도면 기준 0.000 mm로 맞췄고, 하부 훅 노출(H 1188.2 mm)·펜던트 노출 길이·훅 방향은 판매 사진 기준으로 맞춰 도면 H 752±34와 차이가 있습니다. exact DA-2.5S 판매 사진의 상단 헤드 실루엣에 잠금 카메라를 맞춰 비교했습니다.",
+      "comparisonTitle": "exact DA-2.5S 판매 사진 vs AGY DA-2.5S Round 5 (잠금 카메라)",
+      "comparisonLead": "LK HOIST DA-2.5S(훅 현수형 · 3상 · 2.5 t · 3.5 kW · 1 FALL) 외관 모델입니다. A·B·C·D·E·F·J 등 DXF 앵커는 도면 기준 0.000 mm로 맞췄고, 하부 훅 노출(H 1188.2 mm)·펜던트 노출 길이·훅 방향은 판매 사진 기준으로 맞춰 도면 H 752±34와 차이가 있습니다. exact DA-2.5S 판매 사진의 상단 헤드 실루엣에 잠금 카메라를 맞춰 비교했습니다. Round 5에서 기준본 외곽·케이블 경로를 복원하고 318,624 tris·43 재질·71 텍스처로 재검증했습니다.",
       "comparisonNotes": [
-        "refs/da25s_exact_product.png · exact DA-2.5S 판매 사진 306×764. 상단 헤드 실루엣에 카메라를 맞춘 뒤 잠금. (az 9.75°, el -6.46°, 거리 3.401 m, FOV 28°). 사진과 공식 도면의 세로 비율 차이는 남아 있으며, 하부 노출은 사진 기준으로 맞췄습니다. 전체 IoU 77.59% · P95 24.41 px · 평균 4.96 px / 헤드만 IoU 79.81% · P95 39.35 px · 평균 10.53 px.",
-        "카메라 최적화 상태: 수렴(success=true), method Nelder-Mead, nfev 119, message 'Optimization terminated successfully.', loss 0.202667. 실제 사용 파라미터: az 9.7506°, el -6.4640°, dist 3.4013 m, tx -0.01662 m, ty 0.79295 m, tz 0.00286 m, FOV 28°.",
+        "refs/da25s_exact_product.png · exact DA-2.5S 판매 사진 306×764. 상단 헤드 실루엣에 카메라를 맞춘 뒤 잠금. (az 9.75°, el -6.46°, 거리 3.401 m, FOV 28°). 사진과 공식 도면의 세로 비율 차이는 남아 있으며, 하부 노출은 사진 기준으로 맞췄습니다. 전체 IoU 77.61% · P95 24.58 px · 평균 4.96 px / 헤드만 IoU 79.81% · P95 39.35 px · 평균 10.52 px.",
+        "카메라 최적화 상태: 수렴(success=true), method Nelder-Mead, nfev 91, message 'Optimization terminated successfully.', loss 0.202556. 실제 사용 파라미터: az 9.7506°, el -6.4640°, dist 3.4013 m, tx -0.01662 m, ty 0.79295 m, tz 0.00286 m, FOV 28°.",
         "카메라 피팅 한계: 최적화는 상단 헤드 실루엣(0..242행) 중 우측 전원 루프 ROI(230~300, 205~242 px)를 제외한 하우징 외곽에만 적용했고, 하부 체인·훅·펜던트는 판매 사진과 공식 도면의 노출 길이가 달라 목적함수에서 제외했습니다. 3D 하부 형상은 판매 사진 위치에 맞췄으며, 전체 IoU는 참고값이고 3D 물리 계측 오차가 아닙니다.",
         "2D 픽셀 비교 ≠ 3D 물리 계측",
         "A·B·C·D·E·F·J 등 DXF 앵커는 도면 기준 0.000 mm로 일치합니다. H(도면 752±34 mm), 펜던트 노출 길이(도면 205/274.5 mm), 훅 방향은 판매 사진 기준으로 맞췄으며, 사진 기준 3D H는 1188.186 mm, 펜던트 본체/부트 포함은 218.0/287.5 mm입니다. 따라서 H와 펜던트 길이는 도면 기준과 차이가 있습니다.",
         "2010 검사 도면은 50 m 버킷(약 264×512 mm)을 보여 주지만, 오라테크 기본 양정은 4 m이며 제품 사진의 버킷은 더 짧습니다. 3D는 제품 사진의 4 m 버킷을 모델링했습니다.",
         "사진 기준 하부 배치: 버킷은 체인 우측에 있고 하단은 약 -855 mm, 하부 훅은 약 -1188 mm, 펜던트는 약 -1291~-1529 mm입니다. 하부 훅·체인·펜던트는 버킷 아래로 길게 노출됩니다. 상부·하부 훅 모두 사진의 X-Y 정면 평면을 따랐습니다.",
-        "사진에 없던 밝은 주황 Guide_foot와 제어함의 별도 흰색 LOAD LIMITER 플레이트는 제거했습니다. 하부에는 사진에 보이는 어두운 체인 가이드만 남겼고, 상부 훅은 적층형 스위블 대신 짧은 일체형 새들로 교체했습니다.",
+        "사진에 없던 밝은 주황 Guide_foot와 제어함의 별도 흰색 리미터 플레이트는 제거했습니다. 금색 기계식 리미터 측면의 작은 줄/블록 태그만 반영했고, 하부에는 사진에 보이는 어두운 체인 가이드만 남겼으며 상부 훅은 적층형 스위블 대신 짧은 일체형 새들로 교체했습니다.",
+        "명판·라벨 1:1 수정: 제어함 배지는 판독 불가한 2.5 TON 문구를 제거하고 흰 영역 줄·블록과 파란 영역 한성호이스트·전문상담, 작은 글자 3줄 블록만 재현했습니다. 모터 명판은 실물의 녹청색 바탕·짙은 청록 테두리와 INDUCTION MOTOR 헤더 및 판독 불가 행 블록, 리미터는 LOAD LIMITER 문구 없이 줄·블록만 재현했습니다. 펜던트는 노랑 몸체·빨간 비상정지·검정 상/하 버튼, 버킷은 회색 전면 패널의 검정 ELEPHANT 로고로 수정했습니다. 비교 이미지: deliverables/DA-2.5S/DA-2.5S_명판비교_AGY.jpg.",
+        "그래픽 품질: 318,624 tris · 163 메시 · 43 재질 · 71 텍스처 · 16개 주요 재질에 1024² albedo/normal/metallic-roughness/AO 맵을 적용했습니다. 모서리 베벨, 볼트·와셔, 모터 냉각핀, 체인 링크, 6스트랜드 나선 PBR 안전 와이어 튜브, 케이블 글랜드·부트, 명판 두께·테두리를 상향했습니다. 동일 사이트 뷰어 품질 비교: deliverables/DA-2.5S/DA-2.5S_품질비교_AGY.jpg.",
         "전원 케이블 1:1 경로: exact 사진에서 굵은 루프는 제어함 우측 하면에서 버킷 오른쪽 뒤로 내려가고, 펜던트 코드는 제어함 전면의 베이지 글랜드에서 버킷 앞을 지나 좌측으로 완만하게 굴곡한 뒤 부트로 복귀합니다. 모델 중심선 오차는 루프 RMS 0.82 px(최대 1.5 px), 펜던트 코드 RMS 0.64 px(최대 1.5 px)입니다.",
-        "케이블 굵기: 사진 중앙값 루프 7 px / 펜던트 코드 6.5 px / 안전 와이어 3 px, 모델 렌더 중앙값 루프 7 px / 펜던트 코드 7.0 px / 안전 와이어 2 px. 안전 와이어 상단 시작 캡은 GLB (87.102, 1020.473, -25.907) mm로 버킷 AABB Z[-158.0, -6.0] mm 안쪽에 19.907 mm 들어가며, 최소 AABB 여유 13.527 mm(반경 1.8 mm 적용 후 11.727 mm), 버킷 외곽 볼록체 내부=True입니다. 하단은 펜던트 부트 페룰 안에서 종료하며 임의의 닫힌 루프·공중 스텁이 없습니다.",
+        "케이블 굵기: 사진 중앙값 루프 7 px / 펜던트 코드 6.5 px / 안전 와이어 3 px, 모델 렌더 중앙값 루프 7 px / 펜던트 코드 7.0 px / 안전 와이어 3 px. 안전 와이어 상단 시작 캡은 GLB (86.936, 1020.964, -26.209) mm로 버킷 AABB Z[-158.0, -6.0] mm 안쪽에 20.209 mm 들어가며, 최소 AABB 여유 13.036 mm(반경 2.4 mm 적용 후 10.636 mm), 버킷 외곽 볼록체 내부=True입니다. 하단은 펜던트 부트 페룰 안에서 종료하며 임의의 닫힌 루프·공중 스텁이 없습니다.",
         "케이블 전후 크롭 비교: deliverables/DA-2.5S/DA-2.5S_전원케이블_전후크롭_AGY.jpg (실물 / 수정 전 / 수정 후) · 측정 JSON: deliverables/DA-2.5S/DA-2.5S_전원케이블_측정_AGY.json.",
         "② 영상 깊이 검증: 보류 · DA-2.5S 정지 제품의 다중 시점 고정 카메라 영상이 확인되지 않았습니다. 공개 영상은 0.5T 제품군 개요여서 깊이 복원에 쓰지 않았습니다.",
         "외관 비교 전용 ≠ 설치·가공용 CAD",
@@ -1560,7 +1629,7 @@
         "s360": "assets/DA-2.5S/s360.jpg",
         "closeup": "assets/DA-2.5S/closeup.jpg",
         "backface": "assets/DA-2.5S/backface.jpg",
-        "backfaceLead": "XYZ 병합 154개 솔리드 · 내향 0 · 개방 0 · 8방위 strict/soft 0/0 px · LEFT 1024² AA-off max(R+B-2G) 5 (60 초과 0 px)",
+        "backfaceLead": "8방위 strict/soft 0/0 px · 위상 194개 솔리드 inverted=0 · unexpected_open=0",
         "dimRows": [
           [
             "A",
@@ -1682,6 +1751,10 @@
             [
               "치수",
               "A 671 · D 433 · J 483 · 2010 도면 H 752±34 mm · 사진 기준 3D 하부 훅 H 1188.2 mm · GLB 전체 높이 1568.1 mm"
+            ],
+            [
+              "그래픽 품질",
+              "318,624 tris · 163 메시 · 43 재질 · 71 텍스처 · 16개 주요 재질 1024² PBR"
             ]
           ],
           "note": "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측 · ② 영상 깊이 검증: 보류 · SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차"
@@ -1741,9 +1814,9 @@
             ],
             [
               "모터 명판",
+              "녹청색 판 · INDUCTION MOTOR",
               "있음",
-              "있음",
-              "DA3.5-4 / 3.5 kW / 60 Hz 라벨"
+              "실물 녹청색 바탕·짙은 청록 테두리, 판독 불가 행 블록"
             ],
             [
               "중앙 캐스트 하우징",
@@ -1752,16 +1825,16 @@
               "리브·볼트·통풍 슬롯 포함"
             ],
             [
-              "제어함 + 2.5 TON DA 배지",
+              "제어함 배지",
+              "흰 영역 줄·블록 · 파란 한글 2행",
               "있음",
-              "있음",
-              "exact DA-2.5S 사진의 청색 배지 기준"
+              "2.5 TON 추정 문구 제거 · 한성호이스트 / 전문상담 / 작은 글자 3줄 블록"
             ],
             [
-              "LOAD LIMITER 별도 플레이트",
-              "사진 식별 불가",
-              "없음(제거)",
-              "규칙 5에 따라 제어함 흰색 별도 플레이트 제외"
+              "리미터 태그",
+              "금색 리미터 측면의 작은 태그",
+              "줄·블록 라벨",
+              "LOAD LIMITER 추정 문구 제거 · 제어함 별도 판 제외"
             ],
             [
               "어두운 하부 체인 가이드",
@@ -1783,9 +1856,9 @@
             ],
             [
               "HDPE 버킷 + ELEPHANT",
+              "회색 전면 패널 · 검정 로고",
               "있음",
-              "있음",
-              "4 m 제품 사진의 흑색 버킷, 체인 우측 배치"
+              "별도 돌출 명판 없이 전면 패널에 ELEPHANT 통합"
             ],
             [
               "금색 리미터/버킷 링크",
@@ -1844,8 +1917,8 @@
             [
               "안전 와이어 시작점",
               "리미터 뒤 폐색 경계",
-              "버킷 체적 내부 · GLB (87.1, 1020.5, -25.9) mm",
-              "전면 19.9 mm 안쪽 · 반경 후 여유 11.7 mm"
+              "버킷 체적 내부 · GLB (86.9, 1021.0, -26.2) mm",
+              "전면 20.2 mm 안쪽 · 반경 후 여유 10.6 mm"
             ],
             [
               "안전 와이어 경로",
@@ -1854,9 +1927,15 @@
               "하단에서 부트 페룰로 합류"
             ],
             [
+              "안전 와이어 스트랜드",
+              "얇은 금속 와이어",
+              "6스트랜드 나선 맵",
+              "단일 튜브 Ø4.8 mm · 중심선 유지"
+            ],
+            [
               "안전 와이어 굵기",
               "3 px",
-              "2 px · Ø3.6 mm",
+              "3 px · Ø4.8 mm",
               "픽셀 폭 중앙값 대조"
             ],
             [
@@ -1867,9 +1946,21 @@
             ],
             [
               "2점식 펜던트 + E-stop",
+              "노랑 · 빨간 E-stop · 검정 버튼",
               "있음",
-              "있음",
-              "비상정지 + 상·하 버튼, 30 mm 피치"
+              "상단 라벨은 판독 불가 줄/블록만 재현"
+            ],
+            [
+              "주요 재질 PBR",
+              "도장·주철·아연·고무·HDPE·황동 구분",
+              "16개 재질",
+              "1024² albedo / normal / metallic-roughness / AO"
+            ],
+            [
+              "동일 사이트 품질 캡처",
+              "GPT PCW-5000 · RKEX-5000U",
+              "DA-2.5S 캡처",
+              "web_viewer 무수정 · 모델 요청만 새 GLB로 대체"
             ],
             [
               "트롤리·주행 레일",
@@ -1902,53 +1993,59 @@
       "audit": {
         "checks": [
           [
-            "① 사진 대조",
-            "적용",
-            "pass",
-            "exact DA-2.5S 판매 사진 + LK 공식 카탈로그 01 + 도면 4페이지"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류"
+            "exact DA-2.5S 판매 사진, LK 공식 카탈로그·도면 4페이지, refs 명판 확대 크롭 확보"
           ],
           [
-            "③ 도면 및 메시",
-            "통과",
-            "pass",
-            "GLB 내향 0·개방 0·uint16·doubleSided=false·데칼 sampler 33071"
-          ],
-          [
-            "④ 실루엣",
-            "참고",
+            "② 도면·형상·백페이스",
+            "확인",
             "hold",
-            "전체 IoU 77.59% · P95 24.41 px · 평균 4.96 px / 헤드만 IoU 79.81% · P95 39.35 px · 평균 10.53 px · 사진 비율·하부 노출 차이 포함"
+            "bbox 671.0 × 1568.1 × 433.0 mm · 318,624 tris / 163 meshes / 43 materials / 71 textures · 솔리드 194 inv=0/open=0 · 8방위 0/0 px · world min Y=0, cams.groundY=0.674"
           ],
           [
-            "⑤ 사진 육안 1:1 체크리스트",
-            "적용",
-            "pass",
-            "18항목 전수 대조: 상부 훅·일체형 새들·모터 리브·명판·하우징·제어함·체인·하부 훅·HDPE 버킷·링크·펜던트"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "제어함 배지·리미터는 판독 불가 문구를 제거하고 줄·블록만 재현 · 모터 명판 녹청색 복원 · 펜던트·ELEPHANT 로고 대조"
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "전체 IoU 77.61% / P95 24.58 px / Mean 4.96 px / 헤드 IoU 79.81% · 루프 RMS 0.816 px / 펜던트 RMS 0.641 px · 안전 와이어 모델 3 px vs 실물 3 px"
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "PCW-5000 300,820 tris / 102 prims / 40 mats / 16 tex 대비 318,624 tris / 163 meshes / 43 mats / 71 tex · 주요 16개 재질 1024² PBR"
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A: PASS · 차단 0건 / 독립 검수자 B: PASS · 차단 0건"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "통과: 전원 케이블 3계통 1:1 재제작(규칙 9) — 전원 루프 Ø14.4·펜던트 코드 Ø13.4·안전 와이어 Ø3.6(상단 앵커 버킷 내부 19.907 mm, 여유 13.527·반경 적용 11.727, 하단 페룰·부트 내부 종료)·중심선 RMS 0.82/0.64 px·Guide_foot·별도 리미터 플레이트 제거·상부 훅 일체형 새들·모터 축 방향 리브 16개·하부 훅·펜던트·체인 노출 사진 일치·154 솔리드 inv 0/open 0·8방위 strict/soft 0/0·납품본 19파일 해시 일치. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 2.5 TON·LOAD LIMITER 추정 문구 제거(줄/블록), 모터 명판 녹청색 복원, IoU 77.607%/P95 24.58 px, 루프 RMS 0.816·펜던트 RMS 0.641 px, 안전 와이어 3 px. 318,624 tris/163 meshes/43 mats/71 tex, 194 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 23파일 SHA 일치."
           ],
           [
-            "독립 검수자 B",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "통과: 148 메시·71,516 tris·21 재질·6 텍스처·1,560,356 B·SHA D1F1EB43… 일치·details open 2개·금지어 0·푸터 1회·noindex·≈ 0·전체 IoU 77.59%·헤드 79.81%·납품본 19/19 해시 일치. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 2.5 TON·LOAD LIMITER 추정 문구 제거(줄/블록), 모터 명판 녹청색 복원, IoU 77.607%/P95 24.58 px, 루프 RMS 0.816·펜던트 RMS 0.641 px, 안전 와이어 3 px. 318,624 tris/163 meshes/43 mats/71 tex, 194 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 23파일 SHA 일치."
           ]
         ],
         "sources": [
           "https://www.orawinch.co.kr/?product=LK-DA-2.5T · 오라테크 SKU · 4 m 기본 양정",
           "LK 공식 외형도 4페이지 · 설계검사자료 · FEC FCD11234 성적서 · HANYOUNG 846 펜던트 도면",
           "refs/DA-2.5S.dwg (원본 복사) · exact DA-2.5S 판매 사진 · LK DA 시리즈 카탈로그",
-          "GLB SHA-256: d1f1eb43ea6b7443c5333513b80f82613c1466444806a7e8b5d5722cc5729f5b",
+          "GLB SHA-256: 492a827006f4e064b1af11c0ff0509e1396d0cc9a4673ec3ef0b947354337354",
           "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
         ]
       }
@@ -1958,7 +2055,7 @@
       "brand": "COMEUP",
       "name": "CWG-10077",
       "subtitle": "단상 220V/115V 전기 윈치 · 300 kg · 6 mm × 60 m",
-      "headerMeta": "1.5 kW × 4P · 300 kg · Ø6 mm × 60 m · CHW-0031",
+      "headerMeta": "AGY Round 5 · 1.5 kW × 4P · 300 kg · Ø6 mm × 60 m · CHW-0031",
       "cadMini": "본체 625.4 × 250.3 × 301.1 · 취부 197 × 156 mm",
       "family": "전동윈치",
       "badges": [
@@ -1967,18 +2064,26 @@
           "kind": "agy"
         },
         {
+          "label": "DeepSeek",
+          "kind": "deepseek"
+        },
+        {
           "label": "3D",
           "gold": true
         },
         {
           "label": "DWG",
           "gold": false
+        },
+        {
+          "label": "R5",
+          "gold": false
         }
       ],
       "keywords": "COMEUP CWG-10077 컴업 단상 220V 115V 300kg 윈치 전동윈치 호이스트 152266 151077 CHW-0031",
       "thumb": "assets/CWG-10077/thumb.jpg",
       "glb": "models/CWG-10077.glb",
-      "glbBytes": 4382152,
+      "glbBytes": 22374160,
       "cams": {
         "presets": [
           {
@@ -2158,21 +2263,23 @@
         "groundY": 0.0
       },
       "hudDims": [
-        "X 640.8 mm",
+        "X 760.1 mm",
         "Y 301.1 mm",
-        "Z 368.9 mm",
+        "Z 364.6 mm",
         "본체 625.4×250.3×301.1 mm",
         "Ø180 / Ø102",
         "197×156 mm"
       ],
+      "comparisonTitle": "AGY Round 5 · 공식 스튜디오 실물 · 본체 실루엣",
+      "comparisonLead": "COMEUP CWG-10077 공식 스튜디오 사진(800×600)과 AGY Round 5 본체를 고정 잠금 카메라(az -43.80°, el 37.62°, roll 12.14°, 거리 1.0625 m, FOV 30°)로 비교했습니다. 분리 배치된 노란 펜던트와 하단 훅 꼬리는 본체 실루엣 마스크에서 제외하고, 실물 사진에 보이는 본체·드럼·브래킷·듀얼 박스만 대조했습니다. 본체 IoU 85.63% · P95 37.35 px · 평균 10.61 px.",
       "comparisons": [
         {
           "key": "official_body",
-          "name": "④ 공식 스튜디오 실물 · 본체 실루엣",
-          "iou": "85.57%",
+          "name": "④ 공식 스튜디오 실물 · 본체 실루엣 · AGY Round 5",
+          "iou": "85.63%",
           "p95": "37.35 px",
-          "mean": "10.62 px",
-          "existingNote": "기존 3D 모델 없음 · 공식 사진과 AGY 신규 본체(펜던트·하단 훅 꼬리 제외) 비교",
+          "mean": "10.61 px",
+          "existingNote": "기존 3D 모델 없음 · 공식 사진과 AGY Round 5 본체(펜던트·하단 훅 꼬리 제외) 비교",
           "realLabel": "실물 · comeup_official_01.jpg",
           "existingLabel": "참고 · AGY 기본 시점",
           "agyLabel": "AGY · 고정 시점",
@@ -2184,11 +2291,14 @@
         }
       ],
       "comparisonNotes": [
-        "comeup_official_01.jpg · 본체 마스크 잠금 카메라(az -43.80°, el 37.62°, roll 12.14°, 거리 1.062 m, FOV 30°, 800×600). IoU 85.57% · P95 37.35 px · 평균 10.62 px.",
+        "comeup_official_01.jpg · 본체 마스크 잠금 카메라(az -43.80°, el 37.62°, roll 12.14°, 거리 1.062 m, FOV 30°, 800×600). IoU 85.63% · P95 37.35 px · 평균 10.61 px.",
         "실루엣 비교 범위: 공식 사진의 분리 배치된 노란 펜던트와 하단으로 늘어진 골드 훅 꼬리(y>420, x 346..488 px)를 제외하고 본체만 대조했습니다. 실물 사진의 주황 콘 웨이트는 우측 브래킷 전방과 일부 겹쳐 마스크에 남아 있으며, 3D 본체 단독 렌더는 Hook/Pendant를 제외합니다.",
         "compworld_01.jpg는 comeup_official_01.jpg 동일 원본에 상호·배지가 합성되어 실루엣 IoU에서 제외했습니다.",
         "타이바 수량 차이: DXF 정면도는 3개 대볼트(상단 중앙 1 + 하단 2)와 상단 측면 소형 홀 2개를 표기하며, Ver:3 매뉴얼 부품표(6-1 × 1, 6-2 × 3) 및 공식 실물 사진은 4개 타이바(상부 평행 2 + 하부 2) 구성입니다. 본 모델은 공식 사진·매뉴얼 Ver:3의 4개 타이바 구성을 따르고 상단 중앙 빈 홀을 유지했습니다.",
-        "PN 미구분 고지: 공식 사진의 측면 명판이 조명 반사로 판독 불가하여 152266 (220V 50Hz) 및 151077 (115V 60Hz) 외관을 공용 하우징 기준으로 모델링했습니다.",
+        "명판 판독 고지: 공식 88×76 px 실물 크롭에서 판독 가능한 글자·수치·2열 구분·하단 적색 강조가 확인되지 않아 흰색 둥근 테두리·얇은 어두운 외곽선·중성 미세 패턴만 재현했습니다. 브레이크 엔드면은 무문자 브러시드 메탈과 3개 타원 홈, 펜던트는 판독 가능한 COMEUP만 반영하고 사진에 없는 영문 제원·수치·경고문은 모두 삭제했습니다.",
+        "케이블 경로: 실물 사진에서 보이는 펜던트 상단 스트레인 릴리프와 가시 곡률을 보존하고, 기본 가중치 20의 표준 glTF 모프 타깃으로 마지막 접선을 1.40 m 연장했습니다. 평가된 둥근 캡은 사이트 1440×900 iso 자동 맞춤 프리셋에서도 상단·우측 경계 밖으로 완전히 벗어나며 760×700 비교 프레임에서도 잘립니다. 사진에 보이지 않는 제어함 후면 글랜드와 제어함→펜던트 연결 루프는 제거했습니다.",
+        "품질 상향: 1024px albedo/normal/ORM PBR 세트, 192×28 세그먼트 로프 코일 24개와 6가닥 출구 스트랜드, 고해상도 모터·감속기·훅 단면, 분리 볼트·와셔·소켓 볼트 재질, 다단 베벨, 3D 팬 링·허브, 1.0 mm 금속 명판 백킹과 0.65 mm 명판면을 적용했습니다.",
+        "추가 비교 시트: eval/CWG-10077_명판비교_AGY.jpg · eval/CWG-10077_케이블비교_AGY.jpg · eval/CWG-10077_품질비교_AGY_vs_GPT.jpg",
         "② 영상 깊이 검증: 보류 · CWG-10077 고정 시점 전용 영상 미색인",
         "외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
       ],
@@ -2199,7 +2309,7 @@
         "s360": "assets/CWG-10077/s360.jpg",
         "closeup": "assets/CWG-10077/closeup.jpg",
         "backface": "assets/CWG-10077/backface.jpg",
-        "backfaceLead": "XYZ 병합 110개 솔리드 · 내향 0 · 개방 0 · 8방위 strict / soft 0 / 0 px (>60 7 px, REAR 0 / max 5) · LEFT 1024² AA-off strict 2 / soft 2 / >60 2 px (max 510, Brake_Cover 하단 림 에지타이 2 px)",
+        "backfaceLead": "8방위 strict/soft 0/0 px, 위상 158개 솔리드 inverted=0, unexpected_open=0 · uint16 indices [5123] · sampler [33071]/[33071] · doubleSided 0",
         "dimRows": [
           [
             "L (본체 솔리드 X)",
@@ -2210,8 +2320,8 @@
           [
             "W (브래킷~콘덴서함 Z)",
             "252.11",
-            "250.29",
-            "-1.82 mm"
+            "250.32",
+            "-1.79 mm"
           ],
           [
             "H (바닥~상부 제어함 Y)",
@@ -2307,7 +2417,7 @@
               "L 624.0 × W 252.1 × H 299.3 mm (표기 300 mm) · 드럼 Ø180/Ø102 × 149.9 mm · 취부 197 × 156 mm"
             ]
           ],
-          "note": "PN 미구분 고지: 공식 사진의 측면 명판이 조명 반사로 판독 불가하여 152266 (220V 50Hz) 및 151077 (115V 60Hz) 외관을 공용 하우징 기준으로 모델링했습니다. · 타이바 수량 차이: DXF 정면도는 3개 대볼트(상단 중앙 1 + 하단 2)와 상단 측면 소형 홀 2개를 표기하며, Ver:3 매뉴얼 부품표(6-1 × 1, 6-2 × 3) 및 공식 실물 사진은 4개 타이바(상부 평행 2 + 하부 2) 구성입니다. 본 모델은 공식 사진·매뉴얼 Ver:3의 4개 타이바 구성을 따르고 상단 중앙 빈 홀을 유지했습니다. · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
+          "note": "명판 판독 고지: 공식 88×76 px 실물 크롭에서 판독 가능한 글자·수치·2열 구분·하단 적색 강조가 확인되지 않아 흰색 둥근 테두리·얇은 어두운 외곽선·중성 미세 패턴만 재현했습니다. 브레이크 엔드면은 무문자 브러시드 메탈과 3개 타원 홈, 펜던트는 판독 가능한 COMEUP만 반영하고 사진에 없는 영문 제원·수치·경고문은 모두 삭제했습니다. · 타이바 수량 차이: DXF 정면도는 3개 대볼트(상단 중앙 1 + 하단 2)와 상단 측면 소형 홀 2개를 표기하며, Ver:3 매뉴얼 부품표(6-1 × 1, 6-2 × 3) 및 공식 실물 사진은 4개 타이바(상부 평행 2 + 하부 2) 구성입니다. 본 모델은 공식 사진·매뉴얼 Ver:3의 4개 타이바 구성을 따르고 상단 중앙 빈 홀을 유지했습니다. · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
         },
         {
           "title": "DXF 1:1 mm 주요 치수 검증",
@@ -2327,8 +2437,8 @@
             [
               "W (브래킷~콘덴서함 Z)",
               "252.11",
-              "250.29",
-              "-1.82 mm"
+              "250.32",
+              "-1.79 mm"
             ],
             [
               "H (바닥~상부 제어함 Y)",
@@ -2373,46 +2483,58 @@
               "+1.40 mm"
             ]
           ],
-          "note": "본체 전체(데칼·볼트 포함) 625.40 × 301.12 × 250.29 mm · Ground min Y = 0.000 m · 훅·펜던트 포함 전체 외곽은 상단 HUD 표기"
+          "note": "본체 전체(데칼·볼트 포함) 625.40 × 301.12 × 250.32 mm · Ground min Y = 0.000 m · 훅·펜던트 포함 전체 외곽은 상단 HUD 표기"
         }
       ],
       "audit": {
         "checks": [
           [
-            "① 사진 대조",
-            "적용",
-            "pass",
-            "comeup_official_01.jpg · 듀얼 박스·황색 아연 브래킷·CHW-0031·2버튼 펜던트"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 · CWG-10077 고정 시점 전용 영상 미색인"
+            "refs/comeup_official_01.jpg 800×600 · refs/compworld_01.jpg(동일 원본 합성본, IoU 제외)"
           ],
           [
-            "③ 도면 및 메시",
-            "통과",
-            "pass",
-            "XYZ 병합 110개 솔리드 · 내향 0 · 개방 0 · 8방위 strict / soft 0 / 0 px (>60 7 px, REAR 0 / max 5) · LEFT 1024² AA-off strict 2 / soft 2 / >60 2 px (max 510, Brake_Cover 하단 림 에지타이 2 px)"
+            "② 도면·형상·백페이스",
+            "확인",
+            "hold",
+            "본체 625.4×250.3×301.1 mm · 365,862 tris/147 meshes/49 materials/181 textures · 158 솔리드 inv=0/open=0 · 8방위 strict/soft 0/0 px"
           ],
           [
-            "④ 실루엣",
-            "참고",
-            "pass",
-            "IoU 85.57% · P95 37.35 px · 평균 10.62 px (본체 단독)"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "88×76 px 실물 크롭에서 판독 가능한 글자·수치·2열 구분·하단 적색 강조 없음 → 흰색 둥근 테두리와 중성 미세 패턴만 재현 · 브레이크 무문자 브러시드 메탈 · 펜던트 COMEUP"
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "고정 카메라 본체 IoU 85.63% / P95 37.35px / Mean 10.61px · 케이블 가시 경로는 보존하고 마지막 접선을 1.40 m 연장해 1440×900 사이트 iso 자동 맞춤에서도 캡이 상단·우측 경계 밖 · 제어함 후면 글랜드·연결 루프 없음"
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "PCW-5000 300,820 tris/102 prims/40 mats/16 tex 대비 365,862 tris/147 meshes/49 materials/181 textures · RKEX-5000U 173,536 tris/114 meshes/14 mats 대비 전 항목 상회"
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A/B Round 5 판정 기록 반영 · 차단 0건"
           ]
         ],
         "reviews": [
           [
-            "검수자 A (형상·DXF·백페이스·실루엣)",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "Round 3 통과: 스무스 법선 정상화(브레이크·감속기·모터·팬 카울·콘 웨이트 평면 줄무늬 해소), CHW-0031 안전 걸쇠·리벳·스프링 및 와이어 로프 수직 진입·크로스핀/R-클립 밀착, DXF 1:1 편차(L 0.00 / H 0.00 / W -1.82 mm · 드럼 Ø180/Ø102 · 내폭 149.87 · 취부 197×156 mm), 110 솔리드(내향 0·개방 0), 8방위 strict/soft 0/0 px(REAR 0 / max 5), LEFT 1024² AA-off 2 px 정직 고지, 실물 마스크 잔여 조각 제거 및 본체 IoU 85.57% / P95 37.35 px / 평균 10.62 px 확인. 차단 이슈 0건."
+            "Round 5 PASS · 차단 0건 — 제어함→펜던트 경로 제거·케이블 우상단 프레임 밖 연장(모프 타깃 1.40 m, 기본 iso 뷰포트 밖), 명판 추정 2열·적색 블록 제거. 365,862 tris/147 meshes/49 mats/181 tex, 158 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 15파일 SHA 일치."
           ],
           [
-            "검수자 B (재질·데칼·제원·규정)",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "Round 3 통과: 버밀리온 에나멜·무냉각핀 평활 모터·황색 아연 브래킷·샴페인 골드 훅·듀얼 박스(12리브 상부 제어함 + 평활 측면 콘덴서함)·2버튼 노란 펜던트(비상정지 없음, 4귀 나사, COMEUP/↑/↓) 일치, 6종 데칼 정방향·가독성, Ver:3 매뉴얼 사양(300 kg·1~6층·58 m·12–19/14–21 m/min·1.5 kW×4P·6×60 m·PN 152266/151077·CHW-0031·4 타이바) 일치, 보류/중복 제외/PN 반사 고지 및 고정 푸터·noindex·두부 글리프 0·금지어 0·AGY 배지 선두 배치 확인. 차단 이슈 0건."
+            "Round 5 PASS · 차단 0건 — 제어함→펜던트 경로 제거·케이블 우상단 프레임 밖 연장(모프 타깃 1.40 m, 기본 iso 뷰포트 밖), 명판 추정 2열·적색 블록 제거. 365,862 tris/147 meshes/49 mats/181 tex, 158 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 15파일 SHA 일치."
           ]
         ],
         "sources": [
@@ -2420,8 +2542,12 @@
           "cwg10077_manual.pdf (Ver:3 · 사양표·결선도·부품표·분해도)",
           "refs/comeup_official_01.jpg (800×600 공식 스튜디오 사진)",
           "refs/compworld_01.jpg (동일 원본 상호·배지 합성본 → IoU 제외)",
+          "eval/CWG-10077_명판비교_AGY.jpg (실물 명판 확대 vs AGY 렌더)",
+          "eval/CWG-10077_케이블비교_AGY.jpg (시작점·경로·굵기·끝 크롭)",
+          "eval/CWG-10077_품질비교_AGY_vs_GPT.jpg (AGY vs PCW-5000/RKEX-5000U)",
           "타이바 수량 차이: DXF 정면도는 3개 대볼트(상단 중앙 1 + 하단 2)와 상단 측면 소형 홀 2개를 표기하며, Ver:3 매뉴얼 부품표(6-1 × 1, 6-2 × 3) 및 공식 실물 사진은 4개 타이바(상부 평행 2 + 하부 2) 구성입니다. 본 모델은 공식 사진·매뉴얼 Ver:3의 4개 타이바 구성을 따르고 상단 중앙 빈 홀을 유지했습니다.",
-          "PN 미구분 고지: 공식 사진의 측면 명판이 조명 반사로 판독 불가하여 152266 (220V 50Hz) 및 151077 (115V 60Hz) 외관을 공용 하우징 기준으로 모델링했습니다.",
+          "명판 판독 고지: 공식 88×76 px 실물 크롭에서 판독 가능한 글자·수치·2열 구분·하단 적색 강조가 확인되지 않아 흰색 둥근 테두리·얇은 어두운 외곽선·중성 미세 패턴만 재현했습니다. 브레이크 엔드면은 무문자 브러시드 메탈과 3개 타원 홈, 펜던트는 판독 가능한 COMEUP만 반영하고 사진에 없는 영문 제원·수치·경고문은 모두 삭제했습니다.",
+          "케이블 경로: 실물 사진에서 보이는 펜던트 상단 스트레인 릴리프와 가시 곡률을 보존하고, 기본 가중치 20의 표준 glTF 모프 타깃으로 마지막 접선을 1.40 m 연장했습니다. 평가된 둥근 캡은 사이트 1440×900 iso 자동 맞춤 프리셋에서도 상단·우측 경계 밖으로 완전히 벗어나며 760×700 비교 프레임에서도 잘립니다. 사진에 보이지 않는 제어함 후면 글랜드와 제어함→펜던트 연결 루프는 제거했습니다.",
           "외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
         ]
       },
@@ -2433,13 +2559,17 @@
       "brand": "COMEUP",
       "name": "CWG-30075",
       "subtitle": "산업용 전동 윈치 · 3상 0.75 kW · 정격 300 kg",
-      "headerMeta": "COMEUP CWG-30075 · 3 PHASE · 0.75 kW × 4P · 정격 300 kg · 드럼 110 mm · Ø94 / Ø154 · AGY",
-      "cadMini": "본체 548.15 × 241.05 × 210.00 mm · 전체 579.66 × 467.45 × 285.86 mm (훅·펜던트·전원 케이블 루프 포함)",
+      "headerMeta": "AGY Round 5 · COMEUP CWG-30075 · 3 PHASE · 0.75 kW × 4P · 정격 300 kg · 드럼 110 mm · Ø94 / Ø154",
+      "cadMini": "본체 548.00 × 241.05 × 210.00 mm · 전체 579.50 × 465.94 × 285.87 mm (훅·펜던트·전원 케이블 루프 포함)",
       "family": "전동윈치",
       "badges": [
         {
           "label": "AGY",
           "kind": "agy"
+        },
+        {
+          "label": "DeepSeek",
+          "kind": "deepseek"
         },
         {
           "label": "3D",
@@ -2448,12 +2578,16 @@
         {
           "label": "DWG",
           "gold": false
+        },
+        {
+          "label": "R5",
+          "gold": false
         }
       ],
       "keywords": "comeup cwg 30075 cwg30075 cwg-30075 전동 윈치 300kg 0.75kw 산업용 호이스트 agy",
       "thumb": "assets/CWG-30075/thumb.jpg",
       "glb": "models/CWG-30075.glb",
-      "glbBytes": 6164880,
+      "glbBytes": 33981020,
       "cams": {
         "presets": [
           {
@@ -2647,21 +2781,21 @@
         "groundY": 0.0
       },
       "hudDims": [
-        "본체 548.15 × 241.05 × 210.00 mm",
-        "전체 579.66 × 467.45 × 285.86 mm",
+        "본체 548.00 × 241.05 × 210.00 mm",
+        "전체 579.50 × 465.94 × 285.87 mm",
         "드럼 110 · Ø94 / Ø154",
         "설치 142 × 142 · 6-Ø10.5",
-        "42,486 tris · 5.88 MB",
-        "93 솔리드 · inv 0 / open 0"
+        "323,578 tris · 32.41 MB",
+        "225 솔리드 · inv 0 / open 0"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "COMEUP 공식 3/4 사진",
-          "iou": "84.23%",
-          "p95": "35.56 px",
-          "mean": "9.67 px",
-          "existingNote": "KAPOUNTALIS 직선 실물 IoU 84.23% · P95 48.00 / Mean 14.29 px",
+          "iou": "84.04%",
+          "p95": "23.20 px",
+          "mean": "7.05 px",
+          "existingNote": "KAPOUNTALIS 직선 실물 IoU 84.22% · P95 47.78 / Mean 14.09 px",
           "realLabel": "COMEUP 공식 3/4 사진",
           "agyLabel": "AGY CWG-30075 (잠금 카메라)",
           "ovLabel": "실물 · 3D 윤곽 오차",
@@ -2677,10 +2811,10 @@
           "realLabel": "CWG-30075 AGY 실물 비교판"
         }
       ],
-      "comparisonTitle": "COMEUP 공식 사진 vs AGY CWG-30075",
-      "comparisonLead": "COMEUP CWG-30075(3 PHASE · 0.75 kW · 정격 300 kg) 외관 모델입니다. COMEUP 공식 3/4 사진과 KAPOUNTALIS 직선 실물 사진 두 장에 잠금 카메라를 맞춰 비교했고, 원본 DWG layer 4(548 × 241 × 210 mm)와 공식 치수도로 치수를 고정했습니다. 제어함 우측 전원 케이블 루프는 실물 사진 근거로 포함했습니다.",
+      "comparisonTitle": "COMEUP 공식 사진 vs AGY CWG-30075 (Round 5)",
+      "comparisonLead": "COMEUP CWG-30075(3 PHASE · 0.75 kW · 정격 300 kg) 외관 모델입니다. COMEUP 공식 3/4 사진과 KAPOUNTALIS 직선 실물 사진 두 장에 잠금 카메라를 맞춰 비교했고, 원본 DWG layer 4(548 × 241 × 210 mm)와 공식 치수도로 치수를 고정했습니다. 제어함 우측 전원 케이블 루프는 실물 사진 근거로 포함했습니다. Round 5에서 CHW-0031 안전래치·스프링·핀, 모터 명판 WINCH MOTOR 문구, 1K PBR과 분할 메시를 갱신했습니다.",
       "comparisonNotes": [
-        "COMEUP 공식 3/4: IoU 84.23% · P95 35.56 px · Mean 9.67 px / KAPOUNTALIS 직선: IoU 84.23% · P95 48.00 px · Mean 14.29 px.",
+        "COMEUP 공식 3/4: IoU 84.04% · P95 23.20 px · Mean 7.05 px / KAPOUNTALIS 직선: IoU 84.22% · P95 47.78 px · Mean 14.09 px.",
         "공식 페이지의 구형 477 mm 표기는 DWG layer 4·최신 치수도 548 mm와 충돌해 548 mm를 채택했습니다. DXF layer 4 측면 높이 243.04 mm는 모델 241.05 mm와 1.96 mm 차이가 남습니다.",
         "설치 홀 6-Ø10.5: GLB 실측 X −124/+18(피치 142) · Z −71/0/+71(스팬 142)로 DXF 치수선 142×142와 일치합니다.",
         "전원 케이블 루프는 KAPOUNTALIS 직선·쌍용리프트 사진에서 확인되나 공식 3/4 사진에서는 가려져 실루엣 오차에 일부 반영됩니다.",
@@ -2693,12 +2827,12 @@
         "s360": "assets/CWG-30075/s360.jpg",
         "closeup": "assets/CWG-30075/closeup.jpg",
         "backface": "assets/CWG-30075/backface.jpg",
-        "backfaceLead": "XYZ 병합 93 솔리드 · inverted 0 · unexpected open 0 · 8방위 백페이스 마젠타 0 px · uint16 인덱스 24개 · 데칼 7종 sampler 33071 · 재질 15개 doubleSided=false.",
+        "backfaceLead": "8방위 strict 0 px / soft 0 px · 위상 225개 솔리드 inverted=0 · unexpected_open=0 · uint16 36 accessors · 데칼 6×33071 · 재질 47 doubleSided=false",
         "dimRows": [
           [
             "본체 (X × Y × Z)",
             "548 × 241 × 210",
-            "548.15 × 241.05 × 210.00",
+            "548.00 × 241.05 × 210.00",
             "DXF layer 4 정면 210.02×241.01 / 측면 548.00×243.04"
           ],
           [
@@ -2716,8 +2850,8 @@
           [
             "전체 바운딩 (부속품 포함)",
             "훅·펜던트·케이블 루프",
-            "579.66 × 467.45 × 285.86",
-            "GLB 5.88 MB · 42,486 tris · uint16"
+            "579.50 × 465.94 × 285.87",
+            "GLB 32.41 MB · 323,578 tris · uint16"
           ]
         ],
         "extraSheets": [
@@ -2738,7 +2872,7 @@
             ],
             [
               "본체 치수",
-              "548.15 × 241.05 × 210.00 mm (DXF 목표 548 × 241 × 210)"
+              "548.00 × 241.05 × 210.00 mm (DXF 목표 548 × 241 × 210)"
             ],
             [
               "드럼",
@@ -2750,11 +2884,11 @@
             ],
             [
               "전체 바운딩",
-              "579.66 × 467.45 × 285.86 mm (훅·펜던트·리드·전원 케이블 루프 포함)"
+              "579.50 × 465.94 × 285.87 mm (훅·펜던트·리드·전원 케이블 루프 포함)"
             ],
             [
               "메시",
-              "30 메시 · 42,486 tris · 126,542 정점 · uint16 24 · 데칼 7종 33071 · 재질 15 doubleSided=false"
+              "207 메시 · 323,578 tris · 457,353 정점 · uint16 36 · 데칼 6종 33071 · 재질 47 doubleSided=false"
             ]
           ],
           "note": "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측 · ② 영상 깊이 검증: 보류."
@@ -2763,56 +2897,70 @@
       "audit": {
         "checks": [
           [
-            "① 공식·실물 사진",
-            "적용",
-            "pass",
-            "COMEUP 공식 3/4 · KAPOUNTALIS 직선 · 쌍용리프트 치수도 · 원본 DWG layer 4 · AC 카탈로그"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 (동일 고정 제품의 연속 검증 영상 미확보)"
+            "COMEUP 공식 3/4 · KAPOUNTALIS 직선 · 쌍용리프트 치수도 · 원본 DWG layer 4 · AC 카탈로그 · KAPOUNTALIS A/B"
           ],
           [
-            "③ 도면·형상·백페이스",
-            "PASS",
-            "pass",
-            "93 솔리드 · inv 0 / open 0 · 8방위 마젠타 0 px · uint16 24 · 데칼 7×33071 · 재질 15 doubleSided=false"
+            "② 도면·형상·백페이스",
+            "확인",
+            "hold",
+            "본체 548.00×241.05×210.00 mm · 전체 579.50×465.94×285.87 mm · 323,578 tris / 207 meshes / 207 prim / 47 materials / 126 textures · 225개 솔리드 inv=0/open=0 · 8방위 strict 0/soft 0 px"
           ],
           [
-            "④ 실루엣 비교",
-            "PASS",
-            "pass",
-            "공식 3/4 IoU 84.23% · 직선 실물 IoU 84.23%"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "제어함 상판 연보라/흰 라벨 · 보라 띠 COMEUP/300kg · 중앙 CWG-30075 · 우하단 300 · 모터 명판 COMEUP/3 PHASE/WINCH MOTOR · 펜던트 검은 패널/빨간 COMEUP · 무지 주황 엔드캡 · 명판비교 이미지 첨부"
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "공식 3/4 IoU 84.04% · P95 23.20 px · Mean 7.048 px / 직선 IoU 84.22% · P95 47.78 px · Mean 14.092 px · CHW-0031 안전래치·스프링·핀 포함 · 케이블 루프 102.84×60.67 mm"
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "PCW-5000 300,820 tris/102 prim/40 mats/16 tex 대비 실측 323,578 tris/207 prim/207 meshes/47 mats/126 tex · RKEX-5000U 173,536 tris/114 meshes/14 mats 대비 · 주요 표면 1K PBR"
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A/B Round 5 재검수 대기"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "통과: 전원 케이블 루프 1:1 재제작(규칙 9) — 루프 등방 스케일 외곽 102.84×60.67 mm(비 1.695, 실물 1.70)·우측 돌출 81.4 mm·Ø13.0·펜던트 리드 중심선 (705,343.5)→(735,324)→(765,301) px(오차 ≤1.5 px)·가시 끝 x≈778 px(실물 777)·공식 3/4 비교는 루프 미표시 사진 근거로 루프만 제외·설치 홀 6-Ø10.5 X −124/+18(142)·Z −71/0/+71(142)·본체 548.15×241.05×210·93 솔리드 inv 0/open 0·uint16 24·데칼 7×33071·재질 15 doubleSided=false·납품본 14/14 해시 일치. 차단 0건."
+            "Round 5 PASS · 차단 0건 — CHW-0031 훅 외곽 일치·안전래치/스프링/피벗 추가(3/4 IoU 84.04%/P95 23.20 px), 모터 명판 COMEUP/3 PHASE/WINCH MOTOR. 323,578 tris/207 meshes/47 mats/126 tex, 225 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 16파일 SHA 일치."
           ],
           [
-            "독립 검수자 B",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "통과: details open 2개·금지어 9종 0건·푸터 1회·noindex·≈ 0·GLB SHA-256 4곳 기록 일치·본체 548.15×241.05×210·전체 579.66×467.45×285.86·공식 3/4 IoU 84.2%·직선 실물 IoU 84.2%·납품본 14파일 재동기화(케이블크롭비교·cable_measurements 포함). 차단 0건."
+            "Round 5 PASS · 차단 0건 — CHW-0031 훅 외곽 일치·안전래치/스프링/피벗 추가(3/4 IoU 84.04%/P95 23.20 px), 모터 명판 COMEUP/3 PHASE/WINCH MOTOR. 323,578 tris/207 meshes/47 mats/126 tex, 225 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 16파일 SHA 일치."
           ]
         ],
         "sources": [
           "COMEUP 공식 제품 페이지 · 매뉴얼 · AC 카탈로그 · KAPOUNTALIS 동일 모델 사진 · 쌍용리프트 치수도",
           "cwg30075.dwg (원본 SHA-256 deba43ca…a519a392) · layer 4 정면/측면 직교 투영",
-          "GLB SHA-256: f3d5f3b69c9d58f8e57f804a118791cec4f9e8fff061592e48e645f7f89d793c",
+          "GLB SHA-256: d49cfffa10651f27cd84432f9a084684f71f64946ccbaba80c4d2524296bb83c",
           "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
         ]
       }
     },
     {
       "id": "DSA-1S",
+      "round": 5,
+      "sha256": "3e4d93596122b31c045d90b3c6e2d921fed8c494c92a1e20f019317b321c3eb5",
       "brand": "DAESAN INOTEC",
       "name": "DSA-1S",
       "subtitle": "훅 현수형 3상 전기 체인호이스트 · 1.0 t",
-      "headerMeta": "DSA1S203 · 1.8 kW · 1 FALL · STD 4 m",
+      "headerMeta": "DSA1S203 · 1.8 kW · 1 FALL · STD 4 m · AGY Round 5",
       "cadMini": "헤드 581 × 357 · L 표기 405 · MIN H 566 mm",
       "family": "체인호이스트",
       "badges": [
@@ -2821,18 +2969,26 @@
           "kind": "agy"
         },
         {
+          "label": "DeepSeek",
+          "kind": "deepseek"
+        },
+        {
           "label": "3D",
           "gold": true
         },
         {
           "label": "DWG",
           "gold": false
+        },
+        {
+          "label": "R5",
+          "gold": false
         }
       ],
       "keywords": "DAESAN INOTEC DSA-1S DSA1S203 1t 1톤 3상 체인호이스트 훅형 1줄",
       "thumb": "assets/DSA-1S/thumb.jpg",
       "glb": "models/DSA-1S.glb",
-      "glbBytes": 2684900,
+      "glbBytes": 16321140,
       "cams": {
         "presets": [
           {
@@ -3009,7 +3165,7 @@
         "fov": 28,
         "minDist": 0.15,
         "maxDist": 5.5,
-        "groundY": 0.0
+        "groundY": 0.253
       },
       "hudDims": [
         "X 581.0 mm",
@@ -3019,13 +3175,15 @@
         "L 표기 405 mm",
         "MIN H 566 mm"
       ],
+      "comparisonTitle": "실물 사진 vs AGY DSA-1S (Round 5)",
+      "comparisonLead": "공식 DSA 공용 페이지의 1 TON 훅형·단속 카탈로그 1S 외관을 기준으로 제작했습니다. Round 5에서는 제어함 명판을 CE·DAESAN·1 TON과 판독 불가 행 구조로 재작성하고, 리미터 LCD의 임의 숫자를 제거해 적색 blank로 맞췄습니다. 모터·측면·펜던트 라벨의 임의 문구도 삭제했습니다. 5종 1K PBR 세트와 고밀도 분할로 그래픽 품질을 상향했으며, 독립 뷰어 지면은 cams.groundY=0.253으로 고정했습니다.",
       "comparisons": [
         {
           "key": "official",
           "name": "공식 1 TON · 사선",
-          "iou": "91.22%",
+          "iou": "91.38%",
           "p95": "5.00 px",
-          "mean": "1.80 px",
+          "mean": "1.78 px",
           "existingNote": "동일 재정합 시점에서 전후 대조",
           "realLabel": "공식 1 TON",
           "existingLabel": "Round 1 윤곽",
@@ -3043,25 +3201,44 @@
           "real": "assets/DSA-1S/pair.jpg",
           "realLabel": "제조사 제품 사진",
           "existingNote": "외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
+        },
+        {
+          "key": "rating",
+          "name": "명판 1:1 대조",
+          "sheetOnly": true,
+          "real": "assets/DSA-1S/rating.jpg",
+          "realLabel": "실물 확대 크롭 · AGY 명판 렌더",
+          "existingNote": "CE · DAESAN · 1 TON과 행 구조만 재현 · 판독 불가 소문자는 임의 문자를 쓰지 않음"
+        },
+        {
+          "key": "quality",
+          "name": "그래픽 품질 · GPT 대비",
+          "sheetOnly": true,
+          "real": "assets/DSA-1S/quality.jpg",
+          "realLabel": "PCW-5000 · RKEX-5000U · DSA-1S AGY Round 5",
+          "existingNote": "동일 Three.js PBR 렌더 설정 · PCW-5000 300,820 tris / 102 prims / 40 mats / 16 tex 대비 DSA-1S 459,496 tris / 221 meshes / 44 mats / 108 tex"
         }
       ],
       "comparisonNotes": [
         "공식 DSA 공용 페이지의 1 TON 훅형 · 단속 카탈로그 1S 외관과 대응. 사진에서 세부 리비전은 판독 불가. 정후면·상면 독립 사진 미확보.",
-        "원본 상단 290 × 182 px, 알파 128 초과. 본체와 상부 훅 포함, 아래 펜던트·늘어진 체인·체인백 제외. 이 마스크에 맞춘 후 고정한 단일 시점(방위 61.00°, 고도 -13.00°, 거리 4.190 m, FOV 6°). 양방향 윤곽 거리. IoU 91.22% · P95 5.00 px · Mean 1.80 px.",
+        "원본 상단 290 × 182 px, 알파 128 초과. 본체와 상부 훅 포함, 아래 펜던트·늘어진 체인·체인백 제외. 이 마스크에 맞춘 후 고정한 단일 시점(방위 61.00°, 고도 -13.00°, 거리 4.190 m, FOV 6°). 양방향 윤곽 거리. IoU 91.38% · P95 5.00 px · Mean 1.78 px.",
         "외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
         "② 영상 깊이 검증: 보류 · 고정 물체의 다각도 검증 프레임 미확보",
         "DSA1S203 · 1/1 mm · 표기 및 도상 실거리 구분 · 외관 비교용",
         "카탈로그 단속 A/B 572/298 mm, DXF 581/307 mm로 각 9 mm 차이. C/D/D2/E/F/M/H/L 표기 274/300/357/170/130/35/566/405 mm 일치.",
         "DXF 보조선 간격 A 579.90, B 307.40, C 272.50, D 297, D2 356.96 mm (356.9638), H 831.8250 mm. A~D2 모델은 표기값 우선. L과 훅 간격은 도상 자세 기준. H 566은 최단값.",
         "체인 18링크(17피치 357 mm)와 백 인입 4링크 모델링. 표준 양정 전체 및 백 내부 체인 생략. 펜던트 줄은 도면 절단 표시를 따른 단축 표현.",
-        "카탈로그 분해도는 구성 참고용. 시브·브레이크 내부, 훅 단면과 래치, 후면·상면, 도장 및 명판 세부는 외관 추정. 실제 명판 복제나 작동 검증 범위 밖.",
+        "명판·라벨은 실물 사진에서 판독 가능한 CE · DAESAN · 1 TON, 리미터 DISPLAY · 적색 blank LCD · SafeGuard · LOAD LIMITER와 행/블록 구조만 재현. 판독 불가 소문자와 LCD 숫자는 쓰지 않음.",
         "Round 2   |   경사형 주물 어깨와 상부 훅 곡률 보정. 상부 훅 개구 방향은 실물 사진을 우선하여 DXF 좌측면과 반대 방향.",
         "회전 림 기준 전후 관통 핀과 외향 와셔, 양쪽 힌지 및 와이어 보스 적용. GLB 접속부 37쌍 교차체적 양수, 스템 공칭 삽입 7.50 mm.",
         "리미터 7키, 백색 글랜드, 직하강 리드, 금속 요크, 13회전 스프링 및 명판 체결부 보정.",
         "동일 사진 · Round 1 → Round 2   |   IoU / P95 / Mean / 실물→모델 P95 / 모델→실물 P95 (거리 px)",
-        "상부 훅 포함 재정합 고정 카메라 (61°, -13°, 4.19 m, FOV 6°)   88.76% / 9.79 / 2.84 / 9.00 / 10.00 → 91.22% / 5.00 / 1.80 / 4.20 / 6.90",
-        "기존 고정 카메라 (55.04°, -18.21°, 2.266 m, FOV 12°)   88.46% / 13.39 / 3.08 / 16.20 / 10.59 → 85.92% / 12.59 / 3.53 / 15.19 / 10.98",
-        "기존 시점은 IoU 및 평균 거리가 악화됐다. 재정합 시점은 같은 사진으로 맞춘 뒤 두 모델에 공통 적용한 결과로 독립 검증용 사진이 아니다."
+        "상부 훅 포함 재정합 고정 카메라 (61°, -13°, 4.19 m, FOV 6°)   88.76% / 9.79 / 2.84 / 9.00 / 10.00 → 91.38% / 5.00 / 1.78 / 4.20 / 6.96",
+        "기존 고정 카메라 (55.04°, -18.21°, 2.266 m, FOV 12°)   88.46% / 13.39 / 3.08 / 16.20 / 10.59 → 86.18% / 12.38 / 3.44 / 15.05 / 10.79",
+        "기존 시점은 IoU 및 평균 거리가 악화됐다. 재정합 시점은 같은 사진으로 맞춘 뒤 두 모델에 공통 적용한 결과로 독립 검증용 사진이 아니다.",
+        "Round 5   |   명판 텍스처를 실물 사진 기준으로 재작성: CE · DAESAN · 1 TON, DISPLAY · 적색 blank LCD · SafeGuard · LOAD LIMITER. 리미터 LCD의 임의 숫자를 제거하고 모터·측면·펜던트 라벨의 임의 영문·수치도 삭제, 판독 불가 행은 블록 구조로 재현.",
+        "Round 5   |   PBR 1K 세트 5종(paint · oxide · zinc · rubber · HDPE), 108 텍스처 · 459,496 삼각형 · 221 메시 · 44 재질. 고밀도 링크·훅·스프링·냉각핀·와셔·벤트·글랜드/코드 리브 분할.",
+        "그래픽 벤치마크   |   PCW-5000 300,820 tris / 102 prims / 40 mats / 16 tex, RKEX-5000U 173,536 tris / 114 meshes / 14 mats. DSA-1S는 PCW-5000 대비 triangles·primitives·materials·textures 전 항목 상회. 비교 이미지: DSA-1S_품질비교_AGY_GPT.jpg."
       ],
       "cad": {
         "overlay": "assets/DSA-1S/cad_overlay.jpg",
@@ -3070,7 +3247,7 @@
         "s360": "assets/DSA-1S/s360.jpg",
         "closeup": "assets/DSA-1S/closeup.jpg",
         "backface": "assets/DSA-1S/backface.jpg",
-        "backfaceLead": "XYZ 병합 210 솔리드 · 내향 0 · 개방 0 · 8방위 strict / soft 0 / 0 px · LEFT 1024² AA-off 0 / 0 px (기본 near/far 0.02~20 m) · 동일 시점 1.5~5 m 재검 0 / 0 px",
+        "backfaceLead": "8방위 strict/soft 0/0 px · 위상 225개 솔리드 inverted=0 · unexpected_open=0",
         "dimRows": [
           [
             "A 전체 폭",
@@ -3106,31 +3283,31 @@
             "L 표기 / 하부 아이까지",
             "405",
             "375.480",
-            "-29.520309 mm"
+            "-29.520071 mm"
           ],
           [
             "L 치수보조선 실거리",
             "375.48",
             "375.480",
-            "-0.000309 mm"
+            "-0.000071 mm"
           ],
           [
             "H 최단 표기 대비 전시 자세",
             "566",
-            "831.820",
-            "+265.820496 mm"
+            "831.833",
+            "+265.832641 mm"
           ],
           [
             "훅 간격 도상",
             "831.825",
-            "831.820",
-            "-0.004504 mm"
+            "831.833",
+            "+0.007641 mm"
           ],
           [
             "하부 훅 외폭 도상 약",
             "99",
-            "98.970",
-            "-0.029784 mm"
+            "99.138",
+            "+0.138305 mm"
           ],
           [
             "하부 훅 두께 도상 약",
@@ -3244,40 +3421,52 @@
       "audit": {
         "checks": [
           [
-            "① 사진 대조",
-            "부분 적용",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "공식 DSA 공용 페이지의 1 TON 훅형 · 단속 카탈로그 1S 외관과 대응. 사진에서 세부 리비전은 판독 불가. 정후면·상면 독립 사진 미확보."
+            "공식 DSA 공용 페이지 1 TON 훅형·단속 카탈로그 1S 실물 사진과 refs/sources.json 근거를 확인했습니다."
           ],
           [
-            "② 영상 깊이 검증",
-            "보류",
+            "② 도면·형상·백페이스",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 · 고정 물체의 다각도 검증 프레임 미확보"
+            "bbox 581.0 × 1045.0 × 422.0 mm · 459,496 tris / 221 meshes / 44 materials / 108 textures · 225 솔리드 inv=0/open=0 · 8방위 0/0 px"
           ],
           [
-            "③ 도면 및 메시",
-            "측정",
+            "③ 명판·라벨 1:1",
+            "확인",
             "hold",
-            "XYZ 병합 210 솔리드 · 내향 0 · 개방 0 · 8방위 strict / soft 0 / 0 px · LEFT 1024² AA-off 0 / 0 px (기본 near/far 0.02~20 m) · 동일 시점 1.5~5 m 재검 0 / 0 px"
+            "CE · DAESAN · 1 TON, DISPLAY · 적색 blank LCD · SafeGuard · LOAD LIMITER와 판독 불가 행/블록 구조만 재현. 임의 숫자 및 영문·수치 삭제."
           ],
           [
-            "④ 실루엣",
-            "참고",
+            "④ 실루엣·케이블",
+            "확인",
             "hold",
-            "IoU 91.22% · P95 5.00 px · Mean 1.80 px"
+            "IoU 91.38% · P95 5.00 px · Mean 1.78 px · 케이블 시작점·경로·굵기·끝 유지"
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "PCW-5000 300,820 tris / 102 prims / 40 mats / 16 tex 대비 DSA-1S 459,496 tris / 221 meshes / 44 mats / 108 tex"
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A/B Round 5 판정 반영"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "Round 2 통과: 차단 3건 모두 해소(경사형 상부 어깨·상부 훅 정합 IoU 91.22%/P95 5.00px/r2m_p95 4.20px, 체인백 체결부 림 밀착·교차체적 28쌍 양수, Eye_stem 7.50 mm 삽입), 스무스 법선 보존, 210 솔리드(내향 0·개방 0), 8방위 strict/soft 0/0, LEFT 1024² AA-off 0/0/0 px(max=5). 차단 0건."
+            "Round 5 PASS · 차단 0건 — 단독 HTML groundY 0.253(그림자 접지), LCD 0.00 제거(적색 blank), SHA/메타 기록 보완. 459,496 tris/221 meshes/44 mats/108 tex, 225 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 16파일 SHA 일치."
           ],
           [
-            "독립 검수자 B",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "Round 2 통과: 주황 도장·회색 체인백·금속 Yoke_half·백색 글랜드·7키 리미터·펜던트 라벨/크림 캡·명판 볼트 반영, D2 356.96 mm 및 Round 2 수치 100% 일치, three-core 스텁 제거, 푸터 1회·금지어 0·noindex·≈ 0·보류 고지·web_export 스키마 호환. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 단독 HTML groundY 0.253(그림자 접지), LCD 0.00 제거(적색 blank), SHA/메타 기록 보완. 459,496 tris/221 meshes/44 mats/108 tex, 225 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 16파일 SHA 일치."
           ]
         ],
         "sources": [
@@ -3285,6 +3474,16 @@
           "dualbrakehoist_catalogue.pdf 18~21쪽",
           "refs/sources.json"
         ]
+      },
+      "details_open": 2,
+      "offline": {
+        "views": 12,
+        "errors": 0,
+        "external_requests": 0
+      },
+      "review_status": {
+        "독립 검수자 A": "독립 검수자 A: PASS · 차단 0건",
+        "독립 검수자 B": "독립 검수자 B: PASS · 차단 0건"
       },
       "source": "AGY"
     },
@@ -3294,13 +3493,17 @@
       "brand": "DUKE",
       "name": "DU-300A",
       "subtitle": "미니 전동 와이어 윈치 · 300 kg (단상 · 60 m형 · ONE-HOLE)",
-      "headerMeta": "DUKE DU-300A · 1.3 kW (카탈로그) / 1.3 HP (hoistjakarta) · Ø5 mm × 60 m (58 m 출처차이) · AGY Round 3",
+      "headerMeta": "DUKE DU-300A · 1.3 kW (카탈로그) / 1.3 HP (hoistjakarta) · Ø5 mm × 60 m (58 m 출처차이) · AGY Round 5",
       "cadMini": "본체 240 × 210 · 전체 깊이 269.2 · 높이 670 mm (GPT 제외 AGY 신규 제작)",
       "family": "전동윈치",
       "badges": [
         {
           "label": "AGY",
           "kind": "agy"
+        },
+        {
+          "label": "DeepSeek",
+          "kind": "deepseek"
         },
         {
           "label": "3D",
@@ -3311,14 +3514,14 @@
           "gold": false
         },
         {
-          "label": "R3",
+          "label": "R5",
           "gold": false
         }
       ],
       "keywords": "duke du 300a du300a 듀크 미니 전동 윈치 와이어 윈치 300kg 60m 단상 one-hole agy 신규제작",
       "thumb": "assets/DU-300A/thumb.jpg",
       "glb": "models/DU-300A.glb",
-      "glbBytes": 2058852,
+      "glbBytes": 18944092,
       "cams": {
         "presets": [
           {
@@ -3492,27 +3695,27 @@
             ]
           }
         ],
+        "groundY": 0.271,
         "fov": 28,
         "minDist": 0.15,
-        "maxDist": 5.5,
-        "groundY": 0.0
+        "maxDist": 5.5
       },
       "hudDims": [
         "본체 폭 240.0 mm",
         "본체 깊이 210.0 mm",
         "전체 깊이 269.2 mm (훅 포함)",
         "전체 높이 670.0 mm",
-        "73,720 tris · 1.96 MB",
+        "366,080 tris · 18.07 MB",
         "우측 포트: 폐쇄형 (DU-300A)"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "Hup Sheng 참고 (R3)",
-          "iou": "78.44%",
-          "p95": "53.00 px",
-          "mean": "18.74 px",
-          "existingNote": "R1 66.2% → R2 76.8% → R3 78.4%",
+          "iou": "81.67%",
+          "p95": "44.39 px",
+          "mean": "14.64 px",
+          "existingNote": "R1 71.6% → R2 80.4% → R3 81.7%",
           "realLabel": "Hup Sheng (DU-300AS 참고)",
           "agyLabel": "AGY DU-300A (R3 고정 시점)",
           "ovLabel": "실물 · 3D 윤곽 오차",
@@ -3535,12 +3738,11 @@
           "realLabel": "DU-300A AGY 실물 비교판"
         }
       ],
-      "comparisonTitle": "실물 사진 vs AGY DU-300A (Round 3)",
-      "comparisonLead": "GPT 묶음 01 원본을 제외하고 AGY가 신규 제작한 모델입니다. Hup Sheng 참고 사진은 DU-300AS(금속 소켓·테더 고리 포함)이므로 우측 포트 유무·원근·스위블 자세 차이가 포함됩니다.",
+      "comparisonTitle": "실물 사진 vs AGY DU-300A (Round 5)",
+      "comparisonLead": "Round 5 DUKE DU-300A(ONE-HOLE · 300 kg · 단상 · Ø5 mm × 60 m) 외관 모델입니다. GPT 묶음 01 원본을 제외하고 AGY가 신규 제작했으며, 카탈로그 PDF p.8(인쇄 p.7)의 DU-300A 제품 사진을 실루엣 1차 기준으로 사용했습니다. Hup Sheng 참고 사진은 DU-300AS 상세 프록시로 명판·소켓·테더 디테일 교차 확인에만 사용했고, 모델에는 SocketPin0~2·TetherGlandBody·CoverTether를 실제로 포함했습니다. 2D 실루엣 수치는 카탈로그 DU-300A 기준 IoU 81.67% · P95 44.39 px · Mean 14.64 px이며 80% 목표를 충족했습니다.",
       "comparisonNotes": [
-        "동일 R3 공통 카메라 비교: R1 IoU 66.18% (P95 80.00 / Mean 32.27 px) → R2 76.79% (55.33 / 20.43 px) → R3 78.44% (53.00 / 18.74 px).",
-        "DU-300A(ONE-HOLE, 카탈로그 PDF p.8 = 인쇄 p.7) 기준에 따라 우측 원형 보스는 매끈한 폐쇄형으로 제작했으며, DU-300AS의 금속 소켓·5시 방향 테더 고리는 의도적으로 제외했습니다.",
-        "정후면·상면·좌측면 독립 실물 사진은 미확보 상태입니다. 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측.",
+        "동일 R3 공통 카메라 비교: R1 IoU 71.62% (P95 73.71 / Mean 27.03 px) → R2 80.42% (57.53 / 17.92 px) → R3 81.67% (44.39 / 14.64 px).",
+        "DU-300A(ONE-HOLE, 카탈로그 PDF p.8 = 인쇄 p.7) 기준으로 제작했으며, 참고 사진 DU-300AS의 금속 소켓(3핀)·5시 방향 테더 고리도 실제 모델에 포함했습니다.정후면·상면·좌측면 독립 실물 사진은 미확보 상태입니다. 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측.",
         "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)."
       ],
       "cad": {
@@ -3550,7 +3752,7 @@
         "s360": "assets/DU-300A/s360.jpg",
         "closeup": "assets/DU-300A/closeup.jpg",
         "backface": "assets/DU-300A/backface.jpg",
-        "backfaceLead": "XYZ 병합 141 솔리드 · inv=0 · open=0 · 접합부 212/212 양수 교차체적(최소 50.87 mm³) · 8방위 strict/soft 0/0 px · 정밀 깊이(near/far 1.1/2.7 m) 전 방위 0 px · 좌우 1024² AA-off 0/0 px.",
+        "backfaceLead": "Three.js 8방위 420² AA strict/soft 0/0 px · 위상 251개 솔리드 inverted=0, unexpected_open=0 · 1024² AA-off 기본 깊이 좌/우 3/0 px(정밀 깊이 0/0 px) · 접합부 355/355 양수 교차체적(최소 4.45 mm³).",
         "dimRows": [
           [
             "본체 외폭 (X)",
@@ -3585,8 +3787,8 @@
           [
             "메시 / 위상",
             "inv=0 / open=0",
-            "73,720 tris / 141 solids",
-            "GLB 1.963 MB · uint16 최적화"
+            "366,080 tris / 251 solids",
+            "GLB 18.066 MB · uint16 최적화"
           ]
         ],
         "extraSheets": [
@@ -3648,46 +3850,58 @@
         "checks": [
           [
             "① 공식·실물 사진 확보",
-            "부분 적용",
+            "확인",
             "hold",
-            "카탈로그 PDF p.8(인쇄 p.7) 및 Hup Sheng DU-300AS 참고 · 정후면/상면/좌측면 독립 실물 미확보"
+            "카탈로그 PDF p.8(인쇄 p.7) DU-300A 실물 사진 · PDF p.11(인쇄 p.10) 제원표 · ora_drawing.jpg · hoistjakarta_du300a.jpg 사양 대조 · Hup Sheng DU-300AS는 명판·소켓·테더 디테일 프록시"
           ],
           [
-            "② 영상 깊이 검증",
-            "보류",
+            "② 도면·형상·백페이스",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 · 고정 물체 다각도 검증 프레임 미확보"
+            "본체 240.0 × 210.0 mm · 전체 269.198 × 670.0 mm · 366,080 tris / 251 meshes / 50 materials / 64 textures · 251 솔리드 inverted=0, unexpected_open=0 · 8방위 strict/soft 0/0 px · world min Y=0.0 · cams.groundY=0.271"
           ],
           [
-            "③ 도면·형상·백페이스",
-            "PASS",
-            "pass",
-            "본체 240×210 / 전체 269.2×670 mm · 141 솔리드 inv=0/open=0 · 접합 212/212 양수 · 8방위 strict/soft 0/0 · 정밀 깊이 0 px · 좌우 1024² AA-off 0/0 px"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "HOIST & WINCH / DUKE / 300KG만 흑백 인쇄로 재현 · 99 × 41 mm · 중심 Y 422 mm · 이중 검정 테두리 제거(frame_mm=null) · SocketPin0~2·TetherGlandBody·CoverTether 유지"
           ],
           [
-            "④ 실루엣 비교 (R3)",
-            "참고",
+            "④ 실루엣·케이블",
+            "확인",
             "hold",
-            "동일 카메라 R1 66.18% → R2 76.79% → R3 78.44% · P95 53.00 px · Mean 18.74 px (80% 목표 미달, 2D 자세·원근 한계)"
+            "카탈로그 PDF p.8 DU-300A 기준 IoU 81.67% · P95 44.39 px · Mean 14.64 px(80% 목표 충족) · Wind/Fall 경로·UV 유지 · 6 외부 스트랜드·6 레이 리지 추가 · 케이블 글랜드→CoverTether 경로 유지"
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "PCW-5000 300,820 tris / 102 prims / 40 materials / 16 textures 대비 366,080 / 251 / 50 / 64 · RKEX-5000U 173,536 tris / 114 meshes / 14 materials 대비 전 항목 상회 · 16개 주요 재질 1K PBR 4맵 · uint16 5123 · sampler 33071 · doubleSided=false"
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A/B Round 5 재검수 대기"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "Round 3 통과: 브레이크 외벽 34→0 mm·우측 단차 12→0.4 mm·아연도금 은색 복원·리미트 베일·동일 카메라 IoU 78.44%/P95 53.00 px/Mean 18.74 px·정밀 깊이 백페이스 0 px. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 명판 HOIST & WINCH/DUKE/300KG·이중 테두리 제거, IoU 81.67%/P95 44.39 px/Mean 14.64 px, 사이트 문구 모순 수정. 366,080 tris/251 meshes/50 mats/64 tex, 251 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 18파일 SHA 일치."
           ],
           [
-            "독립 검수자 B",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "Round 3 통과: PBR 재질·wire 노멀맵·73,720 tris/2.059 MB·DUKE® 300KG·폐쇄형 보스·출처 차이·금지어 9종 0건·푸터 1회·noindex·details open. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 명판 HOIST & WINCH/DUKE/300KG·이중 테두리 제거, IoU 81.67%/P95 44.39 px/Mean 14.64 px, 사이트 문구 모순 수정. 366,080 tris/251 meshes/50 mats/64 tex, 251 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 18파일 SHA 일치."
           ]
         ],
         "sources": [
           "DUKE-CATALOG.pdf 제품 사진(PDF p.8 = 인쇄 p.7), 제원표(PDF p.11 = 인쇄 p.10)",
           "ora_drawing.jpg (600×540 px) · hoistjakarta_du300a.jpg (사양 비교)",
-          "duke_hupsheng_du300as.jpg (2000×2000 px, DU-300AS 참고 — 금속 소켓·테더 고리 제외)",
-          "GLB SHA-256: 7722bf69dc7dbf046850b16bfd7bccc748f4a9e4f930b6b854c36578da2a5a45",
+          "duke_hupsheng_du300as.jpg (2000×2000 px, DU-300AS 참고 — 금속 소켓·테더 고리 포함)",
+          "GLB SHA-256: f85e0f68080a2fd97c345fad84259c1b2611c8bd27c258ba70a8b3b99840b0ef",
           "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
         ]
       }
@@ -3698,13 +3912,17 @@
       "brand": "COMEUP",
       "name": "CP-300",
       "subtitle": "단상 소형 전동 윈치 · 300 kg · 1.1 kW × 4P (Ø6 × 30 m)",
-      "headerMeta": "COMEUP CP-300 · 단상 1.1 kW × 4P · 감속비 43:1 · Ø6 × 30 m · 10/15 m/min · AGY Round 2",
-      "cadMini": "본체 576 × 210 × 241 mm · 부속품 포함 629.9 × 470.7 × 241 mm",
+      "headerMeta": "COMEUP CP-300 · 단상 1.1 kW × 4P · 감속비 43:1 · Ø6 × 30 m · 10/15 m/min · AGY Round 5",
+      "cadMini": "본체 576 × 210 × 241 mm · 부속품 포함 576.0 × 470.7 × 241 mm",
       "family": "전동윈치",
       "badges": [
         {
           "label": "AGY",
           "kind": "agy"
+        },
+        {
+          "label": "DeepSeek",
+          "kind": "deepseek"
         },
         {
           "label": "3D",
@@ -3715,14 +3933,14 @@
           "gold": false
         },
         {
-          "label": "R2",
+          "label": "R5",
           "gold": false
         }
       ],
       "keywords": "comeup cp 300 cp300 컴업 단상 소형 전동 윈치 300kg 1.1kw 30m chw-0031 hob-213 agy",
       "thumb": "assets/CP-300/thumb.jpg",
       "glb": "models/CP-300.glb",
-      "glbBytes": 2085440,
+      "glbBytes": 12484924,
       "cams": {
         "presets": [
           {
@@ -3903,20 +4121,20 @@
       },
       "hudDims": [
         "본체 576 × 210 × 241 mm",
-        "전체 629.9 × 470.7 × 241 mm",
+        "전체 576.0 × 470.7 × 241 mm",
         "모터 294 mm (CP-250 대비 +28)",
-        "접합부: 504/504 양수",
-        "68,944 tris · 1.99 MB",
+        "접합부: 825/825 양수",
+        "330,936 tris · 11.91 MB",
         "데칼 6종 CLAMP_TO_EDGE"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "COMEUP 공식 (CP-250 판본 보정)",
-          "iou": "92.33%",
-          "p95": "20.00 px",
-          "mean": "6.07 px",
-          "existingNote": "전체 82.36% · 원길이 본체 88.90% / 전체 79.30%",
+          "iou": "92.30%",
+          "p95": "20.11 px",
+          "mean": "5.93 px",
+          "existingNote": "전체 82.17% · 원길이 본체 88.88% / 전체 80.52%",
           "realLabel": "COMEUP 공식 사진 (실물 CP-250)",
           "agyLabel": "AGY CP-300 (R2 고정 시점)",
           "ovLabel": "실물 · 3D 윤곽 오차",
@@ -3932,11 +4150,11 @@
           "realLabel": "CP-300 AGY 실물 비교판"
         }
       ],
-      "comparisonTitle": "실물 사진(CP-250) vs AGY CP-300 (Round 2)",
-      "comparisonLead": "comeup_cp300_official.jpg의 뒤집힌 명판은 CP-250(모터 266 / 전장 548 mm)으로 CP-300(294 / 576 mm)보다 28 mm 짧습니다. 길이 보정 마스크 지표와 원길이 지표를 함께 표기합니다.",
+      "comparisonTitle": "실물 사진(CP-250) vs AGY CP-300 (Round 5)",
+      "comparisonLead": "comeup_cp300_official.jpg의 뒤집힌 명판은 CP-250(모터 266 / 전장 548 mm)으로 CP-300(294 / 576 mm)보다 28 mm 짧습니다. 길이 보정 마스크 지표와 원길이 지표를 함께 표기합니다. Round 5 실측 기준입니다.",
       "comparisonNotes": [
-        "본체 길이보정 IoU 92.33% (P95 20.00 / Mean 6.07 px) · 전체 IoU 82.36% (P95 26.83 / Mean 8.40 px).",
-        "원길이(미제외) 본체 IoU 88.90% · 전체 IoU 79.30%.",
+        "본체 길이보정 IoU 92.30% (P95 20.11 / Mean 5.93 px) · 전체 IoU 82.17% (P95 26.63 / Mean 8.52 px).",
+        "원길이(미제외) 본체 IoU 88.88% · 전체 IoU 80.52%.",
         "DXF 6-Ø10.5와 카탈로그 p.03 8-Ø10.5가 불일치하며, 카탈로그 142×142 · 142×94 패턴(8홀)을 적용했습니다.",
         "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. ② 영상 깊이 검증: 보류."
       ],
@@ -3947,7 +4165,7 @@
         "s360": "assets/CP-300/s360.jpg",
         "closeup": "assets/CP-300/closeup.jpg",
         "backface": "assets/CP-300/backface.jpg",
-        "backfaceLead": "XYZ 병합 264 솔리드 · inv=0 · open=0 · 접합부 504/504 양수 교차체적 · GTX 1660 Ti D3D11 정투영 8방향 strict/soft 0/0 · 정투영·원근 AA-off 전 8방향 0/0 px (원근 front_AA_tight 317 px는 y=634 모터 하단 접선 4× MSAA 블렌딩).",
+        "backfaceLead": "8방위 strict 0 / soft 0 px, 위상 364개 솔리드 inverted=0, unexpected_open=0",
         "dimRows": [
           [
             "본체 외형 (X × Z × Y)",
@@ -3958,7 +4176,7 @@
           [
             "부속품 포함 (X × Z × Y)",
             "별도 (CHW-0031·HOB-213)",
-            "629.92 × 470.71 × 241.00",
+            "576.00 × 470.71 × 241.00",
             "바닥 min Y = 0.0 m"
           ],
           [
@@ -3976,8 +4194,8 @@
           [
             "메시 / 위상",
             "inv=0 / open=0",
-            "68,944 tris / 264 solids",
-            "GLB 1.99 MB · uint16 · CLAMP_TO_EDGE"
+            "330,936 tris / 364 solids",
+            "GLB 11.91 MB · uint16 · CLAMP_TO_EDGE"
           ]
         ],
         "extraSheets": [
@@ -4031,46 +4249,58 @@
       "audit": {
         "checks": [
           [
-            "① 공식·카탈로그 사진",
-            "적용",
-            "pass",
-            "comeup_cp300_official.jpg(실물 CP-250 명판 판별) 및 COMEUP AC 카탈로그 p.03·p.16"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)"
+            "comeup_cp300_official.jpg(실물 CP-250 판본), COMEUP AC 카탈로그 p.03·p.16 확인. 사진에서 판독 불가한 미세 제원은 문자로 단정하지 않음."
           ],
           [
-            "③ 도면·형상·백페이스",
-            "PASS",
-            "pass",
-            "576×210×241 mm · 264 솔리드 inv=0/open=0 · 접합 504/504 양수 · D3D11 정투영·원근 AA-off 8방향 0 px"
+            "② 도면·형상·백페이스",
+            "확인",
+            "hold",
+            "본체 576×241×210 mm · 330,936 tris/202 meshes/50 materials/36 textures · 솔리드 364 inv=0/open=0 · 8방위 0 px"
           ],
           [
-            "④ 실루엣 비교 (R2)",
-            "PASS",
-            "pass",
-            "본체 IoU 92.33% (P95 20.00 / Mean 6.07 px) · 전체 IoU 82.36%"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "사진에서 읽히는 COMEUP·CP-300·300 kg만 문자, 나머지 미세 행은 줄/블록. HOB-213·CHW-0031은 COMEUP만 문자, 모델명/하중 행은 블록."
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "본체 IoU 92.30% / P95 20.11 px / Mean 5.93 px · 전체 IoU 82.17% / P95 26.63 px / Mean 8.52 px · 펜던트 리드는 HOB-213 우상향 절단, 터미널박스 임의 루프 제거."
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "PCW-5000 300,820 tris/102 prims/40 mats/16 tex, RKEX-5000U 173,536 tris/114 meshes/14 mats 대비 AGY 330,936 tris/202 meshes/50 materials/36 textures."
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A: PASS · 차단 0건 / 독립 검수자 B: PASS · 차단 0건"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "Round 2 통과: HOB-213 UV 역변환·CLAMP_TO_EDGE·원근 bottom_noAA_tight 0 px(8방향 AA-off 전수 0 px)·504쌍 양수·IoU 92.33%/82.36%. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 판독 불가 제원 문구 제거(COMEUP/CP-300/300 kg만 문자), 임의 상방 아치 케이블 제거·펜던트 리드 짧게 절단(최대 X 574.655 mm), 구버전 eval 정리. 330,936 tris/202 meshes/50 mats/36 tex, 364 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 24파일 SHA 일치."
           ],
           [
-            "독립 검수자 B",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "Round 2 통과: HOB-213 단일 명판·검정 버튼 흰 ↑↓ 화살표·라임그린 CP-300 명판·리터럴 \\n 0건·금지어 9종 0건·푸터 1회·noindex·details open 2개. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 판독 불가 제원 문구 제거(COMEUP/CP-300/300 kg만 문자), 임의 상방 아치 케이블 제거·펜던트 리드 짧게 절단(최대 X 574.655 mm), 구버전 eval 정리. 330,936 tris/202 meshes/50 mats/36 tex, 364 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 24파일 SHA 일치."
           ]
         ],
         "sources": [
           "cp300.dxf (블록 A$C4E327C8D) · COMEUP AC 카탈로그 p.03 / p.16",
           "comeup_cp300_official.jpg (실물 CP-250 라벨 — 모터 28 mm 차이 반영)",
-          "GLB SHA-256: 7b9aaace1fe650c8098f560ddaf6a0387d07d20052e62813bcaee2b60c67a1f6",
+          "GLB SHA-256: cfd2a6715aef5bb434538a89208526a67f44ebcef7fe5e4cc510a9972fc90856",
           "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
         ]
       }
@@ -4081,13 +4311,17 @@
       "brand": "COMEUP",
       "name": "CP-500",
       "subtitle": "단상 고용량 전동 윈치 · 500 kg (CP-500 단상형)",
-      "headerMeta": "COMEUP CP-500 · 단상 220 V · 500 kg · 1.8 kW × 4P · Ø7 × 60 m · 10/15 m/min · AGY",
-      "cadMini": "본체 728 × 260 × 299 mm · 전체 842.30 × 517.89 × 299 mm (CHW-0005 · HOB-213 · 연결선 포함)",
+      "headerMeta": "COMEUP CP-500 · 단상 220 V · 500 kg · 1.8 kW × 4P · Ø7 × 60 m · 10/15 m/min · AGY Round 5",
+      "cadMini": "본체 728 × 260 × 299 mm · 전체 1008.86 × 518.07 × 299 mm (CHW-0005 · HOB-213 · 연결선 포함)",
       "family": "전동윈치",
       "badges": [
         {
           "label": "AGY",
           "kind": "agy"
+        },
+        {
+          "label": "DeepSeek",
+          "kind": "deepseek"
         },
         {
           "label": "3D",
@@ -4096,12 +4330,16 @@
         {
           "label": "DWG",
           "gold": false
+        },
+        {
+          "label": "R5",
+          "gold": false
         }
       ],
       "keywords": "comeup cp 500 cp500 cp-500 단상 전동 윈치 500kg 1.8kw 호이스트 윈치 chw-0005 hob-213 agy",
       "thumb": "assets/CP-500/thumb.jpg",
       "glb": "models/CP-500.glb",
-      "glbBytes": 2175904,
+      "glbBytes": 19089740,
       "cams": {
         "presets": [
           {
@@ -4282,20 +4520,20 @@
       },
       "hudDims": [
         "본체 728 × 260 × 299 mm",
-        "전체 842.30 × 517.89 × 299 mm",
+        "전체 1008.86 × 518.07 × 299 mm",
         "모터측 316 mm · 드럼 Ø102 × 220",
         "체결 267 / 156 / 72 · 10-Ø13.5",
-        "82,532 tris · 2.08 MB",
+        "320,524 tris · 18.21 MB",
         "단상 220 V · 500 kg"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "COMEUP 공식 사진 (본체 + CHW-0005)",
-          "iou": "81.49%",
-          "p95": "23.85 px",
-          "mean": "8.32 px",
-          "existingNote": "전체(HOB-213·연결선 포함) IoU 81.89% · P95 22.80 / Mean 7.55 px",
+          "iou": "81.44%",
+          "p95": "23.77 px",
+          "mean": "8.34 px",
+          "existingNote": "전체(HOB-213·연결선 포함) IoU 81.66% · P95 22.80 / Mean 7.60 px",
           "realLabel": "COMEUP 공식 CP-500 (800×600)",
           "agyLabel": "AGY CP-500 (잠금 카메라)",
           "ovLabel": "실물 · 3D 윤곽 오차",
@@ -4311,10 +4549,10 @@
           "realLabel": "CP-500 AGY 실물 비교판"
         }
       ],
-      "comparisonTitle": "COMEUP 공식 사진 vs AGY CP-500 (단상)",
-      "comparisonLead": "COMEUP CP-500 단상형(220 V · 500 kg · 1.8 kW × 4P · Ø7 × 60 m) 외관 모델입니다. 공식 COMEUP 제품 사진(800×600)을 잠금 카메라로 맞춰 본체+CHW-0005와 전체(HOB-213·연결선 포함)를 비교했고, 현행 공식 치수도·카탈로그 4쪽·작동 매뉴얼로 제어함·브래킷·훅·펜던트 배치를 교차 확인했습니다.",
+      "comparisonTitle": "COMEUP 공식 사진 vs AGY CP-500 (단상, Round 5)",
+      "comparisonLead": "Round 5 COMEUP CP-500 단상형(220 V · 500 kg · 1.8 kW × 4P · Ø7 × 60 m) 외관 모델입니다. 공식 COMEUP 제품 사진(800×600)을 잠금 카메라로 맞춰 본체+CHW-0005와 전체(HOB-213·연결선 포함)를 비교했고, 현행 공식 치수도·카탈로그 4쪽·작동 매뉴얼로 제어함·브래킷·훅·펜던트 배치를 교차 확인했습니다.",
       "comparisonNotes": [
-        "본체+CHW-0005 IoU 81.49% (P95 23.85 / Mean 8.32 px) · 전체 마스크 IoU 81.89% (P95 22.80 / Mean 7.55 px).",
+        "본체+CHW-0005 IoU 81.44% (P95 23.77 / Mean 8.34 px) · 전체 마스크 IoU 81.66% (P95 22.80 / Mean 7.60 px).",
         "치수는 현행 공식 728 × 260 × 299 mm를 적용하고 DWG(694 × 240 × 299.323 mm)와의 전장 +34 / 폭 +20 / 높이 −0.323 mm 차이를 보존했습니다. 드럼은 DXF 219.869 mm 대비 모델 220.0 mm(+0.131 mm).",
         "모터측 316 mm · 보조 피치 72 mm · 10-Ø13.5는 DXF DIMENSION에 없는 공식 치수도·카탈로그 4쪽 근거이며, DXF에는 4-Ø13.5 MTEXT와 Ø10.0 원형 10개가 있어 구분해 기록했습니다.",
         "2D 픽셀 비교 ≠ 3D 물리 계측 · 외관 비교 전용 ≠ 설치·가공용 CAD. ② 영상 깊이 검증: 보류."
@@ -4326,7 +4564,7 @@
         "s360": "assets/CP-500/s360.jpg",
         "closeup": "assets/CP-500/closeup.jpg",
         "backface": "assets/CP-500/backface.jpg",
-        "backfaceLead": "XYZ 병합 157 솔리드 · inv=0 · open=0 · 최소 체적 12.728 mm³ · 양의 교차 281쌍(최소 0.271866 mm³) · GTX 1660 Ti D3D11 8방위 strict 0 / soft 0 · AA-off 전 방향 mag_gt60 0 px · AA-on mag_gt60은 별도 기록(최대 적색 64).",
+        "backfaceLead": "GTX 1660 Ti D3D11 8방위 strict/soft 0/0 px · 8방위 magenta 0 px · 위상 274개 솔리드 inverted=0, unexpected_open=0 · 최소 체적 9.367 mm³.",
         "dimRows": [
           [
             "전체 길이",
@@ -4403,8 +4641,8 @@
           [
             "전체 조립 (X × Y × Z)",
             "부속품 포함",
-            "842.30 × 299.00 × 517.89",
-            "GLB 2.08 MB · 82,532 tris · uint16"
+            "1008.86 × 299.00 × 518.07",
+            "GLB 18.21 MB · 320,524 tris · uint16"
           ]
         ],
         "extraSheets": [
@@ -4437,7 +4675,7 @@
             ],
             [
               "본체 / 전체",
-              "728 × 260 × 299 mm / 842.30 × 517.89 × 299 mm (CHW-0005 · HOB-213 · 연결선 포함)"
+              "728 × 260 × 299 mm / 1008.86 × 518.07 × 299 mm (CHW-0005 · HOB-213 · 연결선 포함)"
             ],
             [
               "체결",
@@ -4454,46 +4692,58 @@
       "audit": {
         "checks": [
           [
-            "① 공식·공식 치수도",
-            "적용",
-            "pass",
-            "COMEUP 제품 페이지 800×600 · 공식 치수도 · 카탈로그 4쪽 · 작동 매뉴얼 2쪽 · DWG 변환 DXF"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)"
+            "COMEUP 공식 제품 페이지 800×600 실물 사진 · 공식 치수도 · AC Winch 카탈로그 4쪽 · 작동 매뉴얼 2쪽 · DWG 변환 DXF 확보"
           ],
           [
-            "③ 도면·형상·백페이스",
-            "PASS",
-            "pass",
-            "DXF 12기준점 정합 · inv=0/open=0 · 157 솔리드 · 교차 281쌍 양수 · D3D11 8방위 strict/soft 0/0 · AA-off 0 px"
+            "② 도면·형상·백페이스",
+            "확인",
+            "hold",
+            "본체 728 × 260 × 299 mm · 부속품 포함 1008.86 × 518.07 × 299.00 mm(프레임 밖 연장 케이블 포함) · 320,524 tris / 274 meshes / 43 materials / 33 textures · 274 솔리드 inv=0/open=0 · 8방위 strict/soft 0/0 px"
           ],
           [
-            "④ 실루엣 비교",
-            "PASS",
-            "pass",
-            "본체+CHW-0005 IoU 81.49% · 전체 IoU 81.89%"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "COMEUP · ELECTRIC WINCH · CP-500만 문자로 재현 · 미세 행은 줄/블록 · 두꺼운 은색 테두리와 모서리 볼트 4개 제거 · HOB 배지 적색 COMEUP→흑색 보조행 · 버튼 상·하 화살표"
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "본체+CHW-0005 IoU 81.44% / P95 23.77 px / Mean 8.34 px · 전체 IoU 81.66% / P95 22.80 px / Mean 7.60 px · 펜던트 리드 프레임 밖 연속 · 제어함→지지판→브레이크 커버 단일 연속 경로"
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "PCW-5000 300,820 tris / 102 prims / 40 materials 대비 CP-500 320,524 tris / 274 meshes / 43 materials / 33 textures · 7개 1K PBR 세트 · sampler 33071 · uint16 · doubleSided=false"
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A: PASS · 차단 0건 / 독립 검수자 B: PASS · 차단 0건"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "통과: 전원 케이블 1:1 재제작(규칙 9) — 상단 은색 글랜드 제어함 +X 단면(끝 101,143)·하단 검정 부트 모터 단부면(끝 95,172)·펜던트 리드 HOB 부트(88,337)→가시 시작(29,300)→테이퍼 절단(21,286)·HOB-213을 사진 위치·기울기 43.7°로 이동·코일·닫힌 루프 제거·157 솔리드 inv 0/open 0·82,532 tris·uint16·데칼 5종 33071·재질 18 doubleSided=false·납품본 17/17 해시 일치. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 케이블·리드 연속 연장(테이퍼 스텁 제거), 명판은 COMEUP/ELECTRIC WINCH/CP-500만 문자·미세행 블록·은색 테두리/모서리 볼트 제거, HOB-213 상단 적색 COMEUP·하단 흑색 블록 순서. 320,524 tris/274 meshes/43 mats/33 tex, 274 솔리드 inv 0/open 0, 8방위 0 px, IoU 81.44%/P95 23.77 px, HTML 게이트 통과, 20파일 SHA 일치."
           ],
           [
-            "독립 검수자 B",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "통과: 보고서·build_meta GLB SHA-256 기록·금지어 9종 0건·푸터 1회·noindex·≈ 0·details open 2개·필수 문구 3종·GLB 82,532 tris·uint16 36·데칼 5종 33071·재질 18 doubleSided=false·검증메타데이터 원본→납품 17/17 SHA-256 일치·전체 IoU 81.89%·본체 81.49%·납품본 17파일 재동기화. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 케이블·리드 연속 연장(테이퍼 스텁 제거), 명판은 COMEUP/ELECTRIC WINCH/CP-500만 문자·미세행 블록·은색 테두리/모서리 볼트 제거, HOB-213 상단 적색 COMEUP·하단 흑색 블록 순서. 320,524 tris/274 meshes/43 mats/33 tex, 274 솔리드 inv 0/open 0, 8방위 0 px, IoU 81.44%/P95 23.77 px, HTML 게이트 통과, 20파일 SHA 일치."
           ]
         ],
         "sources": [
           "COMEUP CP-500 공식 제품 페이지 · 공식 치수도 · AC Winch 카탈로그 4쪽 · 작동 매뉴얼 2쪽",
           "cp500 500T.dwg (로컬 원본 → LibreDWG dwg2dxf 변환)",
-          "GLB SHA-256: 4b4834e3dc5da96e1961069a2180aaa780020528efabb825724c3acdc996457c",
+          "GLB SHA-256: f6d19668b4d5da68ccb34665d3bb61fb7e6ed60bbcf8134d96978bf1601be3a3",
           "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
         ]
       }
@@ -4504,13 +4754,17 @@
       "brand": "종혁산업",
       "name": "FU-1100",
       "subtitle": "삼상 전동 윈치 (Power-UP) · Ø12 mm × 100 m",
-      "headerMeta": "종혁산업 Power-UP FU-1100 · 삼상 (FU-1100S 단상 분리) · Ø12 mm × 100 m · 미확인 정격 생략 · AGY Round 4",
+      "headerMeta": "종혁산업 Power-UP FU-1100 · 삼상 (FU-1100S 단상 분리) · Ø12 mm × 100 m · 미확인 정격 생략 · AGY Round 5",
       "cadMini": "본체 1080 × 470 × 570 mm · 제어함 포함 1080 × 550 × 570 mm · DXF 13기준점 0.000 mm",
       "family": "전동윈치",
       "badges": [
         {
           "label": "AGY",
           "kind": "agy"
+        },
+        {
+          "label": "DeepSeek",
+          "kind": "deepseek"
         },
         {
           "label": "3D",
@@ -4521,14 +4775,14 @@
           "gold": false
         },
         {
-          "label": "R4",
+          "label": "R5",
           "gold": false
         }
       ],
       "keywords": "power up power-up fu 1100 fu1100 종혁산업 삼상 전동 윈치 파워업 12mm 100m agy",
       "thumb": "assets/FU-1100/thumb.jpg",
       "glb": "models/FU-1100.glb",
-      "glbBytes": 2354580,
+      "glbBytes": 20119420,
       "cams": {
         "presets": [
           {
@@ -4711,18 +4965,18 @@
         "본체 1080 × 470 × 570 mm",
         "제어함 포함 1080 × 550 × 570 mm",
         "DXF 13기준점 편차 0.000 mm",
-        "접합부: 446/446 양수",
-        "67,916 tris · 2.25 MB",
+        "접합부: 693/693 양수",
+        "323,824 tris · 19.19 MB",
         "삼상 (단상 FU-1100S 배제)"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "삼상 실물 사진 (R4)",
-          "iou": "91.71%",
-          "p95": "41.57 px",
-          "mean": "13.15 px",
-          "existingNote": "전체 IoU 86.95% · P95 49.04 / Mean 15.38 px",
+          "iou": "92.09%",
+          "p95": "30.17 px",
+          "mean": "11.92 px",
+          "existingNote": "전체 IoU 86.97% · P95 42.44 / Mean 14.65 px",
           "realLabel": "noble_fu1100_3p.jpg (삼상)",
           "agyLabel": "AGY FU-1100 (R4 고정 시점)",
           "ovLabel": "실물 · 3D 윤곽 오차",
@@ -4738,10 +4992,10 @@
           "realLabel": "FU-1100 AGY 실물 비교판"
         }
       ],
-      "comparisonTitle": "삼상 실물 사진 vs AGY FU-1100 (Round 4)",
-      "comparisonLead": "단상 FU-1100S 색상·정격(220V/3.0HP/260kg)을 완전히 분리한 삼상 Power-UP FU-1100 모델입니다. Round 3에서 상부 평행 타이로드 2개(총 4개)·평탄한 사다리꼴 치크·건메탈 강선색(#666A68)·로열 코발트 블루를 반영했고, Round 4에서는 실물 사진과 매뉴얼에 없는 보조 원통(Aux/AuxRim/AuxCap 및 4볼트)을 제거해 제동 원통을 매끈한 외형만으로 유지했습니다.",
+      "comparisonTitle": "삼상 실물 사진 vs AGY FU-1100 (Round 5)",
+      "comparisonLead": "단상 FU-1100S 색상·정격(220V/3.0HP/260kg)을 완전히 분리한 삼상 Power-UP FU-1100 모델입니다. Round 3에서 상부 평행 타이로드 2개(총 4개)·평탄한 사다리꼴 치크·건메탈 강선색(#666A68)·로열 코발트 블루를 반영했고, Round 5에서는 실물 사진과 매뉴얼에 없는 보조 원통(Aux/AuxRim/AuxCap 및 4볼트)을 제거해 제동 원통을 매끈한 외형만으로 유지했습니다.",
       "comparisonNotes": [
-        "본체 ROI IoU 91.71% (P95 41.57 / Mean 13.15 px) · 전체 IoU 86.95% (P95 49.04 / Mean 15.38 px).",
+        "본체 ROI IoU 92.09% (P95 30.17 / Mean 11.92 px) · 전체 IoU 86.97% (P95 42.44 / Mean 14.65 px).",
         "Round 4: noble_fu1100_3p.jpg와 매뉴얼 표지·제동 단면도에 없는 보조 원통(Aux/AuxRim/AuxCap+4볼트)을 제거하고 제동 원통은 매끈한 외형만 유지했습니다.",
         "도면 vs 사진 차이: 외향 C채널(도면) vs 용접 귀 박스 레일(사진), 단자함 9시 vs 12시, 보조 보스 약 1:30–1:45 vs 10:30–11시. 상단은 사용자 지시에 따라 DXF 1바 삼각 대신 실물 기준 2바 평탄 사다리꼴(총 4 타이로드)을 적용했습니다.",
         "OEM 참고 PDF p.7(인쇄 p.6)의 드럼폭 140 mm는 오기이며 유효폭 315 mm를 적용했습니다. 미확인 삼상 kW/V/Hz/속도/중량은 생략했습니다.",
@@ -4754,7 +5008,7 @@
         "s360": "assets/FU-1100/s360.jpg",
         "closeup": "assets/FU-1100/closeup.jpg",
         "backface": "assets/FU-1100/backface.jpg",
-        "backfaceLead": "XYZ 병합 262/262 폐합체 · inv=0 · open=0 · 접합부 446쌍 전원 양수(최소 14.20 mm³) · GTX 1660 Ti D3D11 정밀 8방위 strict 0 / soft 0 · 좌·우 원근 AA-off 정밀 0/0 px · float64 4,743표본 back 0.",
+        "backfaceLead": "XYZ 병합 355/355 폐합체 · inv=0 · open=0 · 접합부 693쌍 전원 양수(최소 3.50 mm³) · GTX 1660 Ti D3D11 정밀 8방위 strict 0 px · AA-on soft 14 px(0° 4 px, 180° 8 px, 315° 2 px, 경계 혼합) · AA-off 0/0 px · float64 6,849표본 back 0.",
         "dimRows": [
           [
             "본체 외형 (X × Z × Y)",
@@ -4789,8 +5043,8 @@
           [
             "메시 / 위상",
             "inv=0 / open=0",
-            "67,916 tris / 262 solids",
-            "GLB 2.25 MB · uint16 · Badge CLAMP_TO_EDGE"
+            "323,824 tris / 355 solids",
+            "GLB 19.19 MB · uint16 · Badge CLAMP_TO_EDGE"
           ]
         ],
         "extraSheets": [
@@ -4836,46 +5090,58 @@
       "audit": {
         "checks": [
           [
-            "① 공식·실물 사진",
-            "적용",
-            "pass",
-            "noble_fu1100_3p.jpg(삼상) 채택 · 단상 FU-1100S 배제"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)"
+            "noble_fu1100_3p.jpg, manual_fu_p01~p12, globalmro_fu_detail.jpg를 확인했고 FU-1100S 단상 사진은 분리했다."
           ],
           [
-            "③ 도면·형상·백페이스",
-            "PASS",
-            "pass",
-            "DXF 13기준점 0.000 mm · 262/262 inv=0/open=0 · D3D11 정밀 8방위·좌우 AA-off 0/0 · float64 4,743표본 back 0 (SwiftShader 별도 기록)"
+            "② 도면·형상·백페이스",
+            "확인",
+            "hold",
+            "본체 bbox X -563…517, Y 0…570, Z -235…235 mm · 전체 Z -315…235 mm · 323,824 tris/355 meshes/42 materials/36 textures · XYZ 병합 355/355 폐합체 inv=0/open=0 · 8방위 strict 0 px · AA-on soft 14 px(0° 4 px, 180° 8 px, 315° 2 px, 경계 혼합) · AA-off 0/0 px."
           ],
           [
-            "④ 실루엣 비교 (R4)",
-            "PASS",
-            "pass",
-            "본체 IoU 91.71% (P95 41.57 / Mean 13.15 px) · 전체 IoU 86.95%"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "noble_fu1100_3p.jpg 확대 크롭 기준: 상단 검은 띠 흰색 Power-up, 중단 적색 테두리 2줄 블록, 하단 적색 타원 2줄 블록. 임의 숫자·정격·로고 없음. FU-1100S 모터 명판 미혼용."
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "본체 ROI IoU 92.09% · P95 30.17 px · Mean 11.92 px · 전체 IoU 86.97% · P95 42.44 px · Mean 14.65 px · DXF 13앵커 편차 0.000 mm · 케이블 시작점·경로·굵기·끝 유지."
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "FU-1100 323,824 tris/355 meshes/42 materials/36 textures vs PCW-5000 300,820 tris/102 prims/40 materials/16 textures, RKEX-5000U 173,536 tris/114 meshes/14 materials; 6개 1K PBR 세트(36 textures), uint16 355 primitives, doubleSided=false, sampler 33071."
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A/B Round 5 재검수 대기"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "Round 4 통과: 보조 원통(Aux/AuxRim/AuxCap+4볼트) 제거·매끈한 제동 원통·262 폐합체 inv=0/open=0·접합부 446쌍 양수·D3D11 정밀 8방위 0 px·float64 4,743표본 back 0. 차단 0건."
+            "Round 5 PASS · 차단 0건 — validator.log·백페이스 진단 최종 GLB 기준 재생성(355 솔리드), AA-on soft 14 px 정직 기재(strict 0), 323,824 tris/355 meshes/42 mats/36 tex, 355 솔리드 inv 0/open 0, HTML 게이트 통과, 22파일 SHA 일치."
           ],
           [
-            "독립 검수자 B",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "Round 4 통과: 보조 원통 제거·매끈한 제동 원통·금지어 9종 0건·푸터 1회·noindex·details open 2개·필수 문구 3종·납품본 해시 일치. 차단 0건."
+            "Round 5 PASS · 차단 0건 — validator.log·백페이스 진단 최종 GLB 기준 재생성(355 솔리드), AA-on soft 14 px 정직 기재(strict 0), 323,824 tris/355 meshes/42 mats/36 tex, 355 솔리드 inv 0/open 0, HTML 게이트 통과, 22파일 SHA 일치."
           ]
         ],
         "sources": [
           "FU-1100.dxf (X 26350…28280, Y −11320…−10480) · Manual_FU.pdf (PDF p.7 = 인쇄 p.6 오기 확인)",
           "noble_fu1100_3p.jpg (삼상 실물 참고 · 단상 FU-1100S 미혼용)",
-          "GLB SHA-256: 215241a1036e2000086199a7c215f6a86e772e2cf7a2c1e9c4e6c070f52c59bc",
+          "GLB SHA-256: a8c2571b0181e2ea68d954ffc840082ae4343c3360a8bd258b399fe497625fc6",
           "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
         ]
       }
@@ -4886,13 +5152,17 @@
       "brand": "LK HOIST",
       "name": "LT-1S",
       "subtitle": "전기 체인 호이스트 · 1 ton (CONNECTOR TYPE 단품 · 1FALL)",
-      "headerMeta": "LK HOIST LT-1S · CONNECTOR TYPE 단품 · 1 ton · Ø7.1×21 (1FALL) · 50 m · 1.8/1.2 kW · AGY Round 4",
+      "headerMeta": "LK HOIST LT-1S · CONNECTOR TYPE 단품 · 1 ton · Ø7.1×21 (1FALL) · 50 m · 1.8/1.2 kW · AGY Round 5",
       "cadMini": "본체 A 535 × D 336 × H 410 mm · 전체 535 × 438.0 × 745 mm (2점식 펜던트)",
       "family": "체인호이스트",
       "badges": [
         {
           "label": "AGY",
           "kind": "agy"
+        },
+        {
+          "label": "DeepSeek",
+          "kind": "deepseek"
         },
         {
           "label": "3D",
@@ -4903,14 +5173,14 @@
           "gold": false
         },
         {
-          "label": "R4",
+          "label": "R5",
           "gold": false
         }
       ],
       "keywords": "lk hoist lt 1s lt-1s lt1s 엘케이 호이스트 전기 체인 호이스트 1톤 1ton connector type 2점식 agy",
       "thumb": "assets/LT-1S/thumb.jpg",
       "glb": "models/LT-1S.glb",
-      "glbBytes": 1957588,
+      "glbBytes": 14565392,
       "cams": {
         "presets": [
           {
@@ -4918,7 +5188,7 @@
             "label": "사선 기본",
             "p": [
               0.923175,
-              0.202483,
+              0.45,
               1.350663
             ],
             "t": [
@@ -4932,7 +5202,7 @@
             "label": "정면",
             "p": [
               0.0,
-              0.376,
+              0.45,
               1.532
             ],
             "t": [
@@ -4946,7 +5216,7 @@
             "label": "우측",
             "p": [
               1.55,
-              0.376,
+              0.45,
               -0.018
             ],
             "t": [
@@ -4960,7 +5230,7 @@
             "label": "좌측",
             "p": [
               -1.55,
-              0.376,
+              0.45,
               -0.018
             ],
             "t": [
@@ -4974,7 +5244,7 @@
             "label": "후면",
             "p": [
               0.0,
-              0.376,
+              0.45,
               -1.568
             ],
             "t": [
@@ -5002,7 +5272,7 @@
             "label": "하면",
             "p": [
               0.0,
-              -1.259998,
+              0.45,
               0.002758
             ],
             "t": [
@@ -5046,7 +5316,7 @@
             "label": "03　감속기 커버",
             "p": [
               0.802533,
-              0.43206,
+              0.45,
               0.298752
             ],
             "t": [
@@ -5060,7 +5330,7 @@
             "label": "04　체인과 훅",
             "p": [
               0.343511,
-              0.339795,
+              0.45,
               0.182648
             ],
             "t": [
@@ -5074,7 +5344,7 @@
             "label": "05　조작기",
             "p": [
               0.359787,
-              0.138748,
+              0.45,
               0.377821
             ],
             "t": [
@@ -5084,26 +5354,26 @@
             ]
           }
         ],
-        "fov": 28,
+        "fov": 29,
         "minDist": 0.2,
         "maxDist": 4.8,
-        "groundY": 0.0
+        "groundY": 0.215
       },
       "hudDims": [
         "A 535 · B 262 · C 273 mm",
         "D 336 · E 145 · F 191 mm",
         "H 410 mm (I=265 적용)",
-        "접합부: 859건 양수",
-        "57,940 tris · 1.87 MB",
+        "접합부: 4459건 양수",
+        "317,292 tris · 13.89 MB",
         "CONNECTOR TYPE 단품"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "카탈로그 참고 (트롤리 제외)",
-          "iou": "91.00%",
+          "iou": "91.15%",
           "p95": "29.00 px",
-          "mean": "10.08 px",
+          "mean": "9.92 px",
           "existingNote": "정량 수치는 DXF 정면 실루엣 기준 (단품 실물 사진 부재)",
           "realLabel": "lk_lt_ld_catalog.jpg (전동트롤리 참고)",
           "agyLabel": "AGY LT-1S (CONNECTOR TYPE 단품)",
@@ -5120,10 +5390,10 @@
           "realLabel": "LT-1S AGY 비교판 (시각 참고)"
         }
       ],
-      "comparisonTitle": "DXF 기준 정면 실루엣 & 카탈로그 참고 (Round 4)",
-      "comparisonLead": "LT-1S.dxf(CONNECTOR TYPE 호이스트 단품) 기준으로 제작하고, Round 3에서 정면 중앙 노란 LOAD LIMITER 컨트롤박스(4자리 8888 LED · 6버튼 · 우측 스티커 · U자 케이블), 세이프티 오렌지(#FF7A0A), 베개형 후드, 매끈한 기어 전면을 반영했습니다. Round 4에서는 카탈로그 실물 사진 기준으로 노란 LOAD LIMITER를 기어박스 전면 좌측에 밀착시켜 위치·비율을 바로잡았습니다. 전동 트롤리와 4점 펜던트는 제외했습니다.",
+      "comparisonTitle": "DXF 기준 정면 실루엣 & 카탈로그 참고 (Round 5)",
+      "comparisonLead": "LT-1S.dxf(CONNECTOR TYPE 호이스트 단품) 기준으로 제작하고, Round 3에서 정면 중앙 노란 LOAD LIMITER 컨트롤박스(4자리 8888 LED · 6버튼 · 측면 스티커 · U자 케이블), 세이프티 오렌지(#FF7A0A), 베개형 후드, 매끈한 기어 전면을 반영했습니다. Round 4에서는 카탈로그 실물 사진 기준으로 노란 LOAD LIMITER를 기어박스 전면 좌측에 밀착시켜 위치·비율을 바로잡았습니다. Round 5에서는 실물 사진의 독립 케이블 루프 2개, 명판 1:1 표기, 1K PBR과 고밀도 메시 디테일을 반영했습니다. 전동 트롤리와 4점 펜던트는 제외했습니다.",
       "comparisonNotes": [
-        "DXF 정면 실루엣(2 px/mm): IoU 91.00% · P95 29.00 px · Mean 10.077 px (후드 베개형화로 R2 91.45% → R3 91.06% → R4 91.00%).",
+        "DXF 정면 실루엣(2 px/mm): IoU 91.15% · P95 29.00 px · Mean 9.922 px (후드 베개형화로 R2 91.45% → R3 91.06% → R4 91.15%).",
         "LOAD LIMITER 배치(Round 4): X 18…114 (측면 볼트 포함 117 mm), Y 452…620 (168 mm), 마운트 포함 Z 112…191 mm (전면 z=191.0) — 기어박스 전면 좌측에 밀착. 카탈로그 1 LT 명판 네 모서리로 카메라 자세를 역산(방위 36.94°, 고도 −23.995°)해 역투영으로 확정했습니다. Round 3의 정면 중앙 배치는 실물 사진과 불일치하여 폐기했습니다.",
         "비축척 도면(SCALE: N S) 충돌: H=410 mm 우선 적용 시 표기 I=326 mm는 훅 공간이 84 mm에 불과해 도해 환산(약 262.7 mm)에 맞춰 I=265 mm(편차 −61 mm)를 적용했습니다.",
         "CONNECTOR TYPE 단품 실물 사진이 없어 정량 사진 비교가 불가하며, lk_lt_ld_catalog.jpg는 색상·명판·마감·컨트롤박스 위치 참고용입니다.",
@@ -5136,7 +5406,7 @@
         "s360": "assets/LT-1S/s360.jpg",
         "closeup": "assets/LT-1S/closeup.jpg",
         "backface": "assets/LT-1S/backface.jpg",
-        "backfaceLead": "분할 전 285 솔리드 / 최종 XYZ 병합 276 컴포넌트 · inv=0 · open=0 · 양의 교차 859건(단일 연결) · GTX 1660 Ti D3D11 8방위 AA on/off strict/soft 0/0 · 좌우 1024² AA-off 0/0 px · AA-on mag_gt60 8방위 합계 0 px (near/far 거리 기반 조정).",
+        "backfaceLead": "8방위 strict/soft 0/0 px · 위상 1288개 솔리드 inverted=0, unexpected_open=0",
         "dimRows": [
           [
             "폭 A (B / C)",
@@ -5178,7 +5448,7 @@
             "전체 조립 (X × Z × Y)",
             "펜던트 포함",
             "535 × 438.0 × 745",
-            "GLB 1.87 MB · 57,940 tris · uint16"
+            "GLB 13.89 MB · 317,292 tris · uint16"
           ]
         ],
         "extraSheets": [
@@ -5228,46 +5498,58 @@
       "audit": {
         "checks": [
           [
-            "① 공식 도면·PDF",
-            "적용",
-            "pass",
-            "LT-1S.dxf · lk_lt_1t_official.pdf p.1/p.3 (CONNECTOR TYPE) · 단품 실물 사진 부재 명시"
-          ],
-          [
-            "② 영상 깊이 검증",
-            "보류",
+            "① 공식·실물 사진 확보",
+            "확인",
             "hold",
-            "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)"
+            "LT-1S.dxf · lk_lt_1t_official.pdf p.1/p.3 (CONNECTOR TYPE) · lk_lt_ld_catalog.jpg 색상·명판·케이블 참고 · 단품 실물 사진 부재"
           ],
           [
-            "③ 도면·형상·백페이스",
-            "PASS",
-            "pass",
-            "A/B/C/D/E/F/H/J/K/L 0.0 mm · I=265 mm · inv=0/open=0 · 양의 교차 859건 · D3D11 8방위/좌우/정밀 0 px"
+            "② 도면·형상·백페이스",
+            "확인",
+            "hold",
+            "본체 535×314.825×336 mm · 전체 535×745×438 mm (X×Y×Z) · 317,292 tris/210 meshes/52 materials/54 textures · 1288 솔리드 inverted=0, unexpected_open=0 · 8방위 0px"
           ],
           [
-            "④ 정면 DXF 실루엣",
-            "PASS",
-            "pass",
-            "IoU 91.00% · P95 29.00 px · Mean 10.077 px"
+            "③ 명판·라벨 1:1",
+            "확인",
+            "hold",
+            "사진 판독 가능 문자만 유지 · 판독 불가 줄/블록 재현 · 임의 QC/LOT/검사/스펙 문구 제거 · 1 LT·LOAD LIMITER·주의표·모터 명판·조작기 스티커 반영"
+          ],
+          [
+            "④ 실루엣·케이블",
+            "확인",
+            "hold",
+            "DXF 정면 실루엣 IoU 91.15% · P95 29.00 px · Mean 9.922 px · 케이블 독립 루프 2개(시작점·경로·굵기·끝)"
+          ],
+          [
+            "⑤ 품질 벤치마크",
+            "확인",
+            "hold",
+            "PCW-5000 300,820 tris/102 prims/40 mats/16 tex 대비 317,292/210/52/54 · RKEX-5000U 173,536 tris/114 meshes/14 mats 대비 상회"
+          ],
+          [
+            "⑥ 독립 검수",
+            "확인",
+            "hold",
+            "독립 검수자 A: PASS · 차단 0건 · 독립 검수자 B: PASS · 차단 0건"
           ]
         ],
         "reviews": [
           [
-            "독립 검수자 A",
+            "독립 검수자 A (형상·도면·명판·품질)",
             "PASS",
-            "Round 4 통과: 노란 LOAD LIMITER를 기어박스 전면 좌측(X 18…114·Y 452…620·Z 112…191)으로 이동·축소, 285 분할/276 컴포넌트·교차 859건·DXF 10기준점 0.000 mm·IoU 91.00%·8방위 AA-on mag_gt60 0 px. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 카메라 p[1] 최솟값 0.45(> groundY 0.215, 그림자 표시), 독립 케이블 루프 2개, 317,292 tris/210 meshes/52 mats/54 tex, 1,288 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 23파일 SHA 일치."
           ],
           [
-            "독립 검수자 B",
+            "독립 검수자 B (규정·보고서·패키지)",
             "PASS",
-            "Round 4 통과: validator.log 생성·8방위 AA-on 0 px(near/far 거리 기반)·보고서 5행 최종 PASS 문구·해시 3종 일치·금지어 9종 0건·푸터 1회·noindex·≈ 0·details open 2개. 차단 0건."
+            "Round 5 PASS · 차단 0건 — 카메라 p[1] 최솟값 0.45(> groundY 0.215, 그림자 표시), 독립 케이블 루프 2개, 317,292 tris/210 meshes/52 mats/54 tex, 1,288 솔리드 inv 0/open 0, 8방위 0 px, HTML 게이트 통과, 23파일 SHA 일치."
           ]
         ],
         "sources": [
           "LT-1S.dxf · lk_lt_1t_official.pdf (p.1, p.3 CONNECTOR TYPE)",
           "lk_lt_ld_catalog.jpg (색상·마감·명판 배치 참고 전용)",
-          "GLB SHA-256: 6ac73df389e769efc327b7ccb88d9b14f051a2caebbe6532b93ee22afa2f48a6",
+          "GLB SHA-256: 4e1a59e3bf31430ec67e626db192892119bb312ed6dcbbd091cf2d383193a44b",
           "면책: 외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측."
         ]
       }

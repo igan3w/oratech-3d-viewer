@@ -117,6 +117,7 @@
   .wf-badge.gold { background: var(--gold); color: #142221; }
   .wf-badge.agy { background: #1c3d35; color: #8af0c9; }
   .wf-badge.gpt { background: #e8eef7; color: #24426b; border: 1px solid #cdd8ea; }
+  .wf-badge.deepseek { background: #efe9fd; color: #4b1d95; border: 1px solid #d5c8f7; }
   .wf-roadmap {
     padding: 11px 14px; border-top: 1px solid #e3e8e7; background: #f8faf9;
     font-size: 0.75rem; line-height: 1.48; color: #475856; word-break: keep-all;
@@ -236,6 +237,10 @@
   table.spec tr:nth-child(even) td { background: #fafbfb; }
   .tbl-scroll { overflow-x: auto; }
 
+  .r5-notes { margin: 10px auto 0; max-width: 1180px; padding: 0 16px; }
+  .r5-notes details { background: #f7f8f7; border: 1px solid #dfe3e0; border-radius: 10px; padding: 8px 12px; margin-bottom: 8px; font-size: 0.82rem; color: #33403c; }
+  .r5-notes summary { cursor: pointer; font-weight: 700; }
+  .r5-notes p { margin: 6px 0 2px; line-height: 1.5; }
   .badge-pass { background: var(--ok-bg); color: var(--ok-ink); font-size: 0.74rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
   .badge-hold { background: var(--hold-bg); color: var(--hold-ink); font-size: 0.74rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
   .badge-fail { background: #fde9e7; color: #a12b1f; font-size: 0.74rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
@@ -444,6 +449,17 @@
     </main>
   </div>
 
+  <div class="r5-notes">
+    <details open>
+      <summary>검증 기준 안내 (외관 비교 전용)</summary>
+      <p>이 페이지는 실물 외관 비교 전용 3D 뷰어입니다. 설치·가공용 CAD 도면이 아니며, 2D 픽셀 실루엣 비교는 3D 물리 계측을 대체하지 않습니다.</p>
+    </details>
+    <details open>
+      <summary>Round 5 개선 요약</summary>
+      <p>Round 5에서 명판·라벨 1:1 재현, 지면 접지 보정, 1K PBR 재질과 형상 디테일 상향을 12개 AGY 모델에 적용했습니다. 독립 검수자 A/B 판정 상태는 각 모델의 '검수·자료출처' 탭에 표시됩니다.</p>
+    </details>
+  </div>
+
   <footer class="foot">
     <span>오라테크 | 대표 김향래 | 사업자등록번호 104-05-66181 | 대표전화 1600-5157 | 서울특별시 중구 청계천로 110, 1층 | https://www.orawinch.co.kr/</span>
     <span class="foot-right">외관 비교 전용 · 검색엔진 비공개(noindex)</span>
@@ -633,7 +649,7 @@ function renderCatalog() {
           <span class="wf-sub" style="display:block">${esc(it.subtitle)}</span>
           <span class="wf-badges">
             ${(it.badges || []).map(b => {
-              const cls = b.kind === "agy" ? "agy" : (b.label === "GPT" ? "gpt" : (b.gold ? "gold" : ""));
+              const cls = b.kind === "agy" ? "agy" : (b.kind === "deepseek" ? "deepseek" : (b.label === "GPT" ? "gpt" : (b.gold ? "gold" : "")));
               return `<span class="wf-badge ${cls}">${esc(b.label)}</span>`;
             }).join("")}
           </span>
@@ -889,7 +905,8 @@ function selectModel(m) {
       const maxD = Math.max(sz.x, sz.y, sz.z, 0.2);
       const gScale = Math.max(0.35, maxD * 0.9);
       ground.scale.set(gScale, gScale, 1);
-      ground.position.set(ct.x, box.min.y, ct.z);
+      const gy = (typeof m.cams.groundY === "number") ? m.cams.groundY : box.min.y;
+      ground.position.set(ct.x, gy, ct.z);
       key.position.set(ct.x + maxD * 2.2, ct.y + maxD * 3.1, ct.z + maxD * 2.5);
       key.target.position.copy(ct);
       if (!key.target.parent) scene.add(key.target);

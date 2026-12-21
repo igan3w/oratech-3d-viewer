@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 11:24:44 KST",
+  "updatedAt": "2026-12-21 11:49:36 KST",
   "note": "외관 비교 전용 카탈로그 · 설치/가공용 CAD 아님 · 2D 픽셀 비교 ≠ 3D 물리 계측",
   "models": [
     {
@@ -11,6 +11,10 @@
       "cadMini": "DXF 기준: 922 × 367 × 425 mm · 드럼 240 × Ø139.8 mm",
       "family": "전동윈치",
       "badges": [
+        {
+          "label": "AGY",
+          "kind": "agy"
+        },
         {
           "label": "3D",
           "gold": true
@@ -398,7 +402,8 @@
           "보조 실물 사진: itoolmart.com, kapountalis.com (후면·훅 참고, 단상 CWG-10151 미혼용)",
           "면책: 본 3D 모델 및 웹 뷰어는 외관 확인·비교 전용이며, 현장 설치·체결·구조·가공용 CAD가 아닙니다."
         ]
-      }
+      },
+      "source": "AGY"
     },
     {
       "id": "DSS-0.5S",
@@ -409,6 +414,10 @@
       "cadMini": "DXF 기준: 526 × 311(헤드) · L=324 · MIN H=384 mm",
       "family": "체인호이스트",
       "badges": [
+        {
+          "label": "AGY",
+          "kind": "agy"
+        },
         {
           "label": "3D",
           "gold": true
@@ -827,6 +836,3380 @@
           "실물 비교 사진: kgmall_dss0.5s_01.jpg (toolnshop_dss_01.jpg와 동일 원본, mean diff 0.87, 국내 0.49 TON 변형)",
           "혼용 제외: misumi_dss0.5s_01.jpg(실제 1t DSS-1S 제외), daesan_fam_00.png(2t DSS-2W 색상 참고 전용)",
           "면책: 본 3D 모델 및 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다. 2D 픽셀 실루엣 비교는 3D 물리 계측 결과가 아닙니다."
+        ]
+      },
+      "source": "AGY"
+    },
+    {
+      "id": "PCW-5000",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "PCW-5000",
+      "subtitle": "표준형 캡스턴 엔진윈치 · Ø57 mm (Honda GXH50)",
+      "headerMeta": "Portable Winch PCW-5000 표준형 · GPT 제작 D2판 (에어필터 하부 국소보완) · 외관 비교 전용",
+      "cadMini": "공칭 드럼 Ø57 mm · 완제품 CAD 미확보(사진·분해도 참고)",
+      "family": "엔진윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "D2",
+          "gold": false
+        }
+      ],
+      "keywords": "pcw 5000 portable winch honda gxh50 엔진윈치 캡스턴 표준형 57mm gpt d2",
+      "thumb": "assets/PCW-5000/thumb.jpg",
+      "glb": "models/PCW-5000.glb",
+      "glbBytes": 16865156,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.8011,
+              0.6081,
+              1.0062
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              -0.0282
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0071,
+              0.3347,
+              1.0614
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              -0.0282
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              1.0926,
+              0.3361,
+              -0.0282
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              -0.0282
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -1.1068,
+              0.3361,
+              -0.0282
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              -0.0282
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0071,
+              0.3772,
+              -1.1377
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              -0.0282
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0023,
+              1.165,
+              0.0404
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              -0.0282
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.157,
+        "maxDist": 2.5,
+        "groundY": 0.00733
+      },
+      "hudDims": [
+        "GLB X: 327.0 mm",
+        "GLB Y: 348.5 mm",
+        "GLB Z: 314.6 mm",
+        "폴리곤: 300,820 tris · 102 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 607 comps · inv=21"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "에어필터 하부 실물-C-D 비교",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "에어필터 하부 실물-C-D 비교",
+          "real": "assets/PCW-5000/cmp_detail.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "에어필터 하부 실물 · C · D2 비교",
+      "comparisonLead": "좌측 실물, 가운데 기존 C, 우측 부분 수정안 D2의 동일 카메라 확대 비교입니다. (GPT 원본 보존)",
+      "comparisonNotes": [
+        "GPT 제작 D2 원본(미수정)입니다. 링·주물 고정부 두께와 사선 가림 영역에는 실물과 차이가 남습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "좌측 실물, 가운데 기존 C, 우측 부분 수정안 D2의 동일 카메라 확대 비교입니다. (GPT 원본 보존)",
+        "raw": null,
+        "s360": "assets/PCW-5000/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 40/40개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 607 comps · inverted=21 · open=75.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "327.0 × 348.5 × 314.6",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "102 메시 / 300,820 tris",
+            "용량 16.08 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "607 comps · inv=21 · open=75",
+            "doubleSided 머티리얼 40/40개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "에어필터 하부 실물-C-D 비교",
+            "src": "assets/PCW-5000/cmp_detail.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCW-5000 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "PCW-5000 표준형 · GPT D2 (에어필터 하부 국소 대조판)"
+            ],
+            [
+              "구동 엔진",
+              "Honda GXH50 (제조사 데이터시트 참조)"
+            ],
+            [
+              "표준 드럼 공칭 지름",
+              "Ø57 mm (로프 접촉 작업면 기준, 테두리 외경 아님)"
+            ],
+            [
+              "자료 한계",
+              "완제품 원 CAD 미확보 · 에어필터 하부 틈·연결부 실물과 일부 차이 잔존"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류 (부분 참고)",
+            "hold",
+            "공개 영상 미확정 · 사진/분해도/GXH50 외형도 참고"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "미적용 (원도 없음)",
+            "hold",
+            "제조사 완제품 CAD 없음 · 분해도/GXH50 외형도는 배치 참고만"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 607개 컴포넌트 중 음수 체적(inverted) 21개, 열린 엣지 75개 탐지. 머티리얼 40/40개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 607개 컴포넌트 중 음수 체적(inverted) 21개, 열린 엣지 75개 탐지. 머티리얼 40/40개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / PCW-5000 (D_에어필터_하부_국소대조) 원본 수록"
+          ]
+        ],
+        "sources": [
+          "제조사 비주얼 쇼케이스: portablewinch.com/pages/visual-showcase",
+          "제조사 데이터시트: Spec_sheets_EN_PCW5000.pdf",
+          "출처 폴더: Google Drive 모델링 > 1차_다각도사진_우선 > PCW-5000 > D_에어필터_하부_국소대조",
+          "GLB SHA-256: defa57dd5bd6ad86eb4dcd5b0039efa3347c013fc88785e2460b67273fdabaab",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PCW-5000HS",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "PCW-5000HS",
+      "subtitle": "고속형 캡스턴 엔진윈치 · Ø85 mm (Honda GXH50)",
+      "headerMeta": "Portable Winch PCW-5000HS 고속형 · Ø85 mm 드럼 · 16 kg · GPT 외관 참고본",
+      "cadMini": "공표 외형 371×366×366 mm (순서) · 표준 드럼 Ø85 mm",
+      "family": "엔진윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "pcw 5000hs hs 고속형 portable winch honda gxh50 엔진윈치 85mm gpt",
+      "thumb": "assets/PCW-5000HS/thumb.jpg",
+      "glb": "models/PCW-5000HS.glb",
+      "glbBytes": 16616200,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.7897,
+              0.598,
+              0.992
+            ],
+            "t": [
+              -0.0071,
+              0.1774,
+              -0.0279
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0071,
+              0.3279,
+              1.0424
+            ],
+            "t": [
+              -0.0071,
+              0.1774,
+              -0.0279
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              1.0727,
+              0.3292,
+              -0.0279
+            ],
+            "t": [
+              -0.0071,
+              0.1774,
+              -0.0279
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -1.087,
+              0.3292,
+              -0.0279
+            ],
+            "t": [
+              -0.0071,
+              0.1774,
+              -0.0279
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0071,
+              0.3697,
+              -1.1182
+            ],
+            "t": [
+              -0.0071,
+              0.1774,
+              -0.0279
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0023,
+              1.1569,
+              0.0404
+            ],
+            "t": [
+              -0.0071,
+              0.1774,
+              -0.0279
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.153,
+        "maxDist": 2.5,
+        "groundY": 0.00733
+      },
+      "hudDims": [
+        "GLB X: 327.0 mm",
+        "GLB Y: 340.2 mm",
+        "GLB Z: 315.2 mm",
+        "폴리곤: 296,204 tris · 88 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 596 comps · inv=8"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 윤곽 대조",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 윤곽 대조",
+          "real": "assets/PCW-5000HS/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 윤곽 대조 (PCW-5000HS)",
+      "comparisonLead": "제조사 갤러리 사진과 GPT 3D 모델의 외곽 비교판입니다. (원본 보존)",
+      "comparisonNotes": [
+        "연료통 곡률, 후면 블랙 배기 가드 슬롯·구멍 간격, 금속 반사는 실물과 차이가 남습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "제조사 갤러리 사진과 GPT 3D 모델의 외곽 비교판입니다. (원본 보존)",
+        "raw": null,
+        "s360": "assets/PCW-5000HS/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 29/29개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 596 comps · inverted=8 · open=75.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "327.0 × 340.2 × 315.2",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "88 메시 / 296,204 tris",
+            "용량 15.85 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "596 comps · inv=8 · open=75",
+            "doubleSided 머티리얼 29/29개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 윤곽 대조",
+            "src": "assets/PCW-5000HS/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCW-5000HS 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 브랜드",
+              "PCW-5000HS (제조사 표기 PCW5000-HS) · GPT 원본"
+            ],
+            [
+              "제조사 표기 외형",
+              "371 × 366 × 366 mm (2014 매뉴얼 기준 L×W×H 표기, 축 기준점 미검증)"
+            ],
+            [
+              "고속형 표준 드럼",
+              "Ø85 mm (로프 접촉 작업면 기준, 선택형 Ø57 mm와 구분)"
+            ],
+            [
+              "중량 (공표)",
+              "16 kg (모델 계산값 아님)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "탐색 미리보기 참고",
+            "hold",
+            "공식 영상 공개 탐색 미리보기 참고 (전체 고화질 재생·계측 아님)"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "미적용 (원도 없음)",
+            "hold",
+            "완제품 STEP/치수도 미확보 · 공통 분해도는 참고용"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 596개 컴포넌트 중 음수 체적(inverted) 8개, 열린 엣지 75개 탐지. 머티리얼 29/29개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 596개 컴포넌트 중 음수 체적(inverted) 8개, 열린 엣지 75개 탐지. 머티리얼 29/29개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / PCW-5000HS 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/product/PCW-5000HS/",
+          "제조사 기술표·매뉴얼: PCW5000-HS_SPEC-EN-MET.pdf / 44-0175-R03_WEB.pdf",
+          "제조사 2020 카탈로그 p.27 (후면 인쇄 사진 참고)",
+          "GLB SHA-256: a8191d9c44363784b9760d80bb8a30f6e2693073c6a8b3701580d1440f2fb319",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PCW-4500",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "PCW-4500",
+      "subtitle": "캡스턴 엔진윈치 · Ø76 mm (Maruyama CER500)",
+      "headerMeta": "Portable Winch PCW-4500 · GPT v2 (영상·도면 외형보강) · Ø76 mm 드럼",
+      "cadMini": "공표 외형 430×330×290 mm (순서) · 표준 드럼 Ø76 mm",
+      "family": "엔진윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "v2",
+          "gold": false
+        }
+      ],
+      "keywords": "pcw 4500 portable winch maruyama cer500 엔진윈치 76mm gpt v2",
+      "thumb": "assets/PCW-4500/thumb.jpg",
+      "glb": "models/PCW-4500.glb",
+      "glbBytes": 15674404,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.7806,
+              0.5602,
+              0.9192
+            ],
+            "t": [
+              -0.008,
+              0.1441,
+              -0.0901
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.008,
+              0.2934,
+              0.9723
+            ],
+            "t": [
+              -0.008,
+              0.1441,
+              -0.0901
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.9584,
+              0.2799,
+              -0.0901
+            ],
+            "t": [
+              -0.008,
+              0.1441,
+              -0.0901
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.9744,
+              0.2799,
+              -0.0901
+            ],
+            "t": [
+              -0.008,
+              0.1441,
+              -0.0901
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.008,
+              0.3364,
+              -1.1811
+            ],
+            "t": [
+              -0.008,
+              0.1441,
+              -0.0901
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0021,
+              1.3615,
+              -0.0052
+            ],
+            "t": [
+              -0.008,
+              0.1441,
+              -0.0901
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.192,
+        "maxDist": 2.558,
+        "groundY": -0.00542
+      },
+      "hudDims": [
+        "GLB X: 299.2 mm",
+        "GLB Y: 299.0 mm",
+        "GLB Z: 426.3 mm",
+        "폴리곤: 291,400 tris · 77 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 476 comps · inv=50"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 윤곽 대조 (v2)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 윤곽 대조 (v2)",
+          "real": "assets/PCW-4500/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        },
+        {
+          "key": "sheet_1",
+          "name": "세부 부품 대조 (v2)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "세부 부품 대조 (v2)",
+          "real": "assets/PCW-4500/cmp_detail.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 윤곽 및 세부 대조 (PCW-4500 v2)",
+      "comparisonLead": "공식 정지 사진 대비 보완 전후 동일 카메라 비교판입니다. 에어필터 쪽 손잡이 끝 투영차 약 31 px(비정합 점), 상면·후면은 시각 정렬 기준입니다.",
+      "comparisonNotes": [
+        "가이드 깊이·고리 하부·받침 접힘·연료통 윤곽에 실물과 차이가 남습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "공식 정지 사진 대비 보완 전후 동일 카메라 비교판입니다. 에어필터 쪽 손잡이 끝 투영차 약 31 px(비정합 점), 상면·후면은 시각 정렬 기준입니다.",
+        "raw": null,
+        "s360": "assets/PCW-4500/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 41/41개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 476 comps · inverted=50 · open=62.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "299.2 × 299.0 × 426.3",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "77 메시 / 291,400 tris",
+            "용량 14.95 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "476 comps · inv=50 · open=62",
+            "doubleSided 머티리얼 41/41개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 윤곽 대조 (v2)",
+            "src": "assets/PCW-4500/cmp_main.jpg"
+          },
+          {
+            "title": "세부 부품 대조 (v2)",
+            "src": "assets/PCW-4500/cmp_detail.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCW-4500 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "PCW-4500 · GPT v2 (영상 미리보기·부품도 외형 보완본)"
+            ],
+            [
+              "제조사 표기 외형",
+              "430 × 330 × 290 mm (표기 순서, 실물 축 연결 미확인)"
+            ],
+            [
+              "표준 드럼 공칭 지름",
+              "Ø76 mm (로프 접촉 작업면 기준)"
+            ],
+            [
+              "보완 범위",
+              "PCS 하부 캠·앞 와이어·윗 롤러, 절곡 받침, 에어박스·연료통·리코일 각인"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "탐색 미리보기 참고",
+            "hold",
+            "공개 영상 탐색 미리보기(320×180) 배치 참고 (전체 재생·계측 아님)"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "부품도 참고",
+            "hold",
+            "10-0566 받침 부품도 조립 위치 참고 (치수 도면 아님)"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 476개 컴포넌트 중 음수 체적(inverted) 50개, 열린 엣지 62개 탐지. 머티리얼 41/41개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 476개 컴포넌트 중 음수 체적(inverted) 50개, 열린 엣지 62개 탐지. 머티리얼 41/41개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / PCW-4500 (v2_영상과도면_외형보강) 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/?product=PCW4500",
+          "제조사 제원표: Spec_sheets_PCW4500-EN.pdf",
+          "제조사 부품 그림: PCW4500_SpareParts_2025.jpg (10-0566)",
+          "GLB SHA-256: 6d4e53a10272fba9574d09665937fe74ff7968d50421c9f2d533ca27bd822b50",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PCW-4000",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "PCW-4000",
+      "subtitle": "캡스턴 엔진윈치 · Ø76 mm (Honda GX50)",
+      "headerMeta": "Portable Winch PCW-4000 · 오라테크 대표 사진 기준 (ㄱ자 손잡이·은색 PCS)",
+      "cadMini": "공표 외형 420×300×285 mm (순서) · 표준 드럼 Ø76 mm",
+      "family": "엔진윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "pcw 4000 portable winch honda gx50 엔진윈치 76mm gpt",
+      "thumb": "assets/PCW-4000/thumb.jpg",
+      "glb": "models/PCW-4000.glb",
+      "glbBytes": 9159024,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.6612,
+              0.4785,
+              0.7894
+            ],
+            "t": [
+              -0.0093,
+              0.1246,
+              -0.0689
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0093,
+              0.2508,
+              0.8294
+            ],
+            "t": [
+              -0.0093,
+              0.1246,
+              -0.0689
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.8495,
+              0.2453,
+              -0.0689
+            ],
+            "t": [
+              -0.0093,
+              0.1246,
+              -0.0689
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.8682,
+              0.2453,
+              -0.0689
+            ],
+            "t": [
+              -0.0093,
+              0.1246,
+              -0.0689
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0093,
+              0.2875,
+              -0.9929
+            ],
+            "t": [
+              -0.0093,
+              0.1246,
+              -0.0689
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0041,
+              1.1997,
+              0.0061
+            ],
+            "t": [
+              -0.0093,
+              0.1246,
+              -0.0689
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.172,
+        "maxDist": 2.5,
+        "groundY": 0.0018
+      },
+      "hudDims": [
+        "GLB X: 258.2 mm",
+        "GLB Y: 245.5 mm",
+        "GLB Z: 381.6 mm",
+        "폴리곤: 156,030 tris · 72 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 328 comps · inv=5"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 윤곽 대조",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 윤곽 대조",
+          "real": "assets/PCW-4000/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 윤곽 대조 (PCW-4000)",
+      "comparisonLead": "오라테크 대표·4방향 사진과 GPT 3D 모델의 외곽 비교판입니다. 훅 쪽 시각 정렬 RMS 약 31.8 px 참고.",
+      "comparisonNotes": [
+        "금속 반사, PCS 기울기·곡면, 엔진·연료통 깊이는 사진과 차이가 남습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "오라테크 대표·4방향 사진과 GPT 3D 모델의 외곽 비교판입니다. 훅 쪽 시각 정렬 RMS 약 31.8 px 참고.",
+        "raw": null,
+        "s360": "assets/PCW-4000/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 36/36개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 328 comps · inverted=5 · open=33.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "258.2 × 245.5 × 381.6",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "72 메시 / 156,030 tris",
+            "용량 8.73 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "328 comps · inv=5 · open=33",
+            "doubleSided 머티리얼 36/36개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 윤곽 대조",
+            "src": "assets/PCW-4000/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCW-4000 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 기준",
+              "PCW-4000 · 오라테크 대표 사진 기준 GPT 외관 검토본"
+            ],
+            [
+              "제조사 표기 외형",
+              "420 × 300 × 285 mm (표기 순서, 실물 축 기준점 미확인)"
+            ],
+            [
+              "표준 드럼 공칭 지름",
+              "Ø76 mm (로프 접촉 작업면 기준)"
+            ],
+            [
+              "판본 주의",
+              "제조사 부품표가 시리얼(60251735 / 60251736~)로 구분됨 · 실제 출고 시리얼 미확인"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "탐색 미리보기 참고",
+            "hold",
+            "공식 영상 탐색 미리보기(320×180) 외곽 참고 (캠 색 등은 대표 사진 우선)"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "부품도·외관도해 참고",
+            "hold",
+            "매뉴얼 p.17 도해 및 시리얼별 부품도 참고 (완제품 CAD 없음)"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 328개 컴포넌트 중 음수 체적(inverted) 5개, 열린 엣지 33개 탐지. 머티리얼 36/36개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 328개 컴포넌트 중 음수 체적(inverted) 5개, 열린 엣지 33개 탐지. 머티리얼 36/36개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / PCW-4000 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 대표·4방향 사진: PCW4000-Collection.jpg / pcw4000_angle2.jpg",
+          "제조사 매뉴얼 p.17 및 제원표: 44-0270-R02-WEB.pdf / Spec_sheets_EN_PCW4000.pdf",
+          "일본 공식 총판 사진: portablewinch.jp/pcw4000.html (4 STROKE 표기 참고)",
+          "GLB SHA-256: 2949ebbe205266f35478266d2ac42bd9e0d0e7ca178717b433b1df37b14fc42b",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PCW-3000",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "PCW-3000",
+      "subtitle": "경량 가솔린 엔진윈치 · Ø76 mm (Honda GX35)",
+      "headerMeta": "Portable Winch PCW-3000 · GPT V4C (흰 연료통 국소보완 비교판)",
+      "cadMini": "표준 드럼 Ø76 mm · 완제품 CAD 없음(사진 4방향 비교)",
+      "family": "엔진윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "V4C",
+          "gold": false
+        }
+      ],
+      "keywords": "pcw 3000 portable winch honda gx35 가솔린 엔진윈치 76mm gpt v4c",
+      "thumb": "assets/PCW-3000/thumb.jpg",
+      "glb": "models/PCW-3000.glb",
+      "glbBytes": 10180076,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.6874,
+              0.4963,
+              0.8264
+            ],
+            "t": [
+              -0.003,
+              0.1319,
+              -0.0573
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.003,
+              0.2625,
+              0.8719
+            ],
+            "t": [
+              -0.003,
+              0.1319,
+              -0.0573
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.8484,
+              0.2516,
+              -0.0573
+            ],
+            "t": [
+              -0.003,
+              0.1319,
+              -0.0573
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.8544,
+              0.2516,
+              -0.0573
+            ],
+            "t": [
+              -0.003,
+              0.1319,
+              -0.0573
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.003,
+              0.3,
+              -1.0105
+            ],
+            "t": [
+              -0.003,
+              0.1319,
+              -0.0573
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0021,
+              1.1705,
+              0.0152
+            ],
+            "t": [
+              -0.003,
+              0.1319,
+              -0.0573
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.162,
+        "maxDist": 2.5,
+        "groundY": -0.0009
+      },
+      "hudDims": [
+        "GLB X: 265.4 mm",
+        "GLB Y: 265.6 mm",
+        "GLB Z: 360.7 mm",
+        "폴리곤: 174,432 tris · 70 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 282 comps · inv=8"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 · 기존 V3 · 후보 V4C 비교",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 · 기존 V3 · 후보 V4C 비교",
+          "real": "assets/PCW-3000/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        },
+        {
+          "key": "sheet_1",
+          "name": "부품 확대 비교 (연료통 경계)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "부품 확대 비교 (연료통 경계)",
+          "real": "assets/PCW-3000/cmp_detail.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 · V3 · V4C 비교 (PCW-3000)",
+      "comparisonLead": "에어필터 측면 흰 연료통과 검은 시동기 경계를 중심으로 동일 카메라 비교한 결과입니다. (등록 RMS 20.3~45.3 px)",
+      "comparisonNotes": [
+        "캡 겹침과 엔진 덮개·숨은 고정점은 실물과 차이가 남습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "에어필터 측면 흰 연료통과 검은 시동기 경계를 중심으로 동일 카메라 비교한 결과입니다. (등록 RMS 20.3~45.3 px)",
+        "raw": null,
+        "s360": "assets/PCW-3000/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 36/36개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 282 comps · inverted=8 · open=41.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "265.4 × 265.6 × 360.7",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "70 메시 / 174,432 tris",
+            "용량 9.71 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "282 comps · inv=8 · open=41",
+            "doubleSided 머티리얼 36/36개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 · 기존 V3 · 후보 V4C 비교",
+            "src": "assets/PCW-3000/cmp_main.jpg"
+          },
+          {
+            "title": "부품 확대 비교 (연료통 경계)",
+            "src": "assets/PCW-3000/cmp_detail.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCW-3000 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "PCW-3000 가솔린 · GPT V4C (V3 대비 흰 연료통 국소 보완판)"
+            ],
+            [
+              "표준 드럼 공칭 지름",
+              "Ø76 mm (로프 접촉 작업면 기준, 외측 턱 제외)"
+            ],
+            [
+              "에어필터 측면 탱크 개선",
+              "불일치 면적 46.5%→41.8% (IoU 53.5%→58.2%), P95 71.0→57.2 px (부분 마스크)"
+            ],
+            [
+              "주의 사항",
+              "PCW-4000 및 배터리식 PCW-3000LI와 혼용 제외"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "탐색 미리보기 참고",
+            "hold",
+            "공개 영상 320×180 탐색 미리보기 확인 (3~4개 점만 검증 가능, 형상 미채택)"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "미적용 (원도 없음)",
+            "hold",
+            "GX35 외형도는 장착 버전 미일치로 치수 미이관"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 282개 컴포넌트 중 음수 체적(inverted) 8개, 열린 엣지 41개 탐지. 머티리얼 36/36개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 282개 컴포넌트 중 음수 체적(inverted) 8개, 열린 엣지 41개 탐지. 머티리얼 36/36개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / PCW-3000 (v3_vs_새후보_실물비교) 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/product/PCW-3000/",
+          "제조사 비주얼 쇼케이스: portablewinch.com/pages/visual-showcase",
+          "제조사 소개 영상: youtube.com/watch?v=xdWxAJzQAzk (참고만)",
+          "GLB SHA-256: 2bd80937f4eb5f4f0f4a596a69042afbd3715acb0144419a42896b40e77696f7",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PCW-3000LI",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "PCW-3000LI",
+      "subtitle": "배터리식 캡스턴 윈치 · Ø76 mm (배터리 별매)",
+      "headerMeta": "Portable Winch PCW-3000LI · GPT v2 (로고·배터리 투명덮개 외관보완)",
+      "cadMini": "공표 외형 308×316×309 mm (순서) · 표준 드럼 Ø76 mm",
+      "family": "엔진윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "v2",
+          "gold": false
+        }
+      ],
+      "keywords": "pcw 3000li battery portable winch 배터리 윈치 캡스턴 76mm gpt v2",
+      "thumb": "assets/PCW-3000LI/thumb.jpg",
+      "glb": "models/PCW-3000LI.glb",
+      "glbBytes": 5219108,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.7459,
+              0.5598,
+              0.9476
+            ],
+            "t": [
+              -0.0041,
+              0.1639,
+              -0.0124
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0041,
+              0.302,
+              0.9701
+            ],
+            "t": [
+              -0.0041,
+              0.1639,
+              -0.0124
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              1.0242,
+              0.3084,
+              -0.0124
+            ],
+            "t": [
+              -0.0041,
+              0.1639,
+              -0.0124
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -1.0325,
+              0.3084,
+              -0.0124
+            ],
+            "t": [
+              -0.0041,
+              0.1639,
+              -0.0124
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0041,
+              0.3403,
+              -1.0132
+            ],
+            "t": [
+              -0.0041,
+              0.1639,
+              -0.0124
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0002,
+              1.0583,
+              0.0499
+            ],
+            "t": [
+              -0.0041,
+              0.1639,
+              -0.0124
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.154,
+        "maxDist": 2.5,
+        "groundY": 0.00735
+      },
+      "hudDims": [
+        "GLB X: 343.2 mm",
+        "GLB Y: 313.1 mm",
+        "GLB Z: 287.1 mm",
+        "폴리곤: 124,132 tris · 48 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 202 comps · inv=1"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "사진 정합 비교 (v2)",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "사진 정합 비교 (v2)",
+          "real": "assets/PCW-3000LI/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "사진 정합 비교 (PCW-3000LI v2)",
+      "comparisonLead": "제조사 스튜디오 컷 01·02·04·05 기준 동일 카메라 비교입니다. (기준점 RMS 약 11.6~31.6 px, 01은 배터리 장착 참고컷)",
+      "comparisonNotes": [
+        "투명 덮개 재질 변경이 불투명 윤곽 지표에 영향을 주므로 정밀도로 해석하지 않습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "제조사 스튜디오 컷 01·02·04·05 기준 동일 카메라 비교입니다. (기준점 RMS 약 11.6~31.6 px, 01은 배터리 장착 참고컷)",
+        "raw": null,
+        "s360": "assets/PCW-3000LI/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 25/25개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 202 comps · inverted=1 · open=14.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "343.2 × 313.1 × 287.1",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "48 메시 / 124,132 tris",
+            "용량 4.98 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "202 comps · inv=1 · open=14",
+            "doubleSided 머티리얼 25/25개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "사진 정합 비교 (v2)",
+            "src": "assets/PCW-3000LI/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCW-3000LI 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "PCW-3000LI · GPT v2 (로고·회색 하우징·투명 보호덮개·빈 슬롯 보완)"
+            ],
+            [
+              "제조사 표기 외형",
+              "308 × 316 × 309 mm (표기 순서, 축 방향 미표기)"
+            ],
+            [
+              "표준 드럼 공칭 지름",
+              "Ø76 mm (로프 접촉 작업면 기준)"
+            ],
+            [
+              "구성 범위",
+              "별도 배터리·충전기 미포함 (본체 단품 외형)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류 (미적용)",
+            "hold",
+            "메모 내 영상 검증 기록 없음"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "미적용 (원도 없음)",
+            "hold",
+            "제조사 제원표 외 완제품 CAD 미확보"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 202개 컴포넌트 중 음수 체적(inverted) 1개, 열린 엣지 14개 탐지. 머티리얼 25/25개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 202개 컴포넌트 중 음수 체적(inverted) 1개, 열린 엣지 14개 탐지. 머티리얼 25/25개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / PCW-3000LI (v2_배터리덮개_외형보강) 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/product/PCW-3000LI/",
+          "제조사 비주얼 쇼케이스: portablewinch.com/pages/visual-showcase",
+          "제조사 제원표: Spec_sheets_EN_PCW3000-Li.pdf",
+          "GLB SHA-256: f8c6f884d2ea2b669be2f3d32cf99a220780b0e4660dd29e9973856d6fb3f14a",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PCH-1000",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "PCH-1000",
+      "subtitle": "인양·견인용 캡스턴 엔진윈치 · Ø57 mm · 19 kg",
+      "headerMeta": "Portable Winch PCH-1000 · 표준 Ø57 mm · 19 kg · GPT 외관 참고본",
+      "cadMini": "공표 외형 505×366×366 mm · 표준 드럼 Ø57 mm (실측 확인)",
+      "family": "엔진윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "pch 1000 portable winch 인양 견인 엔진윈치 57mm gxh50 gpt",
+      "thumb": "assets/PCH-1000/thumb.jpg",
+      "glb": "models/PCH-1000.glb",
+      "glbBytes": 18205904,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.9636,
+              0.6939,
+              1.2883
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              0.0458
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0071,
+              0.3682,
+              1.3738
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              0.0458
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              1.3143,
+              0.3673,
+              0.0458
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              0.0458
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -1.3285,
+              0.3673,
+              0.0458
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              0.0458
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0071,
+              0.423,
+              -1.3235
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              0.0458
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0011,
+              1.8627,
+              0.163
+            ],
+            "t": [
+              -0.0071,
+              0.1816,
+              0.0458
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.273,
+        "maxDist": 3.639,
+        "groundY": 0.00733
+      },
+      "hudDims": [
+        "GLB X: 327.0 mm",
+        "GLB Y: 348.5 mm",
+        "GLB Z: 606.6 mm",
+        "폴리곤: 323,362 tris · 117 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 741 comps · inv=141"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 윤곽 대조",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 윤곽 대조",
+          "real": "assets/PCH-1000/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 윤곽 대조 (PCH-1000)",
+      "comparisonLead": "오라테크 및 제조사 스튜디오 사진 대비 외관 비교판입니다. (원본 보존)",
+      "comparisonNotes": [
+        "연료통·케이스 곡률, 금속 광택, 유연한 제어 줄의 자세, 가려진 후면·내부는 차이가 남습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "오라테크 및 제조사 스튜디오 사진 대비 외관 비교판입니다. (원본 보존)",
+        "raw": null,
+        "s360": "assets/PCH-1000/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 37/37개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 741 comps · inverted=141 · open=86.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "327.0 × 348.5 × 606.6",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "117 메시 / 323,362 tris",
+            "용량 17.36 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "741 comps · inv=141 · open=86",
+            "doubleSided 머티리얼 37/37개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 윤곽 대조",
+            "src": "assets/PCH-1000/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCH-1000 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 브랜드",
+              "PCH-1000 (제조사 표기 PCH1000) · GPT 원본"
+            ],
+            [
+              "제조사 표기 외형",
+              "505 × 366 × 366 mm (매뉴얼 44-0241-R03 p.37, 기준점 미표시)"
+            ],
+            [
+              "표준 드럼 공칭 지름",
+              "Ø57 mm (GLB 내 두 단면 Ø57.0 mm 확인, 선택형 Ø85 mm 제외)"
+            ],
+            [
+              "중량 (공표)",
+              "19 kg (모델 계산값 아님)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "탐색 미리보기 참고",
+            "hold",
+            "공식 영상 공개 탐색 미리보기(0:02~0:37) 상대 위치 참고"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "미적용 (원도 없음)",
+            "hold",
+            "완제품 STEP/외형도 미확보 · 부품 도해만 참고"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 741개 컴포넌트 중 음수 체적(inverted) 141개, 열린 엣지 86개 탐지. 머티리얼 37/37개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 741개 컴포넌트 중 음수 체적(inverted) 141개, 열린 엣지 86개 탐지. 머티리얼 37/37개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / PCH-1000 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/?product=PCH-1000",
+          "제조사 기술표·매뉴얼: PCH1000_SPEC-EN-MET.pdf / 44-0241-R03-Final.pdf",
+          "제조사 영상: youtube.com/watch?v=QVz3yP8sFcI (탐색 미리보기 참고)",
+          "GLB SHA-256: 9871124f65cc927f812456cdcc87b81e4642a793db40a3ede473bad1182e6473",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "APW-6000",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "APW-6000",
+      "subtitle": "배터리식 캡스턴 윈치 · Ø76 mm · 13 kg (배터리 별매)",
+      "headerMeta": "Portable Winch APW-6000 · 배터리 제외 본체 13 kg · Ø76 mm 드럼 · GPT 원본",
+      "cadMini": "공표 외형 396×280×265 mm (순서) · 표준 드럼 Ø76 mm",
+      "family": "전동윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "apw 6000 portable winch 배터리 전동윈치 76mm 캡스턴 gpt",
+      "thumb": "assets/APW-6000/thumb.jpg",
+      "glb": "models/APW-6000.glb",
+      "glbBytes": 9350456,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.6526,
+              0.4755,
+              0.8068
+            ],
+            "t": [
+              -0.0221,
+              0.1194,
+              -0.0568
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              -0.0221,
+              0.2446,
+              0.8337
+            ],
+            "t": [
+              -0.0221,
+              0.1194,
+              -0.0568
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.8583,
+              0.2432,
+              -0.0568
+            ],
+            "t": [
+              -0.0221,
+              0.1194,
+              -0.0568
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.9024,
+              0.2432,
+              -0.0568
+            ],
+            "t": [
+              -0.0221,
+              0.1194,
+              -0.0568
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              -0.0221,
+              0.2811,
+              -0.9735
+            ],
+            "t": [
+              -0.0221,
+              0.1194,
+              -0.0568
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              -0.0168,
+              1.2071,
+              0.0191
+            ],
+            "t": [
+              -0.0221,
+              0.1194,
+              -0.0568
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.175,
+        "maxDist": 2.5,
+        "groundY": -0.00056
+      },
+      "hudDims": [
+        "GLB X: 277.1 mm",
+        "GLB Y: 240.0 mm",
+        "GLB Z: 388.3 mm",
+        "폴리곤: 150,242 tris · 52 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 284 comps · inv=4"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 윤곽 대조",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 윤곽 대조",
+          "real": "assets/APW-6000/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 윤곽 대조 (APW-6000)",
+      "comparisonLead": "오라테크·제조사 사진(훅/드럼/후면 사선/상면)과 3D 외곽 비교판입니다.",
+      "comparisonNotes": [
+        "로프 브레이크 지지 거리, 이중 캠 내측 곡률, 와이어 가이드, 배터리 장착구 내부 단자·깊이는 미검증 근사입니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "오라테크·제조사 사진(훅/드럼/후면 사선/상면)과 3D 외곽 비교판입니다.",
+        "raw": null,
+        "s360": "assets/APW-6000/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 31/31개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 284 comps · inverted=4 · open=18.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "277.1 × 240.0 × 388.3",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "52 메시 / 150,242 tris",
+            "용량 8.92 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "284 comps · inv=4 · open=18",
+            "doubleSided 머티리얼 31/31개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 윤곽 대조",
+            "src": "assets/APW-6000/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "APW-6000 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 브랜드",
+              "APW-6000 (제조사 표기 APW6000) · 본체 단품 (배터리·로프 제외)"
+            ],
+            [
+              "제조사 표기 외형",
+              "396 × 280 × 265 mm (표기 순서, 축/배터리 장착 여부 미명시)"
+            ],
+            [
+              "표준 드럼 공칭 지름",
+              "Ø76 mm (로프 접촉 작업면 기준)"
+            ],
+            [
+              "중량 (공표)",
+              "13 kg (배터리 제외 본체 질량)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "공식 영상 참고",
+            "hold",
+            "제조사 57초 영상 및 유튜브 탐색 미리보기 참고 (장착구 내부 미확인)"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "분해도·도해 참고",
+            "hold",
+            "매뉴얼 p.17·p.21·분해도 결합 방향 참고 (완제품 CAD 없음)"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 284개 컴포넌트 중 음수 체적(inverted) 4개, 열린 엣지 18개 탐지. 머티리얼 31/31개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 284개 컴포넌트 중 음수 체적(inverted) 4개, 열린 엣지 18개 탐지. 머티리얼 31/31개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / APW-6000 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/?product=APW6000",
+          "제조사 기술표·매뉴얼: APW6000_Technical_Data_Sheet.pdf / 44-0333-R00-MANUAL-APW6000-WEB.pdf",
+          "제조사 공식 57초 영상 및 서비스 분해도(Exploded_View_APW6000.jpg)",
+          "GLB SHA-256: 32c6aad83daf540f51c8fd62b52a5367d7ecef0d97f7915004618bf3ef8d686c",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "BHW-2600",
+      "source": "GPT",
+      "brand": "Tiger (쌍용)",
+      "name": "BHW-2600",
+      "subtitle": "브레이크 디스크형 수동윈치 · 드럼 Ø82 mm",
+      "headerMeta": "BHW-2600 (오라테크 국내 전용 도면판) · 수동 윈치 · GPT 원본",
+      "cadMini": "도면 기준: 본체 295 × 폭 295 × 높이 217 mm · 밑판 240×127",
+      "family": "전동윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "bhw 2600 tiger 쌍용타이거 수동윈치 핸드윈치 브레이크 디스크 82mm gpt",
+      "thumb": "assets/BHW-2600/thumb.jpg",
+      "glb": "models/BHW-2600.glb",
+      "glbBytes": 2334980,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.8922,
+              0.4758,
+              0.9605
+            ],
+            "t": [
+              0.1963,
+              0.1085,
+              0.0698
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.1963,
+              0.2344,
+              0.9654
+            ],
+            "t": [
+              0.1963,
+              0.1085,
+              0.0698
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              1.0353,
+              0.2264,
+              0.0698
+            ],
+            "t": [
+              0.1963,
+              0.1085,
+              0.0698
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.6427,
+              0.2264,
+              0.0698
+            ],
+            "t": [
+              0.1963,
+              0.1085,
+              0.0698
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.1963,
+              0.266,
+              -0.8237
+            ],
+            "t": [
+              0.1963,
+              0.1085,
+              0.0698
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.2005,
+              0.971,
+              0.13
+            ],
+            "t": [
+              0.1963,
+              0.1085,
+              0.0698
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.177,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 392.6 mm",
+        "GLB Y: 217.0 mm",
+        "GLB Z: 295.0 mm",
+        "폴리곤: 78,688 tris · 62 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 62 comps · inv=7"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "도면 3방향 · 공용 사진 · 3D 비교",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "도면 3방향 · 공용 사진 · 3D 비교",
+          "real": "assets/BHW-2600/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "도면과 3D 비교 (BHW-2600)",
+      "comparisonLead": "공용 실물 사진 1방향과 오라테크 전용 도면 3방향 비교판입니다. (각 칸 개별 배율)",
+      "comparisonNotes": [
+        "출고 세부 판본·커버 색·판 두께·내부 기어·타공 세부 위치는 전용 실사진/실측 미확정입니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "공용 실물 사진 1방향과 오라테크 전용 도면 3방향 비교판입니다. (각 칸 개별 배율)",
+        "raw": null,
+        "s360": "assets/BHW-2600/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 12/12개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 62 comps · inverted=7 · open=13.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "392.6 × 217.0 × 295.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "62 메시 / 78,688 tris",
+            "용량 2.23 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "62 comps · inv=7 · open=13",
+            "doubleSided 머티리얼 12/12개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "도면 3방향 · 공용 사진 · 3D 비교",
+            "src": "assets/BHW-2600/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "BHW-2600 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 분류",
+              "BHW-2600 · 브레이크 디스크형 수동윈치 (오라테크 도면 295/295/100 판본)"
+            ],
+            [
+              "받침 바닥 / 본체 길이",
+              "240 × 127 mm / 손잡이 제외 295 mm"
+            ],
+            [
+              "높이 / 드럼 축 높이",
+              "플랜지 상단 217 mm / 축 중심 120 mm"
+            ],
+            [
+              "드럼 / 크랭크 / 그립",
+              "코어 Ø82 · 명목 폭 65 / 축간 320 / 그립 100 mm"
+            ],
+            [
+              "판본 구분",
+              "해외 Tiger·쌍용 포스터(폭 303.3·그립 109) 수치는 혼용 제외"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "썸네일 참고",
+            "hold",
+            "수입사 BHW 계열 영상 썸네일·미리보기 3장 외관 참고만"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "국내 도면 기반",
+            "pass",
+            "오라테크 전용 3면도 이미지 치수 기준 반영 (수평 전시 자세)"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 62개 컴포넌트 중 음수 체적(inverted) 7개, 열린 엣지 13개 탐지. 머티리얼 12/12개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 62개 컴포넌트 중 음수 체적(inverted) 7개, 열린 엣지 13개 탐지. 머티리얼 12/12개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / BHW-2600 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품·전용 도면: orawinch.co.kr/?product=BHW-2600 (dt_d1b39c1ae8c9.jpg)",
+          "BHW 계열 공용 사진: dt_5150fb34852a.jpg (재질·색 참고 전용)",
+          "GLB SHA-256: b8980b10f62e94f4b982347a3145c7ab6580af654cb85407730a81ac1a500516",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "DL3500B",
+      "source": "GPT",
+      "brand": "Dutton-Lainson",
+      "name": "DL3500B",
+      "subtitle": "국내 갈색 사진·도면판 수동윈치 (ORA-066)",
+      "headerMeta": "DL3500B (국내 갈색 도면판 · ORA-066) · 수동 윈치 · GPT 원본",
+      "cadMini": "도면 기준: 본체 263.5 × 폭 349.3 × 높이 177.8 mm · 밑판 141.3",
+      "family": "전동윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "dl3500b dl 3500b dutton lainson ora-066 수동윈치 핸드윈치 브레이크 gpt",
+      "thumb": "assets/DL3500B/thumb.jpg",
+      "glb": "models/DL3500B.glb",
+      "glbBytes": 3236292,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.8721,
+              0.5445,
+              1.0403
+            ],
+            "t": [
+              0.1312,
+              0.1535,
+              0.092
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.1312,
+              0.2966,
+              1.1106
+            ],
+            "t": [
+              0.1312,
+              0.1535,
+              0.092
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              1.0789,
+              0.2867,
+              0.092
+            ],
+            "t": [
+              0.1312,
+              0.1535,
+              0.092
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.8165,
+              0.2867,
+              0.092
+            ],
+            "t": [
+              0.1312,
+              0.1535,
+              0.092
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.1312,
+              0.3371,
+              -0.9495
+            ],
+            "t": [
+              0.1312,
+              0.1535,
+              0.092
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.1363,
+              1.1922,
+              0.1644
+            ],
+            "t": [
+              0.1312,
+              0.1535,
+              0.092
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.157,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 262.4 mm",
+        "GLB Y: 307.0 mm",
+        "GLB Z: 349.3 mm",
+        "폴리곤: 113,762 tris · 48 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 46 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "도면 · 실물 · 3D 비교",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "도면 · 실물 · 3D 비교",
+          "real": "assets/DL3500B/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "도면과 실물 비교 (DL3500B)",
+      "comparisonLead": "국내 단독 갈색 사진 및 전용 치수도와 GPT 3D 모델 비교판입니다.",
+      "comparisonNotes": [
+        "기어 톱니 수·잇형·마감색·스티커 작은 글씨·내부 기구·판 두께는 미확인입니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "국내 단독 갈색 사진 및 전용 치수도와 GPT 3D 모델 비교판입니다.",
+        "raw": null,
+        "s360": "assets/DL3500B/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 7/7개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 46 comps · inverted=0 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "262.4 × 307.0 × 349.3",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "48 메시 / 113,762 tris",
+            "용량 3.09 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "46 comps · inv=0 · open=0",
+            "doubleSided 머티리얼 7/7개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "도면 · 실물 · 3D 비교",
+            "src": "assets/DL3500B/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "DL3500B 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 코드",
+              "DUTTON DL-3500B (ORA-066) · 국내 갈색 도면판"
+            ],
+            [
+              "도면 치수 (mm)",
+              "본체 높이 177.8 / 손잡이 포함 폭 349.3 / 본체 길이 263.5 (모델 262.4, -1.1 mm)"
+            ],
+            [
+              "밑판 / 크랭크",
+              "밑판 폭 141.3 / 회전축~그립 중심축 241.3 / 원형 2홀(Ø간격 44.5) + 장공 5개"
+            ],
+            [
+              "판본 주의",
+              "현행 해외 DD_DL3500B 도면과 치수·재질 상이하여 미혼용"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류 (미적용)",
+            "hold",
+            "메모 내 영상 검증 기록 없음"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "국내 치수도 기반",
+            "pass",
+            "오라테크 국내 전용 치수도 반영 (위상 inv=0, open=0)"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "양호 (inv=0)",
+            "pass",
+            "원본 GPT GLB 읽기 전용 위상 감사: 46개 컴포넌트 중 inverted=0, open=0. (단, 머티리얼 7/7개 doubleSided 설정)"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "PASS",
+            "원본 GPT GLB 읽기 전용 위상 감사: 46개 컴포넌트 중 inverted=0, open=0. (단, 머티리얼 7/7개 doubleSided 설정)"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / DL3500B 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/?product=DUTTON_DL-3500B",
+          "국내 상세 원본 사진(dt_64719424bd07.jpg) 및 전용 치수도(dt_dfdee5f90ea9.jpg)",
+          "GLB SHA-256: 72230d8919e6aa94de1d769aa937830c332e866b180f341c38c12516f4de674f",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "CQE-12R",
+      "source": "GPT",
+      "brand": "EP (국내 구자료)",
+      "name": "CQE-12R",
+      "subtitle": "리치형 전동 스태커 · 1,200 kg · 양정 2,700 mm",
+      "headerMeta": "CQE-12R (국내 구자료형 · 1.2 t / 2,700 mm) · 정지 외형 미리보기 · GPT 원본",
+      "cadMini": "제원표: h1 1,915 / h3 2,700 / L1 2,312 / 포크 40×100×1,070 mm",
+      "family": "호이스트·리프트",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "cqe 12r 1200kg 2700mm ep 스태커 리치스태커 지게차 리프트 gpt",
+      "thumb": "assets/CQE-12R/thumb.jpg",
+      "glb": "models/CQE-12R.glb",
+      "glbBytes": 3794824,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              5.3809,
+              3.2999,
+              5.6809
+            ],
+            "t": [
+              0.9425,
+              0.9575,
+              0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.9425,
+              1.7657,
+              5.7509
+            ],
+            "t": [
+              0.9425,
+              0.9575,
+              0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              7.7545,
+              1.9149,
+              0.0
+            ],
+            "t": [
+              0.9425,
+              0.9575,
+              0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -5.8694,
+              1.9149,
+              0.0
+            ],
+            "t": [
+              0.9425,
+              0.9575,
+              0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.9425,
+              1.9712,
+              -5.7491
+            ],
+            "t": [
+              0.9425,
+              0.9575,
+              0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.9727,
+              7.1412,
+              0.4314
+            ],
+            "t": [
+              0.9425,
+              0.9575,
+              0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 1.233,
+        "maxDist": 16.433,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 2738.9 mm",
+        "GLB Y: 1915.0 mm",
+        "GLB Z: 988.0 mm",
+        "폴리곤: 96,926 tris · 188 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 482 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 · 외형도 · 3D 대조",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 · 외형도 · 3D 대조",
+          "real": "assets/CQE-12R/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 · 도면 대조 (CQE-12R)",
+      "comparisonLead": "국내 구자료 사진판·외형도와 GPT 3D 모델(마스트 내림, 발판 펼침) 비교판입니다.",
+      "comparisonNotes": [
+        "절곡 반경·판 두께·유압/배터리/베어링 내부·작동 궤적·설치 여유는 미검증입니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "국내 구자료 사진판·외형도와 GPT 3D 모델(마스트 내림, 발판 펼침) 비교판입니다.",
+        "raw": null,
+        "s360": "assets/CQE-12R/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 12/12개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 482 comps · inverted=0 · open=18.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "2738.9 × 1915.0 × 988.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "188 메시 / 96,926 tris",
+            "용량 3.62 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "482 comps · inv=0 · open=18",
+            "doubleSided 머티리얼 12/12개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 · 외형도 · 3D 대조",
+            "src": "assets/CQE-12R/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "CQE-12R 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 판본",
+              "CQE-12R · 오라테크 국내 구자료 1,200 kg / 2,700 mm 양정형"
+            ],
+            [
+              "높이 (표기)",
+              "마스트 내림 h1=1,915 mm / 최대 양정 h3=2,700 mm (모델은 마스트 내림 자세)"
+            ],
+            [
+              "폭 · 길이 (표기)",
+              "b1/b2=850/988 / 지지발 내폭 b4=698 / y=1,310 / 후퇴 L1=2,312 mm"
+            ],
+            [
+              "포크 규격",
+              "40 × 100 × 1,070 mm (단일 자세 표현)"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류 (미적용)",
+            "hold",
+            "메모 내 영상 검증 기록 없음"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "국내 외형도 참고",
+            "hold",
+            "국내 전용 외형도·제원표 참고 (현행 납품품 CQD-15S·EP 3,000 mm 미혼용)"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 482개 컴포넌트 중 음수 체적(inverted) 0개, 열린 엣지 18개 탐지. 머티리얼 12/12개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 482개 컴포넌트 중 음수 체적(inverted) 0개, 열린 엣지 18개 탐지. 머티리얼 12/12개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / CQE-12R 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/?product=CQE-12R",
+          "국내 상세 사진판(dt_cf1d715049e9.jpg) · 외형도(dt_1a1a68bf6e1f.jpg) · 제원표(dt_3c260ad11e8d.jpg)",
+          "GLB SHA-256: 26cb695f6c04d28e76ab91a7448de0cf0458fbf08d216b9e8103b0a730656028",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "ES12-12CS",
+      "source": "GPT",
+      "brand": "EP (국내 등록형)",
+      "name": "ES12-12CS",
+      "subtitle": "전동 카운터 발란스 스태커 · 1.2 t (손잡이 보정판)",
+      "headerMeta": "ES12-12CS · GPT 손잡이 보정판 (세운 조작 손잡이 반영) · 외관 검토 전용",
+      "cadMini": "제원표: L1 2,808 / L2 1,738 / h1 2,110 / 포크 40×100×1,070 mm",
+      "family": "호이스트·리프트",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "손잡이보정",
+          "gold": false
+        }
+      ],
+      "keywords": "es12 12cs es12-12cs 카운터발란스 스태커 지게차 리프트 gpt 손잡이보정",
+      "thumb": "assets/ES12-12CS/thumb.jpg",
+      "glb": "models/ES12-12CS.glb",
+      "glbBytes": 2674244,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              6.0726,
+              3.6334,
+              6.2533
+            ],
+            "t": [
+              1.187,
+              1.055,
+              0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              1.187,
+              1.992,
+              6.6668
+            ],
+            "t": [
+              1.187,
+              1.055,
+              0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              8.8756,
+              2.1356,
+              0.0
+            ],
+            "t": [
+              1.187,
+              1.055,
+              0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -6.5016,
+              2.1356,
+              0.0
+            ],
+            "t": [
+              1.187,
+              1.055,
+              0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              1.187,
+              2.2299,
+              -6.6634
+            ],
+            "t": [
+              1.187,
+              1.055,
+              0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              1.2223,
+              8.286,
+              0.5044
+            ],
+            "t": [
+              1.187,
+              1.055,
+              0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 1.459,
+        "maxDist": 19.452,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 3242.0 mm",
+        "GLB Y: 2110.0 mm",
+        "GLB Z: 905.0 mm",
+        "폴리곤: 68,428 tris · 178 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 814 comps · inv=515"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 · 도면 · 3D 대조",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 · 도면 · 3D 대조",
+          "real": "assets/ES12-12CS/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        },
+        {
+          "key": "sheet_1",
+          "name": "조작 손잡이 수정 전후",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "조작 손잡이 수정 전후",
+          "real": "assets/ES12-12CS/cmp_detail.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물·도면 대조 및 조작 손잡이 수정 전후 (ES12-12CS)",
+      "comparisonLead": "국내 등록 실사·도면 비교판 및 조작 손잡이(세운 자세) 수정 전후 비교판입니다.",
+      "comparisonNotes": [
+        "주의: 원본 GLB 위상 감사에서 814개 중 515개 음수 체적(doubleSided 마스킹)이 탐지되었습니다. 화면 표시는 유지되나 정밀 솔리드 CAD 용도로 사용할 수 없습니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "국내 등록 실사·도면 비교판 및 조작 손잡이(세운 자세) 수정 전후 비교판입니다.",
+        "raw": null,
+        "s360": "assets/ES12-12CS/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 14/14개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 814 comps · inverted=515 · open=391.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "3242.0 × 2110.0 × 905.0",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "178 메시 / 68,428 tris",
+            "용량 2.55 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "814 comps · inv=515 · open=391",
+            "doubleSided 머티리얼 14/14개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 · 도면 · 3D 대조",
+            "src": "assets/ES12-12CS/cmp_main.jpg"
+          },
+          {
+            "title": "조작 손잡이 수정 전후",
+            "src": "assets/ES12-12CS/cmp_detail.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "ES12-12CS 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 버전",
+              "ES12-12CS 전동 카운터 발란스 스태커 · GPT 손잡이 보정판"
+            ],
+            [
+              "차체 길이 (표기)",
+              "L1=2,808 / L2=1,738 mm (뒷발판은 L1 경계 밖 → GLB 전체폭과 구분)"
+            ],
+            [
+              "높이 (표기)",
+              "h1=2,110 mm (마스트 내림) / h3=3,270 / h4=4,185 mm"
+            ],
+            [
+              "포크 · 캐리지 · 바퀴",
+              "포크 40×100×1,070 (외폭 200~760) · 캐리지 800 · 앞 Ø254×102 / 뒤 Ø230×75"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류 (미적용)",
+            "hold",
+            "메모 내 영상 검증 기록 없음"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "국내 측면·평면도 참고",
+            "hold",
+            "오라테크 등록 도면 참고 (해외 EP 구/신판 전장 미혼용)"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "주의 (미수정)",
+            "hold",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 814개 컴포넌트 중 음수 체적(inverted) 515개, 열린 엣지 391개 탐지. 머티리얼 14/14개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "참고",
+            "원본 GPT GLB 보존(미수정). 위상 감사 결과 814개 컴포넌트 중 음수 체적(inverted) 515개, 열린 엣지 391개 탐지. 머티리얼 14/14개가 doubleSided로 설정되어 일반 화면에는 양면 표시됨."
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / ES12-12CS (손잡이_보정판) 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 등록 제원(dt_64baeb7b05bf.jpg) · 실사(dt_1d82aa62f0dd.jpg) · 도면(dt_819f53716f94.jpg)",
+          "출처 폴더: ES12-12CS > 손잡이_보정판",
+          "GLB SHA-256: 62cdba0880dad2bfc07e512f1b45c5366579ed8f6658830077052f70bda00016",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "PCA-1274",
+      "source": "GPT",
+      "brand": "Portable Winch",
+      "name": "PCA-1274",
+      "subtitle": "단식 스윙사이드 풀리 (시브 Ø100 mm · 폐쇄 자세)",
+      "headerMeta": "Portable Winch PCA-1274 · 단식 스윙사이드 풀리 · Ø100 mm 시브 · GPT 원본",
+      "cadMini": "공표 외형 105×196×52.5 mm · 단일 시브 Ø100 mm",
+      "family": "호이스트·리프트",
+      "badges": [
+        {
+          "label": "GPT",
+          "gold": false
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "pca 1274 portable winch pulley 풀리 스내치블럭 도르래 시브 100mm gpt",
+      "thumb": "assets/PCA-1274/thumb.jpg",
+      "glb": "models/PCA-1274.glb",
+      "glbBytes": 1129092,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "사선 기본",
+            "p": [
+              0.3509,
+              0.2832,
+              0.4492
+            ],
+            "t": [
+              0,
+              0.098,
+              0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면 (+Z)",
+            "p": [
+              0.0,
+              0.1698,
+              0.5112
+            ],
+            "t": [
+              0,
+              0.098,
+              0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측 (+X)",
+            "p": [
+              0.5541,
+              0.1759,
+              0.0
+            ],
+            "t": [
+              0,
+              0.098,
+              0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측 (-X)",
+            "p": [
+              -0.5541,
+              0.1759,
+              0.0
+            ],
+            "t": [
+              0,
+              0.098,
+              0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면 (-Z)",
+            "p": [
+              0.0,
+              0.1885,
+              -0.5133
+            ],
+            "t": [
+              0,
+              0.098,
+              0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상면 (+Y)",
+            "p": [
+              0.0015,
+              0.3977,
+              0.0209
+            ],
+            "t": [
+              0,
+              0.098,
+              0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.088,
+        "maxDist": 2.5,
+        "groundY": 0
+      },
+      "hudDims": [
+        "GLB X: 105.0 mm",
+        "GLB Y: 196.0 mm",
+        "GLB Z: 52.5 mm",
+        "폴리곤: 36,932 tris · 9 메시",
+        "제작 출처: GPT (통합뷰어 무편집 수록)",
+        "위상: 16 comps · inv=0"
+      ],
+      "comparisons": [
+        {
+          "key": "sheet_0",
+          "name": "실물 · 매뉴얼 도면 · 3D 대조",
+          "iou": "별도 대조판",
+          "p95": "메모 참고",
+          "mean": "2D 참고",
+          "realLabel": "실물 · 매뉴얼 도면 · 3D 대조",
+          "real": "assets/PCA-1274/cmp_main.jpg",
+          "agy": null,
+          "ov": null,
+          "existing": null,
+          "sheetOnly": true
+        }
+      ],
+      "comparisonTitle": "실물 · 도면 대조 (PCA-1274)",
+      "comparisonLead": "공식 SKU 사진(후판 열림 참고 자세)과 폐쇄 GLB 기반 비교판입니다.",
+      "comparisonNotes": [
+        "설치·제작·하중 판정용이 아닌 외관 참고 모델입니다.",
+        "본 항목은 Google Drive '1차_다각도사진_우선' 폴더의 GPT 제작 원본 GLB 및 비교판을 수정 없이 통합 뷰어에 수록한 것입니다.",
+        "외관 비교 전용 자료이며 설치·체결·가공용 CAD가 아닙니다. 2D 픽셀 비교는 3D 물리 계측 결과가 아닙니다."
+      ],
+      "cad": {
+        "overlay": null,
+        "overlayLead": "공식 SKU 사진(후판 열림 참고 자세)과 폐쇄 GLB 기반 비교판입니다.",
+        "raw": null,
+        "s360": "assets/PCA-1274/s360.jpg",
+        "closeup": null,
+        "backface": null,
+        "backfaceLead": "원본 GPT GLB는 머티리얼 4/4개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 16 comps · inverted=0 · open=0.",
+        "dimRows": [
+          [
+            "GLB 외접 크기 (X × Y × Z)",
+            "제원표·메모 참고",
+            "105.0 × 196.0 × 52.5",
+            "※ 공표 외형 치수와 축/기준점 일치 미검증"
+          ],
+          [
+            "메시 / 삼각형 수",
+            "-",
+            "9 메시 / 36,932 tris",
+            "용량 1.08 MB"
+          ],
+          [
+            "위상 감사 (읽기 전용)",
+            "inv=0 / open=0 목표",
+            "16 comps · inv=0 · open=0",
+            "doubleSided 머티리얼 4/4개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 · 매뉴얼 도면 · 3D 대조",
+            "src": "assets/PCA-1274/cmp_main.jpg"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "PCA-1274 주요 사양 및 자료 범위 (GPT 원본 메모 요약)",
+          "headers": null,
+          "rows": [
+            [
+              "모델명 / 품종",
+              "PCA-1274 · 단식 스윙사이드 풀리 (GLB는 폐쇄 자세)"
+            ],
+            [
+              "제조사 공표 치수",
+              "105 × 196 × 52.5 mm (단일 시브 Ø100 mm, 복식 1273/1283 미혼용)"
+            ],
+            [
+              "형상 범위",
+              "측판 관통형 고정구 2개·단일 시브·비관통 간격 확인 (위상 inv=0, open=0)"
+            ],
+            [
+              "미확인 범위",
+              "축 직경, 로프 홈 단면, 측판 두께/절곡R, 후면 체결·나사산은 개략 표현"
+            ]
+          ],
+          "note": "본 3D 모델은 GPT 제작 외관 참고본으로, 현장 설치·체결·구조·가공용 CAD로 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 공식·실물 사진 확보",
+            "적용",
+            "pass",
+            "드라이브 GPT 원본 메모 내 출처 사진 기반 비교판 수록"
+          ],
+          [
+            "② 영상 깊이 검증",
+            "보류 (제외)",
+            "hold",
+            "공식 공동영상은 개별 장면 미확정으로 형상 근거 제외"
+          ],
+          [
+            "③ 공식 도면/CAD·부분 실측",
+            "매뉴얼 벡터 추적",
+            "pass",
+            "매뉴얼 p.2 PCA-1274 전용 열 벡터 외곽선 추적 반영"
+          ],
+          [
+            "④ 위상·양면 머티리얼 감사",
+            "양호 (inv=0)",
+            "pass",
+            "원본 GPT GLB 읽기 전용 위상 감사: 16개 컴포넌트 중 inverted=0, open=0. (단, 머티리얼 4/4개 doubleSided 설정)"
+          ]
+        ],
+        "reviews": [
+          [
+            "AGY 통합 수록 감사 (읽기 전용)",
+            "PASS",
+            "원본 GPT GLB 읽기 전용 위상 감사: 16개 컴포넌트 중 inverted=0, open=0. (단, 머티리얼 4/4개 doubleSided 설정)"
+          ],
+          [
+            "제작 출처",
+            "GPT",
+            "Google Drive 1차_다각도사진_우선 / PCA-1274 원본 수록"
+          ]
+        ],
+        "sources": [
+          "오라테크 제품: orawinch.co.kr/?product=PCA-1274",
+          "제조사 매뉴얼 p.2: UG_PCA-1273_1274_1275_1283_R00.pdf",
+          "제조사 exact SKU 사진: PCA-1274.png",
+          "GLB SHA-256: 81baa069110e9818c97528652e0aa8063405089c11a94b402109aac5c37fb5b4",
+          "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
         ]
       }
     }

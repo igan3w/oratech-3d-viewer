@@ -73,13 +73,13 @@
   }
   .wf-head { padding: 14px 14px 10px; border-bottom: 1px solid #e3e8e7; }
   .wf-families {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px;
     padding: 4px; border-radius: 9px; background: #f1f4f3; margin-bottom: 10px;
   }
   .wf-family {
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    border: 0; border-radius: 6px; min-height: 44px; padding: 3px;
-    background: transparent; color: #41554e; font-size: 0.8rem; font-weight: 700;
+    border: 0; border-radius: 6px; min-height: 44px; padding: 3px 2px;
+    background: transparent; color: #41554e; font-size: 0.72rem; font-weight: 700; white-space: nowrap;
   }
   .wf-family .wf-num { font-size: 0.72rem; font-weight: 600; opacity: 0.85; }
   .wf-family[aria-pressed="true"] { background: #1c3530; color: #fff; }
@@ -115,9 +115,11 @@
   .wf-badges { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
   .wf-badge { font-size: 0.68rem; font-weight: 750; padding: 1px 6px; border-radius: 4px; background: #edf1f1; color: #2d3e3d; }
   .wf-badge.gold { background: var(--gold); color: #142221; }
+  .wf-badge.agy { background: #1c3d35; color: #8af0c9; }
+  .wf-badge.gpt { background: #e8eef7; color: #24426b; border: 1px solid #cdd8ea; }
   .wf-roadmap {
     padding: 11px 14px; border-top: 1px solid #e3e8e7; background: #f8faf9;
-    font-size: 0.75rem; line-height: 1.48; color: #475856;
+    font-size: 0.75rem; line-height: 1.48; color: #475856; word-break: keep-all;
   }
   .wf-roadmap strong { color: var(--ink); }
   .mob-backdrop { display: none; }
@@ -289,6 +291,7 @@
     .foot {
       font-size: 0.64rem; line-height: 1.35; padding: 5px 10px;
       white-space: normal; overflow: visible; text-overflow: clip; flex-wrap: wrap;
+      word-break: keep-all;
     }
     .foot-right { display: none; }
   }
@@ -299,7 +302,7 @@
     .brand-word { font-size: 0.92rem; }
     .mast-actions { gap: 5px; flex-shrink: 0; }
     .mast-btn { padding: 5px 8px; font-size: 0.78rem; white-space: nowrap; }
-    .wr-tabs button { padding: 6px 10px; font-size: 0.8rem; }
+    .wr-tabs button { padding: 6px 7px; font-size: 0.74rem; }
     .wr-cat { font-size: 0.76rem; }
   }
 </style>
@@ -339,8 +342,9 @@
       <div class="wf-head">
         <div class="wf-families" role="group" aria-label="제품군 필터">
           <button type="button" class="wf-family" data-fam="all" aria-pressed="true">전체<span class="wf-num" id="cnt-all">0</span></button>
-          <button type="button" class="wf-family" data-fam="전동윈치" aria-pressed="false">전동윈치<span class="wf-num" id="cnt-winch">0</span></button>
-          <button type="button" class="wf-family" data-fam="체인호이스트" aria-pressed="false">호이스트<span class="wf-num" id="cnt-hoist">0</span></button>
+          <button type="button" class="wf-family" data-fam="엔진윈치" aria-pressed="false">엔진윈치<span class="wf-num" id="cnt-eng">0</span></button>
+          <button type="button" class="wf-family" data-fam="전동윈치" aria-pressed="false">전동·수동<span class="wf-num" id="cnt-winch">0</span></button>
+          <button type="button" class="wf-family" data-fam="호이스트기타" aria-pressed="false">호이스트<span class="wf-num" id="cnt-hoist">0</span></button>
         </div>
         <div class="wf-query">
           <span aria-hidden="true">🔎</span>
@@ -354,7 +358,7 @@
       <div class="wf-results"><ul class="wf-list" id="catalog-list"></ul></div>
       <div class="wf-roadmap">
         <strong>오라테크 3D 외관 검토 카탈로그</strong><br>
-        검수 완료된 모델이 이곳에 순차 추가됩니다. 모바일에서는 상단 <b>목록</b> 버튼으로 모델을 바꿀 수 있습니다.
+        <span id="src-summary">AGY · GPT 모델 수록</span> · DSS-0.5S GPT 원본은 해당 모델 3자 비교 탭에 포함됩니다.
       </div>
     </aside>
 
@@ -389,7 +393,7 @@
           <aside class="hud-left" aria-label="3D 시점 제어">
             <div class="hud-sec">표준 시점 프리셋</div>
             <div class="hud-grid" id="hud-presets"></div>
-            <div class="hud-sec">핵심 부품 확대 포커스</div>
+            <div class="hud-sec" id="hud-focus-sec">핵심 부품 확대 포커스</div>
             <div class="hud-col" id="hud-focus"></div>
             <div class="hud-sec">표시 제어</div>
             <div class="hud-grid">
@@ -406,10 +410,11 @@
         <section class="panel" id="tab-cmp" hidden>
           <div class="sheet-wrap">
             <div class="card">
-              <h2>실물 사진 vs 3D 잠금 카메라 비교</h2>
+              <h2 id="cmp-title">실물 사진 vs 3D 잠금 카메라 비교</h2>
               <div class="notice-box" style="margin-bottom:10px">
-                <strong>안내:</strong> 아래 오차 수치는 <strong>2D 픽셀 실루엣 비교</strong>이며 3D 물리 계측 결과가 아닙니다. 외관 검수 참고용이며 설치·가공용 CAD로 사용할 수 없습니다.
+                <strong>안내:</strong> 아래 비교 자료는 <strong>2D 시각/실루엣 참고</strong>이며 3D 물리 계측 결과가 아닙니다. 외관 검수 참고용이며 설치·가공용 CAD로 사용할 수 없습니다.
               </div>
+              <p class="lead" id="cmp-lead" hidden></p>
               <div class="cmp-bar" id="cmp-bar"></div>
               <div class="cmp-kpi" id="cmp-kpi"></div>
               <div id="cmp-side-view" class="cmp-side"></div>
@@ -596,16 +601,27 @@ function applyWireframe() {
   });
 }
 
+function inFam(it, fam) {
+  if (fam === "all") return true;
+  if (fam === "호이스트기타") return it.family === "체인호이스트" || it.family === "호이스트·리프트";
+  return it.family === fam;
+}
+
 function renderCatalog() {
   const q = document.getElementById("search-box").value.trim().toLowerCase();
   const list = document.getElementById("catalog-list");
   document.getElementById("cnt-all").textContent = CATALOG.length;
-  document.getElementById("cnt-winch").textContent = CATALOG.filter(x => x.family === "전동윈치").length;
-  document.getElementById("cnt-hoist").textContent = CATALOG.filter(x => x.family === "체인호이스트").length;
+  document.getElementById("cnt-eng").textContent = CATALOG.filter(x => inFam(x, "엔진윈치")).length;
+  document.getElementById("cnt-winch").textContent = CATALOG.filter(x => inFam(x, "전동윈치")).length;
+  document.getElementById("cnt-hoist").textContent = CATALOG.filter(x => inFam(x, "호이스트기타")).length;
+  const agyN = CATALOG.filter(x => x.source !== "GPT").length;
+  const gptN = CATALOG.filter(x => x.source === "GPT").length;
+  const sumEl = document.getElementById("src-summary");
+  if (sumEl) sumEl.textContent = `AGY ${agyN}종 · GPT ${gptN}종`;
   const filtered = CATALOG.filter(it => {
-    if (activeFam !== "all" && it.family !== activeFam) return false;
+    if (!inFam(it, activeFam)) return false;
     if (!q) return true;
-    return (it.name + " " + it.subtitle + " " + it.brand + " " + (it.keywords || "")).toLowerCase().includes(q);
+    return (it.name + " " + it.subtitle + " " + it.brand + " " + (it.source || "AGY") + " " + (it.keywords || "")).toLowerCase().includes(q);
   });
   document.getElementById("summary-txt").textContent = `검색 결과 ${filtered.length}개 / 전체 ${CATALOG.length}개`;
   list.innerHTML = filtered.length ? filtered.map(it => `
@@ -616,7 +632,10 @@ function renderCatalog() {
           <span class="wf-model" style="display:block">${esc(it.name)}</span>
           <span class="wf-sub" style="display:block">${esc(it.subtitle)}</span>
           <span class="wf-badges">
-            ${(it.badges || []).map(b => `<span class="wf-badge ${b.gold ? "gold" : ""}">${esc(b.label)}</span>`).join("")}
+            ${(it.badges || []).map(b => {
+              const cls = b.kind === "agy" ? "agy" : (b.label === "GPT" ? "gpt" : (b.gold ? "gold" : ""));
+              return `<span class="wf-badge ${cls}">${esc(b.label)}</span>`;
+            }).join("")}
           </span>
         </span>
       </button>
@@ -633,6 +652,13 @@ function renderCatalog() {
 
 function renderComparisons(m) {
   const bar = document.getElementById("cmp-bar");
+  const titleEl = document.getElementById("cmp-title");
+  const leadEl = document.getElementById("cmp-lead");
+  if (titleEl) titleEl.textContent = m.comparisonTitle || "실물 사진 vs 3D 잠금 카메라 비교";
+  if (leadEl) {
+    if (m.comparisonLead) { leadEl.textContent = m.comparisonLead; leadEl.hidden = false; }
+    else { leadEl.textContent = ""; leadEl.hidden = true; }
+  }
   const comps = m.comparisons || [];
   if (!comps.length) {
     bar.innerHTML = "";
@@ -642,11 +668,13 @@ function renderComparisons(m) {
     return;
   }
   if (cmpSrcIdx >= comps.length) cmpSrcIdx = 0;
+  const d = comps[cmpSrcIdx];
+  const isSheetOnly = Boolean(d.sheetOnly);
   bar.innerHTML =
-    comps.map((c, i) => `<button type="button" data-src="${i}" aria-pressed="${i === cmpSrcIdx}">${esc(c.name)}</button>`).join("") +
-    `<span style="flex:1"></span>` +
-    [["side","나란히"],["blend","투명 겹쳐보기"],["split","좌우 분할"],["ov","오차 윤곽선"]]
-      .map(([k, lbl]) => `<button type="button" data-mode="${k}" aria-pressed="${cmpMode === k}">${lbl}</button>`).join("");
+    (comps.length > 1 || !isSheetOnly ? comps.map((c, i) => `<button type="button" data-src="${i}" aria-pressed="${i === cmpSrcIdx}">${esc(c.name)}</button>`).join("") : "") +
+    (!isSheetOnly ? `<span style="flex:1"></span>` +
+      [["side","나란히"],["blend","투명 겹쳐보기"],["split","좌우 분할"],["ov","오차 윤곽선"]]
+        .map(([k, lbl]) => `<button type="button" data-mode="${k}" aria-pressed="${cmpMode === k}">${lbl}</button>`).join("") : "");
 
   bar.querySelectorAll("button[data-src]").forEach(b => b.addEventListener("click", () => {
     cmpSrcIdx = Number(b.dataset.src);
@@ -657,13 +685,19 @@ function renderComparisons(m) {
     renderComparisons(m);
   }));
 
-  const d = comps[cmpSrcIdx];
-  document.getElementById("cmp-kpi").innerHTML = `
-    <div class="kpi">선택 뷰<strong>${esc(d.name)}</strong></div>
-    <div class="kpi">실루엣 IoU<strong>${esc(d.iou)}</strong></div>
-    <div class="kpi">P95 경계 오차<strong>${esc(d.p95)}</strong></div>
-    <div class="kpi">평균 경계 오차<strong>${esc(d.mean)}</strong></div>` +
-    (d.existingNote ? `<div class="kpi">기존 대비<strong>${esc(d.existingNote)}</strong></div>` : "");
+  const kpiEl = document.getElementById("cmp-kpi");
+  if (isSheetOnly) {
+    kpiEl.innerHTML = "";
+    kpiEl.hidden = true;
+  } else {
+    kpiEl.hidden = false;
+    kpiEl.innerHTML = `
+      <div class="kpi">선택 뷰<strong>${esc(d.name)}</strong></div>
+      <div class="kpi">실루엣 IoU<strong>${esc(d.iou)}</strong></div>
+      <div class="kpi">P95 경계 오차<strong>${esc(d.p95)}</strong></div>
+      <div class="kpi">평균 경계 오차<strong>${esc(d.mean)}</strong></div>` +
+      (d.existingNote ? `<div class="kpi">기존 대비<strong>${esc(d.existingNote)}</strong></div>` : "");
+  }
 
   const sideEl = document.getElementById("cmp-side-view");
   const intEl = document.getElementById("cmp-interactive");
@@ -675,57 +709,88 @@ function renderComparisons(m) {
   const v = Number(rng.value);
   val.textContent = v + "%";
 
-  const figs = [];
-  if (d.real) figs.push(`<figure><figcaption>${esc(d.realLabel || "실물 기준")}</figcaption><img src="${esc(d.real)}" alt="실물 기준"></figure>`);
-  if (d.existing) figs.push(`<figure><figcaption>${esc(d.existingLabel || "기존 3D")}</figcaption><img src="${esc(d.existing)}" alt="기존 3D"></figure>`);
-  if (d.agy) figs.push(`<figure><figcaption>${esc(d.agyLabel || "AGY 신규 3D")}</figcaption><img src="${esc(d.agy)}" alt="AGY 3D"></figure>`);
-  if (d.ov) figs.push(`<figure><figcaption>${esc(d.ovLabel || "실루엣 오차")}</figcaption><img src="${esc(d.ov)}" alt="실루엣 오차"></figure>`);
-  sideEl.innerHTML = figs.join("");
-
-  if (cmpMode === "side") {
-    sideEl.hidden = false; intEl.hidden = true;
-  } else if (cmpMode === "ov") {
-    sideEl.hidden = true; intEl.hidden = false;
-    baseEl.src = d.ov || d.agy; topEl.hidden = true; rng.parentElement.hidden = true;
-  } else if (cmpMode === "blend") {
-    sideEl.hidden = true; intEl.hidden = false;
-    baseEl.src = d.real || d.existing; topEl.src = d.agy; topEl.hidden = false;
-    topEl.style.clipPath = "none"; topEl.style.opacity = String(v / 100);
-    rng.parentElement.hidden = false; lbl.textContent = "신규 3D 투명도";
+  if (isSheetOnly) {
+    sideEl.className = "";
+    sideEl.hidden = false;
+    intEl.hidden = true;
+    sideEl.innerHTML = `<figure style="margin:0;border:1px solid #dfe5e5;border-radius:7px;overflow:hidden;background:#fff"><figcaption style="font-size:0.78rem;font-weight:700;padding:6px 10px;background:#f3f6f6;color:#273738">${esc(d.realLabel || d.name)}</figcaption><img class="full" style="border:0;border-radius:0" src="${esc(d.real)}" alt="${esc(d.name)}"></figure>`;
   } else {
-    sideEl.hidden = true; intEl.hidden = false;
-    baseEl.src = d.real || d.existing; topEl.src = d.agy; topEl.hidden = false;
-    topEl.style.opacity = "1"; topEl.style.clipPath = `inset(0 0 0 ${v}%)`;
-    rng.parentElement.hidden = false; lbl.textContent = "좌우 분할";
+    sideEl.className = "cmp-side";
+    const figs = [];
+    if (d.real) figs.push(`<figure><figcaption>${esc(d.realLabel || "실물 기준")}</figcaption><img src="${esc(d.real)}" alt="실물 기준"></figure>`);
+    if (d.existing) figs.push(`<figure><figcaption>${esc(d.existingLabel || "기존 3D")}</figcaption><img src="${esc(d.existing)}" alt="기존 3D"></figure>`);
+    if (d.agy) figs.push(`<figure><figcaption>${esc(d.agyLabel || "AGY 신규 3D")}</figcaption><img src="${esc(d.agy)}" alt="AGY 3D"></figure>`);
+    if (d.ov) figs.push(`<figure><figcaption>${esc(d.ovLabel || "실루엣 오차")}</figcaption><img src="${esc(d.ov)}" alt="실루엣 오차"></figure>`);
+    sideEl.innerHTML = figs.join("");
+
+    if (cmpMode === "side") {
+      sideEl.hidden = false; intEl.hidden = true;
+    } else if (cmpMode === "ov") {
+      sideEl.hidden = true; intEl.hidden = false;
+      baseEl.src = d.ov || d.agy; topEl.hidden = true; rng.parentElement.hidden = true;
+    } else if (cmpMode === "blend") {
+      sideEl.hidden = true; intEl.hidden = false;
+      baseEl.src = d.real || d.existing; topEl.src = d.agy; topEl.hidden = false;
+      topEl.style.clipPath = "none"; topEl.style.opacity = String(v / 100);
+      rng.parentElement.hidden = false; lbl.textContent = "신규 3D 투명도";
+    } else {
+      sideEl.hidden = true; intEl.hidden = false;
+      baseEl.src = d.real || d.existing; topEl.src = d.agy; topEl.hidden = false;
+      topEl.style.opacity = "1"; topEl.style.clipPath = `inset(0 0 0 ${v}%)`;
+      rng.parentElement.hidden = false; lbl.textContent = "좌우 분할";
+    }
   }
   document.getElementById("cmp-notes").innerHTML = (m.comparisonNotes || []).map(t => `• ${esc(t)}`).join("<br>");
 }
 
 function renderCad(m) {
-  const c = m.cad;
+  const c = m.cad || {};
   const rows = (c.dimRows || []).map(r => `<tr>${r.map(v => `<td>${esc(v)}</td>`).join("")}</tr>`).join("");
-  document.getElementById("cad-wrap").innerHTML = `
-    <div class="card">
+  const parts = [];
+  if (c.overlay) {
+    parts.push(`<div class="card">
       <h2>공식 도면 직교 투영 겹침 검증 <span class="badge-pass">정합 확인</span></h2>
       <p class="lead">${esc(c.overlayLead || "")}</p>
       <img class="full" src="${esc(c.overlay)}" alt="도면 겹침 검증" loading="lazy">
-    </div>
-    <div class="card">
-      <h2>주요 치수 대조표 (DXF 도면 vs 3D 모델)</h2>
+    </div>`);
+  }
+  if (rows) {
+    const refHead = c.overlay ? "DXF 도면 치수 (mm)" : "기준 / 공표 치수";
+    const measHead = c.overlay ? "3D 모델 실측 (mm)" : "GLB 측정치 (참고)";
+    const tblTitle = c.overlay ? "주요 치수 대조표 (DXF 도면 vs 3D 모델)" : "모델 외접 치수 · 메시 · 위상 요약";
+    parts.push(`<div class="card">
+      <h2>${tblTitle}</h2>
       <div class="tbl-scroll"><table class="spec">
-        <thead><tr><th>검증 항목</th><th>DXF 도면 치수 (mm)</th><th>3D 모델 실측 (mm)</th><th>편차 / 비고</th></tr></thead>
+        <thead><tr><th>검증 항목</th><th>${refHead}</th><th>${measHead}</th><th>편차 / 비고</th></tr></thead>
         <tbody>${rows}</tbody>
       </table></div>
-    </div>
-    <div class="card"><h2>360° 6방위 스튜디오 렌더</h2><img class="full" src="${esc(c.s360)}" alt="360도 렌더" loading="lazy"></div>
-    <div class="card"><h2>핵심 부품 확대 디테일</h2><img class="full" src="${esc(c.closeup)}" alt="부품 확대" loading="lazy"></div>
-    <div class="card">
+    </div>`);
+  }
+  if (c.s360) {
+    parts.push(`<div class="card"><h2>360° 6방위 스튜디오 렌더</h2><img class="full" src="${esc(c.s360)}" alt="360도 렌더" loading="lazy"></div>`);
+  }
+  if (c.closeup) {
+    parts.push(`<div class="card"><h2>핵심 부품 확대 디테일</h2><img class="full" src="${esc(c.closeup)}" alt="부품 확대" loading="lazy"></div>`);
+  }
+  if (c.backface) {
+    parts.push(`<div class="card">
       <h2>영구 재발 방지 게이트 — 8방위 마젠타 백페이스 진단 <span class="badge-pass">0 px 통과</span></h2>
       <p class="lead">${esc(c.backfaceLead || "")}</p>
       <img class="full" src="${esc(c.backface)}" alt="백페이스 진단" loading="lazy">
-    </div>
-    ${c.raw ? `<div class="card"><h2>원본 DWG → DXF 변환 도면 참고</h2><img class="full" src="${esc(c.raw)}" alt="DXF 원본 도면" loading="lazy"></div>` : ""}
-  `;
+    </div>`);
+  } else if (c.backfaceLead) {
+    parts.push(`<div class="card">
+      <h2>위상 · 양면 머티리얼(doubleSided) 점검 <span class="badge-hold">원본 보존</span></h2>
+      <p class="lead">${esc(c.backfaceLead)}</p>
+    </div>`);
+  }
+  (c.extraSheets || []).forEach(sh => {
+    parts.push(`<div class="card"><h2>${esc(sh.title)}</h2><img class="full" src="${esc(sh.src)}" alt="${esc(sh.title)}" loading="lazy"></div>`);
+  });
+  if (c.raw) {
+    parts.push(`<div class="card"><h2>원본 DWG → DXF 변환 도면 참고</h2><img class="full" src="${esc(c.raw)}" alt="DXF 원본 도면" loading="lazy"></div>`);
+  }
+  document.getElementById("cad-wrap").innerHTML = parts.join("");
 }
 
 function renderSpecs(m) {
@@ -777,9 +842,12 @@ function selectModel(m) {
   document.getElementById("hdr-model").textContent = m.name;
   document.getElementById("hdr-cat").textContent = m.headerMeta || m.subtitle;
   document.getElementById("hdr-cad-mini").textContent = m.cadMini || "";
-  document.getElementById("hud-presets").innerHTML = m.cams.presets
+  document.getElementById("hud-presets").innerHTML = (m.cams.presets || [])
     .map(p => `<button type="button" class="hud-btn" data-cam="${esc(p.key)}">${esc(p.label)}</button>`).join("");
-  document.getElementById("hud-focus").innerHTML = m.cams.focus
+  const focusArr = m.cams.focus || [];
+  document.getElementById("hud-focus-sec").hidden = !focusArr.length;
+  document.getElementById("hud-focus").hidden = !focusArr.length;
+  document.getElementById("hud-focus").innerHTML = focusArr
     .map(p => `<button type="button" class="hud-btn left-txt" data-cam="${esc(p.key)}">${esc(p.label)}</button>`).join("");
   document.getElementById("hud-dim").innerHTML = `<strong>모델 외형 치수 (m→mm)</strong><br>` +
     (m.hudDims || []).map(x => `• ${esc(x)}`).join("<br>");
@@ -811,6 +879,34 @@ function selectModel(m) {
     });
     applyWireframe();
     scene.add(currentRoot);
+    // Scale lighting, shadow frustum, ground plane, and clipping planes for tiny (0.2m) to huge (3.2m) models
+    const box = new THREE.Box3().setFromObject(currentRoot);
+    if (!box.isEmpty()) {
+      const sz = new THREE.Vector3();
+      const ct = new THREE.Vector3();
+      box.getSize(sz);
+      box.getCenter(ct);
+      const maxD = Math.max(sz.x, sz.y, sz.z, 0.2);
+      const gScale = Math.max(0.35, maxD * 0.9);
+      ground.scale.set(gScale, gScale, 1);
+      ground.position.set(ct.x, box.min.y, ct.z);
+      key.position.set(ct.x + maxD * 2.2, ct.y + maxD * 3.1, ct.z + maxD * 2.5);
+      key.target.position.copy(ct);
+      if (!key.target.parent) scene.add(key.target);
+      const fr = maxD * 1.45;
+      key.shadow.camera.left = -fr;
+      key.shadow.camera.right = fr;
+      key.shadow.camera.top = fr;
+      key.shadow.camera.bottom = -fr;
+      key.shadow.camera.near = Math.max(0.05, maxD * 0.2);
+      key.shadow.camera.far = maxD * 12;
+      key.shadow.camera.updateProjectionMatrix();
+      fill.position.set(ct.x - maxD * 2.5, ct.y + maxD * 1.5, ct.z + maxD * 1.2);
+      rim.position.set(ct.x + maxD * 0.3, ct.y + maxD * 2.0, ct.z - maxD * 2.8);
+      camera.near = Math.max(0.004, maxD * 0.012);
+      camera.far = Math.max(24, maxD * 28);
+      camera.updateProjectionMatrix();
+    }
     setCam(m.cams.presets[0].key);
     loadingPill.hidden = true;
     window.__modelReady = true;

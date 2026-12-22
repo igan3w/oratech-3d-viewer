@@ -237,8 +237,8 @@
   table.spec tr:nth-child(even) td { background: #fafbfb; }
   .tbl-scroll { overflow-x: auto; }
 
-  .r5-notes { margin: 10px auto 0; max-width: 1180px; padding: 0 16px; }
-  .r5-notes details { background: #f7f8f7; border: 1px solid #dfe3e0; border-radius: 10px; padding: 8px 12px; margin-bottom: 8px; font-size: 0.82rem; color: #33403c; }
+  .r5-notes { margin: 0 auto; max-width: 1180px; padding: 0 18px 28px; display: grid; gap: 8px; }
+  .r5-notes details { background: #fff; border: 1px solid #dce2e2; border-radius: 10px; padding: 10px 14px; font-size: 0.82rem; color: #33403c; }
   .r5-notes summary { cursor: pointer; font-weight: 700; }
   .r5-notes p { margin: 6px 0 2px; line-height: 1.5; }
   .badge-pass { background: var(--ok-bg); color: var(--ok-ink); font-size: 0.74rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
@@ -250,7 +250,7 @@
   }
 
   .foot {
-    background: #fff; border-top: 1px solid var(--line); padding: 0 14px;
+    background: #fff; border-top: 1px solid var(--line); padding: 7px 14px;
     display: flex; align-items: center; justify-content: space-between; gap: 10px;
     font-size: 0.73rem; color: #435352; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
@@ -444,20 +444,21 @@
 
         <section class="panel" id="tab-cad" hidden><div class="sheet-wrap" id="cad-wrap"></div></section>
         <section class="panel" id="tab-spec" hidden><div class="sheet-wrap" id="spec-wrap"></div></section>
-        <section class="panel" id="tab-audit" hidden><div class="sheet-wrap" id="audit-wrap"></div></section>
+        <section class="panel" id="tab-audit" hidden>
+          <div class="sheet-wrap" id="audit-wrap"></div>
+          <div class="r5-notes">
+            <details open>
+              <summary>검증 기준 안내 (외관 비교 전용)</summary>
+              <p>이 페이지는 실물 외관 비교 전용 3D 뷰어입니다. 설치·가공용 CAD 도면이 아니며, 2D 픽셀 실루엣 비교는 3D 물리 계측을 대체하지 않습니다.</p>
+            </details>
+            <details open>
+              <summary>AGY 품질·독립 검수 기준 요약</summary>
+              <p>명판·라벨 1:1 재현, 지면 접지 보정, 1K+ PBR 재질과 형상 디테일 상향 및 독립 검수자 A/B 교차 검증을 적용했습니다. 각 모델의 상세 판정과 자료 한계는 위 '검수·자료출처' 표에 표시됩니다.</p>
+            </details>
+          </div>
+        </section>
       </div>
     </main>
-  </div>
-
-  <div class="r5-notes">
-    <details open>
-      <summary>검증 기준 안내 (외관 비교 전용)</summary>
-      <p>이 페이지는 실물 외관 비교 전용 3D 뷰어입니다. 설치·가공용 CAD 도면이 아니며, 2D 픽셀 실루엣 비교는 3D 물리 계측을 대체하지 않습니다.</p>
-    </details>
-    <details open>
-      <summary>Round 5 개선 요약</summary>
-      <p>Round 5에서 명판·라벨 1:1 재현, 지면 접지 보정, 1K PBR 재질과 형상 디테일 상향을 12개 AGY 모델에 적용했습니다. 독립 검수자 A/B 판정 상태는 각 모델의 '검수·자료출처' 탭에 표시됩니다.</p>
-    </details>
   </div>
 
   <footer class="foot">

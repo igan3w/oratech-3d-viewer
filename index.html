@@ -1007,7 +1007,7 @@ function animate() {
 animate();
 
 // Bootstrap catalog
-fetch("./catalog.json", { cache: "no-cache" })
+fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
   .then(r => r.json())
   .then(data => {
     CATALOG = data.models || [];

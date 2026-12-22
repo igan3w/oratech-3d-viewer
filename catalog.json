@@ -33,7 +33,7 @@
         }
       ],
       "keywords": "cwg 30151 comeup 컴업 전동윈치 삼상 500kg 1.5kw 와이어 윈치 인양",
-      "thumb": "assets/CWG-30151/thumb.jpg",
+      "thumb": "assets/CWG-30151/thumb.jpg?v=e92d19a0",
       "glb": "models/CWG-30151.glb",
       "glbBytes": 33356408,
       "cams": {
@@ -203,9 +203,9 @@
           "realLabel": "실물 사진 원본",
           "agyLabel": "AGY 3D 렌더 (잠금 카메라)",
           "ovLabel": "실루엣 오차 (적갈색=실물, 청록=3D)",
-          "real": "assets/CWG-30151/off_real.jpg",
-          "agy": "assets/CWG-30151/off_agy.jpg",
-          "ov": "assets/CWG-30151/off_ov.jpg",
+          "real": "assets/CWG-30151/off_real.jpg?v=eb1920c8",
+          "agy": "assets/CWG-30151/off_agy.jpg?v=1c6b28dc",
+          "ov": "assets/CWG-30151/off_ov.jpg?v=12876544",
           "existing": null
         },
         {
@@ -217,9 +217,9 @@
           "realLabel": "실물 사진 원본",
           "agyLabel": "AGY 3D 렌더 (잠금 카메라)",
           "ovLabel": "실루엣 오차 (적갈색=실물, 청록=3D)",
-          "real": "assets/CWG-30151/ito_real.jpg",
-          "agy": "assets/CWG-30151/ito_agy.jpg",
-          "ov": "assets/CWG-30151/ito_ov.jpg",
+          "real": "assets/CWG-30151/ito_real.jpg?v=b0e6335f",
+          "agy": "assets/CWG-30151/ito_agy.jpg?v=c432bc08",
+          "ov": "assets/CWG-30151/ito_ov.jpg?v=3c7772f0",
           "existing": null
         }
       ],
@@ -229,12 +229,12 @@
         "kapountalis_01.webp(후면 참고): 웨이트 훅(CHW-0005) 등 별도 구성이 포함되어 본체 오차 산정에서 분리했습니다. 단상 모델 CWG-10151은 혼용하지 않았습니다."
       ],
       "cad": {
-        "overlay": "assets/CWG-30151/cad_overlay.jpg",
+        "overlay": "assets/CWG-30151/cad_overlay.jpg?v=c2d9c94f",
         "overlayLead": "원본 DXF(AC1018) 선분을 mm 1:1 좌표계로 투영하여 3D 본체(청록)와 정면(X-Y) · 측면(Z-Y) 겹침을 검증했습니다. 연황색 영역은 도면에 생략된 탈착형 펜던트 스위치입니다.",
-        "raw": "assets/CWG-30151/cad_raw.jpg",
-        "s360": "assets/CWG-30151/s360.jpg",
-        "closeup": "assets/CWG-30151/closeup.jpg",
-        "backface": "assets/CWG-30151/backface.jpg",
+        "raw": "assets/CWG-30151/cad_raw.jpg?v=ed6ae9bf",
+        "s360": "assets/CWG-30151/s360.jpg?v=6241f467",
+        "closeup": "assets/CWG-30151/closeup.jpg?v=8326bebe",
+        "backface": "assets/CWG-30151/backface.jpg?v=b505ad11",
         "backfaceLead": "8방위 strict/soft 0/0 px, 위상 259개 솔리드 inverted=0, unexpected_open=0 · uint16 indices [5123] · sampler [33071]/[33071] · doubleSided 0",
         "dimRows": [
           [
@@ -454,7 +454,7 @@
         }
       ],
       "keywords": "dss 0.5s 0.5t daesan 대산 체인호이스트 단상 220v 110v 1줄 0.8kw 0.49t 호이스트 safeguard",
-      "thumb": "assets/DSS-0.5S/thumb.jpg",
+      "thumb": "assets/DSS-0.5S/thumb.jpg?v=97465718",
       "glb": "models/DSS-0.5S.glb",
       "glbBytes": 34016656,
       "cams": {
@@ -657,10 +657,10 @@
           "existingLabel": "기존 DSS-0.5S.glb (내향법선 3개)",
           "agyLabel": "신규 AGY 3D (inv=0 · 0 px)",
           "ovLabel": "신규 오차 윤곽 (적갈색=실물, 청록=3D)",
-          "real": "assets/DSS-0.5S/kg_real.jpg",
-          "existing": "assets/DSS-0.5S/kg_existing.jpg",
-          "agy": "assets/DSS-0.5S/kg_agy.jpg",
-          "ov": "assets/DSS-0.5S/kg_ov.jpg"
+          "real": "assets/DSS-0.5S/kg_real.jpg?v=97ce8b70",
+          "existing": "assets/DSS-0.5S/kg_existing.jpg?v=ce8d87e4",
+          "agy": "assets/DSS-0.5S/kg_agy.jpg?v=67326d6f",
+          "ov": "assets/DSS-0.5S/kg_ov.jpg?v=1295ab51"
         },
         {
           "key": "hero",
@@ -673,10 +673,10 @@
           "existingLabel": "기존 GLB (동일 시점)",
           "agyLabel": "신규 AGY 3D (동일 시점)",
           "ovLabel": "신규 8방위 백페이스 (0 px)",
-          "real": "assets/DSS-0.5S/kg_real.jpg",
-          "existing": "assets/DSS-0.5S/hero_existing.jpg",
-          "agy": "assets/DSS-0.5S/hero_agy.jpg",
-          "ov": "assets/DSS-0.5S/backface.jpg"
+          "real": "assets/DSS-0.5S/kg_real.jpg?v=97ce8b70",
+          "existing": "assets/DSS-0.5S/hero_existing.jpg?v=38b5d332",
+          "agy": "assets/DSS-0.5S/hero_agy.jpg?v=54210ead",
+          "ov": "assets/DSS-0.5S/backface.jpg?v=c2c1e1ad"
         }
       ],
       "comparisonNotes": [
@@ -689,12 +689,12 @@
         "misumi_dss0.5s_01.jpg는 실제 1t(DSS-1S) 사진으로 혼용에서 제외했고, daesan_fam_00.png(2t 2줄 DSS-2W)는 색상 참고로만 사용했습니다. ② 영상 깊이 검증은 공개 영상 미색인으로 보류입니다."
       ],
       "cad": {
-        "overlay": "assets/DSS-0.5S/cad_overlay.jpg",
+        "overlay": "assets/DSS-0.5S/cad_overlay.jpg?v=8ac4d35b",
         "overlayLead": "원본 DXF(DSS500201 / dss0.5s.dwg) 선분을 mm 1:1 좌표계로 투영하여 본체·버킷(청록)과 정면(X-Y) · 측면(Z-Y) 겹침을 검증했습니다. 연황색은 전시 길이의 체인·하부 훅·펜던트 영역입니다.",
-        "raw": "assets/DSS-0.5S/cad_raw.jpg",
-        "s360": "assets/DSS-0.5S/s360.jpg",
-        "closeup": "assets/DSS-0.5S/closeup.jpg",
-        "backface": "assets/DSS-0.5S/backface.jpg",
+        "raw": "assets/DSS-0.5S/cad_raw.jpg?v=c394822c",
+        "s360": "assets/DSS-0.5S/s360.jpg?v=4ec8f276",
+        "closeup": "assets/DSS-0.5S/closeup.jpg?v=ee53714c",
+        "backface": "assets/DSS-0.5S/backface.jpg?v=c2c1e1ad",
         "backfaceLead": "Three.js에서 !gl_FrontFacing 픽셀을 마젠타(#FF00FF)로 렌더링해 8방위 전원 strict=0 px / soft=0 px (무손실 LEFT strict=0 / soft=0 px), 위상 264개 솔리드 inverted=0, unexpected_open=0을 확인했습니다.",
         "dimRows": [
           [
@@ -910,7 +910,7 @@
         }
       ],
       "keywords": "LK HOIST DA-2S LK-DA-2T-S 2t 2톤 3상 체인호이스트 훅형 1줄",
-      "thumb": "assets/DA-2S/thumb.jpg",
+      "thumb": "assets/DA-2S/thumb.jpg?v=76724e47",
       "glb": "models/DA-2S.glb",
       "glbBytes": 10753312,
       "cams": {
@@ -1113,16 +1113,16 @@
           "existingLabel": "AGY · 전체 참고",
           "agyLabel": "AGY · 2 t 본체",
           "ovLabel": "적갈색 실물 · 청록 3D",
-          "real": "assets/DA-2S/real_2t.jpg",
-          "existing": "assets/DA-2S/hero.jpg",
-          "agy": "assets/DA-2S/agy_2t_body.jpg",
-          "ov": "assets/DA-2S/ov_2t_body.jpg"
+          "real": "assets/DA-2S/real_2t.jpg?v=f9f718b0",
+          "existing": "assets/DA-2S/hero.jpg?v=1862bbad",
+          "agy": "assets/DA-2S/agy_2t_body.jpg?v=de7acba2",
+          "ov": "assets/DA-2S/ov_2t_body.jpg?v=4ab368ec"
         },
         {
           "key": "2t_sheet",
           "name": "2 TON DA-2S · 본체 실루엣 + 케이블 크롭",
           "sheetOnly": true,
-          "real": "assets/DA-2S/2t_pair.jpg",
+          "real": "assets/DA-2S/2t_pair.jpg?v=f8d79df1",
           "realLabel": "실물 2 t DA-2S 본체 ROI vs AGY 잠금 카메라 · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
           "existingNote": "동일 2톤 본체 ROI · 하부 걸이·버킷·케이블 제외 · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
         }
@@ -1138,12 +1138,12 @@
         "SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차"
       ],
       "cad": {
-        "overlay": "assets/DA-2S/cad_overlay.jpg",
+        "overlay": "assets/DA-2S/cad_overlay.jpg?v=e4214f39",
         "overlayLead": "SCALE: NS · 연장선 기준 X / Z / Y 구간별 선형 보정 · 청록은 DXF 선, 주황은 3D 외곽 · SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차 · DA-2S 2010 DXF의 LOAD LIMITER는 제어함 덮개에, 현재 AGY 모델은 감속기 측에 장착되어 약 130 mm 차이가 있습니다. 50 m 도면 버킷의 측면 출구(Z 약 -205 mm)와 4 m 전시 버킷의 하부 출구(Z = -118 mm)를 구분했습니다. · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
-        "raw": "assets/DA-2S/cad_raw.jpg",
-        "s360": "assets/DA-2S/s360.jpg",
-        "closeup": "assets/DA-2S/closeup.jpg",
-        "backface": "assets/DA-2S/backface.jpg",
+        "raw": "assets/DA-2S/cad_raw.jpg?v=56e27c74",
+        "s360": "assets/DA-2S/s360.jpg?v=86f700d0",
+        "closeup": "assets/DA-2S/closeup.jpg?v=4961f1f9",
+        "backface": "assets/DA-2S/backface.jpg?v=d1b2c6d1",
         "backfaceLead": "8방위 strict/soft 0/0 px, 위상 283개 솔리드 inverted=0, unexpected_open=0, LEFT 1024 strict/soft 0/0 px, PBR 1K 10/10, doubleSided true 0.",
         "dimRows": [
           [
@@ -1387,7 +1387,7 @@
         }
       ],
       "keywords": "LK HOIST DA-2.5S LK-DA-2.5T 2.5t 2.5톤 3상 체인호이스트 훅 현수형 1줄",
-      "thumb": "assets/DA-2.5S/thumb.jpg",
+      "thumb": "assets/DA-2.5S/thumb.jpg?v=8fd57cc0",
       "glb": "models/DA-2.5S.glb",
       "glbBytes": 8199788,
       "cams": {
@@ -1590,15 +1590,15 @@
           "realLabel": "실물 · exact DA-2.5S",
           "agyLabel": "AGY · 잠금 카메라",
           "ovLabel": "적갈색 실물 · 청록 3D",
-          "real": "assets/DA-2.5S/real.jpg",
-          "agy": "assets/DA-2.5S/agy.jpg",
-          "ov": "assets/DA-2.5S/ov.jpg"
+          "real": "assets/DA-2.5S/real.jpg?v=e4d48b72",
+          "agy": "assets/DA-2.5S/agy.jpg?v=0700719b",
+          "ov": "assets/DA-2.5S/ov.jpg?v=161d8120"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/DA-2.5S/pair.jpg",
+          "real": "assets/DA-2.5S/pair.jpg?v=9f43e42b",
           "realLabel": "DA-2.5S AGY 실물 비교판"
         }
       ],
@@ -1623,12 +1623,12 @@
         "SCALE: NS 비등축 도면 구간별 보정 · 기준 앵커 편차 ≠ 전체 외곽선 오차"
       ],
       "cad": {
-        "overlay": "assets/DA-2.5S/cad_overlay.jpg",
+        "overlay": "assets/DA-2.5S/cad_overlay.jpg?v=c3f5ed43",
         "overlayLead": "DA-2.5S.dwg(2007 DXF) 앵커 대조 · A/B/C/D/E/F/J 0.000 mm · H 752±34(도면) vs 1188.2(사진 기준 하부 노출) 차이 기록 · SCALE: NS",
         "raw": null,
-        "s360": "assets/DA-2.5S/s360.jpg",
-        "closeup": "assets/DA-2.5S/closeup.jpg",
-        "backface": "assets/DA-2.5S/backface.jpg",
+        "s360": "assets/DA-2.5S/s360.jpg?v=a264ac8a",
+        "closeup": "assets/DA-2.5S/closeup.jpg?v=546771e0",
+        "backface": "assets/DA-2.5S/backface.jpg?v=6033bdc9",
         "backfaceLead": "8방위 strict/soft 0/0 px · 위상 194개 솔리드 inverted=0 · unexpected_open=0",
         "dimRows": [
           [
@@ -1695,7 +1695,7 @@
         "extraSheets": [
           {
             "title": "공식 사진 대조 (LK 카탈로그 01 · 도면 4페이지)",
-            "src": "assets/DA-2.5S/official.jpg"
+            "src": "assets/DA-2.5S/official.jpg?v=1d9d082a"
           }
         ]
       },
@@ -2081,7 +2081,7 @@
         }
       ],
       "keywords": "COMEUP CWG-10077 컴업 단상 220V 115V 300kg 윈치 전동윈치 호이스트 152266 151077 CHW-0031",
-      "thumb": "assets/CWG-10077/thumb.jpg",
+      "thumb": "assets/CWG-10077/thumb.jpg?v=41196235",
       "glb": "models/CWG-10077.glb",
       "glbBytes": 22374160,
       "cams": {
@@ -2284,10 +2284,10 @@
           "existingLabel": "참고 · AGY 기본 시점",
           "agyLabel": "AGY · 고정 시점",
           "ovLabel": "적갈색 실물 · 청록 3D",
-          "real": "assets/CWG-10077/real.jpg",
-          "existing": "assets/CWG-10077/hero.jpg",
-          "agy": "assets/CWG-10077/agy.jpg",
-          "ov": "assets/CWG-10077/ov.jpg"
+          "real": "assets/CWG-10077/real.jpg?v=d020c03e",
+          "existing": "assets/CWG-10077/hero.jpg?v=2c3e8f1c",
+          "agy": "assets/CWG-10077/agy.jpg?v=9a212ded",
+          "ov": "assets/CWG-10077/ov.jpg?v=fb3d8fb8"
         }
       ],
       "comparisonNotes": [
@@ -2303,12 +2303,12 @@
         "외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
       ],
       "cad": {
-        "overlay": "assets/CWG-10077/cad_overlay.jpg",
+        "overlay": "assets/CWG-10077/cad_overlay.jpg?v=2c5b6e49",
         "overlayLead": "cwg10077.dwg 1:1 mm 원본 직교 투영 · 타이바 수량 차이: DXF 정면도는 3개 대볼트(상단 중앙 1 + 하단 2)와 상단 측면 소형 홀 2개를 표기하며, Ver:3 매뉴얼 부품표(6-1 × 1, 6-2 × 3) 및 공식 실물 사진은 4개 타이바(상부 평행 2 + 하부 2) 구성입니다. 본 모델은 공식 사진·매뉴얼 Ver:3의 4개 타이바 구성을 따르고 상단 중앙 빈 홀을 유지했습니다. · 외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측",
-        "raw": "assets/CWG-10077/cad_raw.jpg",
-        "s360": "assets/CWG-10077/s360.jpg",
-        "closeup": "assets/CWG-10077/closeup.jpg",
-        "backface": "assets/CWG-10077/backface.jpg",
+        "raw": "assets/CWG-10077/cad_raw.jpg?v=686c58d9",
+        "s360": "assets/CWG-10077/s360.jpg?v=34a7f0fb",
+        "closeup": "assets/CWG-10077/closeup.jpg?v=399559b7",
+        "backface": "assets/CWG-10077/backface.jpg?v=b02c817a",
         "backfaceLead": "8방위 strict/soft 0/0 px, 위상 158개 솔리드 inverted=0, unexpected_open=0 · uint16 indices [5123] · sampler [33071]/[33071] · doubleSided 0",
         "dimRows": [
           [
@@ -2585,7 +2585,7 @@
         }
       ],
       "keywords": "comeup cwg 30075 cwg30075 cwg-30075 전동 윈치 300kg 0.75kw 산업용 호이스트 agy",
-      "thumb": "assets/CWG-30075/thumb.jpg",
+      "thumb": "assets/CWG-30075/thumb.jpg?v=1ee7a7d3",
       "glb": "models/CWG-30075.glb",
       "glbBytes": 33981020,
       "cams": {
@@ -2799,15 +2799,15 @@
           "realLabel": "COMEUP 공식 3/4 사진",
           "agyLabel": "AGY CWG-30075 (잠금 카메라)",
           "ovLabel": "실물 · 3D 윤곽 오차",
-          "real": "assets/CWG-30075/real.jpg",
-          "agy": "assets/CWG-30075/agy.jpg",
-          "ov": "assets/CWG-30075/ov.jpg"
+          "real": "assets/CWG-30075/real.jpg?v=75a6bcb2",
+          "agy": "assets/CWG-30075/agy.jpg?v=4d7efbf6",
+          "ov": "assets/CWG-30075/ov.jpg?v=d018779b"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CWG-30075/pair.jpg",
+          "real": "assets/CWG-30075/pair.jpg?v=dbaae4c3",
           "realLabel": "CWG-30075 AGY 실물 비교판"
         }
       ],
@@ -2821,12 +2821,12 @@
         "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. ② 영상 깊이 검증: 보류."
       ],
       "cad": {
-        "overlay": "assets/CWG-30075/cad_overlay.jpg",
+        "overlay": "assets/CWG-30075/cad_overlay.jpg?v=46633cf9",
         "overlayLead": "cwg30075.dxf layer 4 정면·측면 직교 투영 겹침 · 정면 209.78 × 240.89 (목표 210 × 241) · 측면 548.11 × 241.08 (목표 548 × 241) · DXF 원본 측면 높이 243.04 mm 차이 기록",
         "raw": null,
-        "s360": "assets/CWG-30075/s360.jpg",
-        "closeup": "assets/CWG-30075/closeup.jpg",
-        "backface": "assets/CWG-30075/backface.jpg",
+        "s360": "assets/CWG-30075/s360.jpg?v=34fdc24e",
+        "closeup": "assets/CWG-30075/closeup.jpg?v=cc3b281f",
+        "backface": "assets/CWG-30075/backface.jpg?v=bf8836fe",
         "backfaceLead": "8방위 strict 0 px / soft 0 px · 위상 225개 솔리드 inverted=0 · unexpected_open=0 · uint16 36 accessors · 데칼 6×33071 · 재질 47 doubleSided=false",
         "dimRows": [
           [
@@ -2857,7 +2857,7 @@
         "extraSheets": [
           {
             "title": "잠금 카메라 직선 실물 비교 (KAPOUNTALIS)",
-            "src": "assets/CWG-30075/pair.jpg"
+            "src": "assets/CWG-30075/pair.jpg?v=dbaae4c3"
           }
         ]
       },
@@ -2986,7 +2986,7 @@
         }
       ],
       "keywords": "DAESAN INOTEC DSA-1S DSA1S203 1t 1톤 3상 체인호이스트 훅형 1줄",
-      "thumb": "assets/DSA-1S/thumb.jpg",
+      "thumb": "assets/DSA-1S/thumb.jpg?v=12c9b8d5",
       "glb": "models/DSA-1S.glb",
       "glbBytes": 16321140,
       "cams": {
@@ -3189,16 +3189,16 @@
           "existingLabel": "Round 1 윤곽",
           "agyLabel": "AGY 고정 시점",
           "ovLabel": "적갈색 실물 · 청록 3D",
-          "real": "assets/DSA-1S/real.jpg",
-          "existing": "assets/DSA-1S/round1.jpg",
-          "agy": "assets/DSA-1S/agy.jpg",
-          "ov": "assets/DSA-1S/ov.jpg"
+          "real": "assets/DSA-1S/real.jpg?v=459d35e5",
+          "existing": "assets/DSA-1S/round1.jpg?v=8874f895",
+          "agy": "assets/DSA-1S/agy.jpg?v=9d945607",
+          "ov": "assets/DSA-1S/ov.jpg?v=8f50efb8"
         },
         {
           "key": "pair",
           "name": "본체 윤곽 비교",
           "sheetOnly": true,
-          "real": "assets/DSA-1S/pair.jpg",
+          "real": "assets/DSA-1S/pair.jpg?v=863f601f",
           "realLabel": "제조사 제품 사진",
           "existingNote": "외관 비교 전용 ≠ 설치·가공용 CAD   ·   2D 픽셀 비교 ≠ 3D 물리 계측"
         },
@@ -3206,7 +3206,7 @@
           "key": "rating",
           "name": "명판 1:1 대조",
           "sheetOnly": true,
-          "real": "assets/DSA-1S/rating.jpg",
+          "real": "assets/DSA-1S/rating.jpg?v=0f33fbca",
           "realLabel": "실물 확대 크롭 · AGY 명판 렌더",
           "existingNote": "CE · DAESAN · 1 TON과 행 구조만 재현 · 판독 불가 소문자는 임의 문자를 쓰지 않음"
         },
@@ -3214,7 +3214,7 @@
           "key": "quality",
           "name": "그래픽 품질 · GPT 대비",
           "sheetOnly": true,
-          "real": "assets/DSA-1S/quality.jpg",
+          "real": "assets/DSA-1S/quality.jpg?v=3ed14825",
           "realLabel": "PCW-5000 · RKEX-5000U · DSA-1S AGY Round 5",
           "existingNote": "동일 Three.js PBR 렌더 설정 · PCW-5000 300,820 tris / 102 prims / 40 mats / 16 tex 대비 DSA-1S 459,496 tris / 221 meshes / 44 mats / 108 tex"
         }
@@ -3241,12 +3241,12 @@
         "그래픽 벤치마크   |   PCW-5000 300,820 tris / 102 prims / 40 mats / 16 tex, RKEX-5000U 173,536 tris / 114 meshes / 14 mats. DSA-1S는 PCW-5000 대비 triangles·primitives·materials·textures 전 항목 상회. 비교 이미지: DSA-1S_품질비교_AGY_GPT.jpg."
       ],
       "cad": {
-        "overlay": "assets/DSA-1S/cad_overlay.jpg",
+        "overlay": "assets/DSA-1S/cad_overlay.jpg?v=766e2c98",
         "overlayLead": "DSA1S203 · 1/1 mm · 표기 및 도상 실거리 구분 · 외관 비교용",
-        "raw": "assets/DSA-1S/cad_raw.jpg",
-        "s360": "assets/DSA-1S/s360.jpg",
-        "closeup": "assets/DSA-1S/closeup.jpg",
-        "backface": "assets/DSA-1S/backface.jpg",
+        "raw": "assets/DSA-1S/cad_raw.jpg?v=22e92b34",
+        "s360": "assets/DSA-1S/s360.jpg?v=62ae6a1c",
+        "closeup": "assets/DSA-1S/closeup.jpg?v=93d39715",
+        "backface": "assets/DSA-1S/backface.jpg?v=c1801116",
         "backfaceLead": "8방위 strict/soft 0/0 px · 위상 225개 솔리드 inverted=0 · unexpected_open=0",
         "dimRows": [
           [
@@ -3519,7 +3519,7 @@
         }
       ],
       "keywords": "duke du 300a du300a 듀크 미니 전동 윈치 와이어 윈치 300kg 60m 단상 one-hole agy 신규제작",
-      "thumb": "assets/DU-300A/thumb.jpg",
+      "thumb": "assets/DU-300A/thumb.jpg?v=1f2aecc0",
       "glb": "models/DU-300A.glb",
       "glbBytes": 18944092,
       "cams": {
@@ -3719,22 +3719,22 @@
           "realLabel": "Hup Sheng (DU-300AS 참고)",
           "agyLabel": "AGY DU-300A (R3 고정 시점)",
           "ovLabel": "실물 · 3D 윤곽 오차",
-          "real": "assets/DU-300A/real.jpg",
-          "agy": "assets/DU-300A/agy.jpg",
-          "ov": "assets/DU-300A/ov.jpg"
+          "real": "assets/DU-300A/real.jpg?v=a9728ff8",
+          "agy": "assets/DU-300A/agy.jpg?v=6c480429",
+          "ov": "assets/DU-300A/ov.jpg?v=20cbd9ad"
         },
         {
           "key": "rounds",
           "name": "R1·R2·R3 동일 시점",
           "sheetOnly": true,
-          "real": "assets/DU-300A/rounds.jpg",
+          "real": "assets/DU-300A/rounds.jpg?v=28f2887c",
           "realLabel": "Round 1 → Round 2 → Round 3 동일 카메라 비교"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/DU-300A/pair.jpg",
+          "real": "assets/DU-300A/pair.jpg?v=1512ab92",
           "realLabel": "DU-300A AGY 실물 비교판"
         }
       ],
@@ -3746,12 +3746,12 @@
         "② 영상 깊이 검증: 보류 (고정 물체 다각도 검증 프레임 미확보)."
       ],
       "cad": {
-        "overlay": "assets/DU-300A/cad_overlay.jpg",
+        "overlay": "assets/DU-300A/cad_overlay.jpg?v=f14280ab",
         "overlayLead": "ora_drawing.jpg (600×540 px) 축별 정렬 · 210 mm는 본체 커버 깊이 전용, 상부 훅·스완넥 가드 돌출 59.2 mm 포함 전체 깊이 269.2 mm · 높이 670.0 mm",
         "raw": null,
-        "s360": "assets/DU-300A/s360.jpg",
-        "closeup": "assets/DU-300A/closeup.jpg",
-        "backface": "assets/DU-300A/backface.jpg",
+        "s360": "assets/DU-300A/s360.jpg?v=9cac9cc5",
+        "closeup": "assets/DU-300A/closeup.jpg?v=89515c72",
+        "backface": "assets/DU-300A/backface.jpg?v=cad7fa04",
         "backfaceLead": "Three.js 8방위 420² AA strict/soft 0/0 px · 위상 251개 솔리드 inverted=0, unexpected_open=0 · 1024² AA-off 기본 깊이 좌/우 3/0 px(정밀 깊이 0/0 px) · 접합부 355/355 양수 교차체적(최소 4.45 mm³).",
         "dimRows": [
           [
@@ -3794,7 +3794,7 @@
         "extraSheets": [
           {
             "title": "마젠타 픽셀 좌표 및 정밀 깊이 범위 비교 진단",
-            "src": "assets/DU-300A/mag_debug.jpg"
+            "src": "assets/DU-300A/mag_debug.jpg?v=c72bd5b1"
           }
         ]
       },
@@ -3938,7 +3938,7 @@
         }
       ],
       "keywords": "comeup cp 300 cp300 컴업 단상 소형 전동 윈치 300kg 1.1kw 30m chw-0031 hob-213 agy",
-      "thumb": "assets/CP-300/thumb.jpg",
+      "thumb": "assets/CP-300/thumb.jpg?v=c6adb23d",
       "glb": "models/CP-300.glb",
       "glbBytes": 12484924,
       "cams": {
@@ -4138,15 +4138,15 @@
           "realLabel": "COMEUP 공식 사진 (실물 CP-250)",
           "agyLabel": "AGY CP-300 (R2 고정 시점)",
           "ovLabel": "실물 · 3D 윤곽 오차",
-          "real": "assets/CP-300/real.jpg",
-          "agy": "assets/CP-300/agy.jpg",
-          "ov": "assets/CP-300/ov.jpg"
+          "real": "assets/CP-300/real.jpg?v=2a33155e",
+          "agy": "assets/CP-300/agy.jpg?v=7e094014",
+          "ov": "assets/CP-300/ov.jpg?v=76fda022"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CP-300/pair.jpg",
+          "real": "assets/CP-300/pair.jpg?v=93bc8ffe",
           "realLabel": "CP-300 AGY 실물 비교판"
         }
       ],
@@ -4159,12 +4159,12 @@
         "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. ② 영상 깊이 검증: 보류."
       ],
       "cad": {
-        "overlay": "assets/CP-300/cad_overlay.jpg",
+        "overlay": "assets/CP-300/cad_overlay.jpg?v=6a202dbd",
         "overlayLead": "cp300.dxf (블록 A$C4E327C8D) 직교 투영 겹침 · 본체 576 × 210 × 241 mm · 주요 DXF 기준점 최대 편차 +0.0196 mm",
         "raw": null,
-        "s360": "assets/CP-300/s360.jpg",
-        "closeup": "assets/CP-300/closeup.jpg",
-        "backface": "assets/CP-300/backface.jpg",
+        "s360": "assets/CP-300/s360.jpg?v=cc26c392",
+        "closeup": "assets/CP-300/closeup.jpg?v=d70693b6",
+        "backface": "assets/CP-300/backface.jpg?v=56d1579f",
         "backfaceLead": "8방위 strict 0 / soft 0 px, 위상 364개 솔리드 inverted=0, unexpected_open=0",
         "dimRows": [
           [
@@ -4205,7 +4205,7 @@
           },
           {
             "title": "정투영 · 원근 마젠타 좌표 진단",
-            "src": "assets/CP-300/mag_perspective.jpg"
+            "src": "assets/CP-300/mag_perspective.jpg?v=c7c948fe"
           }
         ]
       },
@@ -4337,7 +4337,7 @@
         }
       ],
       "keywords": "comeup cp 500 cp500 cp-500 단상 전동 윈치 500kg 1.8kw 호이스트 윈치 chw-0005 hob-213 agy",
-      "thumb": "assets/CP-500/thumb.jpg",
+      "thumb": "assets/CP-500/thumb.jpg?v=2e0289e9",
       "glb": "models/CP-500.glb",
       "glbBytes": 19089740,
       "cams": {
@@ -4537,15 +4537,15 @@
           "realLabel": "COMEUP 공식 CP-500 (800×600)",
           "agyLabel": "AGY CP-500 (잠금 카메라)",
           "ovLabel": "실물 · 3D 윤곽 오차",
-          "real": "assets/CP-500/real.jpg",
-          "agy": "assets/CP-500/agy.jpg",
-          "ov": "assets/CP-500/ov.jpg"
+          "real": "assets/CP-500/real.jpg?v=056f05e2",
+          "agy": "assets/CP-500/agy.jpg?v=52f63d39",
+          "ov": "assets/CP-500/ov.jpg?v=af829fb0"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CP-500/pair.jpg",
+          "real": "assets/CP-500/pair.jpg?v=51c63c39",
           "realLabel": "CP-500 AGY 실물 비교판"
         }
       ],
@@ -4558,12 +4558,12 @@
         "2D 픽셀 비교 ≠ 3D 물리 계측 · 외관 비교 전용 ≠ 설치·가공용 CAD. ② 영상 깊이 검증: 보류."
       ],
       "cad": {
-        "overlay": "assets/CP-500/cad_overlay.jpg",
+        "overlay": "assets/CP-500/cad_overlay.jpg?v=e558810e",
         "overlayLead": "cp500.dxf(DWG 변환) 직교 투영 겹침 · 전체 길이 694(DXF)→728(공식) · 모터측 316·보조 피치 72·Ø13.5는 official_sheet 출처로 구분 표기",
         "raw": null,
-        "s360": "assets/CP-500/s360.jpg",
-        "closeup": "assets/CP-500/closeup.jpg",
-        "backface": "assets/CP-500/backface.jpg",
+        "s360": "assets/CP-500/s360.jpg?v=6f289c54",
+        "closeup": "assets/CP-500/closeup.jpg?v=ca60c109",
+        "backface": "assets/CP-500/backface.jpg?v=efdf0e62",
         "backfaceLead": "GTX 1660 Ti D3D11 8방위 strict/soft 0/0 px · 8방위 magenta 0 px · 위상 274개 솔리드 inverted=0, unexpected_open=0 · 최소 체적 9.367 mm³.",
         "dimRows": [
           [
@@ -4648,7 +4648,7 @@
         "extraSheets": [
           {
             "title": "AA-on MSAA 잔여 좌표 진단 (AA-off·strict/soft 0 px)",
-            "src": "assets/CP-500/mag_debug.jpg"
+            "src": "assets/CP-500/mag_debug.jpg?v=dea24f9a"
           }
         ]
       },
@@ -4780,7 +4780,7 @@
         }
       ],
       "keywords": "power up power-up fu 1100 fu1100 종혁산업 삼상 전동 윈치 파워업 12mm 100m agy",
-      "thumb": "assets/FU-1100/thumb.jpg",
+      "thumb": "assets/FU-1100/thumb.jpg?v=3618172a",
       "glb": "models/FU-1100.glb",
       "glbBytes": 20119420,
       "cams": {
@@ -4980,15 +4980,15 @@
           "realLabel": "noble_fu1100_3p.jpg (삼상)",
           "agyLabel": "AGY FU-1100 (R4 고정 시점)",
           "ovLabel": "실물 · 3D 윤곽 오차",
-          "real": "assets/FU-1100/real.jpg",
-          "agy": "assets/FU-1100/agy.jpg",
-          "ov": "assets/FU-1100/ov.jpg"
+          "real": "assets/FU-1100/real.jpg?v=c4d1f6a9",
+          "agy": "assets/FU-1100/agy.jpg?v=a151ce5c",
+          "ov": "assets/FU-1100/ov.jpg?v=9e476a86"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/FU-1100/pair.jpg",
+          "real": "assets/FU-1100/pair.jpg?v=0eb0b704",
           "realLabel": "FU-1100 AGY 실물 비교판"
         }
       ],
@@ -5002,12 +5002,12 @@
         "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. ② 영상 깊이 검증: 보류."
       ],
       "cad": {
-        "overlay": "assets/FU-1100/cad_overlay.jpg",
+        "overlay": "assets/FU-1100/cad_overlay.jpg?v=f10c17d0",
         "overlayLead": "FU-1100.dxf 본체 1080 × 470 × 570 mm 직교 투영 겹침 · 제어함(원본 DXF 누락) 및 브레이크 리드선은 겹침도에서 제외",
         "raw": null,
-        "s360": "assets/FU-1100/s360.jpg",
-        "closeup": "assets/FU-1100/closeup.jpg",
-        "backface": "assets/FU-1100/backface.jpg",
+        "s360": "assets/FU-1100/s360.jpg?v=2bf5a5e3",
+        "closeup": "assets/FU-1100/closeup.jpg?v=aeae748f",
+        "backface": "assets/FU-1100/backface.jpg?v=5fcdebe6",
         "backfaceLead": "XYZ 병합 355/355 폐합체 · inv=0 · open=0 · 접합부 693쌍 전원 양수(최소 3.50 mm³) · GTX 1660 Ti D3D11 정밀 8방위 strict 0 px · AA-on soft 14 px(0° 4 px, 180° 8 px, 315° 2 px, 경계 혼합) · AA-off 0/0 px · float64 6,849표본 back 0.",
         "dimRows": [
           [
@@ -5050,7 +5050,7 @@
         "extraSheets": [
           {
             "title": "Round 4 D3D11 정밀 백페이스 진단 (정밀 깊이 범위 0 px)",
-            "src": "assets/FU-1100/mag_debug.jpg"
+            "src": "assets/FU-1100/mag_debug.jpg?v=8b18e6ab"
           }
         ]
       },
@@ -5178,7 +5178,7 @@
         }
       ],
       "keywords": "lk hoist lt 1s lt-1s lt1s 엘케이 호이스트 전기 체인 호이스트 1톤 1ton connector type 2점식 agy",
-      "thumb": "assets/LT-1S/thumb.jpg",
+      "thumb": "assets/LT-1S/thumb.jpg?v=b1fce1d3",
       "glb": "models/LT-1S.glb",
       "glbBytes": 14565392,
       "cams": {
@@ -5378,15 +5378,15 @@
           "realLabel": "lk_lt_ld_catalog.jpg (전동트롤리 참고)",
           "agyLabel": "AGY LT-1S (CONNECTOR TYPE 단품)",
           "ovLabel": "참고 중첩 (시각 전용)",
-          "real": "assets/LT-1S/real.jpg",
-          "agy": "assets/LT-1S/agy.jpg",
-          "ov": "assets/LT-1S/ov.jpg"
+          "real": "assets/LT-1S/real.jpg?v=0cef509d",
+          "agy": "assets/LT-1S/agy.jpg?v=e555ccb1",
+          "ov": "assets/LT-1S/ov.jpg?v=8fcaab1f"
         },
         {
           "key": "pair",
           "name": "참고 비교 시트",
           "sheetOnly": true,
-          "real": "assets/LT-1S/pair.jpg",
+          "real": "assets/LT-1S/pair.jpg?v=15b2a04c",
           "realLabel": "LT-1S AGY 비교판 (시각 참고)"
         }
       ],
@@ -5400,12 +5400,12 @@
         "외관 비교 전용 ≠ 설치·가공용 CAD · 2D 픽셀 비교 ≠ 3D 물리 계측. ② 영상 깊이 검증: 보류."
       ],
       "cad": {
-        "overlay": "assets/LT-1S/cad_overlay.jpg",
+        "overlay": "assets/LT-1S/cad_overlay.jpg?v=bfc22e22",
         "overlayLead": "LT-1S.dxf (CONNECTOR TYPE) 정면 실루엣 겹침 · A/B/C/D/E/F/H/J/K/L 편차 0.0 mm · H 410 기준 도해 I 약 262.7 mm (적용 265 mm) · Round 4 LOAD LIMITER는 DXF에 없는 카탈로그 근거 부품",
         "raw": null,
-        "s360": "assets/LT-1S/s360.jpg",
-        "closeup": "assets/LT-1S/closeup.jpg",
-        "backface": "assets/LT-1S/backface.jpg",
+        "s360": "assets/LT-1S/s360.jpg?v=a31f7b1e",
+        "closeup": "assets/LT-1S/closeup.jpg?v=bc554797",
+        "backface": "assets/LT-1S/backface.jpg?v=9c57b705",
         "backfaceLead": "8방위 strict/soft 0/0 px · 위상 1288개 솔리드 inverted=0, unexpected_open=0",
         "dimRows": [
           [
@@ -5454,7 +5454,7 @@
         "extraSheets": [
           {
             "title": "Round 3 vs Round 4 수정 전후 비교 (LOAD LIMITER 위치)",
-            "src": "assets/LT-1S/r3_vs_r4.jpg"
+            "src": "assets/LT-1S/r3_vs_r4.jpg?v=cf81218b"
           }
         ]
       },
@@ -5586,7 +5586,7 @@
         }
       ],
       "keywords": "comeup cp 200 cp200 컴업 단상 소형 전동 윈치 200kg 0.6kw hob-213 chw-0031 agy",
-      "thumb": "assets/CP-200/thumb.jpg",
+      "thumb": "assets/CP-200/thumb.jpg?v=acfd0044",
       "glb": "models/CP-200.glb",
       "glbBytes": 12297420,
       "cams": {
@@ -5780,7 +5780,7 @@
           "key": "reference",
           "name": "공식 치수·매뉴얼·DXF 대조 (실물 사진 대조 보류)",
           "sheetOnly": true,
-          "real": "assets/CP-200/pair.jpg",
+          "real": "assets/CP-200/pair.jpg?v=9080d12c",
           "realLabel": "CP-200 공식 도면·매뉴얼·DXF vs 모델 — 실물 사진 대조 보류"
         }
       ],
@@ -5792,12 +5792,12 @@
         "DXF 510 × 210 × 241 mm · 모터 227 mm 기준점 최대 편차 0.00001 mm. 베이스는 142 × 142 · 6-Ø10.5를 적용하고 공식 치수도 8-Ø10.5 차이를 보존했습니다."
       ],
       "cad": {
-        "overlay": "assets/CP-200/cad_overlay.jpg",
+        "overlay": "assets/CP-200/cad_overlay.jpg?v=10bb2cc7",
         "overlayLead": "CP-200 DXF 직교 투영 겹침 · 본체 510 × 210 × 241 mm · 모터 227 mm · DXF 측면 윤곽 모델 실루엣 내부 포함률 85.69%",
-        "raw": "assets/CP-200/cad_raw.jpg",
-        "s360": "assets/CP-200/s360.jpg",
-        "closeup": "assets/CP-200/closeup.jpg",
-        "backface": "assets/CP-200/backface.jpg",
+        "raw": "assets/CP-200/cad_raw.jpg?v=e59a5daf",
+        "s360": "assets/CP-200/s360.jpg?v=ddb91dbe",
+        "closeup": "assets/CP-200/closeup.jpg?v=dd2c2edf",
+        "backface": "assets/CP-200/backface.jpg?v=4c68a15f",
         "backfaceLead": "XYZ 병합 332 솔리드 · inv=0 · open=0 · 8방위 magenta 0 px · uint16 · sampler 33071 · doubleSided=false",
         "dimRows": [
           [
@@ -5852,15 +5852,15 @@
         "extraSheets": [
           {
             "title": "명판·라벨 1:1 대조 (판독 가능 문자만 재현)",
-            "src": "assets/CP-200/nameplate.jpg"
+            "src": "assets/CP-200/nameplate.jpg?v=9086b98c"
           },
           {
             "title": "케이블·리드 1:1 경로 검증",
-            "src": "assets/CP-200/cable.jpg"
+            "src": "assets/CP-200/cable.jpg?v=16675880"
           },
           {
             "title": "그래픽 품질 벤치마크 (PCW-5000 · RKEX-5000U)",
-            "src": "assets/CP-200/quality.jpg"
+            "src": "assets/CP-200/quality.jpg?v=f4434710"
           }
         ]
       },
@@ -5992,7 +5992,7 @@
         }
       ],
       "keywords": "comeup cp 250 cp250 컴업 단상 소형 전동 윈치 250kg 0.75kw hob-213 chw-0031 agy",
-      "thumb": "assets/CP-250/thumb.jpg",
+      "thumb": "assets/CP-250/thumb.jpg?v=3defa79e",
       "glb": "models/CP-250.glb",
       "glbBytes": 12392900,
       "cams": {
@@ -6192,15 +6192,15 @@
           "realLabel": "COMEUP 공식 CP-250 (800 × 600)",
           "agyLabel": "AGY CP-250 (잠금 카메라)",
           "ovLabel": "실물 · 3D 윤곽 오차",
-          "real": "assets/CP-250/real.jpg",
-          "agy": "assets/CP-250/agy.jpg",
-          "ov": "assets/CP-250/ov.jpg"
+          "real": "assets/CP-250/real.jpg?v=2a33155e",
+          "agy": "assets/CP-250/agy.jpg?v=e4447b42",
+          "ov": "assets/CP-250/ov.jpg?v=a0378222"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CP-250/pair.jpg",
+          "real": "assets/CP-250/pair.jpg?v=b1b35e35",
           "realLabel": "CP-250 AGY 실물 비교판"
         }
       ],
@@ -6212,12 +6212,12 @@
         "CP-200B·CP-250B, CWG 채널 베이스, CP-300/500 사진, 구세대 489/525 mm 치수는 혼용하지 않았습니다."
       ],
       "cad": {
-        "overlay": "assets/CP-250/cad_overlay.jpg",
+        "overlay": "assets/CP-250/cad_overlay.jpg?v=e5fe290a",
         "overlayLead": "CP-250 DXF 직교 투영 겹침 · 본체 548 × 210 × 241 mm · 모터 266 mm · DXF 측면 윤곽 모델 실루엣 내부 포함률 85.75%",
-        "raw": "assets/CP-250/cad_raw.jpg",
-        "s360": "assets/CP-250/s360.jpg",
-        "closeup": "assets/CP-250/closeup.jpg",
-        "backface": "assets/CP-250/backface.jpg",
+        "raw": "assets/CP-250/cad_raw.jpg?v=8b2be15e",
+        "s360": "assets/CP-250/s360.jpg?v=95c92100",
+        "closeup": "assets/CP-250/closeup.jpg?v=6ac31362",
+        "backface": "assets/CP-250/backface.jpg?v=e9ddd360",
         "backfaceLead": "XYZ 병합 358 솔리드 · inv=0 · open=0 · 8방위 magenta 0 px · uint16 · sampler 33071 · doubleSided=false",
         "dimRows": [
           [
@@ -6272,15 +6272,15 @@
         "extraSheets": [
           {
             "title": "명판·라벨 1:1 대조 (판독 가능 문자만 재현)",
-            "src": "assets/CP-250/nameplate.jpg"
+            "src": "assets/CP-250/nameplate.jpg?v=69795560"
           },
           {
             "title": "케이블·리드 1:1 경로 검증",
-            "src": "assets/CP-250/cable.jpg"
+            "src": "assets/CP-250/cable.jpg?v=ce8420e7"
           },
           {
             "title": "그래픽 품질 벤치마크 (PCW-5000 · RKEX-5000U)",
-            "src": "assets/CP-250/quality.jpg"
+            "src": "assets/CP-250/quality.jpg?v=fa2fd69c"
           }
         ]
       },
@@ -6412,7 +6412,7 @@
         }
       ],
       "keywords": "comeup cp 500t cp500t 컴업 삼상 전동 윈치 500kg 1.8kw 42:1 hob-213 chw-0005 agy",
-      "thumb": "assets/CP-500T/thumb.jpg",
+      "thumb": "assets/CP-500T/thumb.jpg?v=d65f57c8",
       "glb": "models/CP-500T.glb",
       "glbBytes": 19209328,
       "cams": {
@@ -6612,15 +6612,15 @@
           "realLabel": "COMEUP 공식 CP-500T (800 × 600)",
           "agyLabel": "AGY CP-500T (잠금 카메라)",
           "ovLabel": "실물 · 3D 윤곽 오차",
-          "real": "assets/CP-500T/real.jpg",
-          "agy": "assets/CP-500T/agy.jpg",
-          "ov": "assets/CP-500T/ov.jpg"
+          "real": "assets/CP-500T/real.jpg?v=97ca4085",
+          "agy": "assets/CP-500T/agy.jpg?v=49631466",
+          "ov": "assets/CP-500T/ov.jpg?v=f6c60e68"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CP-500T/pair.jpg",
+          "real": "assets/CP-500T/pair.jpg?v=e093e222",
           "realLabel": "CP-500T AGY 실물 비교판 — 독립 검수자 A/B PASS · 차단 0건"
         }
       ],
@@ -6633,11 +6633,11 @@
         "케이블·리드는 공식 사진에서 확인되는 시작점·경로·굵기·끝만 재현했고, 사진에 없는 닫힌 루프·코일·공중 스텁은 만들지 않았습니다."
       ],
       "cad": {
-        "overlay": "assets/CP-500T/cad_overlay.jpg",
+        "overlay": "assets/CP-500T/cad_overlay.jpg?v=4ec0d02b",
         "overlayLead": "CP-500/CP-500T 공용 DXF 직교 투영 겹침 · DXF 본체 694 × 240 × 299.323 mm · 현행 페이지 704 × 260 × 299 mm와 차이 보존",
-        "s360": "assets/CP-500T/s360.jpg",
-        "closeup": "assets/CP-500T/closeup.jpg",
-        "backface": "assets/CP-500T/backface.jpg",
+        "s360": "assets/CP-500T/s360.jpg?v=a247f8cf",
+        "closeup": "assets/CP-500T/closeup.jpg?v=3d19d42f",
+        "backface": "assets/CP-500T/backface.jpg?v=81da90e2",
         "backfaceLead": "XYZ 병합 259 솔리드 · inv=0 · open=0 · 최소 체적 21.639 mm³ · 양의 교차 895쌍 · 8방위 strict/soft 0/0 px · uint16 · doubleSided=false",
         "dimRows": [
           [
@@ -6716,15 +6716,15 @@
         "extraSheets": [
           {
             "title": "명판·라벨 1:1 판독 (공식 사진에서 확실한 문자만 재현)",
-            "src": "assets/CP-500T/nameplate.jpg"
+            "src": "assets/CP-500T/nameplate.jpg?v=16388a29"
           },
           {
             "title": "케이블·리드 1:1 경로 검증 (규칙 9)",
-            "src": "assets/CP-500T/cable.jpg"
+            "src": "assets/CP-500T/cable.jpg?v=994038dc"
           },
           {
             "title": "그래픽 품질 벤치마크 (PCW-5000 · RKEX-5000U)",
-            "src": "assets/CP-500T/quality.jpg"
+            "src": "assets/CP-500T/quality.jpg?v=a521e6ed"
           }
         ]
       },
@@ -6856,7 +6856,7 @@
         }
       ],
       "keywords": "comeup cwg 30565 cwg30565 컴업 삼상 전동 윈치 1100kg 1000kg 5.5kw 50:1 agy",
-      "thumb": "assets/CWG-30565/thumb.jpg",
+      "thumb": "assets/CWG-30565/thumb.jpg?v=e426f019",
       "glb": "models/CWG-30565.glb",
       "glbBytes": 42460444,
       "cams": {
@@ -7056,15 +7056,15 @@
           "realLabel": "COMEUP 공식 CWG-30565 (800 × 600)",
           "agyLabel": "AGY CWG-30565 (잠금 카메라)",
           "ovLabel": "실물 · 3D 윤곽 오차",
-          "real": "assets/CWG-30565/real.jpg",
-          "agy": "assets/CWG-30565/agy.jpg",
-          "ov": "assets/CWG-30565/ov.jpg"
+          "real": "assets/CWG-30565/real.jpg?v=e510773c",
+          "agy": "assets/CWG-30565/agy.jpg?v=623c50ee",
+          "ov": "assets/CWG-30565/ov.jpg?v=d168767f"
         },
         {
           "key": "pair",
           "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CWG-30565/pair.jpg",
+          "real": "assets/CWG-30565/pair.jpg?v=c0c9f778",
           "realLabel": "CWG-30565 AGY 실물 비교판 — 독립 검수자 A/B PASS · 차단 0건"
         }
       ],
@@ -7077,12 +7077,12 @@
         "CWG-30151 등 다른 용량 CWG의 실물 사진·명판·치수는 혼용하지 않았습니다."
       ],
       "cad": {
-        "overlay": "assets/CWG-30565/cad_overlay.jpg",
+        "overlay": "assets/CWG-30565/cad_overlay.jpg?v=b277ced3",
         "overlayLead": "CWG-30565 공식 DXF 직교 투영 겹침 · 본체 1120 × 470 × 520 mm · 베이스 920 mm · 체결 620 × 425 4-Ø19 · 모든 기준점 편차 0.00002 mm 이내",
-        "raw": "assets/CWG-30565/cad_raw.jpg",
-        "s360": "assets/CWG-30565/s360.jpg",
-        "closeup": "assets/CWG-30565/closeup.jpg",
-        "backface": "assets/CWG-30565/backface.jpg",
+        "raw": "assets/CWG-30565/cad_raw.jpg?v=b1fedad5",
+        "s360": "assets/CWG-30565/s360.jpg?v=2aad763b",
+        "closeup": "assets/CWG-30565/closeup.jpg?v=1577cea7",
+        "backface": "assets/CWG-30565/backface.jpg?v=36cb87a5",
         "backfaceLead": "XYZ 병합 260 솔리드 · inv=0 · open=0 · 최소 체적 83.462 mm³ · 8방위 magenta 0 px · uint16 · sampler 33071 · doubleSided=false",
         "dimRows": [
           [
@@ -7155,11 +7155,11 @@
         "extraSheets": [
           {
             "title": "명판·펜던트·브레이크 명판 부재/판독불가 확인 (정직 보류)",
-            "src": "assets/CWG-30565/absence.jpg"
+            "src": "assets/CWG-30565/absence.jpg?v=d2c29bcd"
           },
           {
             "title": "그래픽 품질 벤치마크 (PCW-5000 · RKEX-5000U)",
-            "src": "assets/CWG-30565/quality.jpg"
+            "src": "assets/CWG-30565/quality.jpg?v=a36dde32"
           }
         ]
       },
@@ -7291,7 +7291,7 @@
         }
       ],
       "keywords": "comeup cwg 30375 cwg30375 컴업 삼상 전동 윈치 1000kg 900kg agy",
-      "thumb": "assets/CWG-30375/thumb.jpg",
+      "thumb": "assets/CWG-30375/thumb.jpg?v=648d0f6f",
       "glb": "models/CWG-30375.glb",
       "glbBytes": 59454844,
       "cams": {
@@ -7496,10 +7496,24 @@
       ],
       "comparisons": [
         {
+          "key": "official",
+          "name": "COMEUP 공식 사진 (사선)",
+          "iou": "90.81%",
+          "p95": "41.01 px",
+          "mean": "9.85 px",
+          "existingNote": "1000×1000 외곽 기준 · 사진→3D P95 42.52 / 평균 10.23 px · 3D→사진 P95 36.23 / 평균 9.46 px",
+          "realLabel": "COMEUP 공식 사진 (800×600)",
+          "agyLabel": "AGY CWG-30375 (고정 시점)",
+          "ovLabel": "실물 · 3D 윤곽 오차",
+          "real": "assets/CWG-30375/real.jpg?v=5a48d58e",
+          "agy": "assets/CWG-30375/agy.jpg?v=8097b6e6",
+          "ov": "assets/CWG-30375/ov.jpg?v=795f05f5"
+        },
+        {
           "key": "pair",
-          "name": "공식 사진·투시 맞춤 비교판",
+          "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CWG-30375/pair.jpg",
+          "real": "assets/CWG-30375/pair.jpg?v=d72670ed",
           "realLabel": "CWG-30375 공식 사진 vs AGY (IoU 90.60%) — 독립 검수자 A/B: PASS · 차단 0건"
         }
       ],
@@ -7512,11 +7526,11 @@
         "명판: 브레이크 끝 원판의 띠만 단순화하여 표현했고, 판독 불가 문자·제어함 문구는 기입하지 않았습니다."
       ],
       "cad": {
-        "overlay": "assets/CWG-30375/cad_overlay.jpg",
+        "overlay": "assets/CWG-30375/cad_overlay.jpg?v=c7b38ea7",
         "overlayLead": "CWG-30375 DXF 직교 투영 겹침 · 1009 × 400 × 445 mm · 축별 외곽 최대 편차 0.00000715 mm · 공식 공통표(974 mm)/국내표(960 mm) 차이 표기",
-        "s360": "assets/CWG-30375/s360.jpg",
-        "closeup": "assets/CWG-30375/closeup.jpg",
-        "backface": "assets/CWG-30375/backface.jpg",
+        "s360": "assets/CWG-30375/s360.jpg?v=2e967578",
+        "closeup": "assets/CWG-30375/closeup.jpg?v=30627eec",
+        "backface": "assets/CWG-30375/backface.jpg?v=af85ff97",
         "backfaceLead": "XYZ 병합 후 열린 메시 0 · 비양수 0 · 양면 0 · WebGL 기본/픽셀별 교차/배정밀도 독립 재계산 각 21뷰 0 px · uint16 · sampler 33071 · doubleSided=false",
         "dimRows": [
           [
@@ -7547,11 +7561,11 @@
         "extraSheets": [
           {
             "title": "명판·케이블 대조 (펜던트/리드 보류 · 판독 불가 문자 미기입)",
-            "src": "assets/CWG-30375/nameplate_cable.jpg"
+            "src": "assets/CWG-30375/nameplate_cable.jpg?v=b1874ff9"
           },
           {
             "title": "그래픽 품질 벤치마크 (PCW-5000 · RKEX-5000U)",
-            "src": "assets/CWG-30375/quality.jpg"
+            "src": "assets/CWG-30375/quality.jpg?v=b23208b3"
           }
         ]
       },
@@ -7679,7 +7693,7 @@
         }
       ],
       "keywords": "comeup cwg 31500 cwg31500 컴업 삼상 전동 윈치 3000kg 3500kg agy",
-      "thumb": "assets/CWG-31500/thumb.jpg",
+      "thumb": "assets/CWG-31500/thumb.jpg?v=bd4a4868",
       "glb": "models/CWG-31500.glb",
       "glbBytes": 59807828,
       "cams": {
@@ -7884,10 +7898,24 @@
       ],
       "comparisons": [
         {
+          "key": "official",
+          "name": "COMEUP 공식 사진 (사선)",
+          "iou": "93.35%",
+          "p95": "16.00 px",
+          "mean": "5.69 px",
+          "existingNote": "1000×1000 외곽 기준 · 사진→3D P95 16.03 / 평균 5.80 px · 3D→사진 P95 16.00 / 평균 5.57 px",
+          "realLabel": "COMEUP 공식 사진 (800×600)",
+          "agyLabel": "AGY CWG-31500 (고정 시점)",
+          "ovLabel": "실물 · 3D 윤곽 오차",
+          "real": "assets/CWG-31500/real.jpg?v=1c76ee3e",
+          "agy": "assets/CWG-31500/agy.jpg?v=5b64b1be",
+          "ov": "assets/CWG-31500/ov.jpg?v=8cfc0559"
+        },
+        {
           "key": "pair",
-          "name": "공식 사진·투시 맞춤 비교판",
+          "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CWG-31500/pair.jpg",
+          "real": "assets/CWG-31500/pair.jpg?v=3b42f76f",
           "realLabel": "CWG-31500 공식 사진 vs AGY (IoU 93.12%) — 독립 검수자 A/B: PASS · 차단 0건"
         }
       ],
@@ -7900,11 +7928,11 @@
         "명판: 브레이크 끝 원판의 띠만 단순화하여 표현했고, 판독 불가 문자·제어함 문구는 기입하지 않았습니다."
       ],
       "cad": {
-        "overlay": "assets/CWG-31500/cad_overlay.jpg",
+        "overlay": "assets/CWG-31500/cad_overlay.jpg?v=c1eb1c81",
         "overlayLead": "CWG-31500 DXF 직교 투영 겹침 · 1439 × 740 × 860 mm · 축별 외곽 최대 편차 0.00004911 mm · 베이스 8공 Ø30(DXF) 적용",
-        "s360": "assets/CWG-31500/s360.jpg",
-        "closeup": "assets/CWG-31500/closeup.jpg",
-        "backface": "assets/CWG-31500/backface.jpg",
+        "s360": "assets/CWG-31500/s360.jpg?v=526e20ff",
+        "closeup": "assets/CWG-31500/closeup.jpg?v=adea7c67",
+        "backface": "assets/CWG-31500/backface.jpg?v=ba185d41",
         "backfaceLead": "XYZ 병합 후 열린 메시 0 · 비양수 0 · 양면 0 · WebGL 기본/픽셀별 교차/배정밀도 독립 재계산 각 21뷰 0 px · uint16 · sampler 33071 · doubleSided=false",
         "dimRows": [
           [
@@ -7935,11 +7963,11 @@
         "extraSheets": [
           {
             "title": "명판·케이블 대조 (외부 리드 2가닥 보류 · 가운데 선만 표현)",
-            "src": "assets/CWG-31500/nameplate_cable.jpg"
+            "src": "assets/CWG-31500/nameplate_cable.jpg?v=8bb61ad8"
           },
           {
             "title": "그래픽 품질 벤치마크 (PCW-5000 · RKEX-5000U)",
-            "src": "assets/CWG-31500/quality.jpg"
+            "src": "assets/CWG-31500/quality.jpg?v=12783fdf"
           }
         ]
       },
@@ -8067,7 +8095,7 @@
         }
       ],
       "keywords": "comeup cwg 10151 cwg10151 컴업 단상 전동 윈치 400kg 500kg 220v 1.5kw agy",
-      "thumb": "assets/CWG-10151/thumb.jpg",
+      "thumb": "assets/CWG-10151/thumb.jpg?v=126e3c35",
       "glb": "models/CWG-10151.glb",
       "glbBytes": 27077744,
       "cams": {
@@ -8258,10 +8286,24 @@
       ],
       "comparisons": [
         {
+          "key": "official",
+          "name": "COMEUP 공식 사진 (사선)",
+          "iou": "88.36%",
+          "p95": "22.02 px",
+          "mean": "7.17 px",
+          "existingNote": "1000×1000 외곽 기준 · 사진→3D P95 19.66 / 평균 6.84 px · 3D→사진 P95 24.08 / 평균 7.51 px",
+          "realLabel": "COMEUP 공식 사진 (800×600)",
+          "agyLabel": "AGY CWG-10151 (고정 시점)",
+          "ovLabel": "실물 · 3D 윤곽 오차",
+          "real": "assets/CWG-10151/real.jpg?v=0eb91077",
+          "agy": "assets/CWG-10151/agy.jpg?v=9d00668f",
+          "ov": "assets/CWG-10151/ov.jpg?v=a6fa93f9"
+        },
+        {
           "key": "pair",
-          "name": "공식 사진·투시 맞춤 비교판",
+          "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CWG-10151/pair.jpg",
+          "real": "assets/CWG-10151/pair.jpg?v=3a5b74ae",
           "realLabel": "CWG-10151 공식 사진 vs AGY (IoU 82.94%) — 독립 검수자 A/B: PASS · 차단 0건"
         }
       ],
@@ -8274,11 +8316,11 @@
         "드럼 플랜지 Ø280은 원도 좌표 환산값이며, 매뉴얼 부품표에 플랜지 지름이 없어 별도 확인 보류했습니다."
       ],
       "cad": {
-        "overlay": "assets/CWG-10151/cad_overlay.jpg",
+        "overlay": "assets/CWG-10151/cad_overlay.jpg?v=6d9c0a89",
         "overlayLead": "CWG-10151 DXF 직교 투영 겹침 · 937 × 367 × 425 mm · 축별 외곽 최대 편차 0.00001359 mm · 922→937 mm 배분 가정 명시",
-        "s360": "assets/CWG-10151/s360.jpg",
-        "closeup": "assets/CWG-10151/closeup.jpg",
-        "backface": "assets/CWG-10151/backface.jpg",
+        "s360": "assets/CWG-10151/s360.jpg?v=f64f505f",
+        "closeup": "assets/CWG-10151/closeup.jpg?v=88d62237",
+        "backface": "assets/CWG-10151/backface.jpg?v=3ee97efa",
         "backfaceLead": "XYZ 병합 후 open=0 · inv=0 · doubleSided=0 · WebGL 18뷰/trace_views 36뷰/배정밀도 18뷰 합계 0 px · uint16 · sampler 33071",
         "dimRows": [
           [
@@ -8309,11 +8351,11 @@
         "extraSheets": [
           {
             "title": "명판·케이블 대조 (소형 문자 단순화 · 케이블 깊이/인입구 보류)",
-            "src": "assets/CWG-10151/nameplate_cable.jpg"
+            "src": "assets/CWG-10151/nameplate_cable.jpg?v=b88e702a"
           },
           {
             "title": "그래픽 품질 벤치마크 (PCW-5000 · RKEX-5000U)",
-            "src": "assets/CWG-10151/quality.jpg"
+            "src": "assets/CWG-10151/quality.jpg?v=bab26692"
           }
         ]
       },
@@ -8441,7 +8483,7 @@
         }
       ],
       "keywords": "comeup cwg 30750 cwg30750 컴업 삼상 전동 윈치 2000kg 2200kg 380v 5.5kw agy",
-      "thumb": "assets/CWG-30750/thumb.jpg",
+      "thumb": "assets/CWG-30750/thumb.jpg?v=023352df",
       "glb": "models/CWG-30750.glb",
       "glbBytes": 27602088,
       "cams": {
@@ -8632,10 +8674,24 @@
       ],
       "comparisons": [
         {
+          "key": "official",
+          "name": "COMEUP 공식 사진 (사선)",
+          "iou": "91.41%",
+          "p95": "29.43 px",
+          "mean": "9.83 px",
+          "existingNote": "1000×1000 외곽 기준 · 사진→3D P95 24.76 / 평균 9.28 px · 3D→사진 P95 34.61 / 평균 10.35 px",
+          "realLabel": "COMEUP 공식 사진 (800×600)",
+          "agyLabel": "AGY CWG-30750 (고정 시점)",
+          "ovLabel": "실물 · 3D 윤곽 오차",
+          "real": "assets/CWG-30750/real.jpg?v=ef769f56",
+          "agy": "assets/CWG-30750/agy.jpg?v=0b2a4438",
+          "ov": "assets/CWG-30750/ov.jpg?v=c657b0a8"
+        },
+        {
           "key": "pair",
-          "name": "공식 사진·투시 맞춤 비교판",
+          "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CWG-30750/pair.jpg",
+          "real": "assets/CWG-30750/pair.jpg?v=399c3511",
           "realLabel": "CWG-30750 공식 사진 vs AGY (IoU 90.90%) — 독립 검수자 A/B: PASS · 차단 0건"
         }
       ],
@@ -8648,11 +8704,11 @@
         "명판 보류: 흰 도어에는 판독 가능한 글자가 없고, 브레이크 원형 라벨은 색면과 행으로 단순화했습니다."
       ],
       "cad": {
-        "overlay": "assets/CWG-30750/cad_overlay.jpg",
+        "overlay": "assets/CWG-30750/cad_overlay.jpg?v=a5829967",
         "overlayLead": "CWG-30750 DXF 직교 투영 겹침 · 1246 × 565 × 658 mm · 축별 외곽 최대 편차 0.00000811 mm · 사진 방향 좌우 반전 적용",
-        "s360": "assets/CWG-30750/s360.jpg",
-        "closeup": "assets/CWG-30750/closeup.jpg",
-        "backface": "assets/CWG-30750/backface.jpg",
+        "s360": "assets/CWG-30750/s360.jpg?v=c688ee08",
+        "closeup": "assets/CWG-30750/closeup.jpg?v=246eff57",
+        "backface": "assets/CWG-30750/backface.jpg?v=4d6ebf53",
         "backfaceLead": "XYZ 병합 후 open=0 · inv=0 · doubleSided=0 · WebGL 18뷰/trace_views 36뷰/배정밀도 18뷰 합계 0 px · uint16 · sampler 33071",
         "dimRows": [
           [
@@ -8683,11 +8739,11 @@
         "extraSheets": [
           {
             "title": "명판·케이블 대조 (명판 단순화 · 외부 펜던트 4항목 보류)",
-            "src": "assets/CWG-30750/nameplate_cable.jpg"
+            "src": "assets/CWG-30750/nameplate_cable.jpg?v=3c8863ac"
           },
           {
             "title": "그래픽 품질 벤치마크 (PCW-5000 · RKEX-5000U)",
-            "src": "assets/CWG-30750/quality.jpg"
+            "src": "assets/CWG-30750/quality.jpg?v=6fcfb0c9"
           }
         ]
       },
@@ -8813,7 +8869,7 @@
         }
       ],
       "keywords": "COMEUP CWG-34000 CWG34000 삼상 전동 윈치 5000kg AGY",
-      "thumb": "assets/CWG-34000/thumb.jpg",
+      "thumb": "assets/CWG-34000/thumb.jpg?v=67df148e",
       "glb": "models/CWG-34000.glb",
       "glbBytes": 43802524,
       "cams": {
@@ -9018,10 +9074,24 @@
       ],
       "comparisons": [
         {
+          "key": "official",
+          "name": "COMEUP 공식 사진 (사선)",
+          "iou": "94.05%",
+          "p95": "17.00 px",
+          "mean": "5.62 px",
+          "existingNote": "1000×1000 외곽 기준 · 사진→3D P95 14.00 / 평균 5.13 px · 3D→사진 P95 18.60 / 평균 6.08 px",
+          "realLabel": "COMEUP 공식 사진 (800×600)",
+          "agyLabel": "AGY CWG-34000 (고정 시점)",
+          "ovLabel": "실물 · 3D 윤곽 오차",
+          "real": "assets/CWG-34000/real.jpg?v=3abda42a",
+          "agy": "assets/CWG-34000/agy.jpg?v=1a95de64",
+          "ov": "assets/CWG-34000/ov.jpg?v=08ebb121"
+        },
+        {
           "key": "pair",
-          "name": "공식 사진 비교",
+          "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/CWG-34000/pair.jpg",
+          "real": "assets/CWG-34000/pair.jpg?v=8b3efac8",
           "realLabel": "CWG-34000 · 공식 사선 사진 1장 · 투영 윤곽 IoU 93.96%"
         }
       ],
@@ -9033,11 +9103,11 @@
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/CWG-34000/cad_overlay.jpg",
+        "overlay": "assets/CWG-34000/cad_overlay.jpg?v=10d2cb48",
         "overlayLead": "DXF 정면 중첩 · 1850 × 740 × 905 mm · DXF 1849.87 mm를 1850 mm로 반올림했습니다. 제조사 공통표는 1860 mm입니다.",
-        "s360": "assets/CWG-34000/s360.jpg",
-        "closeup": "assets/CWG-34000/closeup.jpg",
-        "backface": "assets/CWG-34000/backface.jpg",
+        "s360": "assets/CWG-34000/s360.jpg?v=30cf1523",
+        "closeup": "assets/CWG-34000/closeup.jpg?v=250a6114",
+        "backface": "assets/CWG-34000/backface.jpg?v=a914cb2a",
         "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 접지 Y = 0",
         "dimRows": [
           [
@@ -9062,11 +9132,11 @@
         "extraSheets": [
           {
             "title": "명판과 리드 대조",
-            "src": "assets/CWG-34000/plate.jpg"
+            "src": "assets/CWG-34000/plate.jpg?v=7a9befb0"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/CWG-34000/quality.jpg"
+            "src": "assets/CWG-34000/quality.jpg?v=4a9618e8"
           }
         ]
       },
@@ -9204,7 +9274,7 @@
         }
       ],
       "keywords": "종혁산업 Power-UP FU-1060 FU1060 삼상 전동 윈치 1000kg 규칙14 실물재제작 AGY",
-      "thumb": "assets/FU-1060/thumb.jpg",
+      "thumb": "assets/FU-1060/thumb.jpg?v=a5db9452",
       "glb": "models/FU-1060.glb",
       "glbBytes": 24930488,
       "cams": {
@@ -9437,10 +9507,24 @@
       ],
       "comparisons": [
         {
+          "key": "official",
+          "name": "공식 시리즈 대표 사진 (FU-1000, FU-1100)",
+          "iou": "88.69%",
+          "p95": "34.67 px",
+          "mean": "12.42 px",
+          "existingNote": "시리즈 대표 사진 참고 · 1000×1000 외곽 기준 · 사진→3D P95 42.70 / 평균 12.96 px · 3D→사진 P95 32.65 / 평균 11.93 px",
+          "realLabel": "종혁산업 공식 시리즈 대표 사진 (FU-1000, FU-1100)",
+          "agyLabel": "AGY FU-1060 (규칙 14 · DXF 치수)",
+          "ovLabel": "시리즈 사진 · 3D 윤곽 오차",
+          "real": "assets/FU-1060/real.jpg?v=6bd4041f",
+          "agy": "assets/FU-1060/agy.jpg?v=2f9b82b1",
+          "ov": "assets/FU-1060/ov.jpg?v=0b7fab88"
+        },
+        {
           "key": "pair",
-          "name": "시리즈 대표 사진 비교",
+          "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/FU-1060/pair.jpg",
+          "real": "assets/FU-1060/pair.jpg?v=5b5ac706",
           "realLabel": "FU-1060 · 규칙 14 실물 재제작 · 시리즈 대표 사진(FU-1000, FU-1100) · 참고 IoU 86.60%"
         }
       ],
@@ -9453,11 +9537,11 @@
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/FU-1060/cad_overlay.jpg",
+        "overlay": "assets/FU-1060/cad_overlay.jpg?v=f5da13cb",
         "overlayLead": "DXF 정면 중첩 · 990 × 410 × 540 mm · 공식 사양 이미지(jh7.png)의 FU-1000, FU-1100 앞모습 기준이며 FU-1060 단독 사진은 미확인입니다. 베이스 길이와 드럼 폭은 FU-1060 원본 DXF를 우선했고, 도면의 전장 밖 경사 부재는 제외했습니다.",
-        "s360": "assets/FU-1060/s360.jpg",
-        "closeup": "assets/FU-1060/closeup.jpg",
-        "backface": "assets/FU-1060/backface.jpg",
+        "s360": "assets/FU-1060/s360.jpg?v=fcf0b9a9",
+        "closeup": "assets/FU-1060/closeup.jpg?v=bc0fdc6d",
+        "backface": "assets/FU-1060/backface.jpg?v=61bc5838",
         "backfaceLead": "개방·내향·양면·얇은 부품 0건 · 36뷰 마젠타 0 px · 접지 Y = 0",
         "dimRows": [
           [
@@ -9482,19 +9566,19 @@
         "extraSheets": [
           {
             "title": "명판 대조 · 미판독 블록",
-            "src": "assets/FU-1060/plate.jpg"
+            "src": "assets/FU-1060/plate.jpg?v=8092b81a"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/FU-1060/quality.jpg"
+            "src": "assets/FU-1060/quality.jpg?v=2a5054f6"
           },
           {
             "title": "케이블·글랜드 크롭",
-            "src": "assets/FU-1060/cable.jpg"
+            "src": "assets/FU-1060/cable.jpg?v=662125b0"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/FU-1060/ground.jpg"
+            "src": "assets/FU-1060/ground.jpg?v=24b922b2"
           }
         ]
       },
@@ -9633,7 +9717,7 @@
         }
       ],
       "keywords": "종혁산업 Power-UP FU-2000 FU2000 삼상 전동 윈치 2000kg 규칙14 실물재제작 AGY",
-      "thumb": "assets/FU-2000/thumb.jpg",
+      "thumb": "assets/FU-2000/thumb.jpg?v=e6e4634c",
       "glb": "models/FU-2000.glb",
       "glbBytes": 26076948,
       "cams": {
@@ -9894,10 +9978,24 @@
       ],
       "comparisons": [
         {
+          "key": "official",
+          "name": "공식 시리즈 대표 사진 (FU-2000~FU-10000)",
+          "iou": "88.32%",
+          "p95": "40.85 px",
+          "mean": "12.40 px",
+          "existingNote": "시리즈 대표 사진 참고 · 1000×1000 외곽 기준 · 사진→3D P95 43.05 / 평균 12.89 px · 3D→사진 P95 39.36 / 평균 11.92 px",
+          "realLabel": "종혁산업 공식 시리즈 대표 사진 (FU-2000~FU-10000)",
+          "agyLabel": "AGY FU-2000 (규칙 14 · DXF 치수)",
+          "ovLabel": "시리즈 사진 · 3D 윤곽 오차",
+          "real": "assets/FU-2000/real.jpg?v=0b7ecb82",
+          "agy": "assets/FU-2000/agy.jpg?v=b91058b3",
+          "ov": "assets/FU-2000/ov.jpg?v=e73e7eb6"
+        },
+        {
           "key": "pair",
-          "name": "시리즈 대표 사진 비교",
+          "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/FU-2000/pair.jpg",
+          "real": "assets/FU-2000/pair.jpg?v=759ecb0e",
           "realLabel": "FU-2000 · 규칙 14 실물 재제작 · 시리즈 대표 사진(FU-2000~FU-10000) · 참고 IoU 88.29%"
         }
       ],
@@ -9910,11 +10008,11 @@
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/FU-2000/cad_overlay.jpg",
+        "overlay": "assets/FU-2000/cad_overlay.jpg?v=048a7df6",
         "overlayLead": "DXF 정면 중첩 · 1218 × 565 × 650 mm · 사양표 파이프 길이 M은 405 mm이며 모델에는 DXF 드럼 내폭 315 mm를 적용했습니다. 공용 사진의 모터·베이스 윤곽 차이가 남아 있어 단독 실물의 치수 검증값으로 사용할 수 없습니다.",
-        "s360": "assets/FU-2000/s360.jpg",
-        "closeup": "assets/FU-2000/closeup.jpg",
-        "backface": "assets/FU-2000/backface.jpg",
+        "s360": "assets/FU-2000/s360.jpg?v=097c7d9e",
+        "closeup": "assets/FU-2000/closeup.jpg?v=efff2057",
+        "backface": "assets/FU-2000/backface.jpg?v=8dfa0395",
         "backfaceLead": "개방·내향·양면·얇은 부품 0건 · 36뷰 마젠타 0 px · 접지 Y = 0",
         "dimRows": [
           [
@@ -9939,19 +10037,19 @@
         "extraSheets": [
           {
             "title": "명판 대조 · 미판독 블록",
-            "src": "assets/FU-2000/plate.jpg"
+            "src": "assets/FU-2000/plate.jpg?v=b28a4c07"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/FU-2000/quality.jpg"
+            "src": "assets/FU-2000/quality.jpg?v=1010f59f"
           },
           {
             "title": "케이블·글랜드 크롭",
-            "src": "assets/FU-2000/cable.jpg"
+            "src": "assets/FU-2000/cable.jpg?v=c2b17583"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/FU-2000/ground.jpg"
+            "src": "assets/FU-2000/ground.jpg?v=14edd96a"
           }
         ]
       },
@@ -10090,7 +10188,7 @@
         }
       ],
       "keywords": "종혁산업 Power-UP FU-5000 FU5000 삼상 전동 윈치 5000kg 규칙14 실물재제작 AGY",
-      "thumb": "assets/FU-5000/thumb.jpg",
+      "thumb": "assets/FU-5000/thumb.jpg?v=588952d9",
       "glb": "models/FU-5000.glb",
       "glbBytes": 31158728,
       "cams": {
@@ -10351,10 +10449,24 @@
       ],
       "comparisons": [
         {
+          "key": "official",
+          "name": "공식 시리즈 대표 사진 (FU-2000~FU-10000)",
+          "iou": "88.00%",
+          "p95": "41.44 px",
+          "mean": "13.14 px",
+          "existingNote": "시리즈 대표 사진 참고 · 1000×1000 외곽 기준 · 사진→3D P95 37.48 / 평균 12.13 px · 3D→사진 P95 44.63 / 평균 14.09 px",
+          "realLabel": "종혁산업 공식 시리즈 대표 사진 (FU-2000~FU-10000)",
+          "agyLabel": "AGY FU-5000 (규칙 14 · DXF 치수)",
+          "ovLabel": "시리즈 사진 · 3D 윤곽 오차",
+          "real": "assets/FU-5000/real.jpg?v=59b642ca",
+          "agy": "assets/FU-5000/agy.jpg?v=f8749e0f",
+          "ov": "assets/FU-5000/ov.jpg?v=51c9766b"
+        },
+        {
           "key": "pair",
-          "name": "시리즈 대표 사진 비교",
+          "name": "실물 비교 시트",
           "sheetOnly": true,
-          "real": "assets/FU-5000/pair.jpg",
+          "real": "assets/FU-5000/pair.jpg?v=1dccf1c0",
           "realLabel": "FU-5000 · 규칙 14 실물 재제작 · 시리즈 대표 사진(FU-2000~FU-10000) · 참고 IoU 87.86%"
         }
       ],
@@ -10367,11 +10479,11 @@
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/FU-5000/cad_overlay.jpg",
+        "overlay": "assets/FU-5000/cad_overlay.jpg?v=97bb2940",
         "overlayLead": "DXF 정면 중첩 · 1900 × 740 × 830 mm · 도면 표제 로프는 Ø22 mm(모델 적용), 매뉴얼 표기는 Ø22.4 mm입니다. 공용 사진의 모터·베이스 윤곽 차이가 남아 있어 단독 실물의 치수 검증값으로 사용할 수 없습니다.",
-        "s360": "assets/FU-5000/s360.jpg",
-        "closeup": "assets/FU-5000/closeup.jpg",
-        "backface": "assets/FU-5000/backface.jpg",
+        "s360": "assets/FU-5000/s360.jpg?v=0b28d46c",
+        "closeup": "assets/FU-5000/closeup.jpg?v=84efc152",
+        "backface": "assets/FU-5000/backface.jpg?v=220470d0",
         "backfaceLead": "개방·내향·양면·얇은 부품 0건 · 36뷰 마젠타 0 px · 접지 Y = 0",
         "dimRows": [
           [
@@ -10396,19 +10508,19 @@
         "extraSheets": [
           {
             "title": "명판 대조 · 미판독 블록",
-            "src": "assets/FU-5000/plate.jpg"
+            "src": "assets/FU-5000/plate.jpg?v=fad56415"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/FU-5000/quality.jpg"
+            "src": "assets/FU-5000/quality.jpg?v=f2086428"
           },
           {
             "title": "케이블·글랜드 크롭",
-            "src": "assets/FU-5000/cable.jpg"
+            "src": "assets/FU-5000/cable.jpg?v=890260af"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/FU-5000/ground.jpg"
+            "src": "assets/FU-5000/ground.jpg?v=781db982"
           }
         ]
       },
@@ -10541,7 +10653,7 @@
         }
       ],
       "keywords": "pcw 5000 portable winch honda gxh50 엔진윈치 캡스턴 표준형 57mm gpt d2",
-      "thumb": "assets/PCW-5000/thumb.jpg",
+      "thumb": "assets/PCW-5000/thumb.jpg?v=077dc9d5",
       "glb": "models/PCW-5000.glb",
       "glbBytes": 16865156,
       "cams": {
@@ -10653,7 +10765,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "에어필터 하부 실물-C-D 비교",
-          "real": "assets/PCW-5000/cmp_detail.jpg",
+          "real": "assets/PCW-5000/cmp_detail.jpg?v=f32f612d",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -10671,7 +10783,7 @@
         "overlay": null,
         "overlayLead": "좌측 실물, 가운데 기존 C, 우측 부분 수정안 D2의 동일 카메라 확대 비교입니다. (GPT 원본 보존)",
         "raw": null,
-        "s360": "assets/PCW-5000/s360.jpg",
+        "s360": "assets/PCW-5000/s360.jpg?v=f4b6d796",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 40/40개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 607 comps · inverted=21 · open=75.",
@@ -10698,7 +10810,7 @@
         "extraSheets": [
           {
             "title": "에어필터 하부 실물-C-D 비교",
-            "src": "assets/PCW-5000/cmp_detail.jpg"
+            "src": "assets/PCW-5000/cmp_detail.jpg?v=f32f612d"
           }
         ]
       },
@@ -10795,7 +10907,7 @@
         }
       ],
       "keywords": "pcw 5000hs hs 고속형 portable winch honda gxh50 엔진윈치 85mm gpt",
-      "thumb": "assets/PCW-5000HS/thumb.jpg",
+      "thumb": "assets/PCW-5000HS/thumb.jpg?v=01dfb503",
       "glb": "models/PCW-5000HS.glb",
       "glbBytes": 16616200,
       "cams": {
@@ -10907,7 +11019,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 윤곽 대조",
-          "real": "assets/PCW-5000HS/cmp_main.jpg",
+          "real": "assets/PCW-5000HS/cmp_main.jpg?v=c6e2948e",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -10925,7 +11037,7 @@
         "overlay": null,
         "overlayLead": "제조사 갤러리 사진과 GPT 3D 모델의 외곽 비교판입니다. (원본 보존)",
         "raw": null,
-        "s360": "assets/PCW-5000HS/s360.jpg",
+        "s360": "assets/PCW-5000HS/s360.jpg?v=965ac2a5",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 29/29개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 596 comps · inverted=8 · open=75.",
@@ -10952,7 +11064,7 @@
         "extraSheets": [
           {
             "title": "실물 윤곽 대조",
-            "src": "assets/PCW-5000HS/cmp_main.jpg"
+            "src": "assets/PCW-5000HS/cmp_main.jpg?v=c6e2948e"
           }
         ]
       },
@@ -11053,7 +11165,7 @@
         }
       ],
       "keywords": "pcw 4500 portable winch maruyama cer500 엔진윈치 76mm gpt v2",
-      "thumb": "assets/PCW-4500/thumb.jpg",
+      "thumb": "assets/PCW-4500/thumb.jpg?v=0281a609",
       "glb": "models/PCW-4500.glb",
       "glbBytes": 15674404,
       "cams": {
@@ -11165,7 +11277,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 윤곽 대조 (v2)",
-          "real": "assets/PCW-4500/cmp_main.jpg",
+          "real": "assets/PCW-4500/cmp_main.jpg?v=56f8150e",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -11178,7 +11290,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "세부 부품 대조 (v2)",
-          "real": "assets/PCW-4500/cmp_detail.jpg",
+          "real": "assets/PCW-4500/cmp_detail.jpg?v=5188a82d",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -11196,7 +11308,7 @@
         "overlay": null,
         "overlayLead": "공식 정지 사진 대비 보완 전후 동일 카메라 비교판입니다. 에어필터 쪽 손잡이 끝 투영차 약 31 px(비정합 점), 상면·후면은 시각 정렬 기준입니다.",
         "raw": null,
-        "s360": "assets/PCW-4500/s360.jpg",
+        "s360": "assets/PCW-4500/s360.jpg?v=69d3df87",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 41/41개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 476 comps · inverted=50 · open=62.",
@@ -11223,11 +11335,11 @@
         "extraSheets": [
           {
             "title": "실물 윤곽 대조 (v2)",
-            "src": "assets/PCW-4500/cmp_main.jpg"
+            "src": "assets/PCW-4500/cmp_main.jpg?v=56f8150e"
           },
           {
             "title": "세부 부품 대조 (v2)",
-            "src": "assets/PCW-4500/cmp_detail.jpg"
+            "src": "assets/PCW-4500/cmp_detail.jpg?v=5188a82d"
           }
         ]
       },
@@ -11324,7 +11436,7 @@
         }
       ],
       "keywords": "pcw 4000 portable winch honda gx50 엔진윈치 76mm gpt",
-      "thumb": "assets/PCW-4000/thumb.jpg",
+      "thumb": "assets/PCW-4000/thumb.jpg?v=56cfbe1e",
       "glb": "models/PCW-4000.glb",
       "glbBytes": 9159024,
       "cams": {
@@ -11436,7 +11548,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 윤곽 대조",
-          "real": "assets/PCW-4000/cmp_main.jpg",
+          "real": "assets/PCW-4000/cmp_main.jpg?v=b07c8c3a",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -11454,7 +11566,7 @@
         "overlay": null,
         "overlayLead": "오라테크 대표·4방향 사진과 GPT 3D 모델의 외곽 비교판입니다. 훅 쪽 시각 정렬 RMS 약 31.8 px 참고.",
         "raw": null,
-        "s360": "assets/PCW-4000/s360.jpg",
+        "s360": "assets/PCW-4000/s360.jpg?v=ea398b1c",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 36/36개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 328 comps · inverted=5 · open=33.",
@@ -11481,7 +11593,7 @@
         "extraSheets": [
           {
             "title": "실물 윤곽 대조",
-            "src": "assets/PCW-4000/cmp_main.jpg"
+            "src": "assets/PCW-4000/cmp_main.jpg?v=b07c8c3a"
           }
         ]
       },
@@ -11582,7 +11694,7 @@
         }
       ],
       "keywords": "pcw 3000 portable winch honda gx35 가솔린 엔진윈치 76mm gpt v4c",
-      "thumb": "assets/PCW-3000/thumb.jpg",
+      "thumb": "assets/PCW-3000/thumb.jpg?v=39647b98",
       "glb": "models/PCW-3000.glb",
       "glbBytes": 10180076,
       "cams": {
@@ -11694,7 +11806,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 · 기존 V3 · 후보 V4C 비교",
-          "real": "assets/PCW-3000/cmp_main.jpg",
+          "real": "assets/PCW-3000/cmp_main.jpg?v=e46d0534",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -11707,7 +11819,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "부품 확대 비교 (연료통 경계)",
-          "real": "assets/PCW-3000/cmp_detail.jpg",
+          "real": "assets/PCW-3000/cmp_detail.jpg?v=9511782f",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -11725,7 +11837,7 @@
         "overlay": null,
         "overlayLead": "에어필터 측면 흰 연료통과 검은 시동기 경계를 중심으로 동일 카메라 비교한 결과입니다. (등록 RMS 20.3~45.3 px)",
         "raw": null,
-        "s360": "assets/PCW-3000/s360.jpg",
+        "s360": "assets/PCW-3000/s360.jpg?v=22759022",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 36/36개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 282 comps · inverted=8 · open=41.",
@@ -11752,11 +11864,11 @@
         "extraSheets": [
           {
             "title": "실물 · 기존 V3 · 후보 V4C 비교",
-            "src": "assets/PCW-3000/cmp_main.jpg"
+            "src": "assets/PCW-3000/cmp_main.jpg?v=e46d0534"
           },
           {
             "title": "부품 확대 비교 (연료통 경계)",
-            "src": "assets/PCW-3000/cmp_detail.jpg"
+            "src": "assets/PCW-3000/cmp_detail.jpg?v=9511782f"
           }
         ]
       },
@@ -11857,7 +11969,7 @@
         }
       ],
       "keywords": "pcw 3000li battery portable winch 배터리 윈치 캡스턴 76mm gpt v2",
-      "thumb": "assets/PCW-3000LI/thumb.jpg",
+      "thumb": "assets/PCW-3000LI/thumb.jpg?v=60712c24",
       "glb": "models/PCW-3000LI.glb",
       "glbBytes": 5219108,
       "cams": {
@@ -11969,7 +12081,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "사진 정합 비교 (v2)",
-          "real": "assets/PCW-3000LI/cmp_main.jpg",
+          "real": "assets/PCW-3000LI/cmp_main.jpg?v=0411db8c",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -11987,7 +12099,7 @@
         "overlay": null,
         "overlayLead": "제조사 스튜디오 컷 01·02·04·05 기준 동일 카메라 비교입니다. (기준점 RMS 약 11.6~31.6 px, 01은 배터리 장착 참고컷)",
         "raw": null,
-        "s360": "assets/PCW-3000LI/s360.jpg",
+        "s360": "assets/PCW-3000LI/s360.jpg?v=1896062f",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 25/25개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 202 comps · inverted=1 · open=14.",
@@ -12014,7 +12126,7 @@
         "extraSheets": [
           {
             "title": "사진 정합 비교 (v2)",
-            "src": "assets/PCW-3000LI/cmp_main.jpg"
+            "src": "assets/PCW-3000LI/cmp_main.jpg?v=0411db8c"
           }
         ]
       },
@@ -12111,7 +12223,7 @@
         }
       ],
       "keywords": "pch 1000 portable winch 인양 견인 엔진윈치 57mm gxh50 gpt",
-      "thumb": "assets/PCH-1000/thumb.jpg",
+      "thumb": "assets/PCH-1000/thumb.jpg?v=4230366d",
       "glb": "models/PCH-1000.glb",
       "glbBytes": 18205904,
       "cams": {
@@ -12223,7 +12335,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 윤곽 대조",
-          "real": "assets/PCH-1000/cmp_main.jpg",
+          "real": "assets/PCH-1000/cmp_main.jpg?v=efb3eecf",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -12241,7 +12353,7 @@
         "overlay": null,
         "overlayLead": "오라테크 및 제조사 스튜디오 사진 대비 외관 비교판입니다. (원본 보존)",
         "raw": null,
-        "s360": "assets/PCH-1000/s360.jpg",
+        "s360": "assets/PCH-1000/s360.jpg?v=8b518b75",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 37/37개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 741 comps · inverted=141 · open=86.",
@@ -12268,7 +12380,7 @@
         "extraSheets": [
           {
             "title": "실물 윤곽 대조",
-            "src": "assets/PCH-1000/cmp_main.jpg"
+            "src": "assets/PCH-1000/cmp_main.jpg?v=efb3eecf"
           }
         ]
       },
@@ -12365,7 +12477,7 @@
         }
       ],
       "keywords": "apw 6000 portable winch 배터리 전동윈치 76mm 캡스턴 gpt",
-      "thumb": "assets/APW-6000/thumb.jpg",
+      "thumb": "assets/APW-6000/thumb.jpg?v=622c98df",
       "glb": "models/APW-6000.glb",
       "glbBytes": 9350456,
       "cams": {
@@ -12477,7 +12589,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 윤곽 대조",
-          "real": "assets/APW-6000/cmp_main.jpg",
+          "real": "assets/APW-6000/cmp_main.jpg?v=9e6ae7a0",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -12495,7 +12607,7 @@
         "overlay": null,
         "overlayLead": "오라테크·제조사 사진(훅/드럼/후면 사선/상면)과 3D 외곽 비교판입니다.",
         "raw": null,
-        "s360": "assets/APW-6000/s360.jpg",
+        "s360": "assets/APW-6000/s360.jpg?v=73c6988c",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 31/31개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 284 comps · inverted=4 · open=18.",
@@ -12522,7 +12634,7 @@
         "extraSheets": [
           {
             "title": "실물 윤곽 대조",
-            "src": "assets/APW-6000/cmp_main.jpg"
+            "src": "assets/APW-6000/cmp_main.jpg?v=9e6ae7a0"
           }
         ]
       },
@@ -12619,7 +12731,7 @@
         }
       ],
       "keywords": "bhw 2600 tiger 쌍용타이거 수동윈치 핸드윈치 브레이크 디스크 82mm gpt",
-      "thumb": "assets/BHW-2600/thumb.jpg",
+      "thumb": "assets/BHW-2600/thumb.jpg?v=670ae19b",
       "glb": "models/BHW-2600.glb",
       "glbBytes": 2334980,
       "cams": {
@@ -12731,7 +12843,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "도면 3방향 · 공용 사진 · 3D 비교",
-          "real": "assets/BHW-2600/cmp_main.jpg",
+          "real": "assets/BHW-2600/cmp_main.jpg?v=0c9c7d75",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -12749,7 +12861,7 @@
         "overlay": null,
         "overlayLead": "공용 실물 사진 1방향과 오라테크 전용 도면 3방향 비교판입니다. (각 칸 개별 배율)",
         "raw": null,
-        "s360": "assets/BHW-2600/s360.jpg",
+        "s360": "assets/BHW-2600/s360.jpg?v=f4099419",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 12/12개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 62 comps · inverted=7 · open=13.",
@@ -12776,7 +12888,7 @@
         "extraSheets": [
           {
             "title": "도면 3방향 · 공용 사진 · 3D 비교",
-            "src": "assets/BHW-2600/cmp_main.jpg"
+            "src": "assets/BHW-2600/cmp_main.jpg?v=0c9c7d75"
           }
         ]
       },
@@ -12876,7 +12988,7 @@
         }
       ],
       "keywords": "dl3500b dl 3500b dutton lainson ora-066 수동윈치 핸드윈치 브레이크 gpt",
-      "thumb": "assets/DL3500B/thumb.jpg",
+      "thumb": "assets/DL3500B/thumb.jpg?v=06297ef0",
       "glb": "models/DL3500B.glb",
       "glbBytes": 3236292,
       "cams": {
@@ -12988,7 +13100,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "도면 · 실물 · 3D 비교",
-          "real": "assets/DL3500B/cmp_main.jpg",
+          "real": "assets/DL3500B/cmp_main.jpg?v=42f6761c",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -13006,7 +13118,7 @@
         "overlay": null,
         "overlayLead": "국내 단독 갈색 사진 및 전용 치수도와 GPT 3D 모델 비교판입니다.",
         "raw": null,
-        "s360": "assets/DL3500B/s360.jpg",
+        "s360": "assets/DL3500B/s360.jpg?v=908ced2e",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 7/7개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 46 comps · inverted=0 · open=0.",
@@ -13033,7 +13145,7 @@
         "extraSheets": [
           {
             "title": "도면 · 실물 · 3D 비교",
-            "src": "assets/DL3500B/cmp_main.jpg"
+            "src": "assets/DL3500B/cmp_main.jpg?v=42f6761c"
           }
         ]
       },
@@ -13129,7 +13241,7 @@
         }
       ],
       "keywords": "cqe 12r 1200kg 2700mm ep 스태커 리치스태커 지게차 리프트 gpt",
-      "thumb": "assets/CQE-12R/thumb.jpg",
+      "thumb": "assets/CQE-12R/thumb.jpg?v=3c05015a",
       "glb": "models/CQE-12R.glb",
       "glbBytes": 3794824,
       "cams": {
@@ -13241,7 +13353,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 · 외형도 · 3D 대조",
-          "real": "assets/CQE-12R/cmp_main.jpg",
+          "real": "assets/CQE-12R/cmp_main.jpg?v=702e54f5",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -13259,7 +13371,7 @@
         "overlay": null,
         "overlayLead": "국내 구자료 사진판·외형도와 GPT 3D 모델(마스트 내림, 발판 펼침) 비교판입니다.",
         "raw": null,
-        "s360": "assets/CQE-12R/s360.jpg",
+        "s360": "assets/CQE-12R/s360.jpg?v=82898fbf",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 12/12개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 482 comps · inverted=0 · open=18.",
@@ -13286,7 +13398,7 @@
         "extraSheets": [
           {
             "title": "실물 · 외형도 · 3D 대조",
-            "src": "assets/CQE-12R/cmp_main.jpg"
+            "src": "assets/CQE-12R/cmp_main.jpg?v=702e54f5"
           }
         ]
       },
@@ -13386,7 +13498,7 @@
         }
       ],
       "keywords": "es12 12cs es12-12cs 카운터발란스 스태커 지게차 리프트 gpt 손잡이보정",
-      "thumb": "assets/ES12-12CS/thumb.jpg",
+      "thumb": "assets/ES12-12CS/thumb.jpg?v=847b8094",
       "glb": "models/ES12-12CS.glb",
       "glbBytes": 2674244,
       "cams": {
@@ -13498,7 +13610,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 · 도면 · 3D 대조",
-          "real": "assets/ES12-12CS/cmp_main.jpg",
+          "real": "assets/ES12-12CS/cmp_main.jpg?v=c11345b2",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -13511,7 +13623,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "조작 손잡이 수정 전후",
-          "real": "assets/ES12-12CS/cmp_detail.jpg",
+          "real": "assets/ES12-12CS/cmp_detail.jpg?v=98cee4e2",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -13529,7 +13641,7 @@
         "overlay": null,
         "overlayLead": "국내 등록 실사·도면 비교판 및 조작 손잡이(세운 자세) 수정 전후 비교판입니다.",
         "raw": null,
-        "s360": "assets/ES12-12CS/s360.jpg",
+        "s360": "assets/ES12-12CS/s360.jpg?v=2432afba",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 14/14개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 814 comps · inverted=515 · open=391.",
@@ -13556,11 +13668,11 @@
         "extraSheets": [
           {
             "title": "실물 · 도면 · 3D 대조",
-            "src": "assets/ES12-12CS/cmp_main.jpg"
+            "src": "assets/ES12-12CS/cmp_main.jpg?v=c11345b2"
           },
           {
             "title": "조작 손잡이 수정 전후",
-            "src": "assets/ES12-12CS/cmp_detail.jpg"
+            "src": "assets/ES12-12CS/cmp_detail.jpg?v=98cee4e2"
           }
         ]
       },
@@ -13656,7 +13768,7 @@
         }
       ],
       "keywords": "pca 1274 portable winch pulley 풀리 스내치블럭 도르래 시브 100mm gpt",
-      "thumb": "assets/PCA-1274/thumb.jpg",
+      "thumb": "assets/PCA-1274/thumb.jpg?v=e14ee686",
       "glb": "models/PCA-1274.glb",
       "glbBytes": 1129092,
       "cams": {
@@ -13768,7 +13880,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 · 매뉴얼 도면 · 3D 대조",
-          "real": "assets/PCA-1274/cmp_main.jpg",
+          "real": "assets/PCA-1274/cmp_main.jpg?v=7196110d",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -13786,7 +13898,7 @@
         "overlay": null,
         "overlayLead": "공식 SKU 사진(후판 열림 참고 자세)과 폐쇄 GLB 기반 비교판입니다.",
         "raw": null,
-        "s360": "assets/PCA-1274/s360.jpg",
+        "s360": "assets/PCA-1274/s360.jpg?v=2d20cf0c",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 4/4개가 doubleSided: true로 설정되어 있어 단면 마젠타 셰이더 검수(0 px)는 적용 제외됩니다. 읽기 전용 체적 위상 감사: 16 comps · inverted=0 · open=0.",
@@ -13813,7 +13925,7 @@
         "extraSheets": [
           {
             "title": "실물 · 매뉴얼 도면 · 3D 대조",
-            "src": "assets/PCA-1274/cmp_main.jpg"
+            "src": "assets/PCA-1274/cmp_main.jpg?v=7196110d"
           }
         ]
       },
@@ -13916,7 +14028,7 @@
       ],
       "glb": "models/DHC-1600.glb",
       "glbBytes": 762288,
-      "thumb": "assets/DHC-1600/thumb.jpg",
+      "thumb": "assets/DHC-1600/thumb.jpg?v=7e97433d",
       "cams": {
         "presets": [
           {
@@ -14026,7 +14138,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (DHC-1600 R2)",
-          "real": "assets/DHC-1600/cmp_main.jpg",
+          "real": "assets/DHC-1600/cmp_main.jpg?v=4e928202",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -14044,7 +14156,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
         "raw": null,
-        "s360": "assets/DHC-1600/s360.jpg",
+        "s360": "assets/DHC-1600/s360.jpg?v=5452962d",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 9/9개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 49 comps · inverted=0 · open=1.",
@@ -14071,7 +14183,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (DHC-1600 R2)",
-            "src": "assets/DHC-1600/cmp_main.jpg"
+            "src": "assets/DHC-1600/cmp_main.jpg?v=4e928202"
           }
         ]
       },
@@ -14169,7 +14281,7 @@
       ],
       "glb": "models/EWH-100U.glb",
       "glbBytes": 5476172,
-      "thumb": "assets/EWH-100U/thumb.jpg",
+      "thumb": "assets/EWH-100U/thumb.jpg?v=338b2f85",
       "cams": {
         "presets": [
           {
@@ -14279,7 +14391,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (EWH-100U)",
-          "real": "assets/EWH-100U/cmp_main.jpg",
+          "real": "assets/EWH-100U/cmp_main.jpg?v=e54b6977",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -14297,7 +14409,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
         "raw": null,
-        "s360": "assets/EWH-100U/s360.jpg",
+        "s360": "assets/EWH-100U/s360.jpg?v=c694f7cd",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 14/14개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 117 comps · inverted=0 · open=4.",
@@ -14324,7 +14436,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (EWH-100U)",
-            "src": "assets/EWH-100U/cmp_main.jpg"
+            "src": "assets/EWH-100U/cmp_main.jpg?v=e54b6977"
           }
         ]
       },
@@ -14422,7 +14534,7 @@
       ],
       "glb": "models/RKEX-5000U.glb",
       "glbBytes": 4403124,
-      "thumb": "assets/RKEX-5000U/thumb.jpg",
+      "thumb": "assets/RKEX-5000U/thumb.jpg?v=aad5583c",
       "cams": {
         "presets": [
           {
@@ -14532,7 +14644,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (RKEX-5000U)",
-          "real": "assets/RKEX-5000U/cmp_main.jpg",
+          "real": "assets/RKEX-5000U/cmp_main.jpg?v=3fa380b6",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -14550,7 +14662,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
         "raw": null,
-        "s360": "assets/RKEX-5000U/s360.jpg",
+        "s360": "assets/RKEX-5000U/s360.jpg?v=9cb6f4b6",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 14/14개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 151 comps · inverted=6 · open=7.",
@@ -14577,7 +14689,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (RKEX-5000U)",
-            "src": "assets/RKEX-5000U/cmp_main.jpg"
+            "src": "assets/RKEX-5000U/cmp_main.jpg?v=3fa380b6"
           }
         ]
       },
@@ -14675,7 +14787,7 @@
       ],
       "glb": "models/RKEX-6000U.glb",
       "glbBytes": 4352916,
-      "thumb": "assets/RKEX-6000U/thumb.jpg",
+      "thumb": "assets/RKEX-6000U/thumb.jpg?v=88be881b",
       "cams": {
         "presets": [
           {
@@ -14785,7 +14897,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (RKEX-6000U)",
-          "real": "assets/RKEX-6000U/cmp_main.jpg",
+          "real": "assets/RKEX-6000U/cmp_main.jpg?v=797bec8a",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -14803,7 +14915,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
         "raw": null,
-        "s360": "assets/RKEX-6000U/s360.jpg",
+        "s360": "assets/RKEX-6000U/s360.jpg?v=7c019a4c",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 15/15개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 145 comps · inverted=7 · open=14.",
@@ -14830,7 +14942,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (RKEX-6000U)",
-            "src": "assets/RKEX-6000U/cmp_main.jpg"
+            "src": "assets/RKEX-6000U/cmp_main.jpg?v=797bec8a"
           }
         ]
       },
@@ -14928,7 +15040,7 @@
       ],
       "glb": "models/RKEXC-10000F.glb",
       "glbBytes": 5543540,
-      "thumb": "assets/RKEXC-10000F/thumb.jpg",
+      "thumb": "assets/RKEXC-10000F/thumb.jpg?v=36afca5b",
       "cams": {
         "presets": [
           {
@@ -15038,7 +15150,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (RKEXC-10000F)",
-          "real": "assets/RKEXC-10000F/cmp_main.jpg",
+          "real": "assets/RKEXC-10000F/cmp_main.jpg?v=1be4b346",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -15056,7 +15168,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
         "raw": null,
-        "s360": "assets/RKEXC-10000F/s360.jpg",
+        "s360": "assets/RKEXC-10000F/s360.jpg?v=9b29d5d9",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 13/13개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 131 comps · inverted=4 · open=0.",
@@ -15083,7 +15195,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (RKEXC-10000F)",
-            "src": "assets/RKEXC-10000F/cmp_main.jpg"
+            "src": "assets/RKEXC-10000F/cmp_main.jpg?v=1be4b346"
           }
         ]
       },
@@ -15181,7 +15293,7 @@
       ],
       "glb": "models/PCA-1290.glb",
       "glbBytes": 1102268,
-      "thumb": "assets/PCA-1290/thumb.jpg",
+      "thumb": "assets/PCA-1290/thumb.jpg?v=fb306693",
       "cams": {
         "presets": [
           {
@@ -15291,7 +15403,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (PCA-1290)",
-          "real": "assets/PCA-1290/cmp_main.jpg",
+          "real": "assets/PCA-1290/cmp_main.jpg?v=b1f2bbe4",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -15309,7 +15421,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(PCA-1290_comparison.jpg)입니다.",
         "raw": null,
-        "s360": "assets/PCA-1290/s360.jpg",
+        "s360": "assets/PCA-1290/s360.jpg?v=56fba438",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 0/1개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 1 comps · inverted=0 · open=0.",
@@ -15336,7 +15448,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (PCA-1290)",
-            "src": "assets/PCA-1290/cmp_main.jpg"
+            "src": "assets/PCA-1290/cmp_main.jpg?v=b1f2bbe4"
           }
         ]
       },
@@ -15438,7 +15550,7 @@
       ],
       "glb": "models/RBW-1200F.glb",
       "glbBytes": 3339600,
-      "thumb": "assets/RBW-1200F/thumb.jpg",
+      "thumb": "assets/RBW-1200F/thumb.jpg?v=169cdcce",
       "cams": {
         "presets": [
           {
@@ -15548,7 +15660,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (RBW-1200F R5)",
-          "real": "assets/RBW-1200F/cmp_main.jpg",
+          "real": "assets/RBW-1200F/cmp_main.jpg?v=bbe376d1",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -15566,7 +15678,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(RBW1200F_외형비교_R5.jpg)입니다.",
         "raw": null,
-        "s360": "assets/RBW-1200F/s360.jpg",
+        "s360": "assets/RBW-1200F/s360.jpg?v=63c787eb",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 9/9개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 52 comps · inverted=0 · open=0.",
@@ -15593,7 +15705,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (RBW-1200F R5)",
-            "src": "assets/RBW-1200F/cmp_main.jpg"
+            "src": "assets/RBW-1200F/cmp_main.jpg?v=bbe376d1"
           }
         ]
       },
@@ -15695,7 +15807,7 @@
       ],
       "glb": "models/GR2D1.glb",
       "glbBytes": 1611096,
-      "thumb": "assets/GR2D1/thumb.jpg",
+      "thumb": "assets/GR2D1/thumb.jpg?v=4aafcbc4",
       "cams": {
         "presets": [
           {
@@ -15805,7 +15917,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (GR2D1 R4)",
-          "real": "assets/GR2D1/cmp_main.jpg",
+          "real": "assets/GR2D1/cmp_main.jpg?v=9f6dc992",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -15823,7 +15935,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다. (무편집 수록)",
         "raw": null,
-        "s360": "assets/GR2D1/s360.jpg",
+        "s360": "assets/GR2D1/s360.jpg?v=fe5cccba",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 4/4개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 51 comps · inverted=0 · open=0.",
@@ -15850,7 +15962,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (GR2D1 R4)",
-            "src": "assets/GR2D1/cmp_main.jpg"
+            "src": "assets/GR2D1/cmp_main.jpg?v=9f6dc992"
           }
         ]
       },
@@ -15952,7 +16064,7 @@
       ],
       "glb": "models/YII-25.glb",
       "glbBytes": 4076144,
-      "thumb": "assets/YII-25/thumb.jpg",
+      "thumb": "assets/YII-25/thumb.jpg?v=dfd3f9c1",
       "cams": {
         "presets": [
           {
@@ -16062,7 +16174,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (YⅡ-25 R8)",
-          "real": "assets/YII-25/cmp_main.jpg",
+          "real": "assets/YII-25/cmp_main.jpg?v=fe4156a4",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -16080,7 +16192,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(YII-25_외형비교_R8.jpg)입니다.",
         "raw": null,
-        "s360": "assets/YII-25/s360.jpg",
+        "s360": "assets/YII-25/s360.jpg?v=85eb4ab0",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 13/13개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 97 comps · inverted=0 · open=1.",
@@ -16107,7 +16219,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (YⅡ-25 R8)",
-            "src": "assets/YII-25/cmp_main.jpg"
+            "src": "assets/YII-25/cmp_main.jpg?v=fe4156a4"
           }
         ]
       },
@@ -16209,7 +16321,7 @@
       ],
       "glb": "models/PML-600.glb",
       "glbBytes": 1258500,
-      "thumb": "assets/PML-600/thumb.jpg",
+      "thumb": "assets/PML-600/thumb.jpg?v=7e39ddd0",
       "cams": {
         "presets": [
           {
@@ -16319,7 +16431,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (PML-600 R3)",
-          "real": "assets/PML-600/cmp_main.jpg",
+          "real": "assets/PML-600/cmp_main.jpg?v=bae34b1e",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -16337,7 +16449,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(PML-600_comparison.jpg)입니다.",
         "raw": null,
-        "s360": "assets/PML-600/s360.jpg",
+        "s360": "assets/PML-600/s360.jpg?v=15a768a1",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 7/7개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 38 comps · inverted=0 · open=0.",
@@ -16364,7 +16476,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (PML-600 R3)",
-            "src": "assets/PML-600/cmp_main.jpg"
+            "src": "assets/PML-600/cmp_main.jpg?v=bae34b1e"
           }
         ]
       },
@@ -16466,7 +16578,7 @@
       ],
       "glb": "models/MT-1.glb",
       "glbBytes": 4389860,
-      "thumb": "assets/MT-1/thumb.jpg",
+      "thumb": "assets/MT-1/thumb.jpg?v=6a35cb0d",
       "cams": {
         "presets": [
           {
@@ -16576,7 +16688,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (MT-1 R4)",
-          "real": "assets/MT-1/cmp_main.jpg",
+          "real": "assets/MT-1/cmp_main.jpg?v=80cfb9c4",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -16594,7 +16706,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(MT-1_외형비교_R4-evidence-V2.jpg)입니다.",
         "raw": null,
-        "s360": "assets/MT-1/s360.jpg",
+        "s360": "assets/MT-1/s360.jpg?v=53cd0212",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 8/8개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 52 comps · inverted=0 · open=8.",
@@ -16621,7 +16733,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (MT-1 R4)",
-            "src": "assets/MT-1/cmp_main.jpg"
+            "src": "assets/MT-1/cmp_main.jpg?v=80cfb9c4"
           }
         ]
       },
@@ -16723,7 +16835,7 @@
       ],
       "glb": "models/SED-3016.glb",
       "glbBytes": 3837344,
-      "thumb": "assets/SED-3016/thumb.jpg",
+      "thumb": "assets/SED-3016/thumb.jpg?v=38f7cead",
       "cams": {
         "presets": [
           {
@@ -16833,7 +16945,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (SED-3016 R5)",
-          "real": "assets/SED-3016/cmp_main.jpg",
+          "real": "assets/SED-3016/cmp_main.jpg?v=3fcabc7e",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -16851,7 +16963,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
         "raw": null,
-        "s360": "assets/SED-3016/s360.jpg",
+        "s360": "assets/SED-3016/s360.jpg?v=5c9dba5c",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 13/13개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 317 comps · inverted=2 · open=0.",
@@ -16878,7 +16990,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (SED-3016 R5)",
-            "src": "assets/SED-3016/cmp_main.jpg"
+            "src": "assets/SED-3016/cmp_main.jpg?v=3fcabc7e"
           }
         ]
       },
@@ -16976,7 +17088,7 @@
       ],
       "glb": "models/T-E10.glb",
       "glbBytes": 3995868,
-      "thumb": "assets/T-E10/thumb.jpg",
+      "thumb": "assets/T-E10/thumb.jpg?v=aa527e59",
       "cams": {
         "presets": [
           {
@@ -17086,7 +17198,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (T-E10 납산형)",
-          "real": "assets/T-E10/cmp_main.jpg",
+          "real": "assets/T-E10/cmp_main.jpg?v=99c999ec",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -17104,7 +17216,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
         "raw": null,
-        "s360": "assets/T-E10/s360.jpg",
+        "s360": "assets/T-E10/s360.jpg?v=3d9a8c02",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 15/15개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 250 comps · inverted=8 · open=0.",
@@ -17131,7 +17243,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (T-E10 납산형)",
-            "src": "assets/T-E10/cmp_main.jpg"
+            "src": "assets/T-E10/cmp_main.jpg?v=99c999ec"
           }
         ]
       },
@@ -17229,7 +17341,7 @@
       ],
       "glb": "models/TC-1000.glb",
       "glbBytes": 2758980,
-      "thumb": "assets/TC-1000/thumb.jpg",
+      "thumb": "assets/TC-1000/thumb.jpg?v=efd064e0",
       "cams": {
         "presets": [
           {
@@ -17339,7 +17451,7 @@
           "p95": "메모 참고",
           "mean": "2D 참고",
           "realLabel": "실물 대비 외형 비교 (TC-1000 국내 현행)",
-          "real": "assets/TC-1000/cmp_main.jpg",
+          "real": "assets/TC-1000/cmp_main.jpg?v=6c535cba",
           "agy": null,
           "ov": null,
           "existing": null,
@@ -17357,7 +17469,7 @@
         "overlay": null,
         "overlayLead": "Google Drive '신규 15개 · 묶음 01' 원본 비교판(comparison.jpg)입니다.",
         "raw": null,
-        "s360": "assets/TC-1000/s360.jpg",
+        "s360": "assets/TC-1000/s360.jpg?v=4ed1a8fd",
         "closeup": null,
         "backface": null,
         "backfaceLead": "원본 GPT GLB는 머티리얼 6/6개가 doubleSided: true로 설정되어 있습니다. 단면 마젠타 셰이더 검출: 0 px · 읽기 전용 체적 위상 감사: 57 comps · inverted=6 · open=0.",
@@ -17384,7 +17496,7 @@
         "extraSheets": [
           {
             "title": "실물 대비 외형 비교 (TC-1000 국내 현행)",
-            "src": "assets/TC-1000/cmp_main.jpg"
+            "src": "assets/TC-1000/cmp_main.jpg?v=6c535cba"
           }
         ]
       },

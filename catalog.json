@@ -3337,9 +3337,9 @@
         }
       ],
       "keywords": "LK HOIST 엘케이 DA-2W DA2W 2톤 2.0t 삼상 전기 체인호이스트 2줄 W형 훅타입 AGY",
-      "thumb": "assets/DA-2W/thumb.jpg?v=c747088a",
-      "glb": "models/DA-2W.glb?v=08ed1155",
-      "glbBytes": 8261788,
+      "thumb": "assets/DA-2W/thumb.jpg?v=a3b4e3d4",
+      "glb": "models/DA-2W.glb?v=33c3a0fd",
+      "glbBytes": 9468132,
       "cams": {
         "groundY": 0.0,
         "presets": [
@@ -3621,40 +3621,40 @@
         "헤드룸 800 mm (도면 800 ± 21)",
         "로드체인 Ø7.1 × 21 mm × 2줄",
         "2.0 ton · 1.8 kW",
-        "227,170 tris · 267 부품 · 37 재질 · 124 텍스처",
-        "참고 IoU 66.22% (LK DA 1톤 1줄형)",
+        "293,258 tris · 270 부품 · 37 재질 · 124 텍스처",
+        "참고 IoU 65.52% (LK DA 1톤 1줄형)",
         "36뷰 마젠타 0 px"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "대표 사진 (LK DA 1톤 1줄형)",
-          "iou": "66.22%",
-          "p95": "239.45 px",
-          "mean": "45.33 px",
-          "existingNote": "본체 구간 IoU 93.28% (카메라를 맞춘 구간이므로 독립 지표 아님) · 사진→3D P95 280.06 px · 3D→사진 P95 47.85 px",
+          "iou": "65.52%",
+          "p95": "238.85 px",
+          "mean": "45.74 px",
+          "existingNote": "본체 구간 IoU 92.59% (카메라 정합 구간) · 사진→3D P95 279.11 px · 3D→사진 P95 49.73 px",
           "realLabel": "LK DA 시리즈 1톤 1줄(S형) 대표 사진 (DA-2W 단독 사진 아님)",
           "agyLabel": "AGY DA-2W · 2줄 체인",
           "ovLabel": "주황 사진 · 청록 3D",
-          "real": "assets/DA-2W/real.jpg?v=552cdd7d",
-          "agy": "assets/DA-2W/agy.jpg?v=f74ae6a0",
-          "ov": "assets/DA-2W/ov.jpg?v=97c7de4d"
+          "real": "assets/DA-2W/real.jpg?v=9ec88729",
+          "agy": "assets/DA-2W/agy.jpg?v=a2ab2c64",
+          "ov": "assets/DA-2W/ov.jpg?v=e1c9b5e2"
         }
       ],
-      "comparisonTitle": "LK HOIST DA-2W · 비교 사진: LK DA 시리즈 1톤 1줄(S형) 대표 사진 · 참고 IoU 66.22%",
-      "comparisonLead": "DA-2W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 LK DA 시리즈 1톤 1줄(S형) 대표 사진입니다. 교집합 74,932 px / 합집합 113,149 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonTitle": "LK HOIST DA-2W · 비교 사진: LK DA 시리즈 1톤 1줄(S형) 대표 사진 · 참고 IoU 65.52%",
+      "comparisonLead": "DA-2W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 LK DA 시리즈 1톤 1줄(S형) 대표 사진입니다. 교집합 74,746 px / 합집합 114,087 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
       "comparisonNotes": [
-        "전체 윤곽 IoU 66.22% · P95 239.45 px · 평균 45.33 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향이 달라 수치가 낮습니다.",
-        "공통 형상인 본체 구간 IoU 93.28%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
+        "전체 윤곽 IoU 65.52% · P95 238.85 px · 평균 45.74 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향이 달라 수치가 낮습니다.",
+        "공통 형상인 본체 구간 IoU 92.59%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
         "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다. 시리즈 사진(1줄형)은 기어케이스 쪽에 있습니다.",
         "상부 훅의 열린 방향은 DXF(버킷측)를 따랐으며 비교 사진과 반대입니다.",
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/DA-2W/cad.jpg?v=6d40fed7",
+        "overlay": "assets/DA-2W/cad.jpg?v=ee8f77c9",
         "overlayLead": "DXF 정면·측면 겹침 · 582 × 888 × 364 mm · 도면 축척 표기는 SCALE = N S(비축척)이므로 치수 구간별 배율로 환산했습니다. 기입 치수가 없는 부위는 선 위치 차이가 남을 수 있습니다.",
-        "s360": "assets/DA-2W/s360.jpg?v=265885e1",
-        "closeup": "assets/DA-2W/closeup.jpg?v=e6e75b4b",
+        "s360": "assets/DA-2W/s360.jpg?v=5288960e",
+        "closeup": "assets/DA-2W/closeup.jpg?v=b8c1c2c3",
         "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
         "dimRows": [
           [
@@ -3697,23 +3697,23 @@
         "extraSheets": [
           {
             "title": "실물 비교 시트",
-            "src": "assets/DA-2W/pair.jpg?v=72a4d4f8"
+            "src": "assets/DA-2W/pair.jpg?v=acfa407f"
           },
           {
             "title": "명판 대조",
-            "src": "assets/DA-2W/plate.jpg?v=3eead735"
+            "src": "assets/DA-2W/plate.jpg?v=4e38e044"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/DA-2W/quality.jpg?v=e7b0a4d0"
+            "src": "assets/DA-2W/quality.jpg?v=ac0ae4ec"
           },
           {
             "title": "케이블 크롭",
-            "src": "assets/DA-2W/cable.jpg?v=fcd55652"
+            "src": "assets/DA-2W/cable.jpg?v=e0d234a5"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/DA-2W/ground.jpg?v=3698498a"
+            "src": "assets/DA-2W/ground.jpg?v=8727c1d5"
           }
         ]
       },
@@ -3772,7 +3772,7 @@
             "① 비교 범위",
             "참고",
             "pass",
-            "LK DA 시리즈 1톤 1줄(S형) 대표 사진 1000×1000 대조 · IoU 66.22% · P95 239.45 px · 평균 45.33 px · 본체 구간 93.28%"
+            "LK DA 시리즈 1톤 1줄(S형) 대표 사진 1000×1000 대조 · IoU 65.52% · P95 238.85 px · 평균 45.74 px · 본체 구간 92.59%"
           ],
           [
             "② 영상 깊이",
@@ -3790,38 +3790,38 @@
             "④ 세부 형상",
             "확인",
             "pass",
-            "로드체인 34링크 · 이음 33곳 접촉 · 267 부품이 하나로 연결 (허용 간격 0.05 mm)"
+            "로드체인 34링크 · 이음 33곳 접촉 · 270 부품이 하나로 연결 (허용 간격 0.05 mm)"
           ],
           [
             "⑤ 그래픽 품질",
             "확인",
             "pass",
-            "227,170 tris · 267 부품 · 37 재질 · 124 텍스처"
+            "293,258 tris · 270 부품 · 37 재질 · 124 텍스처"
           ],
           [
             "⑥ 독립 검수",
             "PASS",
             "pass",
-            "독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 2줄 체인 고정단 전면 채널 수납 · 2볼트 가이드 · LK HOIST 버킷 로고 수정"
           ]
         ],
         "reviews": [
           [
             "독립 검수자 A",
             "PASS",
-            "Round 6 Batch 5 · 독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
           ],
           [
             "독립 검수자 B",
             "PASS",
-            "Round 6 Batch 5 · 독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
           ]
         ],
         "sources": [
           "DA-2W 원본 DXF · LK 공식 외형도 PDF",
           "LK DA 시리즈 1톤 1줄(S형) 대표 사진 (DA-2W 단독 사진 아님)",
           "2줄 구조 형상 참고: Elephant DA-5 실물 사진 (LK 제품 아님)",
-          "GLB SHA-256: 08ed11556624ba7c2089b82a9fcc57d3430c0e3d58a12b0b823a484d82f1299a",
+          "GLB SHA-256: 33c3a0fd6b93ac311f709c5c4ce9790400e25c7f506739eabc07e73e2f816dbb",
           "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
         ]
       }
@@ -3856,9 +3856,9 @@
         }
       ],
       "keywords": "LK HOIST 엘케이 DA-2.8W DA2.8W 2.8톤 2.8t 삼상 전기 체인호이스트 2줄 W형 훅타입 AGY",
-      "thumb": "assets/DA-2.8W/thumb.jpg?v=b78a4986",
-      "glb": "models/DA-2.8W.glb?v=9d56305c",
-      "glbBytes": 8727120,
+      "thumb": "assets/DA-2.8W/thumb.jpg?v=fafc4bf5",
+      "glb": "models/DA-2.8W.glb?v=529bac82",
+      "glbBytes": 9027724,
       "cams": {
         "groundY": 0.0,
         "presets": [
@@ -4140,40 +4140,40 @@
         "헤드룸 935 mm (도면 935 ± 30)",
         "로드체인 Ø9.5 × 28.6 mm × 2줄",
         "2.8 ton · 3.5 kW",
-        "237,186 tris · 264 부품 · 37 재질 · 124 텍스처",
-        "참고 IoU 63.07% (LK DA-2.5S 1줄형)",
+        "249,398 tris · 267 부품 · 37 재질 · 124 텍스처",
+        "참고 IoU 64.59% (LK DA-2.5S 1줄형)",
         "36뷰 마젠타 0 px"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "대표 사진 (LK DA-2.5S 1줄형)",
-          "iou": "63.07%",
-          "p95": "188.88 px",
-          "mean": "38.22 px",
-          "existingNote": "본체 구간 IoU 93.94% (카메라를 맞춘 구간이므로 독립 지표 아님) · 사진→3D P95 231.97 px · 3D→사진 P95 58.52 px",
+          "iou": "64.59%",
+          "p95": "201.00 px",
+          "mean": "39.43 px",
+          "existingNote": "본체 구간 IoU 94.42% (카메라 정합 구간) · 사진→3D P95 244.85 px · 3D→사진 P95 56.16 px",
           "realLabel": "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 (DA-2.8W 단독 사진 아님)",
           "agyLabel": "AGY DA-2.8W · 2줄 체인",
           "ovLabel": "주황 사진 · 청록 3D",
-          "real": "assets/DA-2.8W/real.jpg?v=acb77175",
-          "agy": "assets/DA-2.8W/agy.jpg?v=55314704",
-          "ov": "assets/DA-2.8W/ov.jpg?v=69e571ca"
+          "real": "assets/DA-2.8W/real.jpg?v=2596814d",
+          "agy": "assets/DA-2.8W/agy.jpg?v=41c90fe7",
+          "ov": "assets/DA-2.8W/ov.jpg?v=9f2438c0"
         }
       ],
-      "comparisonTitle": "LK HOIST DA-2.8W · 비교 사진: 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 · 참고 IoU 63.07%",
-      "comparisonLead": "DA-2.8W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진입니다. 교집합 75,703 px / 합집합 120,029 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonTitle": "LK HOIST DA-2.8W · 비교 사진: 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 · 참고 IoU 64.59%",
+      "comparisonLead": "DA-2.8W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진입니다. 교집합 76,165 px / 합집합 117,914 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
       "comparisonNotes": [
-        "전체 윤곽 IoU 63.07% · P95 188.88 px · 평균 38.22 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향, 리미터 유무가 달라 수치가 낮습니다.",
-        "공통 형상인 본체 구간 IoU 93.94%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
+        "전체 윤곽 IoU 64.59% · P95 201.00 px · 평균 39.43 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향, 리미터 유무가 달라 수치가 낮습니다.",
+        "공통 형상인 본체 구간 IoU 94.42%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
         "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다. 비교 사진의 DA-2.5S에는 이 리미터가 없습니다.",
         "상부 훅의 열린 방향은 DXF(버킷측)를 따랐으며 비교 사진과 반대입니다.",
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/DA-2.8W/cad.jpg?v=89515523",
+        "overlay": "assets/DA-2.8W/cad.jpg?v=e086589b",
         "overlayLead": "DXF 정면·측면 겹침 · 671 × 1035 × 433 mm · 도면 축척 표기는 SCALE = N S(비축척)이므로 치수 구간별 배율로 환산했습니다. 기입 치수가 없는 부위는 선 위치 차이가 남을 수 있습니다.",
-        "s360": "assets/DA-2.8W/s360.jpg?v=054d4c59",
-        "closeup": "assets/DA-2.8W/closeup.jpg?v=7fbaf27b",
+        "s360": "assets/DA-2.8W/s360.jpg?v=2bfa1c09",
+        "closeup": "assets/DA-2.8W/closeup.jpg?v=ed30ebca",
         "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
         "dimRows": [
           [
@@ -4216,23 +4216,23 @@
         "extraSheets": [
           {
             "title": "실물 비교 시트",
-            "src": "assets/DA-2.8W/pair.jpg?v=a2a865fa"
+            "src": "assets/DA-2.8W/pair.jpg?v=e43a59d2"
           },
           {
             "title": "명판 대조",
-            "src": "assets/DA-2.8W/plate.jpg?v=28a709cc"
+            "src": "assets/DA-2.8W/plate.jpg?v=092696d1"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/DA-2.8W/quality.jpg?v=42d82821"
+            "src": "assets/DA-2.8W/quality.jpg?v=fa87f8be"
           },
           {
             "title": "케이블 크롭",
-            "src": "assets/DA-2.8W/cable.jpg?v=01d6958d"
+            "src": "assets/DA-2.8W/cable.jpg?v=abd7362b"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/DA-2.8W/ground.jpg?v=e78ad92a"
+            "src": "assets/DA-2.8W/ground.jpg?v=219f2ba3"
           }
         ]
       },
@@ -4291,7 +4291,7 @@
             "① 비교 범위",
             "참고",
             "pass",
-            "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 1000×1000 대조 · IoU 63.07% · P95 188.88 px · 평균 38.22 px · 본체 구간 93.94%"
+            "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 1000×1000 대조 · IoU 64.59% · P95 201.00 px · 평균 39.43 px · 본체 구간 94.42%"
           ],
           [
             "② 영상 깊이",
@@ -4309,38 +4309,38 @@
             "④ 세부 형상",
             "확인",
             "pass",
-            "로드체인 31링크 · 이음 30곳 접촉 · 264 부품이 하나로 연결 (허용 간격 0.05 mm)"
+            "로드체인 31링크 · 이음 30곳 접촉 · 267 부품이 하나로 연결 (허용 간격 0.05 mm)"
           ],
           [
             "⑤ 그래픽 품질",
             "확인",
             "pass",
-            "237,186 tris · 264 부품 · 37 재질 · 124 텍스처"
+            "249,398 tris · 267 부품 · 37 재질 · 124 텍스처"
           ],
           [
             "⑥ 독립 검수",
             "PASS",
             "pass",
-            "독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 2줄 체인 고정단 전면 채널 수납 · 2볼트 가이드 · LK HOIST 버킷 로고 수정"
           ]
         ],
         "reviews": [
           [
             "독립 검수자 A",
             "PASS",
-            "Round 6 Batch 5 · 독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
           ],
           [
             "독립 검수자 B",
             "PASS",
-            "Round 6 Batch 5 · 독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
           ]
         ],
         "sources": [
           "DA-2.8W 원본 DXF · LK 공식 외형도 PDF",
           "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 (DA-2.8W 단독 사진 아님)",
           "2줄 구조 형상 참고: Elephant DA-5 실물 사진 (LK 제품 아님)",
-          "GLB SHA-256: 9d56305c2b93d4c265ded646cf69e79b36a0ae124cc090cbd2a5a1a16ab895a0",
+          "GLB SHA-256: 529bac825a3a731c66e00983e31ddec30c2f85b8fba934657c51cdc8a1a87c7d",
           "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
         ]
       }
@@ -4375,9 +4375,9 @@
         }
       ],
       "keywords": "LK HOIST 엘케이 DA-5W DA5W 5톤 5.0t 삼상 전기 체인호이스트 2줄 W형 훅타입 AGY",
-      "thumb": "assets/DA-5W/thumb.jpg?v=ddc96ca2",
-      "glb": "models/DA-5W.glb?v=203efde1",
-      "glbBytes": 9136548,
+      "thumb": "assets/DA-5W/thumb.jpg?v=bda97a7f",
+      "glb": "models/DA-5W.glb?v=149fe1e4",
+      "glbBytes": 9247132,
       "cams": {
         "groundY": 0.0,
         "presets": [
@@ -4659,40 +4659,40 @@
         "헤드룸 1060 mm (도면 1060 ± 34)",
         "로드체인 Ø11.2 × 34 mm × 2줄",
         "5.0 ton · 3.5 kW",
-        "256,326 tris · 263 부품 · 37 재질 · 124 텍스처",
-        "참고 IoU 62.28% (LK DA-2.5S 1줄형)",
+        "262,098 tris · 266 부품 · 37 재질 · 124 텍스처",
+        "참고 IoU 62.46% (LK DA-2.5S 1줄형)",
         "36뷰 마젠타 0 px"
       ],
       "comparisons": [
         {
           "key": "official",
           "name": "대표 사진 (LK DA-2.5S 1줄형)",
-          "iou": "62.28%",
-          "p95": "145.04 px",
-          "mean": "31.85 px",
-          "existingNote": "본체 구간 IoU 94.24% (카메라를 맞춘 구간이므로 독립 지표 아님) · 사진→3D P95 192.94 px · 3D→사진 P95 61.00 px",
+          "iou": "62.46%",
+          "p95": "138.57 px",
+          "mean": "31.45 px",
+          "existingNote": "본체 구간 IoU 93.97% (카메라 정합 구간) · 사진→3D P95 188.08 px · 3D→사진 P95 62.87 px",
           "realLabel": "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 (DA-5W 단독 사진 아님)",
           "agyLabel": "AGY DA-5W · 2줄 체인",
           "ovLabel": "주황 사진 · 청록 3D",
-          "real": "assets/DA-5W/real.jpg?v=b2e35a7f",
-          "agy": "assets/DA-5W/agy.jpg?v=94543d2e",
-          "ov": "assets/DA-5W/ov.jpg?v=20fb5f03"
+          "real": "assets/DA-5W/real.jpg?v=bac4b251",
+          "agy": "assets/DA-5W/agy.jpg?v=aeb10b7d",
+          "ov": "assets/DA-5W/ov.jpg?v=52ea5efa"
         }
       ],
-      "comparisonTitle": "LK HOIST DA-5W · 비교 사진: 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 · 참고 IoU 62.28%",
-      "comparisonLead": "DA-5W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진입니다. 교집합 76,676 px / 합집합 123,118 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonTitle": "LK HOIST DA-5W · 비교 사진: 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 · 참고 IoU 62.46%",
+      "comparisonLead": "DA-5W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진입니다. 교집합 77,554 px / 합집합 124,156 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
       "comparisonNotes": [
-        "전체 윤곽 IoU 62.28% · P95 145.04 px · 평균 31.85 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향, 리미터 유무가 달라 수치가 낮습니다.",
-        "공통 형상인 본체 구간 IoU 94.24%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
+        "전체 윤곽 IoU 62.46% · P95 138.57 px · 평균 31.45 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향, 리미터 유무가 달라 수치가 낮습니다.",
+        "공통 형상인 본체 구간 IoU 93.97%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
         "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다. 비교 사진의 DA-2.5S에는 이 리미터가 없습니다.",
         "상부 훅의 열린 방향은 DXF(버킷측)를 따랐으며 비교 사진과 반대입니다.",
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/DA-5W/cad.jpg?v=851394fa",
+        "overlay": "assets/DA-5W/cad.jpg?v=a0614372",
         "overlayLead": "DXF 정면·측면 겹침 · 671 × 1173 × 433 mm · 도면 축척 표기는 SCALE = N S(비축척)이므로 치수 구간별 배율로 환산했습니다. 기입 치수가 없는 부위는 선 위치 차이가 남을 수 있습니다.",
-        "s360": "assets/DA-5W/s360.jpg?v=1f78e1f6",
-        "closeup": "assets/DA-5W/closeup.jpg?v=00b13de9",
+        "s360": "assets/DA-5W/s360.jpg?v=04185e7c",
+        "closeup": "assets/DA-5W/closeup.jpg?v=8516e02d",
         "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
         "dimRows": [
           [
@@ -4735,23 +4735,23 @@
         "extraSheets": [
           {
             "title": "실물 비교 시트",
-            "src": "assets/DA-5W/pair.jpg?v=c62a79e8"
+            "src": "assets/DA-5W/pair.jpg?v=4249b84d"
           },
           {
             "title": "명판 대조",
-            "src": "assets/DA-5W/plate.jpg?v=b57cf17e"
+            "src": "assets/DA-5W/plate.jpg?v=ca6d88f0"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/DA-5W/quality.jpg?v=5b3aa90c"
+            "src": "assets/DA-5W/quality.jpg?v=a44672a8"
           },
           {
             "title": "케이블 크롭",
-            "src": "assets/DA-5W/cable.jpg?v=3f18435b"
+            "src": "assets/DA-5W/cable.jpg?v=fa29459a"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/DA-5W/ground.jpg?v=a3a658a8"
+            "src": "assets/DA-5W/ground.jpg?v=f28630fe"
           }
         ]
       },
@@ -4810,7 +4810,7 @@
             "① 비교 범위",
             "참고",
             "pass",
-            "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 1000×1000 대조 · IoU 62.28% · P95 145.04 px · 평균 31.85 px · 본체 구간 94.24%"
+            "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 1000×1000 대조 · IoU 62.46% · P95 138.57 px · 평균 31.45 px · 본체 구간 93.97%"
           ],
           [
             "② 영상 깊이",
@@ -4828,38 +4828,38 @@
             "④ 세부 형상",
             "확인",
             "pass",
-            "로드체인 31링크 · 이음 30곳 접촉 · 263 부품이 하나로 연결 (허용 간격 0.05 mm)"
+            "로드체인 31링크 · 이음 30곳 접촉 · 266 부품이 하나로 연결 (허용 간격 0.05 mm)"
           ],
           [
             "⑤ 그래픽 품질",
             "확인",
             "pass",
-            "256,326 tris · 263 부품 · 37 재질 · 124 텍스처"
+            "262,098 tris · 266 부품 · 37 재질 · 124 텍스처"
           ],
           [
             "⑥ 독립 검수",
             "PASS",
             "pass",
-            "독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 2줄 체인 고정단 전면 채널 수납 · 2볼트 가이드 · LK HOIST 버킷 로고 수정"
           ]
         ],
         "reviews": [
           [
             "독립 검수자 A",
             "PASS",
-            "Round 6 Batch 5 · 독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
           ],
           [
             "독립 검수자 B",
             "PASS",
-            "Round 6 Batch 5 · 독립 검수자 A/B (헬륨 #2 교차 검수): PASS · 차단 0건"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
           ]
         ],
         "sources": [
           "DA-5W 원본 DXF · LK 공식 외형도 PDF",
           "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 (DA-5W 단독 사진 아님)",
           "2줄 구조 형상 참고: Elephant DA-5 실물 사진 (LK 제품 아님)",
-          "GLB SHA-256: 203efde1c5d1578fb4bcff0801a53d923cc7b4480520665dd43bb3ba9231fb66",
+          "GLB SHA-256: 149fe1e42e600551da4ae4cea8ec4f9eb2ad6621f89e6ab6f3e3826be6e2b581",
           "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
         ]
       }

@@ -117,6 +117,7 @@
   .wf-badge.gold { background: var(--gold); color: #142221; }
   .wf-badge.agy { background: #1c3d35; color: #8af0c9; }
   .wf-badge.gpt { background: #e8eef7; color: #24426b; border: 1px solid #cdd8ea; }
+  .wf-badge.claude { background: #d97757; color: #241009; }
   .wf-badge.deepseek { background: #efe9fd; color: #4b1d95; border: 1px solid #d5c8f7; }
   .wf-roadmap {
     padding: 11px 14px; border-top: 1px solid #e3e8e7; background: #f8faf9;
@@ -363,7 +364,7 @@
       <div class="wf-results"><ul class="wf-list" id="catalog-list"></ul></div>
       <div class="wf-roadmap">
         <strong>오라테크 3D 외관 검토 카탈로그</strong><br>
-        <span id="src-summary">AGY · GPT 모델 수록</span> · DSS-0.5S GPT 원본은 해당 모델 3자 비교 탭에 포함됩니다.
+        <span id="src-summary">AGY · GPT · Claude 모델 수록</span> · DSS-0.5S GPT 원본은 해당 모델 3자 비교 탭에 포함됩니다.
       </div>
     </aside>
 
@@ -631,10 +632,11 @@ function renderCatalog() {
   document.getElementById("cnt-eng").textContent = CATALOG.filter(x => inFam(x, "엔진윈치")).length;
   document.getElementById("cnt-winch").textContent = CATALOG.filter(x => inFam(x, "전동윈치")).length;
   document.getElementById("cnt-hoist").textContent = CATALOG.filter(x => inFam(x, "호이스트기타")).length;
-  const agyN = CATALOG.filter(x => x.source !== "GPT").length;
+  const agyN = CATALOG.filter(x => x.source !== "GPT" && x.source !== "Claude").length;
+  const claudeN = CATALOG.filter(x => x.source === "Claude").length;
   const gptN = CATALOG.filter(x => x.source === "GPT").length;
   const sumEl = document.getElementById("src-summary");
-  if (sumEl) sumEl.textContent = `AGY ${agyN}종 · GPT ${gptN}종`;
+  if (sumEl) sumEl.textContent = `AGY ${agyN}종 · GPT ${gptN}종 · Claude ${claudeN}종`;
   const filtered = CATALOG.filter(it => {
     if (!inFam(it, activeFam)) return false;
     if (!q) return true;
@@ -650,7 +652,7 @@ function renderCatalog() {
           <span class="wf-sub" style="display:block">${esc(it.subtitle)}</span>
           <span class="wf-badges">
             ${(it.badges || []).map(b => {
-              const cls = b.kind === "agy" ? "agy" : (b.kind === "deepseek" ? "deepseek" : (b.label === "GPT" ? "gpt" : (b.gold ? "gold" : "")));
+              const cls = b.kind === "claude" ? "claude" : b.kind === "agy" ? "agy" : (b.kind === "deepseek" ? "deepseek" : (b.label === "GPT" ? "gpt" : (b.gold ? "gold" : "")));
               return `<span class="wf-badge ${cls}">${esc(b.label)}</span>`;
             }).join("")}
           </span>

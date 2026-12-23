@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 18:59:46 KST",
+  "updatedAt": "2026-12-23 19:46:30 KST",
   "note": "외관 비교 전용 카탈로그 · 설치/가공용 CAD 아님 · 2D 픽셀 비교 ≠ 3D 물리 계측",
   "models": [
     {
@@ -15237,7 +15237,7 @@
       "brand": "LK HOIST",
       "name": "DA-2W",
       "subtitle": "삼상 체인호이스트 · 2.0 t · 2줄 체인(W형)",
-      "headerMeta": "LK HOIST DA-2W · 2.0 ton · 1.8 kW · Ø7.1 × 21 mm × 2줄 · AGY Round 6 B5",
+      "headerMeta": "LK HOIST DA-2W · 2.0 ton · 1.8 kW · Ø7.1 × 21 mm × 2줄 · AGY Round 6 B5R2",
       "cadMini": "DXF 582 × 888 × 364 mm · 헤드룸 800 mm",
       "family": "체인호이스트",
       "badges": [
@@ -15261,9 +15261,9 @@
         }
       ],
       "keywords": "LK HOIST 엘케이 DA-2W DA2W 2톤 2.0t 삼상 전기 체인호이스트 2줄 W형 훅타입 AGY",
-      "thumb": "assets/DA-2W/thumb.jpg?v=a3b4e3d4",
-      "glb": "models/DA-2W.glb?v=33c3a0fd",
-      "glbBytes": 9468132,
+      "thumb": "assets/DA-2W/thumb.jpg?v=1daf20e6",
+      "glb": "models/DA-2W.glb?v=f3df05c8",
+      "glbBytes": 9435580,
       "cams": {
         "groundY": 0.0,
         "presets": [
@@ -15285,14 +15285,14 @@
             "key": "photo",
             "label": "사진 시점",
             "p": [
-              1.935589,
-              0.066158,
-              1.911084
+              1.204664,
+              0.186791,
+              1.275803
             ],
             "t": [
               0.0,
-              0.527,
-              -0.06
+              0.444,
+              0.0
             ]
           },
           {
@@ -15545,40 +15545,41 @@
         "헤드룸 800 mm (도면 800 ± 21)",
         "로드체인 Ø7.1 × 21 mm × 2줄",
         "2.0 ton · 1.8 kW",
-        "293,258 tris · 270 부품 · 37 재질 · 124 텍스처",
-        "참고 IoU 65.52% (LK DA 1톤 1줄형)",
+        "292,230 tris · 267 부품 · 37 재질 · 124 텍스처",
+        "참고 IoU 43.78% (Elephant DA 5톤 2줄형)",
         "36뷰 마젠타 0 px"
       ],
       "comparisons": [
         {
           "key": "official",
-          "name": "대표 사진 (LK DA 1톤 1줄형)",
-          "iou": "65.52%",
-          "p95": "238.85 px",
-          "mean": "45.74 px",
-          "existingNote": "본체 구간 IoU 92.59% (카메라 정합 구간) · 사진→3D P95 279.11 px · 3D→사진 P95 49.73 px",
-          "realLabel": "LK DA 시리즈 1톤 1줄(S형) 대표 사진 (DA-2W 단독 사진 아님)",
+          "name": "2줄형 구조 참고 사진 (Elephant DA 5톤 2줄형)",
+          "iou": "43.78%",
+          "p95": "109.35 px",
+          "mean": "39.72 px",
+          "existingNote": "사진→3D P95 105.46 px · 3D→사진 P95 111.11 px",
+          "realLabel": "동일 OEM 2줄(W형) 구조 참고 사진 (Elephant DA 5톤 2줄형 · LK 단독 사진 아님)",
           "agyLabel": "AGY DA-2W · 2줄 체인",
           "ovLabel": "주황 사진 · 청록 3D",
-          "real": "assets/DA-2W/real.jpg?v=9ec88729",
-          "agy": "assets/DA-2W/agy.jpg?v=a2ab2c64",
-          "ov": "assets/DA-2W/ov.jpg?v=e1c9b5e2"
+          "real": "assets/DA-2W/real.jpg?v=b36719fd",
+          "agy": "assets/DA-2W/agy.jpg?v=c08b3754",
+          "ov": "assets/DA-2W/ov.jpg?v=6b711828"
         }
       ],
-      "comparisonTitle": "LK HOIST DA-2W · 비교 사진: LK DA 시리즈 1톤 1줄(S형) 대표 사진 · 참고 IoU 65.52%",
-      "comparisonLead": "DA-2W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 LK DA 시리즈 1톤 1줄(S형) 대표 사진입니다. 교집합 74,746 px / 합집합 114,087 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonTitle": "LK HOIST DA-2W · 비교 사진: 동일 OEM 2줄(W형) Elephant DA 5톤 2줄형 · 참고 IoU 43.78%",
+      "comparisonLead": "DA-2W 단독 실물 사진은 확보하지 못했습니다. 비교 사진은 동일 OEM 계열의 2줄(W형) 구조 참고 사진(Elephant DA 5톤 2줄형)이며 LK 제품 사진이 아닙니다. 교집합 85,965 px / 합집합 196,378 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
       "comparisonNotes": [
-        "전체 윤곽 IoU 65.52% · P95 238.85 px · 평균 45.74 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향이 달라 수치가 낮습니다.",
-        "공통 형상인 본체 구간 IoU 92.59%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
-        "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다. 시리즈 사진(1줄형)은 기어케이스 쪽에 있습니다.",
-        "상부 훅의 열린 방향은 DXF(버킷측)를 따랐으며 비교 사진과 반대입니다.",
+        "전체 윤곽 IoU 43.78% · P95 109.35 px · 평균 39.72 px. 본체 구간 IoU 63.08%. 용량별 본체 폭, 시브 블록 비례, 체인·펜던트 길이가 달라 수치는 구조 비교용입니다.",
+        "2줄 체인, 완충 스프링, 시브 블록과 상·하부 훅의 배치를 같은 시점에서 대조했습니다.",
+        "도장·배지·리미터는 LK DA 시리즈 사진 기준입니다. 치수는 DA-2W 원본 도면을 따릅니다.",
+        "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다.",
+        "상부 훅의 열린 방향은 DXF(버킷측)를 따랐습니다.",
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/DA-2W/cad.jpg?v=ee8f77c9",
+        "overlay": "assets/DA-2W/cad.jpg?v=c1814725",
         "overlayLead": "DXF 정면·측면 겹침 · 582 × 888 × 364 mm · 도면 축척 표기는 SCALE = N S(비축척)이므로 치수 구간별 배율로 환산했습니다. 기입 치수가 없는 부위는 선 위치 차이가 남을 수 있습니다.",
-        "s360": "assets/DA-2W/s360.jpg?v=5288960e",
-        "closeup": "assets/DA-2W/closeup.jpg?v=b8c1c2c3",
+        "s360": "assets/DA-2W/s360.jpg?v=a996054b",
+        "closeup": "assets/DA-2W/closeup.jpg?v=e7be03ae",
         "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
         "dimRows": [
           [
@@ -15621,23 +15622,23 @@
         "extraSheets": [
           {
             "title": "실물 비교 시트",
-            "src": "assets/DA-2W/pair.jpg?v=acfa407f"
+            "src": "assets/DA-2W/pair.jpg?v=20194144"
           },
           {
             "title": "명판 대조",
-            "src": "assets/DA-2W/plate.jpg?v=4e38e044"
+            "src": "assets/DA-2W/plate.jpg?v=6bcd2f65"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/DA-2W/quality.jpg?v=ac0ae4ec"
+            "src": "assets/DA-2W/quality.jpg?v=2c2034f2"
           },
           {
             "title": "케이블 크롭",
-            "src": "assets/DA-2W/cable.jpg?v=e0d234a5"
+            "src": "assets/DA-2W/cable.jpg?v=d9cba662"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/DA-2W/ground.jpg?v=8727c1d5"
+            "src": "assets/DA-2W/ground.jpg?v=7f142033"
           }
         ]
       },
@@ -15696,7 +15697,7 @@
             "① 비교 범위",
             "참고",
             "pass",
-            "LK DA 시리즈 1톤 1줄(S형) 대표 사진 1000×1000 대조 · IoU 65.52% · P95 238.85 px · 평균 45.74 px · 본체 구간 92.59%"
+            "동일 OEM 2줄형 참고 사진(Elephant DA 5톤 2줄형) 1000×1000 대조 · IoU 43.78% · P95 109.35 px · 평균 39.72 px"
           ],
           [
             "② 영상 깊이",
@@ -15714,19 +15715,19 @@
             "④ 세부 형상",
             "확인",
             "pass",
-            "로드체인 34링크 · 이음 33곳 접촉 · 270 부품이 하나로 연결 (허용 간격 0.05 mm)"
+            "로드체인 34링크 · 이음 33곳 접촉 · 267 부품이 하나로 연결 (허용 간격 0.05 mm)"
           ],
           [
             "⑤ 그래픽 품질",
             "확인",
             "pass",
-            "293,258 tris · 270 부품 · 37 재질 · 124 텍스처"
+            "292,230 tris · 267 부품 · 37 재질 · 124 텍스처"
           ],
           [
             "⑥ 독립 검수",
             "PASS",
             "pass",
-            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 2줄 체인 고정단 전면 채널 수납 · 2볼트 가이드 · LK HOIST 버킷 로고 수정"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 고정단 전면 여유 5.1 mm · 관통 0건"
           ]
         ],
         "reviews": [
@@ -15743,9 +15744,9 @@
         ],
         "sources": [
           "DA-2W 원본 DXF · LK 공식 외형도 PDF",
-          "LK DA 시리즈 1톤 1줄(S형) 대표 사진 (DA-2W 단독 사진 아님)",
-          "2줄 구조 형상 참고: Elephant DA-5 실물 사진 (LK 제품 아님)",
-          "GLB SHA-256: 33c3a0fd6b93ac311f709c5c4ce9790400e25c7f506739eabc07e73e2f816dbb",
+          "동일 OEM 2줄(W형) 구조 참고 사진: Elephant DA 5톤 2줄형 (LK 단독 사진 아님)",
+          "도장·배지·리미터: LK DA 시리즈 사진",
+          "GLB SHA-256: f3df05c8a4ff0988ebbfff90d756caed40487a2f4b24d0b6a4b322addfd18658",
           "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
         ]
       }
@@ -15756,7 +15757,7 @@
       "brand": "LK HOIST",
       "name": "DA-2.8W",
       "subtitle": "삼상 체인호이스트 · 2.8 t · 2줄 체인(W형)",
-      "headerMeta": "LK HOIST DA-2.8W · 2.8 ton · 3.5 kW · Ø9.5 × 28.6 mm × 2줄 · AGY Round 6 B5",
+      "headerMeta": "LK HOIST DA-2.8W · 2.8 ton · 3.5 kW · Ø9.5 × 28.6 mm × 2줄 · AGY Round 6 B5R2",
       "cadMini": "DXF 671 × 1035 × 433 mm · 헤드룸 935 mm",
       "family": "체인호이스트",
       "badges": [
@@ -15780,9 +15781,9 @@
         }
       ],
       "keywords": "LK HOIST 엘케이 DA-2.8W DA2.8W 2.8톤 2.8t 삼상 전기 체인호이스트 2줄 W형 훅타입 AGY",
-      "thumb": "assets/DA-2.8W/thumb.jpg?v=fafc4bf5",
-      "glb": "models/DA-2.8W.glb?v=529bac82",
-      "glbBytes": 9027724,
+      "thumb": "assets/DA-2.8W/thumb.jpg?v=56112beb",
+      "glb": "models/DA-2.8W.glb?v=2d2eae33",
+      "glbBytes": 8995176,
       "cams": {
         "groundY": 0.0,
         "presets": [
@@ -15804,14 +15805,14 @@
             "key": "photo",
             "label": "사진 시점",
             "p": [
-              2.739405,
-              0.214685,
-              2.033432
+              1.465708,
+              0.226562,
+              1.461586
             ],
             "t": [
               0.0,
-              0.63,
-              -0.06
+              0.5175,
+              0.0
             ]
           },
           {
@@ -16064,40 +16065,41 @@
         "헤드룸 935 mm (도면 935 ± 30)",
         "로드체인 Ø9.5 × 28.6 mm × 2줄",
         "2.8 ton · 3.5 kW",
-        "249,398 tris · 267 부품 · 37 재질 · 124 텍스처",
-        "참고 IoU 64.59% (LK DA-2.5S 1줄형)",
+        "248,370 tris · 264 부품 · 37 재질 · 124 텍스처",
+        "참고 IoU 46.12% (Elephant DA 5톤 2줄형)",
         "36뷰 마젠타 0 px"
       ],
       "comparisons": [
         {
           "key": "official",
-          "name": "대표 사진 (LK DA-2.5S 1줄형)",
-          "iou": "64.59%",
-          "p95": "201.00 px",
-          "mean": "39.43 px",
-          "existingNote": "본체 구간 IoU 94.42% (카메라 정합 구간) · 사진→3D P95 244.85 px · 3D→사진 P95 56.16 px",
-          "realLabel": "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 (DA-2.8W 단독 사진 아님)",
+          "name": "2줄형 구조 참고 사진 (Elephant DA 5톤 2줄형)",
+          "iou": "46.12%",
+          "p95": "102.59 px",
+          "mean": "35.66 px",
+          "existingNote": "사진→3D P95 98.13 px · 3D→사진 P95 103.30 px",
+          "realLabel": "동일 OEM 2줄(W형) 구조 참고 사진 (Elephant DA 5톤 2줄형 · LK 단독 사진 아님)",
           "agyLabel": "AGY DA-2.8W · 2줄 체인",
           "ovLabel": "주황 사진 · 청록 3D",
-          "real": "assets/DA-2.8W/real.jpg?v=2596814d",
-          "agy": "assets/DA-2.8W/agy.jpg?v=41c90fe7",
-          "ov": "assets/DA-2.8W/ov.jpg?v=9f2438c0"
+          "real": "assets/DA-2.8W/real.jpg?v=0ee719b3",
+          "agy": "assets/DA-2.8W/agy.jpg?v=b587bf2c",
+          "ov": "assets/DA-2.8W/ov.jpg?v=eb1204d4"
         }
       ],
-      "comparisonTitle": "LK HOIST DA-2.8W · 비교 사진: 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 · 참고 IoU 64.59%",
-      "comparisonLead": "DA-2.8W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진입니다. 교집합 76,165 px / 합집합 117,914 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonTitle": "LK HOIST DA-2.8W · 비교 사진: 동일 OEM 2줄(W형) Elephant DA 5톤 2줄형 · 참고 IoU 46.12%",
+      "comparisonLead": "DA-2.8W 단독 실물 사진은 확보하지 못했습니다. 비교 사진은 동일 OEM 계열의 2줄(W형) 구조 참고 사진(Elephant DA 5톤 2줄형)이며 LK 제품 사진이 아닙니다. 교집합 86,857 px / 합집합 188,339 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
       "comparisonNotes": [
-        "전체 윤곽 IoU 64.59% · P95 201.00 px · 평균 39.43 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향, 리미터 유무가 달라 수치가 낮습니다.",
-        "공통 형상인 본체 구간 IoU 94.42%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
-        "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다. 비교 사진의 DA-2.5S에는 이 리미터가 없습니다.",
-        "상부 훅의 열린 방향은 DXF(버킷측)를 따랐으며 비교 사진과 반대입니다.",
+        "전체 윤곽 IoU 46.12% · P95 102.59 px · 평균 35.66 px. 용량별 본체 폭, 시브 블록 비례, 체인·펜던트 길이가 달라 수치는 구조 비교용입니다.",
+        "2줄 체인, 완충 스프링, 시브 블록과 상·하부 훅의 배치를 같은 시점에서 대조했습니다.",
+        "도장·배지·리미터는 LK DA 시리즈 사진 기준입니다. 치수는 DA-2.8W 원본 도면을 따릅니다.",
+        "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다.",
+        "상부 훅의 열린 방향은 DXF(버킷측)를 따랐습니다.",
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/DA-2.8W/cad.jpg?v=e086589b",
+        "overlay": "assets/DA-2.8W/cad.jpg?v=0b12403c",
         "overlayLead": "DXF 정면·측면 겹침 · 671 × 1035 × 433 mm · 도면 축척 표기는 SCALE = N S(비축척)이므로 치수 구간별 배율로 환산했습니다. 기입 치수가 없는 부위는 선 위치 차이가 남을 수 있습니다.",
-        "s360": "assets/DA-2.8W/s360.jpg?v=2bfa1c09",
-        "closeup": "assets/DA-2.8W/closeup.jpg?v=ed30ebca",
+        "s360": "assets/DA-2.8W/s360.jpg?v=65f35d24",
+        "closeup": "assets/DA-2.8W/closeup.jpg?v=94f6fc1f",
         "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
         "dimRows": [
           [
@@ -16140,23 +16142,23 @@
         "extraSheets": [
           {
             "title": "실물 비교 시트",
-            "src": "assets/DA-2.8W/pair.jpg?v=e43a59d2"
+            "src": "assets/DA-2.8W/pair.jpg?v=e26252bb"
           },
           {
             "title": "명판 대조",
-            "src": "assets/DA-2.8W/plate.jpg?v=092696d1"
+            "src": "assets/DA-2.8W/plate.jpg?v=85797905"
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/DA-2.8W/quality.jpg?v=fa87f8be"
+            "src": "assets/DA-2.8W/quality.jpg?v=17479330"
           },
           {
             "title": "케이블 크롭",
-            "src": "assets/DA-2.8W/cable.jpg?v=abd7362b"
+            "src": "assets/DA-2.8W/cable.jpg?v=cc25cd9f"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/DA-2.8W/ground.jpg?v=219f2ba3"
+            "src": "assets/DA-2.8W/ground.jpg?v=de470653"
           }
         ]
       },
@@ -16215,7 +16217,7 @@
             "① 비교 범위",
             "참고",
             "pass",
-            "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 1000×1000 대조 · IoU 64.59% · P95 201.00 px · 평균 39.43 px · 본체 구간 94.42%"
+            "동일 OEM 2줄형 참고 사진(Elephant DA 5톤 2줄형) 1000×1000 대조 · IoU 46.12% · P95 102.59 px · 평균 35.66 px"
           ],
           [
             "② 영상 깊이",
@@ -16233,19 +16235,19 @@
             "④ 세부 형상",
             "확인",
             "pass",
-            "로드체인 31링크 · 이음 30곳 접촉 · 267 부품이 하나로 연결 (허용 간격 0.05 mm)"
+            "로드체인 31링크 · 이음 30곳 접촉 · 264 부품이 하나로 연결 (허용 간격 0.05 mm)"
           ],
           [
             "⑤ 그래픽 품질",
             "확인",
             "pass",
-            "249,398 tris · 267 부품 · 37 재질 · 124 텍스처"
+            "248,370 tris · 264 부품 · 37 재질 · 124 텍스처"
           ],
           [
             "⑥ 독립 검수",
             "PASS",
             "pass",
-            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 2줄 체인 고정단 전면 채널 수납 · 2볼트 가이드 · LK HOIST 버킷 로고 수정"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 고정단 전면 여유 10.01 mm · 관통 0건"
           ]
         ],
         "reviews": [
@@ -16262,9 +16264,9 @@
         ],
         "sources": [
           "DA-2.8W 원본 DXF · LK 공식 외형도 PDF",
-          "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 (DA-2.8W 단독 사진 아님)",
-          "2줄 구조 형상 참고: Elephant DA-5 실물 사진 (LK 제품 아님)",
-          "GLB SHA-256: 529bac825a3a731c66e00983e31ddec30c2f85b8fba934657c51cdc8a1a87c7d",
+          "동일 OEM 2줄(W형) 구조 참고 사진: Elephant DA 5톤 2줄형 (LK 단독 사진 아님)",
+          "도장·배지·리미터: LK DA 시리즈 사진",
+          "GLB SHA-256: 2d2eae33efe580b033f2727a4db8dd084b560a56586e8701cd3585c63bbb47be",
           "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
         ]
       }
@@ -16275,7 +16277,7 @@
       "brand": "LK HOIST",
       "name": "DA-5W",
       "subtitle": "삼상 체인호이스트 · 5.0 t · 2줄 체인(W형)",
-      "headerMeta": "LK HOIST DA-5W · 5.0 ton · 3.5 kW · Ø11.2 × 34 mm × 2줄 · AGY Round 6 B5",
+      "headerMeta": "LK HOIST DA-5W · 5.0 ton · 3.5 kW · Ø11.2 × 34 mm × 2줄 · AGY Round 6 B5R2",
       "cadMini": "DXF 671 × 1173 × 433 mm · 헤드룸 1060 mm",
       "family": "체인호이스트",
       "badges": [
@@ -16299,9 +16301,9 @@
         }
       ],
       "keywords": "LK HOIST 엘케이 DA-5W DA5W 5톤 5.0t 삼상 전기 체인호이스트 2줄 W형 훅타입 AGY",
-      "thumb": "assets/DA-5W/thumb.jpg?v=bda97a7f",
-      "glb": "models/DA-5W.glb?v=149fe1e4",
-      "glbBytes": 9247132,
+      "thumb": "assets/DA-5W/thumb.jpg?v=017d24a9",
+      "glb": "models/DA-5W.glb?v=1212fbca",
+      "glbBytes": 9214576,
       "cams": {
         "groundY": 0.0,
         "presets": [
@@ -16323,14 +16325,14 @@
             "key": "photo",
             "label": "사진 시점",
             "p": [
-              3.054237,
-              0.172972,
-              2.564706
+              1.520839,
+              0.28587,
+              1.877597
             ],
             "t": [
               0.0,
-              0.74,
-              -0.07
+              0.5865,
+              0.0
             ]
           },
           {
@@ -16583,40 +16585,41 @@
         "헤드룸 1060 mm (도면 1060 ± 34)",
         "로드체인 Ø11.2 × 34 mm × 2줄",
         "5.0 ton · 3.5 kW",
-        "262,098 tris · 266 부품 · 37 재질 · 124 텍스처",
-        "참고 IoU 62.46% (LK DA-2.5S 1줄형)",
+        "261,070 tris · 263 부품 · 37 재질 · 124 텍스처",
+        "참고 IoU 52.07% (Elephant DA 5톤 2줄형)",
         "36뷰 마젠타 0 px"
       ],
       "comparisons": [
         {
           "key": "official",
-          "name": "대표 사진 (LK DA-2.5S 1줄형)",
-          "iou": "62.46%",
-          "p95": "138.57 px",
-          "mean": "31.45 px",
-          "existingNote": "본체 구간 IoU 93.97% (카메라 정합 구간) · 사진→3D P95 188.08 px · 3D→사진 P95 62.87 px",
-          "realLabel": "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 (DA-5W 단독 사진 아님)",
+          "name": "2줄형 구조 참고 사진 (Elephant DA 5톤 2줄형)",
+          "iou": "52.07%",
+          "p95": "76.00 px",
+          "mean": "27.12 px",
+          "existingNote": "사진→3D P95 78.79 px · 3D→사진 P95 72.00 px",
+          "realLabel": "동일 OEM 2줄(W형) 구조 참고 사진 (Elephant DA 5톤 2줄형 · LK 단독 사진 아님)",
           "agyLabel": "AGY DA-5W · 2줄 체인",
           "ovLabel": "주황 사진 · 청록 3D",
-          "real": "assets/DA-5W/real.jpg?v=bac4b251",
-          "agy": "assets/DA-5W/agy.jpg?v=aeb10b7d",
-          "ov": "assets/DA-5W/ov.jpg?v=52ea5efa"
+          "real": "assets/DA-5W/real.jpg?v=48bc2494",
+          "agy": "assets/DA-5W/agy.jpg?v=da946035",
+          "ov": "assets/DA-5W/ov.jpg?v=194e6827"
         }
       ],
-      "comparisonTitle": "LK HOIST DA-5W · 비교 사진: 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 · 참고 IoU 62.46%",
-      "comparisonLead": "DA-5W 단독 실물 사진과 LK 2줄형 사진은 확보하지 못했습니다. 비교 사진은 동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진입니다. 교집합 77,554 px / 합집합 124,156 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonTitle": "LK HOIST DA-5W · 비교 사진: 동일 OEM 2줄(W형) Elephant DA 5톤 2줄형 · 참고 IoU 52.07%",
+      "comparisonLead": "DA-5W 단독 실물 사진은 확보하지 못했습니다. 비교 사진은 동일 OEM 계열의 2줄(W형) 구조 참고 사진(Elephant DA 5톤 2줄형)이며 LK 제품 사진이 아닙니다. 교집합 86,778 px / 합집합 166,655 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
       "comparisonNotes": [
-        "전체 윤곽 IoU 62.46% · P95 138.57 px · 평균 31.45 px. 시브 블록, 2줄 체인, 펜던트 케이블 길이, 훅 방향, 리미터 유무가 달라 수치가 낮습니다.",
-        "공통 형상인 본체 구간 IoU 93.97%. 카메라를 이 구간에 맞췄으므로 독립된 정확도 지표가 아닙니다.",
-        "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다. 비교 사진의 DA-2.5S에는 이 리미터가 없습니다.",
-        "상부 훅의 열린 방향은 DXF(버킷측)를 따랐으며 비교 사진과 반대입니다.",
+        "전체 윤곽 IoU 52.07% · P95 76.00 px · 평균 27.12 px. 용량별 본체 폭, 시브 블록 비례, 체인·펜던트 길이가 달라 수치는 구조 비교용입니다.",
+        "2줄 체인, 완충 스프링, 시브 블록과 상·하부 훅의 배치를 같은 시점에서 대조했습니다.",
+        "도장·배지·리미터는 LK DA·DBM 시리즈 사진 기준입니다. 치수는 DA-5W 원본 도면을 따릅니다.",
+        "과부하 리미터는 도면 위치인 제어함 전면에 배치했습니다.",
+        "상부 훅의 열린 방향은 DXF(버킷측)를 따랐습니다.",
         "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/DA-5W/cad.jpg?v=a0614372",
+        "overlay": "assets/DA-5W/cad.jpg?v=74e8fbe1",
         "overlayLead": "DXF 정면·측면 겹침 · 671 × 1173 × 433 mm · 도면 축척 표기는 SCALE = N S(비축척)이므로 치수 구간별 배율로 환산했습니다. 기입 치수가 없는 부위는 선 위치 차이가 남을 수 있습니다.",
-        "s360": "assets/DA-5W/s360.jpg?v=04185e7c",
-        "closeup": "assets/DA-5W/closeup.jpg?v=8516e02d",
+        "s360": "assets/DA-5W/s360.jpg?v=cca16890",
+        "closeup": "assets/DA-5W/closeup.jpg?v=2a0c2378",
         "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
         "dimRows": [
           [
@@ -16659,7 +16662,7 @@
         "extraSheets": [
           {
             "title": "실물 비교 시트",
-            "src": "assets/DA-5W/pair.jpg?v=4249b84d"
+            "src": "assets/DA-5W/pair.jpg?v=fc1dcb33"
           },
           {
             "title": "명판 대조",
@@ -16667,15 +16670,15 @@
           },
           {
             "title": "그래픽 품질 비교 · 참고용",
-            "src": "assets/DA-5W/quality.jpg?v=a44672a8"
+            "src": "assets/DA-5W/quality.jpg?v=919c5937"
           },
           {
             "title": "케이블 크롭",
-            "src": "assets/DA-5W/cable.jpg?v=fa29459a"
+            "src": "assets/DA-5W/cable.jpg?v=9a1ab27a"
           },
           {
             "title": "바닥 접지",
-            "src": "assets/DA-5W/ground.jpg?v=f28630fe"
+            "src": "assets/DA-5W/ground.jpg?v=232fc558"
           }
         ]
       },
@@ -16734,7 +16737,7 @@
             "① 비교 범위",
             "참고",
             "pass",
-            "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 1000×1000 대조 · IoU 62.46% · P95 138.57 px · 평균 31.45 px · 본체 구간 93.97%"
+            "동일 OEM 2줄형 참고 사진(Elephant DA 5톤 2줄형) 1000×1000 대조 · IoU 52.07% · P95 76.00 px · 평균 27.12 px"
           ],
           [
             "② 영상 깊이",
@@ -16752,19 +16755,19 @@
             "④ 세부 형상",
             "확인",
             "pass",
-            "로드체인 31링크 · 이음 30곳 접촉 · 266 부품이 하나로 연결 (허용 간격 0.05 mm)"
+            "로드체인 31링크 · 이음 30곳 접촉 · 263 부품이 하나로 연결 (허용 간격 0.05 mm)"
           ],
           [
             "⑤ 그래픽 품질",
             "확인",
             "pass",
-            "262,098 tris · 266 부품 · 37 재질 · 124 텍스처"
+            "261,070 tris · 263 부품 · 37 재질 · 124 텍스처"
           ],
           [
             "⑥ 독립 검수",
             "PASS",
             "pass",
-            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 2줄 체인 고정단 전면 채널 수납 · 2볼트 가이드 · LK HOIST 버킷 로고 수정"
+            "독립 검수자 A/B: PASS · S4-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건 · chain_guard PASS · 고정단 전면 여유 8.65 mm · 관통 0건"
           ]
         ],
         "reviews": [
@@ -16781,9 +16784,9 @@
         ],
         "sources": [
           "DA-5W 원본 DXF · LK 공식 외형도 PDF",
-          "동일 대형 프레임 LK DA-2.5S 1줄 훅타입 대표 사진 (DA-5W 단독 사진 아님)",
-          "2줄 구조 형상 참고: Elephant DA-5 실물 사진 (LK 제품 아님)",
-          "GLB SHA-256: 149fe1e42e600551da4ae4cea8ec4f9eb2ad6621f89e6ab6f3e3826be6e2b581",
+          "동일 OEM 2줄(W형) 구조 참고 사진: Elephant DA 5톤 2줄형 (LK 단독 사진 아님)",
+          "도장·배지·리미터: LK DA·DBM 시리즈 사진",
+          "GLB SHA-256: 1212fbca02f502659f707638d7968113c0832928fde4a541154d617cfb2087fb",
           "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
         ]
       }
@@ -33728,6 +33731,1309 @@
           "GLB 파일: TC-1000_국내현행_candidate.glb (2,758,980 B)",
           "GLB SHA-256: 3a6e33f2c996f99a93a102a17181d5dee9f87bbe61810bdba9daeb77150759ae",
           "면책: 본 3D 모델 및 웹 뷰어는 외관 비교 전용이며, 설치·가공용 CAD가 아닙니다."
+        ]
+      }
+    },
+    {
+      "id": "DSTFN-1S",
+      "source": "AGY",
+      "brand": "대산이노텍",
+      "name": "DSTFN-1S",
+      "subtitle": "식품용 전동 체인호이스트 · 1 t · 1줄(S형)",
+      "headerMeta": "대산이노텍 DSTFN-1S · DSTFN1S301 · 1 ton · Ø7.1 × 21 mm × 1줄 · AGY Round 6 B6",
+      "cadMini": "DXF 본체 606 × 311 mm · 최소 H 400 mm",
+      "family": "체인호이스트",
+      "badges": [
+        {
+          "label": "AGY",
+          "kind": "agy"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "DWG"
+        },
+        {
+          "label": "R6"
+        },
+        {
+          "label": "PASS",
+          "gold": true
+        }
+      ],
+      "keywords": "대산이노텍 대산 DAESAN INOTEC DSTFN-1S DS-DSTF DSTFN1S 1톤 1t 식품용 푸드 전동 체인호이스트 1줄 S형 훅타입 AGY",
+      "thumb": "assets/DSTFN-1S/thumb.jpg?v=a7176805",
+      "glb": "models/DSTFN-1S.glb?v=0ce48580",
+      "glbBytes": 7762440,
+      "cams": {
+        "groundY": 0.0,
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              -1.021339,
+              0.713405,
+              1.54057
+            ],
+            "t": [
+              0.036,
+              0.38,
+              -0.027
+            ]
+          },
+          {
+            "key": "photo",
+            "label": "사진 시점",
+            "p": [
+              0.035,
+              0.38,
+              -1.83
+            ],
+            "t": [
+              0.035,
+              0.38,
+              -0.03
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.035,
+              0.411414,
+              1.769726
+            ],
+            "t": [
+              0.035,
+              0.38,
+              -0.03
+            ]
+          },
+          {
+            "key": "end",
+            "label": "모터측",
+            "p": [
+              -1.799726,
+              0.411414,
+              -0.03
+            ],
+            "t": [
+              0,
+              0.38,
+              -0.03
+            ]
+          },
+          {
+            "key": "right",
+            "label": "제어함측",
+            "p": [
+              1.799726,
+              0.411414,
+              -0.03
+            ],
+            "t": [
+              0,
+              0.38,
+              -0.03
+            ]
+          }
+        ],
+        "focus": [
+          {
+            "key": "hook",
+            "label": "하부 훅",
+            "p": [
+              -0.476667,
+              0.146219,
+              0.071319
+            ],
+            "t": [
+              0,
+              0.095,
+              -0.03
+            ]
+          },
+          {
+            "key": "chain",
+            "label": "로드체인",
+            "p": [
+              0.232007,
+              0.377434,
+              0.607434
+            ],
+            "t": [
+              0,
+              0.33,
+              -0.03
+            ]
+          },
+          {
+            "key": "plate",
+            "label": "명판",
+            "p": [
+              -0.184145,
+              0.557205,
+              0.445264
+            ],
+            "t": [
+              -0.13,
+              0.53,
+              0.06
+            ]
+          },
+          {
+            "key": "lead",
+            "label": "펜던트",
+            "p": [
+              0.404762,
+              0.220712,
+              0.82334
+            ],
+            "t": [
+              0.192,
+              0.19,
+              -0.03
+            ]
+          },
+          {
+            "key": "top",
+            "label": "상부 훅",
+            "p": [
+              -0.394365,
+              0.744841,
+              0.179687
+            ],
+            "t": [
+              0,
+              0.69,
+              -0.03
+            ]
+          },
+          {
+            "key": "bucket",
+            "label": "수납함",
+            "p": [
+              -0.627478,
+              0.414981,
+              -1.046131
+            ],
+            "t": [
+              0,
+              0.3,
+              -0.15
+            ]
+          }
+        ],
+        "fov": 29,
+        "minDist": 0.18,
+        "maxDist": 6
+      },
+      "hudDims": [
+        "전체 606 × 758.6 × 384.5 mm",
+        "본체 폭 606 · 깊이 311 mm",
+        "최소 H 400 mm",
+        "로드체인 Ø7.1 × 21 mm × 1줄",
+        "307,980 tris · 204 부품 · 45 재질 · 171 텍스처",
+        "참고 IoU 76.15% (공식 식품용 카탈로그 (공통 본체·버킷 후면))",
+        "36뷰 마젠타 0 px"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "대표 사진 (공식 식품용 카탈로그 (공통 본체·버킷 후면))",
+          "iou": "76.15%",
+          "p95": "43.28 px",
+          "mean": "18.80 px",
+          "existingNote": "사진→3D P95 36.00 px · 3D→사진 P95 60.90 px",
+          "realLabel": "대산이노텍 식품용 카탈로그 공통 본체 (DSTFN-1S 단독 사진 아님)",
+          "agyLabel": "AGY DSTFN-1S",
+          "ovLabel": "주황 사진 · 청록 3D",
+          "real": "assets/DSTFN-1S/real.jpg?v=6c8c9c9d",
+          "agy": "assets/DSTFN-1S/agy.jpg?v=1761c88f",
+          "ov": "assets/DSTFN-1S/ov.jpg?v=903751c8"
+        }
+      ],
+      "comparisonTitle": "대산이노텍 DSTFN-1S · 비교 사진: 공식 식품용 카탈로그 (공통 본체·버킷 후면) · 참고 IoU 76.15%",
+      "comparisonLead": "비교 사진은 대산이노텍 식품용 카탈로그 공통 본체 (DSTFN-1S 단독 사진 아님)입니다. 교집합 347,317 px / 합집합 456,119 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonNotes": [
+        "전체 윤곽 IoU 76.15% · P95 43.28 px · 평균 18.80 px.",
+        "사진의 트롤리와 훅은 비교 영역에서 제외했습니다. 트롤리형 전용 루프는 훅형에 포함하지 않았습니다.",
+        "명판은 모터의 도면 위치에 시리즈 양식을 적용했고, 읽히지 않는 글자는 블록으로 표시했습니다.",
+        "훅형 전용 실물 사진이 없어 배선 전 구간은 사진으로 확인하지 못했습니다.",
+        "치수: 해당 모델 원본 DXF / 외관·부속: 동일 제조사 공식 시리즈 대표 실물 사진 기준",
+        "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/DSTFN-1S/cad.jpg?v=e8862249",
+        "overlayLead": "DSTFN1S301 정면·측면 겹침 · 공통 축척 · 분리도로 그려진 펜던트의 끝 위치는 체결 자세와 일치하지 않습니다.",
+        "s360": "assets/DSTFN-1S/s360.jpg?v=e747b869",
+        "closeup": "assets/DSTFN-1S/closeup.jpg?v=0b6d3399",
+        "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
+        "dimRows": [
+          [
+            "전체 폭 X (A)",
+            "606",
+            "606.0",
+            "B 264 + C 342"
+          ],
+          [
+            "전체 깊이 Z",
+            "384.25 (도상)",
+            "384.5",
+            "버킷 포함 · 본체 깊이 D 표기 311"
+          ],
+          [
+            "전체 높이 Y",
+            "758.49 (도상)",
+            "758.64",
+            "도면 자세 · 최소 H 표기 400"
+          ],
+          [
+            "로드체인 피치",
+            "21",
+            "21.0",
+            "선경 Ø7.1"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 비교 시트",
+            "src": "assets/DSTFN-1S/pair.jpg?v=220ad265"
+          },
+          {
+            "title": "명판 대조",
+            "src": "assets/DSTFN-1S/plate.jpg?v=cd52d301"
+          },
+          {
+            "title": "그래픽 품질 비교 · 참고용",
+            "src": "assets/DSTFN-1S/quality.jpg?v=ad54a19d"
+          },
+          {
+            "title": "케이블 크롭",
+            "src": "assets/DSTFN-1S/cable.jpg?v=ee353205"
+          },
+          {
+            "title": "바닥 접지",
+            "src": "assets/DSTFN-1S/ground.jpg?v=e203d2a0"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "대산이노텍 DSTFN-1S 제원",
+          "headers": null,
+          "note": "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다.",
+          "rows": [
+            [
+              "모델",
+              "대산이노텍 DSTFN-1S · 훅타입 · 1줄(S형)"
+            ],
+            [
+              "정격하중",
+              "1 t · 시험하중 1.25 t"
+            ],
+            [
+              "로드체인",
+              "Ø7.1 × 21 mm · 무전해 니켈도금"
+            ],
+            [
+              "전원",
+              "삼상 220/380/440/460/480V · 60 Hz"
+            ],
+            [
+              "권상속도",
+              "8.2 m/min (1.8 kW · 4극) / 5.4 m/min (1.5 kW · 6극)"
+            ],
+            [
+              "양정",
+              "4 m (외형도 적용 상한 12 m)"
+            ],
+            [
+              "중량",
+              "도면 60 kg · 추가 로드체인 1.1 kg/m"
+            ],
+            [
+              "자료 차이",
+              "카탈로그 표기는 H 420 mm, 78 kg, 1.31 kg/m입니다. 이 모델은 품번별 도면을 따랐습니다."
+            ],
+            [
+              "펜던트",
+              "정격 케이블 3.5 m · 모델은 짧게 표시"
+            ]
+          ]
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 비교 범위",
+            "참고",
+            "pass",
+            "대산이노텍 식품용 카탈로그 공통 본체 (DSTFN-1S 단독 사진 아님) 1000×1000 대조 · IoU 76.15% · P95 43.28 px · 평균 18.80 px"
+          ],
+          [
+            "② 영상 깊이",
+            "보류",
+            "hold",
+            "동일 사양 다각도 영상 미확보"
+          ],
+          [
+            "③ DXF·형상",
+            "확인",
+            "pass",
+            "전체 606 × 758.6 × 384.5 mm · 개방·내향·양면 0건 · 36뷰 마젠타 0 px · 접지 Y = 0"
+          ],
+          [
+            "④ 세부 형상",
+            "확인",
+            "pass",
+            "로드체인 12링크·슬랙체인 7링크 · 90° 교번 · 관통 0건 · 204 부품이 하나로 연결"
+          ],
+          [
+            "⑤ 그래픽 품질",
+            "확인",
+            "pass",
+            "307,980 tris · 204 부품 · 45 재질 · 171 텍스처"
+          ],
+          [
+            "⑥ 독립 검수",
+            "PASS",
+            "pass",
+            "독립 검수자 A/B: PASS · S8a-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
+          ]
+        ],
+        "reviews": [
+          [
+            "독립 검수자 A",
+            "PASS",
+            "독립 검수자 A/B: PASS · S8a-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
+          ],
+          [
+            "독립 검수자 B",
+            "PASS",
+            "독립 검수자 A/B: PASS · S8a-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
+          ]
+        ],
+        "sources": [
+          "DSTFN1S301 원본 DWG·PDF",
+          "대산이노텍 식품용 카탈로그·시리즈 사진",
+          "GLB SHA-256: 0ce48580dd79a7de57a73f66a9da952edde593816848ab68dbc47701d6180cc2",
+          "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "DSHUM-3W",
+      "source": "AGY",
+      "brand": "대산이노텍",
+      "name": "DSHUM-3W",
+      "subtitle": "울트라로우 전동 체인호이스트 · 3 t · 2줄(W형)",
+      "headerMeta": "대산이노텍 DSHUM-3W · DSHUM3W251 · 3 ton · 3.5 kW · Ø11.2 × 34 mm × 2줄 · AGY Round 6 B6",
+      "cadMini": "DXF 전장 1175 × 전후폭 919.3 mm · 헤드룸 378 mm",
+      "family": "체인호이스트",
+      "badges": [
+        {
+          "label": "AGY",
+          "kind": "agy"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "DWG"
+        },
+        {
+          "label": "R6"
+        },
+        {
+          "label": "PASS",
+          "gold": true
+        }
+      ],
+      "keywords": "대산이노텍 대산 DAESAN INOTEC DSHUM-3W DS-DSHUM DSHUM3W 3톤 3t 울트라로우 헤드 전동 체인호이스트 2줄 W형 트롤리 AGY",
+      "thumb": "assets/DSHUM-3W/thumb.jpg?v=38ad235c",
+      "glb": "models/DSHUM-3W.glb?v=aa0b0a65",
+      "glbBytes": 11136600,
+      "cams": {
+        "groundY": 0.0,
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              1.734868,
+              0.779738,
+              -2.001838
+            ],
+            "t": [
+              -0.15,
+              0.59,
+              -0.05
+            ]
+          },
+          {
+            "key": "photo",
+            "label": "사진 시점",
+            "p": [
+              1.6303,
+              0.531006,
+              -1.913199
+            ],
+            "t": [
+              -0.14,
+              0.62,
+              -0.08
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              -0.16,
+              0.679464,
+              2.798264
+            ],
+            "t": [
+              -0.16,
+              0.58,
+              -0.05
+            ]
+          },
+          {
+            "key": "side",
+            "label": "우측면",
+            "p": [
+              2.688264,
+              0.679464,
+              -0.05
+            ],
+            "t": [
+              -0.16,
+              0.58,
+              -0.05
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              -0.16,
+              0.679464,
+              -2.898264
+            ],
+            "t": [
+              -0.16,
+              0.58,
+              -0.05
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측면",
+            "p": [
+              -3.008264,
+              0.679464,
+              -0.05
+            ],
+            "t": [
+              -0.16,
+              0.58,
+              -0.05
+            ]
+          }
+        ],
+        "focus": [
+          {
+            "key": "hook",
+            "label": "하부 훅 블록",
+            "p": [
+              0.751784,
+              0.304176,
+              -0.526405
+            ],
+            "t": [
+              0.0,
+              0.24,
+              0.0
+            ]
+          },
+          {
+            "key": "chain",
+            "label": "2줄 로드체인",
+            "p": [
+              1.063664,
+              0.64022,
+              -0.429748
+            ],
+            "t": [
+              0.0,
+              0.56,
+              0.0
+            ]
+          },
+          {
+            "key": "plate",
+            "label": "후면 명판",
+            "p": [
+              -0.463758,
+              0.77,
+              -1.089647
+            ],
+            "t": [
+              -0.484,
+              0.77,
+              -0.51
+            ]
+          },
+          {
+            "key": "frontplate",
+            "label": "전면 제어함",
+            "p": [
+              -0.311709,
+              1.09441,
+              1.030528
+            ],
+            "t": [
+              -0.42,
+              1.04,
+              0.26
+            ]
+          },
+          {
+            "key": "limiter",
+            "label": "과부하 방지기",
+            "p": [
+              0.207094,
+              0.791638,
+              -0.720895
+            ],
+            "t": [
+              -0.34,
+              0.77,
+              -0.43
+            ]
+          },
+          {
+            "key": "jbox",
+            "label": "접속함·케이블",
+            "p": [
+              0.0841,
+              0.905128,
+              -0.952144
+            ],
+            "t": [
+              -0.22,
+              0.88,
+              -0.3
+            ]
+          },
+          {
+            "key": "cw",
+            "label": "카운터웨이트",
+            "p": [
+              0.380464,
+              1.404638,
+              0.973162
+            ],
+            "t": [
+              -0.02,
+              1.06,
+              0.22
+            ]
+          },
+          {
+            "key": "bucket",
+            "label": "체인 버킷·펜던트",
+            "p": [
+              0.2877,
+              0.442313,
+              -1.106753
+            ],
+            "t": [
+              -0.53,
+              0.36,
+              -0.26
+            ]
+          }
+        ],
+        "fov": 29,
+        "minDist": 0.18,
+        "maxDist": 6
+      },
+      "hudDims": [
+        "전체 1175 × 1153.9 × 919.6 mm",
+        "최소 헤드룸 378 mm",
+        "로드체인 Ø11.2 × 34 mm × 2줄",
+        "3 ton · 3.5 kW · 횡행 0.75 kW",
+        "360,164 tris · 440 부품 · 18 재질 · 60 텍스처",
+        "참고 IoU 74.99% (공식 DSHUM 시리즈 5 TON)",
+        "36뷰 마젠타 0 px"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "대표 사진 (공식 DSHUM 시리즈 5 TON)",
+          "iou": "74.99%",
+          "p95": "160.69 px",
+          "mean": "28.26 px",
+          "existingNote": "사진→3D P95 38.11 px · 3D→사진 P95 201.73 px",
+          "realLabel": "공식 DSHUM 시리즈 대표 사진 (5 TON · 훅 상승 자세)",
+          "agyLabel": "AGY DSHUM-3W",
+          "ovLabel": "주황 사진 · 청록 3D",
+          "real": "assets/DSHUM-3W/real.jpg?v=d0674d77",
+          "agy": "assets/DSHUM-3W/agy.jpg?v=acab65ae",
+          "ov": "assets/DSHUM-3W/ov.jpg?v=3c3b8122"
+        }
+      ],
+      "comparisonTitle": "대산이노텍 DSHUM-3W · 비교 사진: 공식 DSHUM 시리즈 5 TON · 참고 IoU 74.99%",
+      "comparisonLead": "비교 사진은 공식 DSHUM 시리즈 대표 사진 (5 TON · 훅 상승 자세)입니다. 교집합 304,878 px / 합집합 406,570 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonNotes": [
+        "전체 윤곽 IoU 74.99% · P95 160.69 px · 평균 28.26 px.",
+        "비교 사진은 5 TON이며 훅이 올라간 자세입니다. 3D는 3 TON 원도의 훅 하강 자세여서 하부 윤곽 차이가 큽니다.",
+        "도면상 3W와 5W는 주요 본체 치수와 Ø11.2 × 34 mm 2줄 체인을 공유합니다.",
+        "후면 명판은 3 TON으로 표기하고 읽히지 않는 항목은 행 블록으로 표현했습니다.",
+        "치수: 해당 모델 원본 DXF / 외관·부속: 동일 제조사 공식 시리즈 대표 실물 사진 기준",
+        "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/DSHUM-3W/cad.jpg?v=5f412ea4",
+        "overlayLead": "DSHUM3W251 정면·측면 겹침 · 1.000 px/mm · 최대 오차 정면 0.002 px, 측면 2.053 px · 생략선으로 그려진 펜던트 구간 제외",
+        "s360": "assets/DSHUM-3W/s360.jpg?v=03262720",
+        "closeup": "assets/DSHUM-3W/closeup.jpg?v=f6366f35",
+        "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
+        "dimRows": [
+          [
+            "전장 A",
+            "1175",
+            "1175.0",
+            "E 745 + G 430"
+          ],
+          [
+            "전후폭 B + C",
+            "919.3",
+            "919.6",
+            "B 410.3 + C 509"
+          ],
+          [
+            "전체 높이 Y",
+            "1153.92 (도상)",
+            "1153.92",
+            "훅 하강 자세"
+          ],
+          [
+            "로드체인 피치",
+            "34",
+            "34.0",
+            "선경 Ø11.2"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 비교 시트",
+            "src": "assets/DSHUM-3W/pair.jpg?v=43c14ed3"
+          },
+          {
+            "title": "명판 대조",
+            "src": "assets/DSHUM-3W/plate.jpg?v=156ee695"
+          },
+          {
+            "title": "그래픽 품질 비교 · 참고용",
+            "src": "assets/DSHUM-3W/quality.jpg?v=b4a21fee"
+          },
+          {
+            "title": "케이블 크롭",
+            "src": "assets/DSHUM-3W/cable.jpg?v=529892a1"
+          },
+          {
+            "title": "바닥 접지",
+            "src": "assets/DSHUM-3W/ground.jpg?v=2092018d"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "대산이노텍 DSHUM-3W 제원",
+          "headers": null,
+          "note": "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다.",
+          "rows": [
+            [
+              "모델",
+              "대산이노텍 DSHUM-3W · 울트라로우 · 2줄(W형)"
+            ],
+            [
+              "정격하중",
+              "3 t"
+            ],
+            [
+              "로드체인",
+              "Ø11.2 × 34 mm × 2줄"
+            ],
+            [
+              "전원",
+              "삼상 220/380/440/480V · 60 Hz · 40 %ED"
+            ],
+            [
+              "권상",
+              "4.05 m/min · 3.5 kW"
+            ],
+            [
+              "횡행",
+              "14 m/min · 0.75 kW"
+            ],
+            [
+              "최소 헤드룸",
+              "378 mm"
+            ],
+            [
+              "표준 I-빔 폭",
+              "125–175 mm"
+            ],
+            [
+              "양정",
+              "표준 5 m"
+            ],
+            [
+              "중량",
+              "529 kg · 양정 1 m 추가 시 5.6 kg"
+            ],
+            [
+              "부속",
+              "과부하 방지기 JDL-100 · 체인 수납함 CCA251 (캔버스)"
+            ],
+            [
+              "펜던트",
+              "표준 4.5 m · 모델은 짧게 표시"
+            ]
+          ]
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 비교 범위",
+            "참고",
+            "pass",
+            "공식 DSHUM 시리즈 대표 사진 (5 TON · 훅 상승 자세) 1000×1000 대조 · IoU 74.99% · P95 160.69 px · 평균 28.26 px"
+          ],
+          [
+            "② 영상 깊이",
+            "보류",
+            "hold",
+            "동일 사양 다각도 영상 미확보"
+          ],
+          [
+            "③ DXF·형상",
+            "확인",
+            "pass",
+            "전체 1175 × 1153.9 × 919.6 mm · 개방·내향·양면 0건 · 36뷰 마젠타 0 px · 접지 Y = 0"
+          ],
+          [
+            "④ 세부 형상",
+            "확인",
+            "pass",
+            "2줄 로드체인 90° 교번 · 피치 34.0 mm · chain_guard PASS · 관통 0건 · 440 부품이 하나로 연결"
+          ],
+          [
+            "⑤ 그래픽 품질",
+            "확인",
+            "pass",
+            "360,164 tris · 440 부품 · 18 재질 · 60 텍스처"
+          ],
+          [
+            "⑥ 독립 검수",
+            "PASS",
+            "pass",
+            "독립 검수자 A/B: PASS · S8b-1 교차 벤더 독립 검수 (아스트라 로우) · 차단 0건"
+          ]
+        ],
+        "reviews": [
+          [
+            "독립 검수자 A",
+            "PASS",
+            "독립 검수자 A/B: PASS · S8b-1 교차 벤더 독립 검수 (아스트라 로우) · 차단 0건"
+          ],
+          [
+            "독립 검수자 B",
+            "PASS",
+            "독립 검수자 A/B: PASS · S8b-1 교차 벤더 독립 검수 (아스트라 로우) · 차단 0건"
+          ]
+        ],
+        "sources": [
+          "DSHUM3W251 원본 DWG·PDF",
+          "공식 DSHUM 시리즈 대표 사진·상세 사진 6종",
+          "GLB SHA-256: aa0b0a65ea9173bf19fb6947db52d406ff63daa40aaf6a5ff700dd19c1d693bb",
+          "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "DSHM-3W",
+      "source": "AGY",
+      "brand": "대산이노텍",
+      "name": "DSHM-3W",
+      "subtitle": "로우헤드형 전동 체인호이스트 · 3 t · 2줄(W형)",
+      "headerMeta": "대산이노텍 DSHM-3W · DSHM3W204 · 3 ton · 3.5 kW · Ø9.5 × 28.6 mm × 2줄 · AGY Round 6 B6",
+      "cadMini": "DXF 횡행부 871 × 권상부 폭 671 mm · 헤드룸 580 mm",
+      "family": "체인호이스트",
+      "badges": [
+        {
+          "label": "AGY",
+          "kind": "agy"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "DWG"
+        },
+        {
+          "label": "R6"
+        },
+        {
+          "label": "PASS",
+          "gold": true
+        }
+      ],
+      "keywords": "대산이노텍 대산 DAESAN INOTEC DSHM-3W DS-DSHM DSHM3W 3톤 3t 로우헤드 전동 체인호이스트 2줄 W형 트롤리 AGY",
+      "thumb": "assets/DSHM-3W/thumb.jpg?v=135c1e37",
+      "glb": "models/DSHM-3W.glb?v=f44923ef",
+      "glbBytes": 12876700,
+      "cams": {
+        "groundY": 0.0,
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              -1.928748,
+              0.916245,
+              -2.622545
+            ],
+            "t": [
+              -0.29,
+              0.7,
+              0.0
+            ]
+          },
+          {
+            "key": "photo",
+            "label": "사진 시점",
+            "p": [
+              -1.759192,
+              1.093421,
+              -2.522754
+            ],
+            "t": [
+              -0.32,
+              0.74,
+              -0.03
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              -0.29,
+              0.744102,
+              3.099528
+            ],
+            "t": [
+              -0.29,
+              0.69,
+              0.0
+            ]
+          },
+          {
+            "key": "side",
+            "label": "우측면",
+            "p": [
+              2.809528,
+              0.744102,
+              0.0
+            ],
+            "t": [
+              -0.29,
+              0.69,
+              0.0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              -0.29,
+              0.744102,
+              -3.099528
+            ],
+            "t": [
+              -0.29,
+              0.69,
+              0.0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측면",
+            "p": [
+              -3.389528,
+              0.744102,
+              0.0
+            ],
+            "t": [
+              -0.29,
+              0.69,
+              0.0
+            ]
+          }
+        ],
+        "focus": [
+          {
+            "key": "hook",
+            "label": "하부 훅 블록",
+            "p": [
+              -0.46581,
+              0.576132,
+              -0.934549
+            ],
+            "t": [
+              -0.01,
+              0.43,
+              0.0
+            ]
+          },
+          {
+            "key": "chain",
+            "label": "2줄 로드체인",
+            "p": [
+              -0.425183,
+              0.729339,
+              -1.168181
+            ],
+            "t": [
+              0.0,
+              0.86,
+              0.0
+            ]
+          },
+          {
+            "key": "plate",
+            "label": "호이스트 명판",
+            "p": [
+              -0.672855,
+              0.912682,
+              -1.01809
+            ],
+            "t": [
+              -0.548,
+              0.875,
+              -0.31
+            ]
+          },
+          {
+            "key": "boxplate",
+            "label": "횡행 제어함",
+            "p": [
+              -0.198352,
+              1.299486,
+              -1.043621
+            ],
+            "t": [
+              0.007,
+              1.255,
+              -0.22
+            ]
+          },
+          {
+            "key": "limiter",
+            "label": "과부하 방지기",
+            "p": [
+              0.26614,
+              0.938849,
+              -0.770445
+            ],
+            "t": [
+              -0.4,
+              0.85,
+              -0.25
+            ]
+          },
+          {
+            "key": "cable",
+            "label": "외부 배선",
+            "p": [
+              -0.610072,
+              1.121113,
+              -1.410594
+            ],
+            "t": [
+              -0.24,
+              0.98,
+              -0.12
+            ]
+          },
+          {
+            "key": "motor",
+            "label": "횡행 모터",
+            "p": [
+              0.485456,
+              1.402331,
+              1.11301
+            ],
+            "t": [
+              0.0,
+              1.22,
+              0.2
+            ]
+          },
+          {
+            "key": "bucket",
+            "label": "체인 버킷",
+            "p": [
+              -1.486529,
+              1.036989,
+              -0.895741
+            ],
+            "t": [
+              -0.68,
+              0.55,
+              0.0
+            ]
+          },
+          {
+            "key": "pendant",
+            "label": "펜던트",
+            "p": [
+              -1.113209,
+              0.182752,
+              -0.658589
+            ],
+            "t": [
+              -0.548,
+              0.12,
+              -0.217
+            ]
+          }
+        ],
+        "fov": 29,
+        "minDist": 0.18,
+        "maxDist": 6
+      },
+      "hudDims": [
+        "전체 957.9 × 1359.8 × 672.6 mm",
+        "최소 헤드룸 580 mm",
+        "로드체인 Ø9.5 × 28.6 mm × 2줄",
+        "3 ton · 3.5 kW · 횡행 0.75 kW",
+        "396,444 tris · 541 부품 · 24 재질 · 81 텍스처",
+        "참고 IoU 79.83% (공식 DSHM 3 TON 2줄형)",
+        "36뷰 마젠타 0 px"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "대표 사진 (공식 DSHM 3 TON 2줄형)",
+          "iou": "79.83%",
+          "p95": "43.12 px",
+          "mean": "12.99 px",
+          "existingNote": "사진→3D P95 81.59 px · 3D→사진 P95 27.00 px",
+          "realLabel": "공식 DSHM 시리즈 대표 사진 (3 TON · 2줄형)",
+          "agyLabel": "AGY DSHM-3W",
+          "ovLabel": "주황 사진 · 청록 3D",
+          "real": "assets/DSHM-3W/real.jpg?v=d3c892aa",
+          "agy": "assets/DSHM-3W/agy.jpg?v=0db53dfa",
+          "ov": "assets/DSHM-3W/ov.jpg?v=e8ece2e3"
+        }
+      ],
+      "comparisonTitle": "대산이노텍 DSHM-3W · 비교 사진: 공식 DSHM 3 TON 2줄형 · 참고 IoU 79.83%",
+      "comparisonLead": "비교 사진은 공식 DSHM 시리즈 대표 사진 (3 TON · 2줄형)입니다. 교집합 151,010 px / 합집합 189,160 px (1000×1000 기준). 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonNotes": [
+        "전체 윤곽 IoU 79.83% · P95 43.12 px · 평균 12.99 px.",
+        "3D는 도면의 훅·펜던트 위치와 버킷 6° 기울기를 따르므로 사진과 훅 높이·펜던트 길이·버킷 자세가 다릅니다.",
+        "명판은 사진에서 읽히는 3 TON · DAESAN · CE만 글자로 옮기고 나머지는 줄과 블록으로 표현했습니다.",
+        "LIMIT SWITCH는 도면에 OPTION으로 표기되고 사진에도 없어 제외했습니다.",
+        "치수: 해당 모델 원본 DXF / 외관·부속: 동일 제조사 공식 시리즈 대표 실물 사진 기준",
+        "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/DSHM-3W/cad.jpg?v=ed7b3640",
+        "overlayLead": "DSHM3W204 정면·측면 겹침 · 외곽 21개 항목 최대 오차 정면 1.36 px, 측면 1.3 px (1.000 px/mm) · 권상 모터 축 높이는 원본 정면과 측면이 12.1 mm 다릅니다.",
+        "s360": "assets/DSHM-3W/s360.jpg?v=9b4083f0",
+        "closeup": "assets/DSHM-3W/closeup.jpg?v=673d89d2",
+        "backfaceLead": "개방·내향·양면 0건 · 36뷰 마젠타 0 px · 바닥 접지 Y = 0.0 mm",
+        "dimRows": [
+          [
+            "횡행부 전장",
+            "871",
+            "871.0",
+            "도상 -683.55 ~ 187.49"
+          ],
+          [
+            "횡행부 폭",
+            "552",
+            "552.8",
+            "모터 328 + 제어함 224"
+          ],
+          [
+            "권상부 폭",
+            "671",
+            "671.5",
+            "모터 358 + 제어 커버 313"
+          ],
+          [
+            "빔 하면 → 프레임 하단",
+            "558",
+            "558.0",
+            ""
+          ],
+          [
+            "빔 하면 → 제어함 상단",
+            "156.5",
+            "156.6",
+            ""
+          ],
+          [
+            "로드체인 피치",
+            "28.6",
+            "28.6",
+            "선경 Ø9.5"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "실물 비교 시트",
+            "src": "assets/DSHM-3W/pair.jpg?v=1a9eaaa0"
+          },
+          {
+            "title": "명판 대조",
+            "src": "assets/DSHM-3W/plate.jpg?v=bd46f974"
+          },
+          {
+            "title": "그래픽 품질 비교 · 참고용",
+            "src": "assets/DSHM-3W/quality.jpg?v=718298eb"
+          },
+          {
+            "title": "케이블 크롭",
+            "src": "assets/DSHM-3W/cable.jpg?v=415204cf"
+          },
+          {
+            "title": "바닥 접지",
+            "src": "assets/DSHM-3W/ground.jpg?v=80c40858"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "대산이노텍 DSHM-3W 제원",
+          "headers": null,
+          "note": "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다.",
+          "rows": [
+            [
+              "모델",
+              "대산이노텍 DSHM-3W · 로우헤드형 · 2줄(W형)"
+            ],
+            [
+              "정격하중",
+              "3 t · 시험하중 3.75 t"
+            ],
+            [
+              "로드체인",
+              "Ø9.5 × 28.6 mm × 2줄"
+            ],
+            [
+              "전원",
+              "삼상 220/380/440/460/480V · 60 Hz · 40 %ED"
+            ],
+            [
+              "권상",
+              "5.15 m/min · 3.5 kW"
+            ],
+            [
+              "횡행",
+              "14 m/min · 0.75 kW"
+            ],
+            [
+              "최소 헤드룸",
+              "도면 580 mm (카탈로그 표 600 mm)"
+            ],
+            [
+              "빔 폭",
+              "도면 100 mm (표준 100–150)"
+            ],
+            [
+              "양정",
+              "5 m (최대 12 m)"
+            ],
+            [
+              "중량",
+              "279 kg · 양정 1 m 추가 시 3.92 kg"
+            ],
+            [
+              "펜던트",
+              "정격 4.5 m · 모델은 도면의 생략선 길이"
+            ]
+          ]
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 비교 범위",
+            "참고",
+            "pass",
+            "공식 DSHM 시리즈 대표 사진 (3 TON · 2줄형) 1000×1000 대조 · IoU 79.83% · P95 43.12 px · 평균 12.99 px"
+          ],
+          [
+            "② 영상 깊이",
+            "보류",
+            "hold",
+            "동일 사양 다각도 영상 미확보"
+          ],
+          [
+            "③ DXF·형상",
+            "확인",
+            "pass",
+            "전체 957.9 × 1359.8 × 672.6 mm · 개방·내향·양면 0건 · 36뷰 마젠타 0 px · 접지 Y = 0"
+          ],
+          [
+            "④ 세부 형상",
+            "확인",
+            "pass",
+            "로드체인 95링크 · 90° 교번 · 관통 0건 · 공용 chain_guard 고정단 수납 항목은 원시 불합격 (도면·사진 모두 고정단 사슬이 노출되는 구조로 해당 없음, 프레임 채널 여유 14.85 mm로 대체 확인) · 541 부품이 하나로 연결"
+          ],
+          [
+            "⑤ 그래픽 품질",
+            "확인",
+            "pass",
+            "396,444 tris · 541 부품 · 24 재질 · 81 텍스처"
+          ],
+          [
+            "⑥ 독립 검수",
+            "PASS",
+            "pass",
+            "독립 검수자 A/B: PASS · S8c-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
+          ]
+        ],
+        "reviews": [
+          [
+            "독립 검수자 A",
+            "PASS",
+            "독립 검수자 A/B: PASS · S8c-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
+          ],
+          [
+            "독립 검수자 B",
+            "PASS",
+            "독립 검수자 A/B: PASS · S8c-1 교차 벤더 독립 검수 (헬륨 리뷰/경량 #2) · 차단 0건"
+          ]
+        ],
+        "sources": [
+          "DSHM3W204 원본 DWG·PDF",
+          "공식 DSHM 시리즈 대표 사진·로우헤드 카탈로그",
+          "GLB SHA-256: f44923efcea3c54645605b92ecf46b8a58c3a54f50b23c1909cd40d01c50fb44",
+          "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
         ]
       }
     }

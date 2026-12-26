@@ -1,7 +1,299 @@
 {
-  "updatedAt": "2026-12-25 23:52:26 KST",
+  "updatedAt": "2026-12-26 10:27:48 KST",
   "note": "외관 비교 전용 카탈로그 · 설치/가공용 CAD 아님 · 2D 픽셀 비교 ≠ 3D 물리 계측",
   "models": [
+    {
+      "id": "BEAM-ROLLER-100",
+      "source": "GPT",
+      "brand": "오라테크",
+      "name": "H빔 롤러 활차 BEAM-ROLLER-100",
+      "subtitle": "H빔 롤러 활차",
+      "headerMeta": "오라테크 H빔 롤러 활차 BEAM-ROLLER-100 · GPT 제작 · 홈페이지 상품 사진 · IoU 97.12%",
+      "cadMini": "롤러 활차",
+      "family": "도르래/활차",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        },
+        {
+          "label": "도면"
+        }
+      ],
+      "keywords": "BEAM-ROLLER-100 BEAM-ROLLER-100 H빔 롤러 활차 BEAM ROLLER 100 GPT",
+      "thumb": "assets/BEAM-ROLLER-100/thumb.jpg?v=f0c48d5f",
+      "glb": "models/BEAM-ROLLER-100.glb",
+      "glbBytes": 289372,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              0.2322,
+              0.0975,
+              0.3019
+            ],
+            "t": [
+              0.0,
+              0.0355,
+              0.0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.0,
+              0.0355,
+              0.3871
+            ],
+            "t": [
+              0.0,
+              0.0355,
+              0.0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -0.3871,
+              0.0355,
+              0.0
+            ],
+            "t": [
+              0.0,
+              0.0355,
+              0.0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              0.3871,
+              0.0355,
+              0.0
+            ],
+            "t": [
+              0.0,
+              0.0355,
+              0.0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.0,
+              0.0355,
+              -0.3871
+            ],
+            "t": [
+              0.0,
+              0.0355,
+              0.0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              0.0,
+              0.4226,
+              0.001
+            ],
+            "t": [
+              0.0,
+              0.0355,
+              0.0
+            ]
+          },
+          {
+            "key": "back",
+            "label": "후방 사선",
+            "p": [
+              -0.24,
+              0.1323,
+              -0.2864
+            ],
+            "t": [
+              0.0,
+              0.0355,
+              0.0
+            ]
+          }
+        ],
+        "focus": [
+          {
+            "key": "bore",
+            "label": "중앙 구멍",
+            "p": [
+              0.068,
+              0.2869,
+              0.1215
+            ],
+            "t": [
+              0.0,
+              0.0439,
+              0.0
+            ]
+          },
+          {
+            "key": "rim",
+            "label": "플랜지와 받침",
+            "p": [
+              0.174,
+              0.0361,
+              0.2677
+            ],
+            "t": [
+              0.0,
+              0.0146,
+              0.0
+            ]
+          }
+        ],
+        "groundY": 0,
+        "fov": 29,
+        "minDist": 0.05,
+        "maxDist": 12
+      },
+      "hudDims": [
+        "H빔 롤러",
+        "외관 추정",
+        "8,600 tris · 3 메시 · 3 재질 · 0 텍스처",
+        "IoU 97.12% (홈페이지 상품 사진)",
+        "제작: GPT"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "홈페이지 상품 사진",
+          "iou": "97.12%",
+          "p95": "15.00 px",
+          "mean": "4.65 px",
+          "realLabel": "홈페이지 상품 사진",
+          "agyLabel": "GPT H빔 롤러 활차 BEAM-ROLLER-100 3D",
+          "ovLabel": "공식 사진 · 3D 윤곽 오차",
+          "real": "assets/BEAM-ROLLER-100/real.jpg?v=d69ef7b0",
+          "agy": "assets/BEAM-ROLLER-100/agy.jpg?v=48237096",
+          "ov": "assets/BEAM-ROLLER-100/ov.jpg?v=31ab43dd"
+        },
+        {
+          "key": "pair",
+          "name": "실물 비교 시트",
+          "sheetOnly": true,
+          "real": "assets/BEAM-ROLLER-100/pair.jpg?v=818e89e1",
+          "realLabel": "오라테크 H빔 롤러 활차 BEAM-ROLLER-100 · GPT 제작 · 홈페이지 상품 사진 · IoU 97.12%"
+        }
+      ],
+      "comparisonTitle": "오라테크 H빔 롤러 활차 BEAM-ROLLER-100 · GPT 제작 · 홈페이지 상품 사진 · IoU 97.12%",
+      "comparisonLead": "H빔 롤러 활차 BEAM-ROLLER-100. 2D 실루엣 참고치이며 3D 물리 계측을 대체하지 않습니다.",
+      "comparisonNotes": [
+        "외형은 사진 비율 추정",
+        "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/BEAM-ROLLER-100/cad_overlay.jpg?v=5e676505",
+        "overlayLead": "홈페이지 자료는 축척이 없는 그림이라 겹치지 않고 나란히 놓았습니다.",
+        "s360": "assets/BEAM-ROLLER-100/s360.jpg?v=60c8d076",
+        "closeup": "assets/BEAM-ROLLER-100/closeup.jpg?v=d4dad2a5",
+        "dimRows": [],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/BEAM-ROLLER-100/ground.jpg?v=cb25ba15"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "오라테크 H빔 롤러 활차 BEAM-ROLLER-100 제원",
+          "headers": null,
+          "rows": [
+            [
+              "모델",
+              "H빔 롤러 활차 BEAM-ROLLER-100"
+            ],
+            [
+              "모델",
+              "BEAM-ROLLER-100"
+            ],
+            [
+              "제작",
+              "GPT · 2026-12-26"
+            ],
+            [
+              "자료 차이",
+              "원통 지름 100mm 가정. 전체 치수 추정."
+            ],
+            [
+              "반영 및 보류 사항",
+              "내부와 밑면 추정"
+            ]
+          ],
+          "note": "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "① 비교 범위",
+            "참고",
+            "pass",
+            "홈페이지 상품 사진 1000×1000 대조 · IoU 97.12% · P95 15.00 px · 평균 4.65 px"
+          ],
+          [
+            "② 영상 깊이",
+            "보류",
+            "hold",
+            "다각도 영상 미확보"
+          ],
+          [
+            "③ 형상",
+            "확인",
+            "pass",
+            "열린 면 0 · 뒤집힌 면 0 · 떠 있는 부품 0 · 접지 Y = 0"
+          ],
+          [
+            "④ 세부 형상",
+            "확인",
+            "pass",
+            "흑색 받침판, 단차가 있는 은색 롤러와 중앙 구멍"
+          ],
+          [
+            "⑤ 그래픽 품질",
+            "확인",
+            "pass",
+            "8,600 tris · 3 메시 · 3 재질 · 0 텍스처"
+          ],
+          [
+            "⑥ 독립 검수",
+            "보류",
+            "hold",
+            "제작자(GPT) 자체 검증만 완료했습니다."
+          ]
+        ],
+        "reviews": [
+          [
+            "GPT (제작자 자체 검증)",
+            "보류",
+            "형상 검사 통과 · IoU 97.12% · 독립 검수 미실시"
+          ]
+        ],
+        "sources": [
+          "오라테크 홈페이지 BEAM-ROLLER-100 상세 이미지",
+          "GLB SHA-256: ed6475cd89ab1244d0902857d76fe5748cbbb161513ccf0fb00a58975b7ac24b",
+          "외관 비교 전용 · 설치·가공·하중 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
     {
       "id": "OM-04",
       "source": "Claude",

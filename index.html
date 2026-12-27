@@ -1087,8 +1087,9 @@ function setRevCamera(m){
  const ct=revBox.getCenter(new THREE.Vector3()),sz=revBox.getSize(new THREE.Vector3());
  const maxD=Math.max(sz.x,sz.y,sz.z,.2),gScale=Math.max(.35,maxD*.9);
  ground.scale.set(gScale,gScale,1);
- const floorY = m.cams?.groundY > 0 && r3[m.id]?.originalOffsetY_m === 0
-   ? m.cams.groundY : revBox.min.y;
+ const supportY = r3[m.id]?.supportY_m ?? m.cams?.groundY;
+ const floorY = supportY > 0 && r3[m.id]?.originalOffsetY_m === 0
+   ? supportY : revBox.min.y;
  ground.position.set(ct.x,floorY-.0001*maxD,ct.z);
  key.position.set(ct.x+maxD*2.2,ct.y+maxD*3.1,ct.z+maxD*2.5);
  key.target.position.copy(ct);if(!key.target.parent)scene.add(key.target);

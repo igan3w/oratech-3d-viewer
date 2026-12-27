@@ -918,9 +918,9 @@ async function readNew(rec,signal){
 function attachRebuild(m){
  const c=r3[m.id]; if(!c)return;
  const f='./versions-r3/'+c.folder+'/';
- m.comparisons=[{name:'C 재제작',key:'c',real:f+'real.jpg',agy:f+'agy.jpg',ov:f+'ov.jpg',realLabel:'실물 사진',agyLabel:'C 재제작 · 동일 시점',ovLabel:'사진에만 보이는 부분은 빨강, 모델에만 보이는 부분은 파랑',iou:c.iou+'%',p95:c.p95+' px',mean:c.mean+' px'},
+ m.comparisons=[{name:'C 재제작',key:'c',real:f+'real.jpg',agy:f+'agy.jpg',ov:f+'ov.jpg',realLabel:c.basis||'실물 사진',agyLabel:'C 재제작 · 동일 시점',ovLabel:'사진에만 보이는 부분은 빨강, 모델에만 보이는 부분은 파랑',iou:c.iou+'%',p95:c.p95+' px',mean:c.mean+' px'},
  ...m.comparisons.map(q=>({...q,name:'A 기존 · '+q.name}))];
- m.comparisonTitle=m.id+' · 실물과 3D 모델';m.comparisonLead='C는 실물 자료로 다시 만든 외관 비교안입니다. 수치는 각 촬영 각도에서의 2D 비교값입니다. 제품의 실제 치수 정확도를 나타내지 않습니다.';
+ m.comparisonTitle=m.id+' · 실물과 3D 모델';m.comparisonLead=c.method?c.basis+' · '+c.method+' · A 재측정 '+c.baselineIou.toFixed(2)+'% → C '+c.iou.toFixed(2)+'% (자세 변경 포함).':'C는 실물 자료로 다시 만든 외관 비교안입니다. 수치는 각 촬영 각도에서의 2D 비교값입니다. 제품의 실제 치수 정확도를 나타내지 않습니다.';
  m.comparisonNotes=['C 재제작 · '+c.limits,'A 기존 · 아래는 기존 제품 자료입니다.',...(m.comparisonNotes||[])];
  if(c.enhanced){
   const d=c.enhanced,baseD='./versions-r3/'+d.folder+'/';
@@ -1114,6 +1114,11 @@ async function switchVersion(view,fresh=false){
    root.visible=false;scene.add(root);revLoaded[v]=root;
   }
   if(revLoaded.new&&revLoaded.old||!available(m).includes('new'))revSource=null;
+  const mountOffset=r3[m.id]?.originalOffsetY_m;
+  if(revLoaded.old && Number.isFinite(mountOffset)){
+   revLoaded.old.position.y=view==='both' && pair.includes('rebuilt') ? mountOffset : 0;
+   revLoaded.old.updateMatrixWorld(true);
+  }
   currentRoot=revLoaded[needed[0]];showOnly(needed[0]);applyWireframe();revLayout();
   setRevCamera(m);
   loadingPill.hidden=true;window.__modelReady=true;updateReview();needsFrame=true;revDraw();
@@ -1128,6 +1133,8 @@ async function switchVersion(view,fresh=false){
 }
 for(const b of document.querySelectorAll('[data-version]'))b.onclick=()=>switchVersion(b.dataset.version);
 for(const b of document.querySelectorAll('[data-pick]'))b.onclick=()=>chooseVersion(b.dataset.pick);
+byId('rev-pick').onclick=()=>chooseVersion(revMode);
+byId('rev-reset').onclick=()=>chooseVersion(null);
 new ResizeObserver(()=>revLayout()).observe(wrap);
 
 function setCam(camKey) {

@@ -1,0 +1,195 @@
+{
+ "product": "PSE20C",
+ "version": "C",
+ "detail": {
+  "summary": "PSE20C · 인상 1600 / L형 685 mm",
+  "note": "공용 대표 사진에서 지주와 보호망, 조향 손잡이, 후면 패드, 탠덤 바퀴를 대조했습니다. 조향부를 9 mm 이동하고 좌우 팔걸이 끝을 12 mm 안쪽으로 조정했습니다. 포크 외폭 685 mm, 바퀴 궤간 525 mm입니다. 같은 시점의 2D 윤곽은 A 72.84% → C 94.06%입니다. 도장 영역은 86.4%입니다.",
+  "limits": "A는 570 mm이며 C는 사진에 더 가까운 685 mm 비교안입니다. 사양 변경 효과도 포함합니다. 1.5톤과 2톤이 같은 대표 사진을 사용해 옵션은 미확정입니다. 개별 포크 폭은 국내 판매표 80 mm와 오라테크 자료 180 mm 중 후자를 적용했습니다. 보호망 안쪽과 내부 유압부는 추정입니다.",
+  "status": "비교 후보 · 사양 확인 필요",
+  "yaw": 180,
+  "offset": [
+   0,
+   0,
+   0
+  ],
+  "eye": [
+   -2.64,
+   0.34,
+   -4.38
+  ],
+  "detail": {
+   "center": [
+    -0.41,
+    1.258,
+    0
+   ],
+   "dir": [
+    -0.83,
+    0.22,
+    -0.72
+   ],
+   "span": 0.78
+  },
+  "sources": [
+   [
+    "비교 기준 사진",
+    "https://igan3w.github.io/oratech-3d-viewer/assets/PSE20C/real.jpg"
+   ],
+   [
+    "코리아 노블리프트 제품 사양",
+    "https://www.noblelift.co.kr/product/detail.html?cate_no=75&display_group=1&product_no=357"
+   ],
+   [
+    "제조사 조작부",
+    "https://www.noblelift.cn/upload/images/2022/10/12/b590610a0d9b428e95f7fb7a7b897a8e.jpg"
+   ],
+   [
+    "동계열 체인 영상",
+    "https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/02_electric/25/noblelift_forkstacker_pse15cseries_d_05_06.gif"
+   ],
+   [
+    "동계열 1단 부품도",
+    "https://nobleliftrussia.ru/files/uploads/PSE15-C-PM01ENV.00.1.pdf#page=20"
+   ]
+  ],
+  "folder": "PSE20C-a9821654e6b4",
+  "files": [
+   "PSE20C-a9821654e6b4/model00.bin",
+   "PSE20C-a9821654e6b4/model01.bin",
+   "PSE20C-a9821654e6b4/model02.bin"
+  ],
+  "file": "PSE20C-a9821654e6b4/model00.bin",
+  "size": 5968368,
+  "sha256": "a9821654e6b415e0296e28d5359634db4a2156283d4e27ed5191039df5cae38c",
+  "iou": 94.06,
+  "p95": 71.0,
+  "mean": 10.12,
+  "faces": 139564,
+  "parts": 274
+ },
+ "source_image": "assets/PSE20C/real.jpg",
+ "source_sha256": "8a6ab1735de06c8a7438c123674ebfec5b3f6df879f1980d969f72f755d3948e",
+ "point_count": 34,
+ "photo_comparison": {
+  "iou": 94.06,
+  "base": 72.84,
+  "p95": 71.0,
+  "mean": 10.12,
+  "points": 34
+ },
+ "exterior": {
+  "id": "PSE20C",
+  "outline": 95.5,
+  "local": 0.024,
+  "paint": 86.4,
+  "hue": 1.5,
+  "lum": 1.09,
+  "colour": [
+   "#d12803",
+   "#c8290c"
+  ],
+  "fail": []
+ },
+ "geometry": {
+  "parts": 274,
+  "open_or_inverted": [],
+  "floating": [],
+  "floor_y": 0.0,
+  "dims": [
+   [
+    "전장 l1 · 포크 끝에서 발판 힌지",
+    1867,
+    1866.9,
+    "ok"
+   ],
+   [
+    "본체 길이 l2",
+    717,
+    716.9,
+    "ok"
+   ],
+   [
+    "전폭 b1",
+    820,
+    819.9,
+    "ok"
+   ],
+   [
+    "마스트 높이 h1",
+    1978,
+    1978.0,
+    "ok"
+   ],
+   [
+    "포크 길이 l",
+    1150,
+    1150.0,
+    "ok"
+   ],
+   [
+    "포크 단면 폭 e",
+    180,
+    180.0,
+    "ok"
+   ],
+   [
+    "포크 두께 s",
+    60,
+    60.0,
+    "ok"
+   ],
+   [
+    "포크 외폭 b5 · L",
+    685,
+    685.0,
+    "ok"
+   ],
+   [
+    "포크 높이 h13",
+    85,
+    85.0,
+    "ok"
+   ],
+   [
+    "탠덤 궤간 b11 · 양쪽 핀 반길이 포함",
+    648,
+    648.0,
+    "ok"
+   ],
+   [
+    "구동부 궤간 b10 · 바퀴 반폭 포함",
+    617,
+    617.0,
+    "ok"
+   ],
+   [
+    "탠덤 중심부터 포크 뒤끝 x · 핀 반경 포함",
+    815,
+    815.0,
+    "ok"
+   ],
+   [
+    "차축 간격 y · 축 반경 포함",
+    1259,
+    1258.9,
+    "ok"
+   ]
+  ],
+  "pass": true
+ },
+ "method": "1000 px 정사각 대표 사진과 같은 시점의 A·C 투영 윤곽 IoU. 색상·국소 검사는 별도 500 px. 3D 실측 정확도가 아님.",
+ "camera": {
+  "q": [
+   1.698260950290966,
+   0.8829939536603686,
+   2.728468814565577,
+   4.211837968555898,
+   0.08856835544643966,
+   -0.002376305890551127,
+   1230.7362178174108,
+   594.6997140817741,
+   408.3054326314007
+  ],
+  "S": 1000
+ }
+}

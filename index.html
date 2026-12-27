@@ -90,6 +90,16 @@
   }
   .wf-query:focus-within { background: #fff; border-color: var(--ink); box-shadow: 0 0 0 2px var(--gold); }
   .wf-search { flex: 1; border: 0; background: transparent; outline: 0; font-size: 0.88rem; }
+  .rebuild-progress{border:1px solid #d4e5df;border-radius:10px;background:#f3faf7;color:#183d36;padding:9px 11px;margin-top:8px;display:block;font:inherit;font-size:12px;width:100%;line-height:1.45;text-align:left}
+  .rebuild-progress[hidden]{display:none}
+  button.rebuild-progress{cursor:pointer}
+  button.rebuild-progress:hover{border-color:#27896b}
+  .rebuild-progress .rv-row-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;font-weight:730}
+  .rebuild-progress .rv-row-top strong{color:#00664f;font-size:14px;font-variant-numeric:tabular-nums}
+  .rebuild-progress progress{display:block;appearance:none;width:100%;height:7px;border:none;border-radius:6px;background:#d5e5df;overflow:hidden;margin:5px 0;color:#117958;accent-color:#117958}
+  .rebuild-progress progress::-webkit-progress-bar{background:#d5e5df}
+  .rebuild-progress progress::-webkit-progress-value{background:#117958;border-radius:6px}
+  .rebuild-progress progress::-moz-progress-bar{background:#117958}
   .wf-summary {
     display: flex; justify-content: space-between; align-items: center;
     margin-top: 8px; font-size: 0.78rem; color: var(--muted); font-weight: 600;
@@ -452,6 +462,7 @@
   <select id="rev-filter" aria-label="버전 선택 상태"><option value="all">전체 상태</option><option value="ready" id="filter-c">재제작 보기</option><option value="rebuilt">C 선택</option><option value="empty">미선택</option><option value="chosen">선택 완료</option><option value="old">기존 선택</option><option value="new">B 선택</option><option value="removed">정리 완료</option></select>
   <label><input type="checkbox" id="rev-first" checked>선택한 제품 먼저</label>
 </div>
+        <button type="button" class="rebuild-progress" hidden id="rebuild-progress" aria-label="3D 재제작 진행 현황 보기"></button>
         <div class="wf-summary">
           <span id="summary-txt">검색 결과 0개</span>
           <button type="button" class="wf-reset" id="btn-reset-filter">초기화</button>
@@ -754,11 +765,31 @@ function chooseVersion(v){
  else if(available(currentModel).includes(v)&&revLoaded[v]&&window.__modelReady)decisions.set(id,{chosen:v,hidden:hiddenVersions(currentModel)});else return;
  changed(v?id+' · 다음에 '+vName(v)+' 모델을 먼저 표시합니다.':id+' · 선택 해제 및 정리한 버전 복원')
 }
+const totalRemodels=591,remodelOrder=[];
+function progressMarkup(){
+ const n=Object.keys(r3).length;
+ if(!n)return '';
+ const pct=(100*n/totalRemodels).toFixed(1);
+ return '<span class="rv-row-top"><span>3D 재제작 진행률</span><strong>'+pct+'%</strong></span><progress value="'+n+'" max="'+totalRemodels+'" aria-label="공개한 재제작 후보"></progress><span>뷰어 공개 '+n+' / '+totalRemodels+'개　·　남은 제품 '+(totalRemodels-n)+'개</span>'
+}
+function showRemodelProgress(){
+ const ids=remodelOrder,n=ids.length;
+ if(!n)return;
+ const recent=ids.slice(-8).reverse().map(id=>'<button type="button" class="rv-btn" data-show-model="'+esc(id)+'">'+esc(id)+'</button>').join('');
+ popup('3D 재제작 진행 현황','<div class="rebuild-progress">'+progressMarkup()+'</div><p>기존 595개 중 앞서 다시 만든 4개를 제외했습니다. 한 제품에 C 모델이 공개되면 1개로 집계합니다.</p><div class="rv-block"><h3>최근 공개한 모델</h3><div class="rv-buttons">'+recent+'</div><p>제품을 누르면 비교 화면이 열립니다. 제작·검수에서 참고 자료와 남은 차이를 확인할 수 있습니다.</p></div><div class="rv-buttons"><button class="rv-btn go" id="rv-show-all">공개된 '+n+'개 보기</button><button class="rv-btn" id="rv-manage-progress">선택 관리</button></div>');
+ const reset=()=>{revDialog.close();byId('btn-reset-filter').click();byId('rev-filter').value='ready';renderCatalog()};
+ byId('rv-show-all').onclick=()=>{reset();if(innerWidth<=860)appEl.classList.add('mob-drawer')};
+ byId('rv-manage-progress').onclick=management;
+ for(const a of revContent.querySelectorAll('[data-show-model]'))a.onclick=()=>{
+  const m=CATALOG.find(x=>x.id===a.dataset.showModel);if(!m)return;
+  reset();appEl.classList.remove('mob-drawer');selectModel(m,available(m).length>1?'both':null);
+ };
+}
 function management(){
  const list=pending(),count=decisions.size,clean=CATALOG.filter(removed).length;
  const counts=Object.keys(tags).map(v=>vName(v)+' '+CATALOG.filter(m=>choice(m)===v).length+'개').join('　');
  popup('선택 관리','<h3>선택 '+count+' / '+reviewCount()+'　·　미선택 '+(reviewCount()-count)+'</h3>'+
-  '<p>'+counts+'</p><div class="rv-block"><h3>재제작 후보 '+Object.keys(r3).length+'개</h3><p>기존 A와 이전 보완 B를 유지합니다. C는 실물 자료로 처음부터 만든 외관 검토용 모델입니다.</p><button class="rv-btn go" id="rv-ready">재제작 목록 열기</button></div>'+
+  '<p>'+counts+'</p>'+(progressMarkup()?'<div class="rebuild-progress">'+progressMarkup()+'</div>':'')+'<div class="rv-block"><h3>재제작 후보 '+Object.keys(r3).length+'개</h3><p>기존 A와 이전 보완 B를 유지합니다. C는 실물 자료로 처음부터 만든 외관 검토용 모델입니다.</p><button class="rv-btn go" id="rv-ready">재제작 목록 열기</button></div>'+
   '<div class="rv-block"><h3>내 선택 기록</h3><p>'+(canRemember?'이 브라우저에 자동으로 저장됩니다.':'현재 브라우저는 자동 저장을 이용할 수 없습니다.')+' 다른 기기에서는 JSON으로 백업한 뒤 불러오세요.</p>'+
   '<div class="rv-buttons"><button class="rv-btn" id="rv-backup">JSON 백업</button><button class="rv-btn" id="rv-import">불러오기</button><button class="rv-btn" id="rv-picked" '+(!count?'disabled':'')+'>선택 목록</button></div></div>'+
   '<div class="rv-block rv-alert"><h3>선택하지 않은 버전 정리</h3><p>선택이 끝난 '+list.length+'개 제품을 정리할 수 있습니다. 미선택 제품은 모두 보관합니다. 이 브라우저에서만 숨김 처리되며 서버의 원본은 유지됩니다.</p>'+
@@ -1506,15 +1537,18 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
       const response=await fetch('./versions-r3/manifest.json',{cache:'no-store'});
       if(!response.ok)throw Error();
       const data=await response.json();
+      remodelOrder.push(...Object.keys(data).filter(id=>CATALOG.some(m=>m.id===id&&hasReview(m))));
       for(const m of CATALOG)if(hasReview(m)&&Object.hasOwn(data,m.id)){
        r3[m.id]=data[m.id];attachRebuild(m);
       }
     }catch{notifyRev('재제작 목록 연결 실패 · 기존 두 버전을 표시합니다.')}
+    if(Object.keys(r3).length){const btn=byId('rebuild-progress');btn.innerHTML=progressMarkup();btn.hidden=false;btn.onclick=showRemodelProgress}
     byId('filter-c').textContent='재제작 보기 ('+Object.keys(r3).length+')';
     if(showBuilt)byId('rev-filter').value='ready';
     const hashId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
     const init = CATALOG.find(x => x.id === hashId) || (showBuilt?CATALOG.find(hasC):CATALOG.find(filteredChoice)) || CATALOG[0];
     selectModel(init,reviewOnly&&available(init).length>1?'both':null);
+    if(new URLSearchParams(location.search).get('progress')==='1')showRemodelProgress();
     window.addEventListener("hashchange", () => {
       const nextId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
       const next = CATALOG.find(x => x.id === nextId);

@@ -98,7 +98,7 @@ let scene,cam,renderer,controls,trolley,floor,modelParts=[],points=[],ready=fals
 let dirty=true,anim,noticeTimer,last=0,active=0,saving=false;
 const deg=Math.PI/180, presets=[[47,18],[0,0],[90,0],[0,89.96],[132,29]];
 function note(txt){let n=$('#toast');n.textContent=txt;n.hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>n.hidden=true,2300)}
-function fail(error){console.warn(error);$('#still').src='./studio.jpg';$('#still').style.display='block';canvas.hidden=true;
+function fail(error){console.warn(error);$('#still').src='./studio.jpg?v=6cbfc5f516';$('#still').style.display='block';canvas.hidden=true;
 $('.rail').hidden=$('.controls').hidden=$('#status').hidden=$('#level').hidden=$('#capture').hidden=true;$('#caption').textContent='3D 조작을 하려면 이 파일을 Chrome 또는 Safari에서 열어 주세요.'}
 $('#theme').onclick=()=>{let dark=document.body.classList.toggle('night');$('#theme svg').innerHTML=dark?'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>':'<path d="M20.7 13A9 9 0 0 1 11 3.3 9 9 0 1 0 20.7 13Z"/>'};
 if(!document.fullscreenEnabled)$('#full').hidden=true;
@@ -238,7 +238,7 @@ async function main(){
   scene=new T.Scene();cam=new T.PerspectiveCamera(25,1,.002,15);cam.position.set(0,0,1);
   controls=new OrbitControls(cam,canvas);controls.minDistance=.088;controls.maxDistance=5;controls.autoRotateSpeed=1.6;controls.rotateSpeed=.72;controls.zoomSpeed=1.12;controls.screenSpacePanning=true;
   resize();studio();
-  const res=await new GLTFLoader().loadAsync('../../models/FJ-PT-1T.glb');
+  const res=await new GLTFLoader().loadAsync('../../models/FJ-PT-1T.glb?v=6cbfc5f516');
   trolley=res.scene;scene.add(trolley);
   trolley.traverse(o=>{
     if(o.userData.spread){

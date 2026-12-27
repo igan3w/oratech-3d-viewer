@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 18:52:00 KST",
+  "updatedAt": "2026-12-27 19:05:21 KST",
   "note": "외관 비교 전용 카탈로그 · 설치/가공용 CAD 아님 · 2D 픽셀 비교 ≠ 3D 물리 계측",
   "models": [
     {
@@ -243537,9 +243537,9 @@
         }
       ],
       "keywords": "FJ-PT-1T FUJIYAMA 후지야마 후지야마플레인트롤리 플레인 트로리 트롤리 수동 트로리 1T 1톤 1ton 1000kg 1.0T 75-125 plain trolley",
-      "thumb": "assets/FJ-PT-1T/thumb.jpg",
-      "glb": "models/FJ-PT-1T.glb",
-      "glbBytes": 2910152,
+      "thumb": "assets/FJ-PT-1T/thumb.jpg?v=6cbfc5f516",
+      "glb": "models/FJ-PT-1T.glb?v=6cbfc5f516",
+      "glbBytes": 2877784,
       "cams": {
         "presets": [
           {
@@ -243743,7 +243743,7 @@
           "name": "제품 사시도",
           "sheetOnly": true,
           "realLabel": "명판 쪽 사시도 · 3D 렌더링",
-          "real": "assets/FJ-PT-1T/studio.jpg"
+          "real": "assets/FJ-PT-1T/studio.jpg?v=6cbfc5f516"
         }
       ],
       "comparisonTitle": "FUJIYAMA 트롤리 외형",
@@ -243798,10 +243798,6 @@
             [
               "적용 빔 폭 표기",
               "75–125 mm"
-            ],
-            [
-              "제조국 표기",
-              "중국"
             ]
           ]
         },

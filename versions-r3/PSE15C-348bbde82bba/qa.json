@@ -1,0 +1,199 @@
+{
+ "product": "PSE15C",
+ "version": "D",
+ "sha256": "348bbde82bba91b112ca10c8ad9ebe6e5272a4c5776f0bf224c9ecd9f8b431c2",
+ "prior": "932347f105390dd01254a6cb629d45a3178250007d68c022cc07bb5f0854bb5f",
+ "photo_comparison": {
+  "iou_percent": 91.87,
+  "p95_px": 72.32,
+  "mean_px": 11.69
+ },
+ "exterior": {
+  "id": "v3",
+  "outline": 93.2,
+  "local": 0.028,
+  "paint": 88.7,
+  "hue": 0.2,
+  "lum": 0.98,
+  "colour": [
+   "#d02803",
+   "#d02d0a"
+  ],
+  "fail": []
+ },
+ "geometry": {
+  "parts": 298,
+  "open_or_inverted": [],
+  "floating": [],
+  "floor_y": 0.0,
+  "dims": [
+   [
+    "전장 l1 · 포크 끝에서 발판 힌지",
+    1867,
+    1866.9,
+    "ok"
+   ],
+   [
+    "본체 길이 l2",
+    717,
+    716.9,
+    "ok"
+   ],
+   [
+    "전폭 b1",
+    820,
+    819.9,
+    "ok"
+   ],
+   [
+    "마스트 높이 h1",
+    1978,
+    1978.0,
+    "ok"
+   ],
+   [
+    "포크 길이 l",
+    1150,
+    1150.0,
+    "ok"
+   ],
+   [
+    "포크 단면 폭 e",
+    180,
+    180.0,
+    "ok"
+   ],
+   [
+    "포크 두께 s",
+    60,
+    60.0,
+    "ok"
+   ],
+   [
+    "포크 외폭 b5 · M",
+    570,
+    570.0,
+    "ok"
+   ],
+   [
+    "포크 높이 h13",
+    85,
+    85.0,
+    "ok"
+   ],
+   [
+    "탠덤 궤간 b11 · 양쪽 핀 반길이 포함",
+    533,
+    533.0,
+    "ok"
+   ],
+   [
+    "구동부 궤간 b10 · 바퀴 반폭 포함",
+    617,
+    617.0,
+    "ok"
+   ],
+   [
+    "탠덤 중심부터 포크 뒤끝 x · 핀 반경 포함",
+    815,
+    815.0,
+    "ok"
+   ],
+   [
+    "차축 간격 y · 축 반경 포함",
+    1259,
+    1258.9,
+    "ok"
+   ]
+  ],
+  "pass": true
+ },
+ "method": "단일 대표 사진에 맞춘 각각의 투영 윤곽입니다. 사진에서 보이지 않는 부분과 전체 치수 정확도를 나타내지 않습니다.",
+ "detail": {
+  "note": "국내 도면과 C의 포크 외폭 570 mm를 유지하고 전원선과 비상 버튼, 구동부 덮개와 팔걸이를 보완했습니다. 판매 사진의 윤곽 겹침은 C 91.65%에서 D 91.87%, 도장 겹침은 86.4%에서 88.7%로 바뀌었습니다. 제조사 사선 사진에서 외곽 92.8%, 도장 88.6%입니다. 출처에 685 mm형과의 비교도 담았습니다.",
+  "limits": "PSE20C와 공유하는 판매 사진에는 L형 685 mm가 더 가깝습니다. 1.5톤 M형, 1단 1600 mm를 가정했습니다. 반대편 영상 미리보기는 색상 차이 7.9°와 밝기 비 2.05로 기준에 미달합니다. 조향 각도, 전선 수납, 가려진 곳은 추정입니다.",
+  "status": "비교 후보 · 1600 M형 도면 기준, 사진과 옵션 차이 확인 필요",
+  "sources": [
+   [
+    "포크 외폭 M형·L형 확대 대조",
+    "https://igan3w.github.io/oratech-3d-viewer/versions-r3/PSE15C-348bbde82bba/width.jpg"
+   ],
+   [
+    "사진과 M·L형 전체 대조",
+    "https://igan3w.github.io/oratech-3d-viewer/versions-r3/PSE15C-348bbde82bba/variants.jpg"
+   ],
+   [
+    "제조사 전면 사선 사진 대조",
+    "https://igan3w.github.io/oratech-3d-viewer/versions-r3/PSE15C-348bbde82bba/factory.jpg"
+   ],
+   [
+    "1.5톤 영상 대표 사진과 반대편 사선 대조",
+    "https://igan3w.github.io/oratech-3d-viewer/versions-r3/PSE15C-348bbde82bba/opposite.jpg"
+   ],
+   [
+    "국내 판매 대표 사진",
+    "https://www.orawinch.co.kr/ora_assets/catalog_ext/jh_3b4720f10199.jpg"
+   ],
+   [
+    "국내 판매 M형과 L형",
+    "https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/02_electric/25/noblelift_forkstacker_pse15cseries_d_03.jpg"
+   ],
+   [
+    "PSE-15C 도면 및 제원",
+    "https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/02_electric/25/jonghyuk_forkstacker_pse15cseries_d_07.jpg"
+   ],
+   [
+    "조향 손잡이",
+    "https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/02_electric/25/noblelift_forkstacker_pse15cseries_d_05_01.jpg"
+   ],
+   [
+    "구동부·고정 포크·조절 나사",
+    "https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/02_electric/25/noblelift_forkstacker_pse15cseries_d_05_05.jpg"
+   ],
+   [
+    "국내 충전 플러그·비상버튼·상승 스위치",
+    "https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/02_electric/25/noblelift_forkstacker_pse15cseries_d_05_07.jpg"
+   ],
+   [
+    "스위치 작동 장면",
+    "https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/02_electric/25/noblelift_forkstacker_pse15cseries_d_05_02.gif"
+   ],
+   [
+    "시브와 체인 동작",
+    "https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/02_electric/25/noblelift_forkstacker_pse15cseries_d_05_06.gif"
+   ],
+   [
+    "NOBLELIFT PSE15-C 영문 카탈로그",
+    "https://noblelift.com.ru/upload/iblock/bf7/zdf9wq7d5qwi9zb0nv12nayv29xzca1y/20201008154716028.pdf"
+   ],
+   [
+    "PSE15-C 사용 영상 · 미리보기 참조",
+    "https://www.youtube.com/watch?v=PyYWFy7u8XA"
+   ],
+   [
+    "PSE15-C 사용설명서 7쪽",
+    "https://nobleliftrussia.ru/files/uploads/PSE15-C-SMS-001-RU.pdf#page=7"
+   ],
+   [
+    "PSE15-C 1단 포크·프레임 부품도",
+    "https://nobleliftrussia.ru/files/uploads/PSE15-C-PM01ENV.00.1.pdf#page=20"
+   ],
+   [
+    "PSE15-C 캐스터 부품도",
+    "https://nobleliftrussia.ru/files/uploads/PSE15-C-PM01ENV.00.1.pdf#page=32"
+   ],
+   [
+    "NOBLELIFT PSE15/20-C",
+    "https://www.noblelift.cn/product/pro-detail-208.htm"
+   ],
+   [
+    "제조사 포크 쪽 사진",
+    "https://www.noblelift.cn/upload/images/2022/10/14/7ab3099e894d4c9782190df29281e8ba.jpg"
+   ],
+   [
+    "제조사 후면 사진",
+    "https://www.noblelift.cn/upload/images/2022/10/14/5cbb5e7c64ce4847b204ad9d0f680b5f.jpg"
+   ]
+  ]
+ }
+}

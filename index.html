@@ -992,7 +992,7 @@ function attachRebuild(m){
  m.comparisonNotes=['C '+cTitle(c)+' · '+c.limits,'A 기존 · 아래는 기존 제품 자료입니다.',...(m.comparisonNotes||[])];
  if(c.enhanced){
   const d=c.enhanced,baseD='./versions-r3/'+d.folder+'/';
-  m.comparisons.unshift({name:'D '+dTitle(c),key:'d',real:baseD+'real.jpg',agy:baseD+'agy.jpg',ov:baseD+'ov.jpg',realLabel:'실물 사진',agyLabel:'D '+dTitle(c)+' · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:d.iou+'%',p95:d.p95+' px',mean:d.mean+' px'});
+  m.comparisons.unshift({name:'D '+dTitle(c),key:'d',real:baseD+'real.jpg',agy:baseD+'agy.jpg',ov:baseD+'ov.jpg',realLabel:d.basis||'실물 사진',agyLabel:'D '+dTitle(c)+' · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:d.iou+'%',p95:d.p95+' px',mean:d.mean+' px'});
   m.comparisonLead='C '+cTitle(c)+' 모델과 D '+dTitle(c)+' 모델을 실물 사진과 대조합니다. 각 사진의 촬영 각도와 잘린 부분에 따라 윤곽 일치율이 달라집니다.';
   m.comparisonNotes.unshift('D '+dTitle(c)+' · '+d.limits);
  }
@@ -1183,9 +1183,15 @@ async function switchVersion(view,fresh=false){
   }
   if(revLoaded.new&&revLoaded.old||!available(m).includes('new'))revSource=null;
   const mountOffset=r3[m.id]?.originalOffsetY_m;
-  if(revLoaded.old && Number.isFinite(mountOffset)){
-   revLoaded.old.position.y=view==='both' && pair.includes('rebuilt') ? mountOffset : 0;
+  const dOffset=r3[m.id]?.enhanced?.originalOffsetY_m;
+  const compareD=view==='both' && pair.includes('enhanced') && Number.isFinite(dOffset);
+  if(revLoaded.old && (Number.isFinite(mountOffset)||Number.isFinite(dOffset))){
+   revLoaded.old.position.y=compareD ? dOffset : (view==='both' && pair.includes('rebuilt') ? (mountOffset||0) : 0);
    revLoaded.old.updateMatrixWorld(true);
+  }
+  if(revLoaded.rebuilt && Number.isFinite(dOffset)){
+   revLoaded.rebuilt.position.y=(r3[m.id].offset?.[1]||0)+(compareD ? (r3[m.id].enhanced.previousOffsetY_m||0) : 0);
+   revLoaded.rebuilt.updateMatrixWorld(true);
   }
   currentRoot=revLoaded[needed[0]];showOnly(needed[0]);applyWireframe();revLayout();
   setRevCamera(m);

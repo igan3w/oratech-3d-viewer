@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>FUJIYAMA · 플레인 트롤리 1.0 T</title>
+<style>
+*{box-sizing:border-box}html,body{padding:0;margin:0;height:100%;overflow:hidden}body{--bg:#edf0f3;--mid:#fdfdfd;--fg:#182026;--hint:#67717c;--line:rgba(18,29,43,.12);--surface:rgba(255,255,255,.84);--accent:#ee471b;--hi:#161d24;--inv:#fff;--radius:14px;--shadow:0 3px 8px #12213205,0 10px 24px #12213208;display:flex;flex-direction:column;background:radial-gradient(ellipse at 48% 45%,var(--mid) 2%,var(--bg) 82%);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;-webkit-font-smoothing:antialiased;user-select:none;letter-spacing:-.025em;line-height:1.3}
+body.night{--bg:#171a1e;--mid:#424952;--fg:#fbfbfa;--hint:#b4bdc6;--line:#ffffff23;--surface:#22272eef;--accent:#ff6b38;--hi:#fbfbfa;--inv:#161c22;--shadow:0 5px 20px #0002;color-scheme:dark}
+header,.line,.controls,.actions,.product,.spec,.views,.tools,.rail,.level,.caption{display:flex;align-items:center}
+header{justify-content:space-between;padding:clamp(20px,3vw,42px) clamp(24px,3.7vw,60px) 0;z-index:3}
+.product{align-items:baseline;gap:11px;white-space:nowrap}
+small{display:block;letter-spacing:.085em;font:italic 1000 16px/1.1 Arial,sans-serif;letter-spacing:.038em}
+small:before{content:"";width:6px;background:var(--accent);margin:0 6px 0 2px;display:inline-block;transform:skewX(-17deg);height:13px;box-shadow:inset 2px 0 1px #ed360414}
+h1{font-size:clamp(23px,2.2vw,34px);font-weight:750;margin:8px 0 0;line-height:1.24;letter-spacing:-.055em}
+strong{font:700 clamp(21px,2.05vw,31px)/1 Arial,sans-serif;letter-spacing:-.03em;color:var(--accent)}
+.spec{font-size:13px;color:var(--hint);margin-top:7px;gap:10px;letter-spacing:0}
+.spec i{height:10px;width:1px;background:currentColor;opacity:.4}
+.actions{gap:7px;align-self:flex-start}
+button{border:none;cursor:pointer;color:var(--fg);background:transparent;font:inherit;font-size:14px;font-weight:600;letter-spacing:-.031em;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:10px;padding:0 16px;transition:background .16s,color .15s,transform .15s;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.95)}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button svg{width:19px;height:19px;stroke-width:1.7;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.glass{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);backdrop-filter:blur(12px)}
+.icon{width:43px;height:43px;padding:0;position:relative}
+.actions .icon{border-radius:50%;box-shadow:none}
+#stage{position:relative;min-height:0;flex:1;isolation:isolate}
+#scene{display:block;width:100%;height:100%;outline:none;touch-action:none;cursor:grab}
+#scene:active{cursor:grabbing}
+#still{width:100%;height:100%;object-fit:contain;display:none}
+#status{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;font-size:14px;color:var(--hint)}
+.rail{position:absolute;right:clamp(24px,3.7vw,60px);top:50%;transform:translateY(-50%);flex-direction:column;padding:3px}
+.rail button+button{margin-top:1px}
+.rail hr{width:22px;border:none;border-top:1px solid var(--line);margin:4px 0}
+footer{padding:0 12px max(20px,env(safe-area-inset-bottom));position:relative;z-index:1;text-align:center}
+.controls{gap:12px;flex-wrap:wrap;justify-content:center;padding:8px 0 14px}
+.views,.tools{gap:3px;padding:5px}
+.views button[aria-pressed=true]{background:var(--hi);color:var(--inv)}
+.tools button[aria-pressed=true]{background:var(--accent);color:#fff}
+.caption{color:var(--hint);font-size:12px;gap:9px;justify-content:center;font-weight:450}
+.caption b{height:3px;width:3px;border-radius:50%;background:currentColor;opacity:.55}
+.level{width:min(340px,87%);margin:0 auto 8px;padding:9px 16px;justify-content:space-between;gap:13px;color:var(--hint);font-size:12px}
+input{min-width:80px;flex:1;accent-color:var(--accent);cursor:pointer}
+output{font-family:Arial,sans-serif;color:var(--fg);text-align:right;min-width:35px}
+[hidden]{display:none!important}
+#toast{position:absolute;top:11%;left:50%;transform:translate(-50%,-50%);font-size:13px;padding:10px 15px;white-space:nowrap;background:var(--hi);color:var(--inv);border-radius:10px;z-index:9}
+@media(hover:hover){button:hover{background:var(--line)}}
+@media(max-width:760px){header{padding:22px 18px 0}small{font-size:13px}small:before{height:11px}.spec{font-size:11px;gap:8px}.actions{gap:5px}.actions .icon{width:36px;height:36px;min-height:36px}h1{font-size:22px}.product{gap:8px}strong{font-size:20px}.rail{right:16px;top:auto;bottom:8px;transform:none;flex-direction:row;padding:2px}.rail hr{width:1px;height:17px;border-top:none;border-left:1px solid var(--line);margin:0 2px}.rail .icon{width:36px;min-height:36px;height:36px}#scene,#still{height:calc(100% - 55px)}.controls{gap:8px;flex-direction:column;padding:5px 0 12px}.views,.tools{gap:2px;padding:4px}button{font-size:13px;min-height:38px;padding:0 13px}.tools{justify-content:center}.tools button{padding:0 23px}.caption{gap:6px;font-size:11px}footer{padding-bottom:max(17px,env(safe-area-inset-bottom))}.level{margin-bottom:4px;padding:7px 14px}#toast{top:16%}}
+@media(max-width:365px){header{padding:17px 13px 0}h1{font-size:19px}button{padding:0 10px}.spec{font-size:10px}strong{font-size:18px}.actions .icon{width:32px;min-height:32px;height:32px}footer{padding-left:3px;padding-right:3px}.caption{font-size:10px}}
+@media(max-height:560px) and (orientation:landscape){header{position:absolute;left:0;right:0;top:0;padding:14px 18px 0;pointer-events:none}.actions{pointer-events:auto}.actions .icon{width:34px;min-height:34px;height:34px}.spec{display:none}h1{font-size:16px}strong{font-size:16px}small{font-size:12px}.product{gap:5px}.controls{flex-direction:row;gap:5px;padding:0}#scene,#still{height:100%}footer{padding:3px 0 8px}.caption{display:none}.views,.tools{padding:3px;gap:1px}button{font-size:12px;min-height:33px;padding:0 10px}.rail{right:16px;top:55%;transform:translateY(-50%);bottom:auto;flex-direction:column}.rail hr{display:none}.rail .icon{width:33px;min-height:33px;height:33px}.level{margin-bottom:4px;padding:3px 10px}.tools button{padding:0 9px}}
+</style>
+</head>
+<body>
+<header>
+<div><a href="../../#FJ-PT-1T" aria-label="오라테크 제품 목록으로" style="text-decoration:none;color:inherit"><small>ORATECH　/　FUJIYAMA</small></a><div class="product"><h1>플레인 트롤리</h1><strong>1.0 T</strong></div>
+<div class="spec">PLAIN TROLLEY<i></i>빔 폭 75–125 mm</div></div>
+<div class="actions">
+<button class="glass icon" id="theme" title="배경 전환" aria-label="배경 전환"><svg viewBox="0 0 24 24"><path d="M20.7 13A9 9 0 0 1 11 3.3 9 9 0 1 0 20.7 13Z"/></svg></button>
+<button class="glass icon" id="capture" title="현재 각도에서 투명 PNG 저장" aria-label="투명 PNG 저장"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h2.5l2-3h5l2 3H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+<button class="glass icon" id="full" title="전체 화면" aria-label="전체 화면"><svg viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5M8 21H3v-5"/></svg></button>
+</div>
+</header>
+<div id="stage"><canvas id="scene" aria-label="FUJIYAMA 트롤리 3D 모델"></canvas><img alt="트롤리 3D 렌더링" id="still">
+<div id="status" role="status">3D 모델을 불러오는 중…</div>
+<div class="rail glass">
+<button class="icon" id="plus" aria-label="확대" title="확대"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+<button class="icon" id="minus" aria-label="축소" title="축소"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+<hr><button class="icon" id="reset" aria-label="처음으로" title="처음으로"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3.5 10a8.7 8.7 0 1 1 1.2 7"/></svg></button></div>
+<div id="toast" role="status" hidden></div></div>
+<footer>
+<div class="level glass" id="level" hidden><label for="slider">분해 간격</label><input id="slider" type="range" value="100" min="0" max="100" step="1"><output id="percent">100%</output></div>
+<div class="controls">
+<div class="views glass" role="group" aria-label="시점 선택">
+<button data-pose="0" aria-pressed="true">기본</button><button data-pose="1">정면</button><button data-pose="2">측면</button><button data-pose="3">상단</button><button data-pose="4">사진 방향</button>
+</div>
+<div class="tools glass">
+<button id="split" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5ZM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>분해 보기</button>
+<button id="rotate" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M7.4 7.7C4 8.5 2 10 2 12c0 2.9 4.5 5 10 5s10-2.1 10-5c0-2.1-2.6-4.2-7.5-4.8M16 4l-3.2 3 3.2 3"/></svg>자동 회전</button></div></div>
+<div class="caption" id="caption"><span>드래그로 회전</span><b></b><span>두 손가락 또는 휠로 확대</span><b></b><span>사진 기반 외형 모델</span></div>
+</footer>
+<script type="importmap">
+{
+  "imports": {
+    "three-core": "../../three_lib/three.core.min.js",
+    "three": "../../three_lib/three.module.min.js",
+    "buffer-geometry-utils": "../../three_lib/BufferGeometryUtils.js",
+    "gltf-loader": "../../three_lib/GLTFLoader.js",
+    "orbit-controls": "../../three_lib/OrbitControls.js",
+    "room-env": "../../three_lib/RoomEnvironment.js"
+  }
+}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'orbit-controls';
+import {GLTFLoader} from 'gltf-loader';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const canvas=$('#scene'), T=THREE, V=T.Vector3;
+let scene,cam,renderer,controls,trolley,floor,modelParts=[],points=[],ready=false,spread=0,pose=0,flipped=false,playing=false;
+let dirty=true,anim,noticeTimer,last=0,active=0,saving=false;
+const deg=Math.PI/180, presets=[[47,18],[0,0],[90,0],[0,89.96],[132,29]];
+function note(txt){let n=$('#toast');n.textContent=txt;n.hidden=false;clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>n.hidden=true,2300)}
+function fail(error){console.warn(error);$('#still').src='./studio.jpg';$('#still').style.display='block';canvas.hidden=true;
+$('.rail').hidden=$('.controls').hidden=$('#status').hidden=$('#level').hidden=$('#capture').hidden=true;$('#caption').textContent='3D 조작을 하려면 이 파일을 Chrome 또는 Safari에서 열어 주세요.'}
+$('#theme').onclick=()=>{let dark=document.body.classList.toggle('night');$('#theme svg').innerHTML=dark?'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>':'<path d="M20.7 13A9 9 0 0 1 11 3.3 9 9 0 1 0 20.7 13Z"/>'};
+if(!document.fullscreenEnabled)$('#full').hidden=true;
+$('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){note('이 환경에서는 전체 화면을 지원하지 않습니다.')}};
+function studio(){
+  let w=512,h=256,pixels=new Float32Array(4*w*h);
+  for(let j=0,k=0;j<h;j++){
+    let th=(j/h-.5)*Math.PI,y=Math.sin(th);
+    for(let i=0;i<w;i++){
+      let a=(i/w-.5)*Math.PI*2, x=Math.cos(a)*Math.cos(th),z=Math.sin(a)*Math.cos(th);
+      let lum=.14+.74*Math.pow(Math.abs(y),.67);
+      if(y>0)lum+=.16;
+      if(y>.65&&y<.93&&Math.abs(x)<.54)lum+=2.5;
+      if(x<-.6&&z>.16&&z<.69&&y<.78&&y>-.27)lum+=3.5;
+      if(x>.5&&z<.35&&z>.14&&y<.87&&y>-.51)lum+=5.1;
+      if(z<-.66&&Math.abs(x)<.42&&y>.08&&y<.57)lum+=4.0;
+      if(z>.69&&y<.52&&y>.46)lum+=.9;
+      pixels[k++]=lum*.985;pixels[k++]=lum;pixels[k++]=lum*1.04;pixels[k++]=1;
+    }
+  }
+  let tex=new T.DataTexture(pixels,w,h,T.RGBAFormat,T.FloatType);tex.mapping=T.EquirectangularReflectionMapping;tex.needsUpdate=true;
+  const pmrem=new T.PMREMGenerator(renderer);scene.environment=pmrem.fromEquirectangular(tex).texture;tex.dispose();pmrem.dispose();
+  function light(col,intensity,pos,shadow){
+    let l=new T.DirectionalLight(col,intensity);l.position.set(...pos);scene.add(l);
+    if(shadow){l.castShadow=true;Object.assign(l.shadow.camera,{top:.31,bottom:-.31,left:-.31,right:.31,near:.03,far:3.4});l.shadow.camera.updateProjectionMatrix();
+    let res=window.innerWidth<760?1024:1536;l.shadow.mapSize.set(res,res);l.shadow.normalBias=.00037;l.shadow.bias=-.00012;l.shadow.radius=3.4;l.shadow.blurSamples=7}
+  }
+  light(0xfff4e8,2.62,[-.63,.9,.48],true);
+  light(0xf5faff,.43,[.8,.34,.8]);light(0xe6efff,1.95,[.3,.35,-.77]);
+  let c=document.createElement('canvas');c.width=c.height=256;let g=c.getContext('2d'),grad=g.createRadialGradient(128,128,0,128,128,128);
+  grad.addColorStop(0,'rgba(14,20,26,.33)');grad.addColorStop(.35,'rgba(23,33,48,.19)');grad.addColorStop(.71,'rgba(26,36,48,.046)');grad.addColorStop(1,'rgba(26,36,48,0)');g.fillStyle=grad;g.fillRect(0,0,256,256);
+  floor=new T.Mesh(new T.PlaneGeometry(.257,.164),new T.MeshBasicMaterial({map:new T.CanvasTexture(c),transparent:true,depthWrite:false,toneMapped:false}));
+  floor.rotation.x=-Math.PI/2;floor.position.y=-.111;scene.add(floor);
+}
+function mark(i){pose=i;$$('[data-pose]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.pose===i))}
+function setPlay(state){playing=state;controls.autoRotate=playing;$('#rotate').setAttribute('aria-pressed',playing);if(playing)mark(-1);dirty=true}
+function arrange(){
+  for(let obj of modelParts)obj.position.fromArray(obj.userData.spread).multiplyScalar(spread);
+  trolley.rotation.z=flipped?Math.PI:0;
+  trolley.updateMatrixWorld(true);renderer.shadowMap.needsUpdate=true;
+  floor.position.y=flipped?-.104:-.109;
+  floor.material.opacity=.66*(1-spread);
+  dirty=true;
+}
+function resize(){
+  let w=Math.max(1,canvas.clientWidth),h=Math.max(1,canvas.clientHeight);
+  renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+  if(ready)fit();
+}
+function fit(){
+  let dir=cam.position.clone().sub(controls.target).normalize();
+  let right=new V().crossVectors(cam.up,dir).normalize(),up=new V().crossVectors(dir,right);
+  const hv=2*Math.tan(deg*cam.fov/2), hh=hv*cam.aspect;
+  const fill=canvas.clientWidth<720?.885:.86;
+  const pts=points.map(([vec,ob])=>{let v=vec.clone().applyMatrix4(ob.matrixWorld);return [v.dot(right),v.dot(up),v.dot(dir)]});
+  let dx=0,dy=0,dist=0;
+  for(let i=0;i<4;i++){
+    dist=0;for(let [x,y,z] of pts)dist=Math.max(dist,z+(2/fill)*Math.max(Math.abs(x-dx)/hh,Math.abs(y-dy)/hv));
+    let a=10,b=10,c=-10,d=-10;
+    for(let [x,y,z] of pts){x=(x-dx)/(dist-z);y=(y-dy)/(dist-z);a=Math.min(a,x);b=Math.min(b,y);c=Math.max(c,x);d=Math.max(d,y)}
+    dx+=dist*(a+c)*.5;dy+=dist*(b+d)*.5;
+  }
+  controls.target.copy(right.multiplyScalar(dx)).addScaledVector(up,dy);
+  cam.position.copy(controls.target).addScaledVector(dir,dist);
+  controls.update();dirty=true;
+}
+function orient(i){
+  setPlay(false);mark(i);flipped=i===4;arrange();
+  let [a,e]=presets[i];controls.target.set(0,0,0);
+  cam.position.setFromSphericalCoords(1,(90-e)*deg,a*deg);controls.update();fit()
+}
+function expand(amount){
+  spread=amount;$('#percent').textContent=Math.round(spread*100)+'%';$('#slider').value=Math.round(spread*100);
+  arrange();fit();
+}
+function showLevel(on){$('#level').hidden=!on;$('#split').setAttribute('aria-pressed',on);resize()}
+function zoom(factor){
+  const delta=cam.position.clone().sub(controls.target);
+  cam.position.copy(controls.target).addScaledVector(delta,factor);
+  controls.update();dirty=true
+}
+function draw(t){
+  requestAnimationFrame(draw);
+  if(!ready||saving)return;
+  const dt=Math.min((t-last)/1000,.08);last=t;
+  if(anim){
+    let a=Math.min(1,(t-anim.time)/420),s=a*a*(3-2*a);
+    expand(anim.start+(anim.end-anim.start)*s);
+    if(a>=1)anim=null
+  }
+  if(playing)controls.update(dt);
+  if(!dirty&&!playing)return;
+  floor.visible=cam.position.y>floor.position.y&&spread<.99;
+  renderer.render(scene,cam);dirty=false;
+}
+function controlsUI(){
+  $$('.views button').forEach(b=>b.onclick=()=>orient(+b.dataset.pose));
+  $('#rotate').onclick=()=>{
+    if(!playing){
+      if(pose===3)orient(0);
+      let v=cam.position.clone().sub(controls.target).normalize();
+      controls.target.set(0,0,0);
+      cam.position.copy(v.multiplyScalar((.84+.58*spread)/Math.min(1,cam.aspect)));controls.update();
+    }
+    setPlay(!playing)
+  };
+  $('#reset').onclick=()=>{anim=null;showLevel(false);expand(0);orient(0)};
+  $('#split').onclick=()=>{setPlay(false);let on=$('#level').hidden;showLevel(on);
+    if(on&&(pose===1||pose===3))orient(0);
+    anim={time:performance.now(),start:spread,end:on?1:0}
+  };
+  $('#slider').oninput=e=>{anim=null;setPlay(false);expand(e.target.value/100)};
+  $('#plus').onclick=()=>zoom(.80);$('#minus').onclick=()=>zoom(1.25);
+  $('#capture').onclick=()=>{
+    if(saving)return;saving=true;let old=renderer.getPixelRatio();let w=cam.aspect>1?2304:Math.round(2304*cam.aspect);
+    try{
+      renderer.setPixelRatio(1);renderer.setSize(w,Math.round(w/cam.aspect),false);floor.visible=false;
+      renderer.render(scene,cam);
+      canvas.toBlob(b=>{if(!b){note('이미지를 저장할 수 없습니다.');return}
+        let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='Fujiyama-1T-'+Date.now()+'.png';document.body.appendChild(a);a.click();a.remove();
+        setTimeout(()=>URL.revokeObjectURL(a.href),45000)
+      },'image/png')
+    }finally{
+      renderer.setPixelRatio(old);renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);dirty=true;saving=false
+    }
+  };
+  canvas.addEventListener('dblclick',()=>{if(pose===-1)orient(flipped?4:0);else fit()});
+  controls.addEventListener('start',()=>{setPlay(false);anim=null;mark(-1)});
+  controls.addEventListener('change',()=>dirty=true);
+  new ResizeObserver(resize).observe(canvas);
+}
+async function main(){
+  renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:true,preserveDrawingBuffer:true});
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2.4));
+  renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=.86;
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;
+  scene=new T.Scene();cam=new T.PerspectiveCamera(25,1,.002,15);cam.position.set(0,0,1);
+  controls=new OrbitControls(cam,canvas);controls.minDistance=.088;controls.maxDistance=5;controls.autoRotateSpeed=1.6;controls.rotateSpeed=.72;controls.zoomSpeed=1.12;controls.screenSpacePanning=true;
+  resize();studio();
+  const res=await new GLTFLoader().loadAsync('../../models/FJ-PT-1T.glb');
+  trolley=res.scene;scene.add(trolley);
+  trolley.traverse(o=>{
+    if(o.userData.spread){
+      if(/^1[13]/.test(o.name))o.userData.spread[1]*=1.64;
+      modelParts.push(o);
+    }
+    if(!o.isMesh)return;
+    o.castShadow=true;o.receiveShadow=true;
+    o.material.envMapIntensity=.49;
+    if(o.material.name==='Vermilion enamel'||o.material.name==='Painted plug'){o.material.color.set(0xe13b0d);o.material.clearcoat=.21}
+    if(o.material.name==='Rating plate')o.material.envMapIntensity=.79;
+    if(o.material.map)o.material.map.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
+    if(o.material.name==='Rating plate'){o.material.polygonOffset=true;o.material.polygonOffsetFactor=-1;o.material.polygonOffsetUnits=-1}
+    let pos=o.geometry.attributes.position;
+    for(let k=0;k<pos.count;k+=Math.max(1,Math.floor(pos.count/110)))points.push([new V().fromBufferAttribute(pos,k),o]);
+  });
+  ready=true;orient(0);controlsUI();$('#status').hidden=true;requestAnimationFrame(draw)
+}
+main().catch(fail)
+</script></body></html>

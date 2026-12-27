@@ -986,7 +986,7 @@ async function readNew(rec,signal){
 function attachRebuild(m){
  const c=r3[m.id]; if(!c)return;
  const f='./versions-r3/'+c.folder+'/';
- m.comparisons=[{name:'C '+cTitle(c),key:'c',real:f+'real.jpg',agy:f+'agy.jpg',ov:f+'ov.jpg',realLabel:c.basis||'실물 사진',agyLabel:'C '+cTitle(c)+' · 동일 시점',ovLabel:'사진에만 보이는 부분은 빨강, 모델에만 보이는 부분은 파랑',iou:c.iou+'%',p95:c.p95+' px',mean:c.mean+' px'},
+ m.comparisons=[{name:'C '+cTitle(c),key:'c',real:f+(c.photoFile==='real.png'?'real.png':'real.jpg'),agy:f+'agy.jpg',ov:f+'ov.jpg',realLabel:c.basis||'실물 사진',agyLabel:'C '+cTitle(c)+' · 동일 시점',ovLabel:'사진에만 보이는 부분은 빨강, 모델에만 보이는 부분은 파랑',iou:c.iou+'%',p95:c.p95+' px',mean:c.mean+' px'},
  ...m.comparisons.map(q=>({...q,name:'A 기존 · '+q.name}))];
  m.comparisonTitle=m.id+' · 실물과 3D 모델';m.comparisonLead=c.method&&Number.isFinite(c.baselineIou)?c.basis+' · '+c.method+' · A 재측정 '+c.baselineIou.toFixed(2)+'% → C '+c.iou.toFixed(2)+'% (자세 변경 포함).':'C '+cTitle(c)+' 모델을 실물 사진과 대조합니다. 수치는 각 촬영 각도에서의 2D 비교값입니다. 제품의 실제 치수 정확도를 나타내지 않습니다.';
  m.comparisonNotes=['C '+cTitle(c)+' · '+c.limits,'A 기존 · 아래는 기존 제품 자료입니다.',...(m.comparisonNotes||[])];

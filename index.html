@@ -469,7 +469,7 @@
           <input id="search-box" class="wf-search" type="search" placeholder="모델명·규격·브랜드 검색">
         </div>
         <div class="rv-filter">
-  <select id="rev-filter" aria-label="버전 선택 상태"><option value="all">전체 상태</option><option value="ready" id="filter-c">재제작 보기</option><option value="has-d" id="filter-d" hidden>D 개선판 보기</option><option value="rebuilt">C 선택</option><option value="enhanced">D 선택</option><option value="empty">미선택</option><option value="chosen">선택 완료</option><option value="old">기존 선택</option><option value="new">B 선택</option><option value="removed">정리 완료</option></select>
+  <select id="rev-filter" aria-label="버전 선택 상태"><option value="all">전체 상태</option><option value="ready" id="filter-c">전체 비교안</option><option value="fresh" id="filter-fresh">신규 재제작</option><option value="other" id="filter-other">기타 비교안만</option><option value="has-d" id="filter-d" hidden>D 개선판 보기</option><option value="rebuilt">C 선택</option><option value="enhanced">D 선택</option><option value="empty">미선택</option><option value="chosen">선택 완료</option><option value="old">기존 선택</option><option value="new">B 선택</option><option value="removed">정리 완료</option></select>
   <label><input type="checkbox" id="rev-first" checked>선택한 제품 먼저</label>
 </div>
         <button type="button" class="rebuild-progress" hidden id="rebuild-progress" aria-label="3D 재제작 진행 현황 보기"></button>
@@ -619,7 +619,7 @@
   <div class="dlg-hd"><strong>오라테크 3D 제품 뷰어 안내</strong><button type="button" class="dlg-close" id="dlg-close">닫기</button></div>
   <div class="dlg-bd">
     <ul>
-      <li><b>버전 비교</b>　3D 화면에서 비교를 누르면 두 버전이 같은 각도로 움직입니다. 재제작된 품목은 A 기존과 C 재제작을 먼저 비교합니다. A ↔ C 목록에서 B 이전 보완과도 비교할 수 있습니다.</li>
+      <li><b>버전 비교</b>　3D 화면에서 비교를 누르면 두 버전이 같은 각도로 움직입니다. A 기존과 최신 후보가 먼저 표시됩니다. 비교할 두 버전을 골라 B 보완, C 또는 D와 대조할 수 있습니다.</li>
       <li><b>선택 관리</b>　선택한 버전을 이 브라우저에서 먼저 엽니다. 일괄 삭제는 선택을 마친 품번만 대상으로 하며 서버와 다른 기기에는 영향을 주지 않습니다. JSON 백업으로 기기 간에 옮길 수 있습니다.</li>
       <li><strong>PC 조작:</strong> 좌클릭 드래그(회전) · 휠(확대/축소) · 우클릭 드래그(이동)</li>
       <li><strong>모바일 조작:</strong> 한 손가락(회전) · 두 손가락 핀치(확대/축소) · 상단 <b>목록</b> 버튼으로 다른 모델 선택</li>
@@ -778,33 +778,101 @@ function chooseVersion(v){
  const id=currentModel.id;
  if(v===null)decisions.delete(id);
  else if(available(currentModel).includes(v)&&revLoaded[v]&&window.__modelReady)decisions.set(id,{chosen:v,hidden:hiddenVersions(currentModel)});else return;
- changed(v?id+' · 다음에 '+vName(v)+' 모델을 먼저 표시합니다.':id+' · 선택 해제 및 정리한 버전 복원')
+ changed(v?id+' · 다음에 '+edition(v,currentModel)+' 모델을 먼저 표시합니다.':id+' · 선택 해제 및 정리한 버전 복원')
 }
+// The first published rebuilds predate buildKind. Identify their exact files,
+// so another revision of the same product is never counted on its ID alone.
+const originalRebuilds=new Set([
+ "d3903b653c0c608b62b54a28aa7036e6738b41c0e341706e19b2b901117a5894", // SYP-500SS
+ "ceaebc879ee285985f0dccf6678fb2fa7911f9c309ae0744e217b78626ef83cc", // TS-20
+ "5732c4c85c33435c5bfa76a67f020c5ca311618f10d38935beb380cd9deb2a61", // PCW-3000
+ "0251221e1802de4204cc97a3497444bae048c69e131bc24c810d2beb09c153da", // HANDCAR-PU
+ "9602f6634088d154f0251989ec4a01c1118f3333bb96a17555a8ecc184c540c0", // DA-2S
+ "66a3ac22ed159266ee17d0c775cc03d0f831121405e4e2582eb51731cb419de0", // PS13RM
+ "8f19e54b028b0617848d3929f3d9076f257a59d9fb4f698ab61976c3619a05c3", // CM-270H1
+ "f1fa3aa693d0feb3a364fac1680ad158b55f62d34de4cd75e981ee6f2b221764", // RT-16C
+ "c8c5748247c98b0c058774f2e1cac1dc994568c8ba087df117c62af343ac2bcf", // OM-E07
+ "fe6b47187e8c1955b2b594ee7cb9cf339910ae91ec8c964d26e12c5083488096", // OM-24
+ "dde62f1e5282b8faa3ecaf98ca9e14f556f307fc7e10b2f24e4e39d962767090", // PS18T
+ "1769571ae5e0a9eaf3f48934783b7437bf0ac6fa95de556b28ca2bee2ce52f29", // PT-20D
+ "6ee18b34ffb35fc9c19a1bf4d2ff080f023e9e97ac0c3a4376ced11e05a4f722", // SLS-10
+ "0086eda354e12bbb8eb26ab0941d4b19dd412098ffd94628d0107927341a108f", // JHE-35D
+ "14e50f7a69f013c5e41190d85aeebb4b80a435c39c2767fbde5c44222493d65f", // DLM-500KG
+ "80aed5a96f30246b4c7661c3766d47d3d32ff665ae8e8434e03720961e947fed", // STD-80
+ "c5fa835d347829ec605bd7f05293d2caa6eebe0f970afa3e60aac068cf0d0a09", // FP-0412
+ "0bc2d83093b083edf6092212cb4ad5b63a14c551f96d09daa0111dfd7aa701f9", // GTWY12-1000
+ "80d0a05af4ae756d81d7f0cf7d78c8812cfc38d8f38bf1b7bf61daf30a10b1a4", // BS-50D
+ "c69976bd2486fcb0af63a089630d6acfea92679bea546c1cde614180142e6718", // JH-LV100
+ "53f77f9a73d39ad064453fdc617cebee2d69814b712567bc87726a3349d3a20c", // JHE-50
+ "e3063b11b441c9c2a35050ee674d95ae0bc25937fd2caa956da58fd0bdef7352", // TG-50
+ "adf57cadded8cc9608d71b630f70c3f1c3ef9cd8da9a434b86b8cec17c6d7078", // DSS-0.5S
+ "51cfba0238736f68548768a5245741b65129dad580f4d5a27ddc29657d95b04d", // ESL-10
+ "a08ccf2d7dccc5d5aa5df1efeea7058913a60f965de4b2e55a79e892fec24a0e", // JPT-1000
+ "d4215a3b13bf60d34ad71e680c929a6bbf94e8f008a79d636c26413a83468153", // AWP12-1000
+ "0adf3e4a7595b2589aaf603bd7419b8611836f63b331b848f1493373cc91456b", // CB050
+ "e9d6bb05dc4866fd579337d020ea77072193b285cfb042c876f45d632dd9fe92", // TFD-15S
+ "0734c785e01456e250ac96cd132d34c793a3e77762dd2ccfac166ef51fd06db5", // AMWP11.5-8100
+ "f0afd3296e62ff760e8b43b61f5b07cc880df46bf0202a115a9e0f9c9921841e", // PS15RM
+ "e489756947c85c5c8059ffef3bfe3676176bce98f25dafc5904d05d6dd1eef88", // LOWHEAD-R1-2.8T
+ "fe75ad074a44d099fa6eeb30c741666f7b67582baa58450ce4c162186f0acee7", // OM-G06
+ "d163fa146842c9391b3c3412006f894d08f5e46a4f4bfb61df7e3ca6ba2bc9dc", // KDW-2-2.8T
+ "4861ebba9ade2fb0f39b18669af1c85dfaa4960ab920cb6256895d7fb54c2595", // JHP-150
+ "ec6c7a50f9a1cece8d3a0fa2b65cb436d01492ae2a4327caedb9cd3d931b25c4", // SLS-10E
+ "eb4bac52e8bec90c5f88782464eef3d8e8a6eda0264e078a21bbf9ad122ce7d3", // CA-400
+ "ea5b69c74ddea058a8d5e1c1c0c1e1105e27916c72cf3bec8150efd1970aa979", // JHP-500D
+ "8679bcf5dcf1fc482f3da1ccfe193451496bf2cbeda6778229077f1e718701d0", // ETF-50D
+ "324199a977f22588993190b481ae53b7220eecb4b973f0e83257bbca90f2f461", // KD-2-15T
+ "478b5f30c621d2c25e0a5620dccd4c7059825af22f18b7eb1ab349767aba5d72", // VV-1012
+ "badda4d2d61f42be825592b40d66ff4bb734634de7611dc18f7b79b4a5e6df7a", // SGW-600
+ "8fd992227e9dd92a817984b772836239b2483b480ba2d7de82ba89f87f005a9c", // PA-300A
+ "3b60d12274ba8e3025db874a18671ddc629cbcec326a4f29c01c83304f7d9c27", // WNH-025-WNT
+ "9a2dab62213c833292515dca45d2294746bca676444035a5dc30b1e3ecdfaf01", // HT-1000
+ "e461a3e8c657bdcac5ed316e706bfe21b426eec40f4592700ecd056632bd1301", // PA-500A
+ "f6ab0e12106f7c5c3d4176ca49930eee8f26b53748de01962b3932a7cff75cc9", // RT-15SP
+ "bc49a19c0b2a0373783f8eca1088ce012f9e8c0146063cb4ae352abc2e5216f6", // ETF-30
+ "d67b895873410bf9beb47e93114bf3ea9a2fd3a0382902f504bb4e50e6898de3", // DF-2.5FC
+ "a9821654e6b415e0296e28d5359634db4a2156283d4e27ed5191039df5cae38c", // PSE20C
+ "932347f105390dd01254a6cb629d45a3178250007d68c022cc07bb5f0854bb5f", // PSE15C
+ "ee24edd4e34e31fff7dfdc9455b85553af405e0f234ddc513da62a8d18bb65a3", // SYP-500
+ "77841482a124a91b6b37130bdc52ce02f9b920fd1933aff4e116499ac7d6d086", // RT-16LI
+]);
+const freshC=c=>!!c&&(c.buildKind==='from-scratch'||originalRebuilds.has(c.sha256));
+const freshD=c=>c?.enhanced?.buildKind==='from-scratch';
+const rebuiltId=id=>freshC(r3[id])||freshD(r3[id]);
+const cTitle=c=>freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
+const dTitle=c=>freshD(c)?'재제작':'개선';
+const edition=(v,m)=>v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
 const totalRemodels=591,remodelOrder=[];
 function progressMarkup(){
- const n=Object.keys(r3).length;
- if(!n)return '';
+ const total=Object.keys(r3).length;
+ if(!total)return '';
+ const n=Object.keys(r3).filter(rebuiltId).length;
  const pct=(100*n/totalRemodels).toFixed(1);
- return '<span class="rv-row-top"><span>3D 재제작 진행률</span><strong>'+pct+'%</strong></span><progress value="'+n+'" max="'+totalRemodels+'" aria-label="공개한 재제작 후보"></progress><span>뷰어 공개 '+n+' / '+totalRemodels+'개　·　남은 제품 '+(totalRemodels-n)+'개</span>'
+ return '<span class="rv-row-top"><span>3D 재제작 후보 공개율</span><strong>'+pct+'%</strong></span><progress value="'+n+'" max="'+totalRemodels+'" aria-label="처음부터 다시 제작한 품목"></progress><span>신규 제작 '+n+' / '+totalRemodels+'개　·　남은 제품 '+(totalRemodels-n)+'개</span>'+(total>n?'<br><span>기타 비교안만 공개한 '+(total-n)+'개는 남은 제품에 포함</span>':'');
 }
 function showRemodelProgress(){
- const ids=remodelOrder,n=ids.length;
- if(!n)return;
+ const ids=remodelOrder.filter(rebuiltId),n=ids.length,other=remodelOrder.length-n;
+ if(!remodelOrder.length)return;
  const recent=ids.slice(-8).reverse().map(id=>'<button type="button" class="rv-btn" data-show-model="'+esc(id)+'">'+esc(id)+'</button>').join('');
- popup('3D 재제작 진행 현황','<div class="rebuild-progress">'+progressMarkup()+'</div><p>기존 595개 중 앞서 다시 만든 4개를 제외했습니다. 한 제품에 C 모델이 공개되면 1개로 집계합니다.</p><div class="rv-block"><h3>최근 공개한 모델</h3><div class="rv-buttons">'+recent+'</div><p>제품을 누르면 비교 화면이 열립니다. 제작·검수에서 참고 자료와 남은 차이를 확인할 수 있습니다.</p></div><div class="rv-buttons"><button class="rv-btn go" id="rv-show-all">공개된 '+n+'개 보기</button><button class="rv-btn" id="rv-manage-progress">선택 관리</button></div>');
- const reset=()=>{revDialog.close();byId('btn-reset-filter').click();byId('rev-filter').value='ready';renderCatalog()};
- byId('rv-show-all').onclick=()=>{reset();if(innerWidth<=860)appEl.classList.add('mob-drawer')};
+ popup('3D 재제작 진행 현황','<div class="rebuild-progress">'+progressMarkup()+'</div><p>기존 595개 중 별도 작업한 4개를 제외한 591개가 대상입니다. 처음부터 새로 만든 모델이 공개된 제품을 한 번씩 셉니다. 기존 모델 보정이나 자세 변경만 한 제품은 제외합니다.</p><p>공개 후에도 사진과 다른 부분을 검수하고 있습니다. 제품별 차이는 제작·검수에서 확인하세요.</p>'+
+ (n?'<div class="rv-block"><h3>최근 재제작한 제품</h3><div class="rv-buttons">'+recent+'</div></div>':'')+
+ '<div class="rv-buttons">'+(n?'<button class="rv-btn go" id="rv-show-fresh">재제작 '+n+'개</button>':'')+(other?'<button class="rv-btn" id="rv-show-other">기타 비교안 '+other+'개</button>':'')+'<button class="rv-btn" id="rv-show-all">비교 목록 전체 '+remodelOrder.length+'개</button><button class="rv-btn" id="rv-manage-progress">선택 관리</button></div>');
+ const reset=(filter='ready')=>{revDialog.close();byId('btn-reset-filter').click();byId('rev-filter').value=filter;renderCatalog()};
+ for(const [target,filter] of [['rv-show-fresh','fresh'],['rv-show-other','other'],['rv-show-all','ready']]){
+  const button=byId(target);
+  if(button)button.onclick=()=>{reset(filter);if(innerWidth<=860)appEl.classList.add('mob-drawer')};
+ }
  byId('rv-manage-progress').onclick=management;
  for(const a of revContent.querySelectorAll('[data-show-model]'))a.onclick=()=>{
   const m=CATALOG.find(x=>x.id===a.dataset.showModel);if(!m)return;
-  reset();appEl.classList.remove('mob-drawer');selectModel(m,available(m).length>1?'both':null);
+  reset('fresh');appEl.classList.remove('mob-drawer');selectModel(m,available(m).length>1?'both':null);
  };
 }
 function management(){
  const list=pending(),count=decisions.size,clean=CATALOG.filter(removed).length;
- const counts=Object.keys(tags).map(v=>vName(v)+' '+CATALOG.filter(m=>choice(m)===v).length+'개').join('　');
+ const counts=Object.keys(tags).map(v=>tags[v]+' '+CATALOG.filter(m=>choice(m)===v).length+'개').join('　');
  popup('선택 관리','<h3>선택 '+count+' / '+reviewCount()+'　·　미선택 '+(reviewCount()-count)+'</h3>'+
-  '<p>'+counts+'</p>'+(progressMarkup()?'<div class="rebuild-progress">'+progressMarkup()+'</div>':'')+'<div class="rv-block"><h3>재제작 후보 '+Object.keys(r3).length+'개</h3><p>기존 A와 이전 보완 B를 유지합니다. C는 실물 자료로 처음부터 만든 외관 검토용 모델입니다.</p><button class="rv-btn go" id="rv-ready">재제작 목록 열기</button></div>'+
+  '<p>'+counts+'</p>'+(progressMarkup()?'<div class="rebuild-progress">'+progressMarkup()+'</div>':'')+'<div class="rv-block"><h3>비교 가능 제품 '+Object.keys(r3).length+'개</h3><p>A 기존과 B 보완을 유지합니다. C와 D는 제품별로 재제작 또는 보정 여부를 표시합니다.</p><button class="rv-btn go" id="rv-ready">비교 목록 열기</button></div>'+
   '<div class="rv-block"><h3>내 선택 기록</h3><p>'+(canRemember?'이 브라우저에 자동으로 저장됩니다.':'현재 브라우저는 자동 저장을 이용할 수 없습니다.')+' 다른 기기에서는 JSON으로 백업한 뒤 불러오세요.</p>'+
   '<div class="rv-buttons"><button class="rv-btn" id="rv-backup">JSON 백업</button><button class="rv-btn" id="rv-import">불러오기</button><button class="rv-btn" id="rv-picked" '+(!count?'disabled':'')+'>선택 목록</button></div></div>'+
   '<div class="rv-block rv-alert"><h3>선택하지 않은 버전 정리</h3><p>선택이 끝난 '+list.length+'개 제품을 정리할 수 있습니다. 미선택 제품은 모두 보관합니다. 이 브라우저에서만 숨김 처리되며 서버의 원본은 유지됩니다.</p>'+
@@ -820,7 +888,7 @@ function inspectDeletes(){
  if(!entries.length)return management();
  const count=entries.reduce((n,e)=>n+e[2].length,0);
  popup('일괄 삭제 확인','<p>아래 '+entries.length+'개 제품에서 선택하지 않은 버전 '+count+'개를 이 브라우저의 비교 목록에서 숨깁니다.</p>'+
- '<div class="rv-list">'+entries.map(([m,v,vs])=>'<div><b>'+esc(m.id)+'</b><span>'+vName(v)+' 유지</span><em>'+vs.map(vName).join(' · ')+' 삭제</em></div>').join('')+'</div>'+
+ '<div class="rv-list">'+entries.map(([m,v,vs])=>'<div><b>'+esc(m.id)+'</b><span>'+tags[v]+' '+edition(v,m)+' 유지</span><em>'+vs.map(x=>tags[x]+' '+edition(x,m)).join(' · ')+' 삭제</em></div>').join('')+'</div>'+
  '<p>서버 파일은 보존됩니다. 선택 관리에서 복원할 수 있습니다.</p>'+
  '<div class="rv-buttons"><button class="rv-btn" id="rv-cancel">취소</button><button class="rv-btn" id="rv-pre">먼저 백업</button><button id="rv-confirm" class="rv-btn danger">'+count+'개 버전 삭제</button></div>');
  byId('rv-cancel').onclick=management;byId('rv-pre').onclick=saveBackup;
@@ -863,7 +931,7 @@ function updateReview(){
  byId('rev-detail').textContent=looking?'이전 시점':useRebuild()?'부품 확대':'수정 부위';
  byId('rev-detail').disabled=!window.__modelReady;
  byId('rev-pick').hidden=both||choices.length<2;
- byId('rev-pick').textContent=vName(revMode)+(revMode===v?' 선택됨':' 선택');
+ byId('rev-pick').textContent=edition(revMode,m)+(revMode===v?' 선택됨':' 선택');
  byId('rev-pick').disabled=revMode===v||!window.__modelReady;
  byId('rev-pick').classList.toggle('chosen',v===revMode);
  byId('rev-state').textContent=v?tags[v]+' 우선':both&&!built?'동시 회전':'';
@@ -874,16 +942,16 @@ function updateReview(){
   const view=b.dataset.version;
   b.hidden=(view==='rebuilt'&&!hasC(m))||(view==='enhanced'&&!hasD(m));
   b.disabled=view==='both'?opts.length===0:!choices.includes(view);
-  b.textContent=view==='both'?'비교':(built?tags[view]+' ':'')+(view==='new'&&meta?.full?'1차':vName(view));
+  b.textContent=view==='both'?'비교':(built?tags[view]+' ':'')+(view==='new'&&meta?.full?'1차':edition(view,m));
   b.setAttribute('aria-pressed',String(view===revMode));
  }
  document.querySelectorAll('.rv-pill').forEach((slot,i)=>{
   const view=pair[i],b=slot.querySelector('button');
-  slot.querySelector('.rv-tag').textContent=tags[view]+'　'+(view==='new'&&meta?.full?'1차':vName(view));
+  slot.querySelector('.rv-tag').textContent=tags[view]+'　'+(view==='new'&&meta?.full?'1차':edition(view,m));
   b.dataset.pick=view;b.disabled=view===v||!window.__modelReady;
-  b.setAttribute('aria-pressed',String(view===v));b.textContent=vName(view)+(view===v?' 선택됨':' 선택');
+  b.setAttribute('aria-pressed',String(view===v));b.textContent=edition(view,m)+(view===v?' 선택됨':' 선택');
  });
- if(built)byId('hdr-cat').textContent=both?pair.map(x=>tags[x]+' '+vName(x)).join(' ↔ ')+' · 동시 회전':revMode==='enhanced'?'D 개선 · '+built.summary:revMode==='rebuilt'?'C 재제작 · '+built.summary:revMode==='new'?'B 이전 세부 보완':m.headerMeta||m.subtitle;
+ if(built)byId('hdr-cat').textContent=both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ ')+' · 동시 회전':revMode==='enhanced'?'D '+dTitle(r3[m.id])+' · '+built.summary:revMode==='rebuilt'?'C '+cTitle(r3[m.id])+' · '+built.summary:revMode==='new'?'B 이전 세부 보완':m.headerMeta||m.subtitle;
 }
 function useRebuild(){return showD()||revMode==='rebuilt'||(revMode==='both'&&pair.includes('rebuilt'))}
 function nextReview(){
@@ -895,8 +963,8 @@ function nextReview(){
 byId('rev-next').onclick=nextReview;
 byId('rev-info').onclick=()=>{
  const record=versionData[currentModel.id],c=r3[currentModel.id],d=c?.enhanced;
- const infoD=d?'<div class="rv-block"><h3>D　개선</h3><p><b>'+esc(d.status)+'</b></p><p>'+esc(d.note)+'</p><p>'+esc(d.limits)+'</p><p>실물 사진과의 2D 윤곽 일치율 '+d.iou+'% · '+d.parts+'개 메시</p><button class="rv-btn go" id="go-photos-d">실물 사진과 D 비교</button></div>':'';
- popup(currentModel.id+' · 제작 이력',infoD+(c?'<div class="rv-block"><h3>C　재제작</h3><p><b>'+esc(c.status)+'</b></p><p>'+esc(c.note)+'</p><p>'+esc(c.limits)+'</p><p>실물 사진과의 2D 윤곽 일치율 '+c.iou+'% · '+c.parts+'개 메시<br>열린 면 · 뒤집힌 면 · 떠 있는 부품 0건</p><button class="rv-btn go" id="go-photos">실물 사진과 C 비교</button></div>':'')+
+ const infoD=d?'<div class="rv-block"><h3>D　'+dTitle(c)+'</h3><p><b>'+esc(d.status)+'</b></p><p>'+esc(d.note)+'</p><p>'+esc(d.limits)+'</p><p>실물 사진과의 2D 윤곽 일치율 '+d.iou+'% · '+d.parts+'개 메시</p><button class="rv-btn go" id="go-photos-d">실물 사진과 D 비교</button></div>':'';
+ popup(currentModel.id+' · 제작 이력',infoD+(c?'<div class="rv-block"><h3>C　'+cTitle(c)+'</h3><p><b>'+esc(c.status)+'</b></p><p>'+esc(c.note)+'</p><p>'+esc(c.limits)+'</p><p>실물 사진과의 2D 윤곽 일치율 '+c.iou+'% · '+c.parts+'개 메시</p><button class="rv-btn go" id="go-photos">실물 사진과 C 비교</button></div>':'')+
  '<div class="rv-block"><h3>B　'+(record?.full?'1차 재제작':'이전 세부 보완')+'</h3><p>'+esc(record?.note||'수정 자료가 없습니다.')+'</p></div>'+
  '<p>비교에서 두 모델을 함께 돌릴 수 있습니다. 선택한 버전은 다음에 먼저 표시됩니다. 다른 버전은 선택 관리에서 정리할 때까지 유지됩니다.</p>')
  if(d)byId('go-photos-d').onclick=()=>{revDialog.close();cmpSrcIdx=0;cmpMode='side';renderComparisons(currentModel);document.querySelector('[data-tab="cmp"]').click()};
@@ -918,15 +986,15 @@ async function readNew(rec,signal){
 function attachRebuild(m){
  const c=r3[m.id]; if(!c)return;
  const f='./versions-r3/'+c.folder+'/';
- m.comparisons=[{name:'C 재제작',key:'c',real:f+'real.jpg',agy:f+'agy.jpg',ov:f+'ov.jpg',realLabel:c.basis||'실물 사진',agyLabel:'C 재제작 · 동일 시점',ovLabel:'사진에만 보이는 부분은 빨강, 모델에만 보이는 부분은 파랑',iou:c.iou+'%',p95:c.p95+' px',mean:c.mean+' px'},
+ m.comparisons=[{name:'C '+cTitle(c),key:'c',real:f+'real.jpg',agy:f+'agy.jpg',ov:f+'ov.jpg',realLabel:c.basis||'실물 사진',agyLabel:'C '+cTitle(c)+' · 동일 시점',ovLabel:'사진에만 보이는 부분은 빨강, 모델에만 보이는 부분은 파랑',iou:c.iou+'%',p95:c.p95+' px',mean:c.mean+' px'},
  ...m.comparisons.map(q=>({...q,name:'A 기존 · '+q.name}))];
- m.comparisonTitle=m.id+' · 실물과 3D 모델';m.comparisonLead=c.method?c.basis+' · '+c.method+' · A 재측정 '+c.baselineIou.toFixed(2)+'% → C '+c.iou.toFixed(2)+'% (자세 변경 포함).':'C는 실물 자료로 다시 만든 외관 비교안입니다. 수치는 각 촬영 각도에서의 2D 비교값입니다. 제품의 실제 치수 정확도를 나타내지 않습니다.';
- m.comparisonNotes=['C 재제작 · '+c.limits,'A 기존 · 아래는 기존 제품 자료입니다.',...(m.comparisonNotes||[])];
+ m.comparisonTitle=m.id+' · 실물과 3D 모델';m.comparisonLead=c.method&&Number.isFinite(c.baselineIou)?c.basis+' · '+c.method+' · A 재측정 '+c.baselineIou.toFixed(2)+'% → C '+c.iou.toFixed(2)+'% (자세 변경 포함).':'C '+cTitle(c)+' 모델을 실물 사진과 대조합니다. 수치는 각 촬영 각도에서의 2D 비교값입니다. 제품의 실제 치수 정확도를 나타내지 않습니다.';
+ m.comparisonNotes=['C '+cTitle(c)+' · '+c.limits,'A 기존 · 아래는 기존 제품 자료입니다.',...(m.comparisonNotes||[])];
  if(c.enhanced){
   const d=c.enhanced,baseD='./versions-r3/'+d.folder+'/';
-  m.comparisons.unshift({name:'D 개선',key:'d',real:baseD+'real.jpg',agy:baseD+'agy.jpg',ov:baseD+'ov.jpg',realLabel:'실물 사진',agyLabel:'D 개선 · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:d.iou+'%',p95:d.p95+' px',mean:d.mean+' px'});
-  m.comparisonLead='C는 처음부터 다시 만든 모델이고 D는 실물 대조 후 개선한 모델입니다. 각 사진의 촬영 각도와 잘린 부분에 따라 윤곽 일치율이 달라집니다.';
-  m.comparisonNotes.unshift('D 개선 · '+d.limits);
+  m.comparisons.unshift({name:'D '+dTitle(c),key:'d',real:baseD+'real.jpg',agy:baseD+'agy.jpg',ov:baseD+'ov.jpg',realLabel:'실물 사진',agyLabel:'D '+dTitle(c)+' · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:d.iou+'%',p95:d.p95+' px',mean:d.mean+' px'});
+  m.comparisonLead='C '+cTitle(c)+' 모델과 D '+dTitle(c)+' 모델을 실물 사진과 대조합니다. 각 사진의 촬영 각도와 잘린 부분에 따라 윤곽 일치율이 달라집니다.';
+  m.comparisonNotes.unshift('D '+dTitle(c)+' · '+d.limits);
  }
 }
 function renderRebuildQA(m){
@@ -935,8 +1003,8 @@ function renderRebuildQA(m){
  const f='./versions-r3/'+c.folder+'/';
  const w=byId('audit-wrap');
  w.querySelector('h2').textContent='A 기존 · 검수 기록';
- w.insertAdjacentHTML('afterbegin','<div class="card"><h2>C 재제작 · 검수 내역</h2><p><b>'+esc(c.status)+'</b></p><p>'+esc(c.note)+'</p><p>'+esc(c.limits)+'</p><p>사진 기준 2D 윤곽 일치율 '+c.iou+'% · 평균 경계 오차 '+c.mean+' px</p><p>메시 '+c.parts+'개 · 삼각형 '+c.faces.toLocaleString()+'개 · 접지 확인 · 열린 면, 뒤집힌 면, 떠 있는 부품 0건</p><div class="rv-buttons">'+[['s360','6방향'],['closeup','부품 확대'],['ground','접지']].map(([a,b])=>'<a class="rv-btn" href="'+f+a+'.jpg" target="_blank" rel="noopener">'+b+' ↗</a>').join('')+'</div><p>근거 자료　'+c.sources.map(([a,b])=>'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">'+esc(a)+'</a>').join(' · ')+'</p><p>외관 비교용이며 설치·가공·정격 확인용으로 사용할 수 없습니다.</p></div>');
- if(d){const baseD='./versions-r3/'+d.folder+'/'; w.insertAdjacentHTML('afterbegin','<div class="card"><h2>D 개선 · 검수 내역</h2><p><b>'+esc(d.status)+'</b></p><p>'+esc(d.note)+'</p><p>'+esc(d.limits)+'</p><p>사진 기준 2D 윤곽 일치율 '+d.iou+'% · 평균 경계 오차 '+d.mean+' px</p><p>메시 '+d.parts+'개 · 삼각형 '+d.faces.toLocaleString()+'개 · 접지 확인 · 열린 면, 뒤집힌 면, 떠 있는 부품 0건</p><div class="rv-buttons">'+[['s360','6방향'],['closeup','부품 확대'],['ground','접지']].map(([a,b])=>'<a class="rv-btn" href="'+baseD+a+'.jpg" target="_blank" rel="noopener">'+b+' ↗</a>').join('')+'</div><p>근거 자료　'+d.sources.map(([a,b])=>'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">'+esc(a)+'</a>').join(' · ')+'</p><p>외관 비교용이며 설치·가공·정격 확인용으로 사용할 수 없습니다.</p></div>');}
+ w.insertAdjacentHTML('afterbegin','<div class="card"><h2>C '+cTitle(c)+' · 검수 내역</h2><p><b>'+esc(c.status)+'</b></p><p>'+esc(c.note)+'</p><p>'+esc(c.limits)+'</p><p>사진 기준 2D 윤곽 일치율 '+c.iou+'% · 평균 경계 오차 '+c.mean+' px</p><p>메시 '+c.parts+'개 · 삼각형 '+c.faces.toLocaleString()+'개</p><div class="rv-buttons">'+[['s360','6방향'],['closeup','부품 확대'],['ground','접지']].map(([a,b])=>'<a class="rv-btn" href="'+f+a+'.jpg" target="_blank" rel="noopener">'+b+' ↗</a>').join('')+'</div><p>근거 자료　'+c.sources.map(([a,b])=>'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">'+esc(a)+'</a>').join(' · ')+'</p><p>외관 비교용이며 설치·가공·정격 확인용으로 사용할 수 없습니다.</p></div>');
+ if(d){const baseD='./versions-r3/'+d.folder+'/'; w.insertAdjacentHTML('afterbegin','<div class="card"><h2>D '+dTitle(c)+' · 검수 내역</h2><p><b>'+esc(d.status)+'</b></p><p>'+esc(d.note)+'</p><p>'+esc(d.limits)+'</p><p>사진 기준 2D 윤곽 일치율 '+d.iou+'% · 평균 경계 오차 '+d.mean+' px</p><p>메시 '+d.parts+'개 · 삼각형 '+d.faces.toLocaleString()+'개</p><div class="rv-buttons">'+[['s360','6방향'],['closeup','부품 확대'],['ground','접지']].map(([a,b])=>'<a class="rv-btn" href="'+baseD+a+'.jpg" target="_blank" rel="noopener">'+b+' ↗</a>').join('')+'</div><p>근거 자료　'+d.sources.map(([a,b])=>'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">'+esc(a)+'</a>').join(' · ')+'</p><p>외관 비교용이며 설치·가공·정격 확인용으로 사용할 수 없습니다.</p></div>');}
 }
 
 let versionData=Object.create(null),revMode='old',revLoaded={},revSource=null,revAbort=null,revStack=false,looking=false,returnCam=null;
@@ -1087,7 +1155,7 @@ async function switchVersion(view,fresh=false){
  }
  for(const root of Object.values(revLoaded))root.visible=false;
  resetInspection();updateReview();revLayout();
- loadingPill.hidden=false;loadingPill.textContent=m.singleEdition?'3D 모델 불러오는 중…':view==='both'?'두 버전 불러오는 중…':vName(view)+' 모델 불러오는 중…';
+ loadingPill.hidden=false;loadingPill.textContent=m.singleEdition?'3D 모델 불러오는 중…':view==='both'?'두 버전 불러오는 중…':edition(view,m)+' 모델 불러오는 중…';
  try{
   const needed=view==='both'?[...pair]:[view];
   // Keep the third model out of GPU memory on phones.
@@ -1226,6 +1294,7 @@ function renderCatalog() {
   if (sumEl) sumEl.textContent = `AGY ${agyN}종 · GPT ${gptN}종 · Claude ${claudeN}종`;
   const state=byId('rev-filter').value;
   const filtered = CATALOG.filter(it => {
+    if(state==='fresh'&&!rebuiltId(it.id)||state==='other'&&(!hasC(it)||rebuiltId(it.id)))return false;
     if((state==='ready'&&!hasC(it))||(state==='has-d'&&!hasD(it)))return false;
     if(state==='chosen'&&!choice(it)||state==='empty'&&(it.singleEdition||choice(it))||state==='removed'&&!removed(it)||['new','old','rebuilt','enhanced'].includes(state)&&state!==choice(it))return false;
     if (!inFam(it, activeFam)) return false;
@@ -1243,8 +1312,8 @@ function renderCatalog() {
           <span class="wf-model" style="display:block">${esc(it.name)}</span>
           <span class="wf-sub" style="display:block">${esc(it.subtitle)}</span>
           <span class="wf-badges">${photoBadge(it)}
-            ${hasD(it)?'<span class="wf-badge rebuilt">C 재제작 · D 개선</span>':hasC(it)?'<span class="wf-badge rebuilt">C 재제작</span>':''}
-            ${choice(it)?'<span class="wf-badge rv-chosen">'+vName(choice(it))+' 우선</span>':''}
+            ${hasC(it)?'<span class="wf-badge rebuilt">C '+cTitle(r3[it.id])+(hasD(it)?' · D '+dTitle(r3[it.id]):'')+'</span>':''}
+            ${choice(it)?'<span class="wf-badge rv-chosen">'+tags[choice(it)]+' '+edition(choice(it),it)+' 우선</span>':''}
             ${(it.badges || []).map(b => {
               const cls = b.kind === "claude" ? "claude" : b.kind === "agy" ? "agy" : (b.kind === "deepseek" ? "deepseek" : (b.label === "GPT" ? "gpt" : (b.gold ? "gold" : "")));
               return `<span class="wf-badge ${cls}">${esc(b.label)}</span>`;
@@ -1590,13 +1659,19 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
       }
     }catch{notifyRev('재제작 목록 연결 실패 · 기존 두 버전을 표시합니다.')}
     if(Object.keys(r3).length){const btn=byId('rebuild-progress');btn.innerHTML=progressMarkup();btn.hidden=false;btn.onclick=showRemodelProgress}
-    byId('filter-c').textContent='재제작 보기 ('+Object.keys(r3).length+')';
+    const totalC=Object.keys(r3).length, rebuiltCount=Object.keys(r3).filter(rebuiltId).length;
+    byId('filter-c').textContent='전체 비교안 ('+totalC+')';
+    byId('filter-fresh').textContent='신규 재제작 ('+rebuiltCount+')';
+    byId('filter-other').textContent='기타 비교안만 ('+(totalC-rebuiltCount)+')';
     const dCount=CATALOG.filter(hasD).length;
     byId('filter-d').hidden=!dCount;
-    byId('filter-d').textContent='D 개선판 보기 ('+dCount+')';
-    if(showBuilt)byId('rev-filter').value='ready';
+    byId('filter-d').textContent='D 후보 보기 ('+dCount+')';
+    const group=startQuery.get('group');
+    const subset=group==='fresh'||group==='other'?group:showBuilt?'ready':'all';
+    if(subset!=='all')byId('rev-filter').value=subset;
+    if(subset==='fresh'||subset==='other')renderCatalog();
     const hashId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
-    const init = CATALOG.find(x => x.id === hashId) || (showBuilt?CATALOG.find(hasC):CATALOG.find(filteredChoice)) || CATALOG[0];
+    const init = CATALOG.find(x => x.id === hashId) || (subset==='fresh'||subset==='other'?revRows.find(filteredChoice)||revRows[0]:showBuilt?CATALOG.find(hasC):CATALOG.find(filteredChoice)) || CATALOG[0];
     selectModel(init,reviewOnly&&available(init).length>1?'both':null);
     if(new URLSearchParams(location.search).get('progress')==='1')showRemodelProgress();
     window.addEventListener("hashchange", () => {

@@ -311,6 +311,83 @@
     .wr-tabs button { padding: 6px 7px; font-size: 0.74rem; }
     .wr-cat { font-size: 0.76rem; }
   }
+/* Product version controls */
+#rev-manager{background:var(--gold);color:#162621;border-color:var(--gold);font-weight:800}
+#rev-manager span{margin-left:5px;font-variant-numeric:tabular-nums}
+.rv-filter,.rv-bar,.rv-options,.rv-meta,.rv-decide,.rv-pill,.rv-buttons,.rv-steps{display:flex;align-items:center;gap:7px}
+.rv-filter{justify-content:space-between;margin-top:8px;color:#3e5350;font-size:12px}
+.rv-filter select{max-width:54%;border:1px solid #ccd6d3;background:white;padding:5px 7px;border-radius:6px}
+.rv-filter label{white-space:nowrap;display:flex;align-items:center;gap:4px}
+.rv-filter input{accent-color:#0e7358}
+.rv-bar{border-bottom:1px solid var(--line);padding:7px 16px;flex:none;gap:10px;flex-wrap:wrap}
+.rv-btn,.rv-options button,.rv-pill button{font-weight:700;line-height:1.35;border:1px solid #cfd9d7;color:#233c37;background:white;padding:7px 11px;border-radius:7px;font-size:13px;white-space:nowrap}
+.rv-btn:hover,.rv-options button:hover{background:#eef5f2}
+.rv-options{background:#edf1f1;border-radius:8px;padding:3px;gap:2px}
+.rv-options button{background:none;border-color:transparent;padding:5px 13px;color:#475e5a}
+.rv-options button[aria-pressed="true"]{color:white;background:#1b3733}
+.rv-options button:disabled,.rv-btn:disabled,.rv-pill button:disabled{cursor:default;opacity:.48}
+.rv-bar .rv-meta{flex:1;min-width:0;gap:5px}
+.rv-meta button{border:none;color:#24564b;font-size:12px;padding:6px 5px;background:none}
+#rev-note{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:#526763}
+#rev-pick{background:#0d7057;color:white;border-color:#0d7057}
+#rev-pick.chosen{color:#0e624d;background:#e3f5ec;border-color:#b4d6c6;opacity:1}
+#rev-reset{background:none;color:#495f5b;border:0;font-size:12px;padding:5px 3px}
+#rev-state{font-size:12px;font-weight:700;color:#1b6450;white-space:nowrap}
+#rev-detail{color:#0d6652;background:#f6fbf9;border-color:#adcfc2}
+.rv-vertical{display:none}
+#rev-stage{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;pointer-events:none}
+.rv-pill{position:relative;justify-content:center;align-items:flex-start;gap:0;min-width:0}
+.rv-pill+.rv-pill{border-left:1px solid #9eaeab}
+.rv-pill .rv-tag{font-size:12px;line-height:1.3;background:#33434de8;border-radius:6px;color:white;font-weight:800;padding:5px 10px;position:absolute;top:10px;right:12px}
+.rv-pill+.rv-pill .rv-tag{background:#08684eeb}
+.rv-pill button{position:absolute;bottom:12px;box-shadow:0 2px 6px #112d2614;pointer-events:auto;min-width:112px}
+.rv-pill button[aria-pressed="true"]{background:#08684e;color:white;border-color:#08684e;opacity:1}
+#tab-3d.rv-both .hud-left,#tab-3d.rv-both .hud-hint{display:none}
+#tab-3d.rv-both .hud-mob-toggle{display:block;position:absolute;top:10px;left:10px;z-index:6;background:#fffffff5;border:1px solid #cbd5d5;border-radius:8px;padding:5px 10px;font-size:12px;font-weight:700}
+#app.mob-hud #tab-3d.rv-both .hud-left{display:block;top:50px;max-height:calc(100% - 90px);bottom:auto}
+.wf-badge.rv-chosen{color:white;background:#0d7057}
+#rv-dialog{border:0;border-radius:14px;color:var(--ink);padding:0;width:min(520px,94vw);max-width:96vw;max-height:90dvh;box-shadow:0 24px 100px #12282133}
+#rv-dialog::backdrop{background:#112220aa}
+#rv-dialog .rv-head{position:sticky;top:0;background:#fff;padding:13px 17px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+#rv-dialog .rv-content{padding:16px;display:grid;gap:12px}
+#rv-dialog p{margin:0;font-size:13px;line-height:1.6;color:#425752;word-break:keep-all}
+#rv-dialog h3{font-size:15px;margin:0}
+#rv-dialog .rv-block{display:grid;gap:10px;border-radius:10px;background:#f0f5f4;padding:14px}
+#rv-dialog .rv-alert{background:#fff2eb}
+.rv-buttons{flex-wrap:wrap}
+.rv-btn.danger{background:#a62c21;color:white;border-color:#a62c21}
+.rv-btn.go{background:#075d49;color:white;border-color:#075d49}
+.rv-list{max-height:34dvh;overflow:auto;border:1px solid #dfe5e4;border-radius:7px}
+.rv-list div{display:flex;gap:10px;align-items:center;padding:9px;border-bottom:1px solid #e9eeec;font-size:13px}
+.rv-list div b{flex:1;overflow-wrap:anywhere}
+.rv-list div span{color:#0f6953;white-space:nowrap}
+.rv-list div em{color:#a33628;font-style:normal;white-space:nowrap}
+#rv-toast{position:absolute;bottom:62px;left:50%;transform:translateX(-50%);z-index:14;max-width:90%;width:max-content;border-radius:8px;color:white;background:#132c28f2;padding:10px 15px;font-size:13px;pointer-events:none}
+#tab-3d.rv-stack #rev-stage{grid-template-columns:1fr;grid-template-rows:1fr 1fr}
+#tab-3d.rv-stack .rv-pill+.rv-pill{border-left:0;border-top:1px solid #9eaeab}
+#tab-3d.rv-stack .rv-pill button{right:10px;bottom:8px;font-size:12px;min-width:92px}
+@media(max-width:1160px){#rev-note{display:none}.rv-bar{gap:7px;padding:6px 10px}.rv-btn{padding:7px 9px}.rv-options button{padding:5px 9px}}
+@media(max-width:974px) and (min-width:861px){.rv-bar .rv-meta{flex:0 0 auto}.rv-options button{padding:5px 7px}.rv-bar{gap:5px}.rv-bar .rv-btn{font-size:12px;padding:6px}}
+@media(max-width:660px){
+ .rv-bar{gap:5px 7px;padding:5px 10px 6px;justify-content:space-between}
+ .rv-bar .rv-meta{order:4;flex:0 0 auto}
+ .rv-options button{font-size:12px;padding:5px 10px}
+ .rv-bar .rv-btn{font-size:12px;padding:6px 9px}
+ .rv-steps{order:5;margin-left:auto}
+ .rv-decide{margin-left:auto;gap:3px}
+ .rv-vertical{display:block;flex-basis:100%;height:0;margin-top:-5px}
+ .rv-meta button{padding:4px 3px}
+ #rev-state{font-size:11px}
+ .rv-filter select{font-size:13px}
+ #rev-manager span,.pill-ext{display:none}
+ .wr-tabs button{font-size:12px}
+ .loading-pill{max-width:94%;width:max-content;padding:9px 11px;font-size:12px;text-align:center}
+ .hud-left{z-index:8}
+}
+@media(max-width:410px){.mast .brand-word{font-size:13px}.mast .slashes{display:none}.mast .mast-btn{font-size:11px;padding:7px 6px}.rv-options button{padding:5px 7px}.rv-bar{gap:4px}.rv-bar .rv-btn{padding:6px}.rv-decide #rev-state{max-width:76px;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:360px){.mast #btn-help{display:none}.rv-bar #rev-state:not(:only-child){font-size:10px}.rv-meta{gap:2px}.rv-steps{gap:3px}}
+@media(max-height:550px){.wr-header{padding:4px 12px}.wr-cat,.foot,.rv-vertical{display:none}.rv-bar{padding:3px 8px}.wr-model{font-size:15px}.wr-toolbar{padding:3px 9px}.mast{max-height:39px}#app{grid-template-rows:39px minmax(0,1fr) auto}}
+
 </style>
 <script type="importmap">
 {
@@ -336,7 +413,7 @@
       <span class="brand-sub">3D 제품 뷰어</span>
     </div>
     <div class="mast-actions">
-      <span class="pill-ext">보기 전용 · noindex</span>
+      <button type="button" id="rev-manager" class="mast-btn">선택 관리<span id="rev-count"></span></button>
       <button type="button" class="mast-btn" id="btn-copy-link">주소 복사</button>
       <button type="button" class="mast-btn" id="btn-help">안내</button>
     </div>
@@ -356,6 +433,10 @@
           <span aria-hidden="true">🔎</span>
           <input id="search-box" class="wf-search" type="search" placeholder="모델명·규격·브랜드 검색">
         </div>
+        <div class="rv-filter">
+  <select id="rev-filter" aria-label="버전 선택 상태"><option value="all">전체 상태</option><option value="empty">미선택</option><option value="chosen">선택 완료</option><option value="old">기존 선택</option><option value="new">수정 선택</option><option value="removed">정리 완료</option></select>
+  <label><input type="checkbox" id="rev-first" checked>선택한 제품 먼저</label>
+</div>
         <div class="wf-summary">
           <span id="summary-txt">검색 결과 0개</span>
           <button type="button" class="wf-reset" id="btn-reset-filter">초기화</button>
@@ -391,9 +472,32 @@
         <div class="wr-cad-mini" id="hdr-cad-mini"></div>
       </div>
 
+      <div id="rev-bar" class="rv-bar" aria-label="3D 버전 비교">
+  <div class="rv-options" aria-label="버전 보기" role="group">
+    <button data-version="old">기존</button><button data-version="both">비교</button><button data-version="new">수정</button>
+  </div>
+  <div class="rv-meta">
+    <button id="rev-detail" class="rv-btn" hidden>수정 부위</button>
+    <button id="rev-info" class="rv-btn">수정 내역</button>
+    <span id="rev-note"></span>
+  </div>
+  <div class="rv-decide">
+    <span id="rev-state"></span>
+    <button id="rev-pick" class="rv-btn" disabled>기존 선택</button>
+    <button id="rev-reset" class="rv-btn" hidden>해제</button>
+  </div>
+  <div class="rv-vertical"></div>
+  <div class="rv-steps"><button id="rev-next" class="rv-btn">다음 미선택 →</button></div>
+</div>
+
       <div class="wr-body">
         <section class="panel viewport-panel" id="tab-3d">
           <div id="canvas-wrap"></div>
+          <div id="rev-stage" hidden>
+            <div class="rv-pill"><span class="rv-tag">A　기존</span><button data-pick="old">기존 선택</button></div>
+            <div class="rv-pill"><span class="rv-tag">B　수정</span><button data-pick="new">수정 선택</button></div>
+          </div>
+          <div id="rv-toast" role="status" hidden></div>
           <div class="loading-pill" id="loading-pill">3D 모델 불러오는 중…</div>
           <button type="button" class="hud-mob-toggle" id="btn-mob-hud">시점·제어</button>
           <aside class="hud-left" aria-label="3D 시점 제어">
@@ -418,7 +522,7 @@
             <div class="card">
               <h2 id="cmp-title">실물 사진 vs 3D 잠금 카메라 비교</h2>
               <div class="notice-box" style="margin-bottom:10px">
-                <strong>안내:</strong> 아래 비교 자료는 <strong>2D 시각/실루엣 참고</strong>이며 3D 물리 계측 결과가 아닙니다. 외관 검수 참고용이며 설치·가공용 CAD로 사용할 수 없습니다.
+                <strong>안내:</strong> 아래 실물 사진과 기존 등록 모델의 비교 자료는 <strong>2D 시각/실루엣 참고</strong>이며 3D 물리 계측 결과가 아닙니다. 외관 검수 참고용이며 설치·가공용 CAD로 사용할 수 없습니다.
               </div>
               <p class="lead" id="cmp-lead" hidden></p>
               <div class="cmp-bar" id="cmp-bar"></div>
@@ -468,10 +572,14 @@
   </footer>
 </div>
 
+<dialog id="rv-dialog" aria-labelledby="rv-title"><div class="rv-head"><strong id="rv-title"></strong><button id="rv-close" class="rv-btn">닫기</button></div><div id="rv-content" class="rv-content"></div></dialog>
+<input id="rv-file" type="file" accept=".json,application/json" hidden>
 <dialog class="help-dlg" id="help-dlg">
   <div class="dlg-hd"><strong>오라테크 3D 제품 뷰어 안내</strong><button type="button" class="dlg-close" id="dlg-close">닫기</button></div>
   <div class="dlg-bd">
     <ul>
+      <li><b>버전 비교</b>　3D 화면에서 비교를 누르면 두 버전이 같은 각도로 움직입니다. 수정 부위에서 달라진 부분을 확대하세요.</li>
+      <li><b>선택 관리</b>　선택한 버전을 이 브라우저에서 먼저 엽니다. 일괄 삭제는 선택을 마친 품번만 대상으로 하며 서버와 다른 기기에는 영향을 주지 않습니다. JSON 백업으로 기기 간에 옮길 수 있습니다.</li>
       <li><strong>PC 조작:</strong> 좌클릭 드래그(회전) · 휠(확대/축소) · 우클릭 드래그(이동)</li>
       <li><strong>모바일 조작:</strong> 한 손가락(회전) · 두 손가락 핀치(확대/축소) · 상단 <b>목록</b> 버튼으로 다른 모델 선택</li>
       <li><strong>비공개 보호:</strong> 검색엔진 수집 차단(<code>noindex, nofollow</code>)이 적용된 공유 링크입니다.</li>
@@ -491,7 +599,7 @@ const wrap = document.getElementById("canvas-wrap");
 const loadingPill = document.getElementById("loading-pill");
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance", preserveDrawingBuffer: true });
-renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, innerWidth<670?1.5:2));
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.06;
@@ -509,7 +617,7 @@ scene.add(new THREE.HemisphereLight(0xffffff, 0xd8dce0, 0.72));
 const key = new THREE.DirectionalLight(0xffffff, 1.32);
 key.position.set(1.8, 2.7, 2.2);
 key.castShadow = true;
-key.shadow.mapSize.set(2048, 2048);
+key.shadow.mapSize.set(innerWidth<670?768:1536,innerWidth<670?768:1536);
 key.shadow.bias = -0.0005;
 scene.add(key);
 const fill = new THREE.DirectionalLight(0xf2f6ff, 0.62);
@@ -532,15 +640,8 @@ const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 controls.dampingFactor = 0.07;
 
-function resize() {
-  const w = wrap.clientWidth || 800;
-  const h = wrap.clientHeight || 600;
-  renderer.setSize(w, h, false);
-  camera.aspect = w / h;
-  camera.updateProjectionMatrix();
-}
-window.addEventListener("resize", resize);
-resize();
+function resize(){revLayout()}
+window.addEventListener("resize",resize);
 
 let CATALOG = [];
 let activeFam = "all";
@@ -564,7 +665,328 @@ function badgeCls(v) {
   return "badge-hold";
 }
 
+// Local review state. Stable product IDs allow decisions to survive catalog reordering.
+const byId=id=>document.getElementById(id);
+const revKey='Oratech.595.compare-R2', revFormat='oratech-r2-v1';
+const vName=v=>v==='old'?'기존':'수정', other=v=>v==='old'?'new':'old';
+const revDialog=byId('rv-dialog'), revContent=byId('rv-content');
+let decisions=new Map(),canRemember=true,revRows=[],revTimer;
+const choice=m=>decisions.get(m.id)?.chosen||null;
+const removed=m=>decisions.get(m.id)?.deleted||null;
+const pending=()=>CATALOG.filter(m=>choice(m)&&!removed(m));
+const hasReview=m=>Object.hasOwn(versionData,m.id);
+const reviewOnly=new URLSearchParams(location.search).get('compare')==='1';
+function exportData(){
+ return JSON.stringify({format:revFormat,created:new Date().toISOString(),total:CATALOG.length,items:Array.from(decisions,([id,s])=>({id,...s}))},null,2);
+}
+function parseSaved(str){
+ const data=JSON.parse(str),next=new Map(),known=new Set(CATALOG.map(m=>m.id));
+ if(data.format!==revFormat||!Array.isArray(data.items)||data.items.length>CATALOG.length)throw Error();
+ for(const row of data.items){
+  if(!known.has(row.id)||next.has(row.id)||!['old','new'].includes(row.chosen)||(row.deleted!=null&&row.deleted!==other(row.chosen)))throw Error();
+  next.set(row.id,{chosen:row.chosen,deleted:row.deleted||null});
+ }
+ return next;
+}
+function readDecisions(){
+ try{
+  const saved=localStorage.getItem(revKey);
+  if(saved)decisions=parseSaved(saved);
+  localStorage.setItem(revKey+'.test','ok');localStorage.removeItem(revKey+'.test');
+ }catch{canRemember=false}
+}
+function saveDecisions(){
+ if(canRemember)try{localStorage.setItem(revKey,exportData())}catch{canRemember=false}
+ byId('rev-count').textContent=decisions.size+'/'+CATALOG.length;
+}
+function notifyRev(text){
+ const el=byId('rv-toast');clearTimeout(revTimer);
+ el.textContent=text;el.hidden=false;revTimer=setTimeout(()=>el.hidden=true,3300);
+}
+function popup(title,body){
+ byId('rv-title').textContent=title;revContent.innerHTML=body;
+ if(!revDialog.open)revDialog.showModal();revDialog.scrollTop=0;
+}
+byId('rv-close').onclick=()=>revDialog.close();
+function saveBackup(){
+ const url=URL.createObjectURL(new Blob([exportData()],{type:'application/json'}));
+ const a=document.createElement('a');a.download='Oratech-choices-'+new Date().toISOString().replace(/\D/g,'').slice(0,14)+'.json';
+ a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),8000);
+}
+function changed(text,refresh=false){
+ saveDecisions();
+ if(refresh&&currentModel){revDialog.close();switchVersion(choice(currentModel)||'old',true)}
+ renderCatalog();updateReview();
+ if(!canRemember)text+=' · 자동 저장 불가, 선택 관리에서 백업하세요.';
+ notifyRev(text);
+}
+function chooseVersion(v){
+ if(!currentModel||removed(currentModel)||!hasReview(currentModel))return;
+ const id=currentModel.id;
+ if(v===null)decisions.delete(id);
+ else if(revLoaded[v]&&window.__modelReady)decisions.set(id,{chosen:v,deleted:null});else return;
+ changed(v?id+' · 다음에 '+vName(v)+' 모델을 먼저 표시합니다.':id+' · 선택을 해제했습니다.');
+}
+function management(){
+ const list=pending(),count=decisions.size,old=CATALOG.filter(m=>choice(m)==='old').length,clean=count-list.length;
+ popup('선택 관리','<h3>선택 '+count+' / '+CATALOG.length+'　·　미선택 '+(CATALOG.length-count)+'</h3>'+
+  '<p>기존 '+old+'개　수정 '+(count-old)+'개　정리 완료 '+clean+'개</p>'+
+  '<div class="rv-block"><h3>내 선택 기록</h3><p>'+(canRemember?'이 브라우저에 자동으로 저장됩니다.':'이 브라우저는 자동 저장이 꺼져 있습니다.')+' 다른 기기에서 이어보려면 JSON으로 백업한 뒤 불러오세요. 파일은 기기 안에서만 읽습니다.</p>'+
+  '<div class="rv-buttons"><button class="rv-btn" id="rv-backup">JSON 백업</button><button class="rv-btn" id="rv-import">불러오기</button><button class="rv-btn" id="rv-picked" '+(!count?'disabled':'')+'>선택 목록</button></div></div>'+
+  '<div class="rv-block rv-alert"><h3>선택하지 않은 버전 '+list.length+'개</h3><p>선택을 마친 제품만 정리합니다. 미선택 제품은 두 버전 모두 보관합니다. 삭제는 이 브라우저의 비교 목록에만 적용되며 서버 원본과 다른 사용자의 화면은 유지됩니다.</p>'+
+  '<div class="rv-buttons"><button class="rv-btn" id="rv-pending" '+(!list.length?'disabled':'')+'>일괄 삭제 목록 확인</button>'+
+  (clean?'<button id="rv-restore" class="rv-btn">정리한 버전 복원</button>':'')+'</div></div>');
+ byId('rv-backup').onclick=saveBackup;
+ byId('rv-import').onclick=()=>byId('rv-file').click();
+ byId('rv-picked').onclick=()=>{revDialog.close();byId('btn-reset-filter').click();byId('rev-filter').value='chosen';renderCatalog();if(innerWidth<=860)appEl.classList.add('mob-drawer')};
+ byId('rv-pending').onclick=inspectDeletes;
+ if(byId('rv-restore'))byId('rv-restore').onclick=()=>{
+  for(const obj of decisions.values())obj.deleted=null;
+  byId('rev-filter').value='all';changed('정리한 버전을 복원했습니다. 선택은 유지됩니다.',true);
+ };
+}
+function inspectDeletes(){
+ const entries=pending().map(m=>[m.id,choice(m)]);
+ if(!entries.length)return management();
+ popup('일괄 삭제 확인','<p>현재 검색이나 필터와 관계없이 아래 '+entries.length+'개 제품에서 선택하지 않은 버전을 비교 목록에서 삭제합니다. 선택한 버전은 남습니다.</p>'+
+ '<div class="rv-list">'+entries.map(([id,v])=>'<div><b>'+esc(id)+'</b><span>'+vName(v)+' 유지</span><em>'+vName(other(v))+' 삭제</em></div>').join('')+'</div>'+
+ '<p>서버 파일은 그대로 보존됩니다. 선택 관리에서 복원할 수 있습니다.</p>'+
+ '<div class="rv-buttons"><button class="rv-btn" id="rv-cancel">취소</button><button class="rv-btn" id="rv-pre">먼저 백업</button><button id="rv-confirm" class="rv-btn danger">'+entries.length+'개 버전 삭제</button></div>');
+ byId('rv-cancel').onclick=management;byId('rv-pre').onclick=saveBackup;
+ byId('rv-confirm').onclick=()=>{
+  if(entries.some(([id,v])=>decisions.get(id)?.chosen!==v||decisions.get(id)?.deleted))return management();
+  for(const [id,v] of entries)decisions.get(id).deleted=other(v);
+  changed(entries.length+'개 버전을 비교 목록에서 정리했습니다.',true);
+ };
+}
+byId('rv-file').onchange=async e=>{
+ const f=e.target.files?.[0];e.target.value='';if(!f)return;
+ try{
+  if(f.size>2000000)throw Error();
+  const next=parseSaved(await f.text());
+  popup('선택 기록 불러오기','<p>'+esc(f.name)+' 파일의 선택 '+next.size+'개로 현재 선택 기록과 정리 상태를 교체합니다.</p><div class="rv-buttons"><button id="rv-cancel" class="rv-btn">취소</button><button id="rv-pre" class="rv-btn">현재 기록 백업</button><button class="rv-btn go" id="rv-import-ok">적용</button></div>');
+  byId('rv-cancel').onclick=management;byId('rv-pre').onclick=saveBackup;
+  byId('rv-import-ok').onclick=()=>{decisions=next;byId('rev-filter').value='all';changed('선택 '+next.size+'개를 불러왔습니다.',true)};
+ }catch{popup('불러오기 실패','<p>제품 번호와 선택값을 확인할 수 없습니다. 오라테크 비교 뷰어의 JSON 백업을 사용하세요. 기존 기록은 유지됩니다.</p>')}
+};
+byId('rev-manager').onclick=management;
+byId('rev-filter').onchange=renderCatalog;byId('rev-first').onchange=renderCatalog;
+byId('rev-next').onclick=()=>{
+ const pos=revRows.indexOf(currentModel),next=revRows.slice(pos+1).concat(revRows.slice(0,Math.max(0,pos))).find(m=>m!==currentModel&&!choice(m)&&hasReview(m));
+ if(!next)return notifyRev('현재 목록에서 다른 미선택 제품을 찾지 못했습니다.');
+ selectModel(next,'both');
+};
+byId('rev-pick').onclick=()=>chooseVersion(revMode);
+byId('rev-reset').onclick=()=>chooseVersion(null);
+byId('rev-info').onclick=()=>{
+ const record=versionData[currentModel.id];
+ popup(currentModel.id+' · 수정 내역','<div class="rv-block"><h3>'+(record?.full?'1차 재제작':'2차 세부 형상 보완')+'</h3><p>'+esc(record?.note||'수정 자료가 없습니다.')+'</p></div>'+
+ '<p>수정본은 사진과 기존 모델의 비례를 바탕으로 제작한 외관 검토용입니다. 실물·오차 비교, 도면과 검수 기록은 기존 등록 자료입니다.</p><p>비교를 누르면 두 모델을 같은 각도로 돌릴 수 있습니다. 원하는 버전을 선택하면 다음에 해당 제품을 열 때 먼저 표시됩니다. 선택만으로 다른 버전은 삭제되지 않습니다.</p>');
+};
+
+// The source GLB remains immutable. R2 stores either the complete revision or a lossless binary delta.
+let versionData=Object.create(null),revMode='old',revLoaded={},revSource=null,revAbort=null,revStack=false,looking=false,returnCam=null;
+let revWidth=0,revHeight=0,revBox=null,needsFrame=true;
+const viewport=byId('tab-3d');
+function updateReview(){
+ const m=currentModel;if(!m)return;
+ const meta=versionData[m.id],v=choice(m),deleted=removed(m),both=revMode==='both';
+ byId('rev-count').textContent=decisions.size+'/'+CATALOG.length;
+ byId('rev-bar').hidden=!meta||viewport.hidden;
+ viewport.classList.toggle('rv-both',both);byId('rev-stage').hidden=!both||!window.__modelReady;
+ byId('rev-info').disabled=!meta;byId('rev-note').textContent=meta?.note||'';
+ byId('rev-note').title=meta?.note||'';
+ byId('rev-detail').hidden=!meta?.detail;
+ byId('rev-detail').textContent=looking?'이전 시점':'수정 부위';
+ byId('rev-detail').disabled=!window.__modelReady;
+ byId('rev-pick').hidden=both||!!deleted;
+ byId('rev-pick').textContent=vName(revMode)+(revMode===v?' 선택됨':' 선택');
+ byId('rev-pick').disabled=!!deleted||v===revMode||!window.__modelReady;
+ byId('rev-pick').classList.toggle('chosen',v===revMode);
+ byId('rev-state').textContent=deleted?vName(v)+' 유지 · 정리 완료':v&&(both||v!==revMode)?vName(v)+' 우선':both?'동시 회전':'';
+ byId('rev-reset').hidden=!v||!!deleted;
+ for(const b of document.querySelectorAll('[data-version]')){
+  const view=b.dataset.version;
+  b.disabled=!meta&&view!=='old'||!!deleted&&(view===deleted||view==='both');
+  b.setAttribute('aria-pressed',String(view===revMode));
+ }
+ for(const b of document.querySelectorAll('[data-pick]')){
+  b.disabled=b.dataset.pick===v||!window.__modelReady||!!deleted;
+  b.setAttribute('aria-pressed',String(b.dataset.pick===v));
+  b.textContent=vName(b.dataset.pick)+(b.dataset.pick===v?' 선택됨':' 선택');
+ }
+}
+function revLayout(){
+ needsFrame=true;
+ const w=wrap.clientWidth,h=wrap.clientHeight;if(!w||!h)return;
+ const both=revMode==='both';revStack=both&&w/h<1.02;
+ viewport.classList.toggle('rv-stack',revStack);
+ const changed=revWidth!==w||revHeight!==h;revWidth=w;revHeight=h;
+ if(changed)renderer.setSize(w,h,false);
+ const asp=(both&&!revStack?w/2:w)/(revStack?h/2:h);
+ const before=camera.aspect;
+ camera.aspect=asp;camera.updateProjectionMatrix();
+ if(window.__modelReady&&currentRoot&&before&&before!==asp){
+  const d=camera.position.clone().sub(controls.target);
+  camera.position.copy(controls.target).add(d.multiplyScalar(Math.min(1,before)/Math.min(1,asp)));
+  controls.update();
+ }
+}
+function disposeModel(root){
+ if(!root)return;scene.remove(root);
+ const resources=new Set();
+ root.traverse(o=>{if(!o.isMesh)return;
+  resources.add(o.geometry);
+  for(const mat of [].concat(o.material||[])){resources.add(mat);for(const val of Object.values(mat))if(val?.isTexture)resources.add(val)}
+ });
+ for(const obj of resources){obj.dispose?.();if(obj.isTexture)obj.source?.data?.close?.()}
+}
+function showOnly(v){
+ for(const [key,root] of Object.entries(revLoaded))root.visible=key===v;
+}
+function revDraw(){
+ if(viewport.hidden||!revWidth||!revHeight)return;
+ if(!window.__modelReady||revMode!=='both'||!revLoaded.old||!revLoaded.new){
+  renderer.render(scene,camera);return;
+ }
+ const w=revWidth,h=revHeight,a=revStack?w:Math.floor(w/2),b=revStack?Math.floor(h/2):h;
+ renderer.setScissorTest(true);
+ for(const v of ['old','new']){
+  const x=v==='old'||revStack?0:a,y=v==='old'&&revStack?b:0;
+  const width=v==='old'?a:w-x,height=v==='old'?h-y:b;
+  showOnly(v);renderer.setViewport(x,y,width,height);renderer.setScissor(x,y,width,height);
+  renderer.render(scene,camera);
+ }
+ renderer.setScissorTest(false);renderer.setViewport(0,0,w,h);
+}
+function resetInspection(){
+ looking=false;returnCam=null;byId('rev-detail').textContent='수정 부위';
+}
+byId('rev-detail').onclick=()=>{
+ const detail=versionData[currentModel.id]?.detail;
+ if(!detail||!window.__modelReady)return;
+ if(spinOn)byId('tog-spin').click();
+ if(looking&&returnCam){
+  camera.position.copy(returnCam.eye);controls.target.copy(returnCam.target);
+  controls.minDistance=returnCam.min;camera.near=returnCam.near;resetInspection();
+ }else{
+  returnCam={eye:camera.position.clone(),target:controls.target.clone(),near:camera.near,min:controls.minDistance};
+  const dist=detail.span/(1.3*Math.tan(THREE.MathUtils.degToRad(camera.fov/2))*Math.min(1,camera.aspect));
+  controls.minDistance=Math.min(controls.minDistance,dist*.12);camera.near=Math.min(camera.near,dist*.005);
+  controls.target.set(...detail.center);
+  camera.position.copy(controls.target).addScaledVector(new THREE.Vector3(...detail.dir).normalize(),dist);
+  looking=true;
+ }
+ camera.updateProjectionMatrix();controls.update();updateReview();
+};
+function setRevCamera(m){
+ revBox=new THREE.Box3();
+ for(const [v,root] of Object.entries(revLoaded))if(revMode===v||revMode==='both')revBox.expandByObject(root,true);
+ if(revBox.isEmpty())throw Error('모델에 형상이 없습니다.');
+ const ct=revBox.getCenter(new THREE.Vector3()),sz=revBox.getSize(new THREE.Vector3());
+ const maxD=Math.max(sz.x,sz.y,sz.z,.2),gScale=Math.max(.35,maxD*.9);
+ ground.scale.set(gScale,gScale,1);
+ ground.position.set(ct.x,revBox.min.y-.0001*maxD,ct.z);
+ key.position.set(ct.x+maxD*2.2,ct.y+maxD*3.1,ct.z+maxD*2.5);
+ key.target.position.copy(ct);if(!key.target.parent)scene.add(key.target);
+ const fr=maxD*1.45;
+ Object.assign(key.shadow.camera,{left:-fr,right:fr,top:fr,bottom:-fr,near:Math.max(.05,maxD*.2),far:maxD*12});
+ key.shadow.camera.updateProjectionMatrix();
+ fill.position.set(ct.x-maxD*2.5,ct.y+maxD*1.5,ct.z+maxD*1.2);
+ rim.position.set(ct.x+maxD*.3,ct.y+maxD*2,ct.z-maxD*2.8);
+ camera.near=Math.max(.0004,maxD*.003);camera.far=Math.max(24,maxD*28);
+ controls.minDistance=m.cams.minDist||.025;
+ setCam(m.cams.presets[0].key);
+}
+async function checked(bytes,length,hash){
+ if(bytes.byteLength!==length)throw Error('모델 크기가 변경됐습니다.');
+ if(crypto.subtle){
+  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
+  if(digest!==hash)throw Error('원본이 변경되어 버전을 확인해야 합니다.');
+ }
+ return bytes;
+}
+async function getRevision(m,rec,base,signal){
+ const end=rec.offset+rec.length;
+ const r=await fetch('./versions-r2/'+rec.file,{headers:{Range:'bytes='+rec.offset+'-'+(end-1)},signal});
+ if(!r.ok)throw Error('수정 데이터를 불러올 수 없습니다.');
+ const buffer=new Uint8Array(await r.arrayBuffer()),z=r.status===206?buffer:buffer.subarray(rec.offset,end);
+ if(z.length!==rec.length)throw Error('수정 데이터가 불완전합니다.');
+ let frag;
+ if(typeof DecompressionStream!=='undefined'){
+  frag=new Uint8Array(await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+ }else{
+  await import('./versions-r2/inflate.js');
+  frag=window.fflate.gunzipSync(z);
+ }
+ if(frag.length!==rec.delta)throw Error('수정 정보를 확인하세요.');
+ let bytes=frag;
+ if(!rec.full){
+  await checked(base,rec.oldsize,rec.original);
+  const cut=x=>28+new DataView(x.buffer,x.byteOffset).getUint32(12,true);
+  const a=cut(base),b=cut(frag);
+  bytes=new Uint8Array(rec.size);
+  bytes.set(frag.subarray(0,b));bytes.set(base.subarray(a),b);bytes.set(frag.subarray(b),b+base.length-a);
+ }
+ return checked(bytes,rec.size,rec.sha256);
+}
+async function switchVersion(view,fresh=false){
+ const m=currentModel;if(!m)return;
+ const rec=versionData[m.id];
+ if(!rec)view='old';
+ else if(removed(m)&&(view==='both'||view===removed(m)))view=choice(m);
+ const token=++loadToken;
+ revAbort?.abort();revAbort=new AbortController();const signal=revAbort.signal;
+
+ if(location.search&&new URLSearchParams(location.search).has('compare')){
+  const canonical=new URL(location.href);canonical.searchParams.delete('compare');history.replaceState(null,'',canonical.href);
+ }
+ revMode=view;needsFrame=true;window.__modelReady=false;window.__loadErr=null;
+
+ if(fresh){
+  for(const root of Object.values(revLoaded))disposeModel(root);
+  revSource=null;revLoaded={};currentRoot=null;renderer.renderLists.dispose();
+  appEl.classList.remove('mob-hud');
+ }
+ for(const root of Object.values(revLoaded))root.visible=false;
+ resetInspection();updateReview();revLayout();
+ loadingPill.hidden=false;loadingPill.textContent=view==='both'?'두 버전 불러오는 중…':vName(view)+' 모델 불러오는 중…';
+ try{
+  const needed=view==='both'?['old','new']:[view];
+  if(!revSource&&needed.some(v=>!revLoaded[v]&&(v==='old'||!rec?.full))){
+   const r=await fetch(m.glb,{signal});if(!r.ok)throw Error('기존 모델을 불러올 수 없습니다.');
+   const src=new Uint8Array(await r.arrayBuffer());
+   if(token!==loadToken)return;revSource=src;
+  }
+  for(const v of needed){
+   if(revLoaded[v])continue;
+   const bytes=v==='old'?revSource:await getRevision(m,rec,revSource,signal);
+   if(token!==loadToken)return;
+   const gltf=await loader.parseAsync(bytes.buffer,'');
+   if(token!==loadToken){disposeModel(gltf.scene);return}
+   const root=gltf.scene;
+   root.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
+   root.visible=false;scene.add(root);revLoaded[v]=root;
+  }
+  if(revLoaded.new&&revLoaded.old||removed(m))revSource=null;
+  currentRoot=revLoaded[needed[0]];showOnly(needed[0]);applyWireframe();revLayout();
+  setRevCamera(m);
+  loadingPill.hidden=true;window.__modelReady=true;updateReview();needsFrame=true;revDraw();
+ }catch(e){
+  if(token!==loadToken||signal.aborted)return;
+  if(view!=='old'&&removed(m)!=='old'){
+   await switchVersion('old');if(currentModel===m)notifyRev('수정본 로드 실패 · 기존본을 표시합니다. 잠시 후 다시 시도하세요.');
+   return;
+  }
+  loadingPill.textContent='불러오기 실패 · 위 버전 버튼을 다시 눌러 주세요.';window.__loadErr=String(e);
+ }
+}
+for(const b of document.querySelectorAll('[data-version]'))b.onclick=()=>switchVersion(b.dataset.version);
+for(const b of document.querySelectorAll('[data-pick]'))b.onclick=()=>chooseVersion(b.dataset.pick);
+new ResizeObserver(()=>revLayout()).observe(wrap);
+
 function setCam(camKey) {
+  if(looking&&returnCam){controls.minDistance=returnCam.min;camera.near=returnCam.near} resetInspection();
   if (!currentModel) return;
   const all = [...currentModel.cams.presets, ...currentModel.cams.focus];
   const c = all.find(x => x.key === camKey) || currentModel.cams.presets[0];
@@ -573,12 +995,13 @@ function setCam(camKey) {
   const asp = camera.aspect || 1;
   const isFocus = (currentModel.cams.focus || []).some(x => x.key === c.key);
   const t = new THREE.Vector3(c.t[0], c.t[1], c.t[2]);
+  if(!isFocus && revMode!=="old" && revBox)revBox.getCenter(t);
   const off = new THREE.Vector3(c.p[0] - c.t[0], c.p[1] - c.t[1], c.p[2] - c.t[2]);
   let dist = off.length() || 1.0;
   const dir = off.clone().divideScalar(dist);
   if (!isFocus && currentRoot) {
     // Exact Box3 projection fit so wide winches & tall hoists never clip on narrow portrait phones
-    const box = new THREE.Box3().setFromObject(currentRoot);
+    const box = revBox || new THREE.Box3().setFromObject(currentRoot);
     if (!box.isEmpty()) {
       const worldUp = Math.abs(dir.y) > 0.96 ? new THREE.Vector3(0, 0, -1) : new THREE.Vector3(0, 1, 0);
       const right = new THREE.Vector3().crossVectors(worldUp, dir).normalize();
@@ -593,7 +1016,7 @@ function setCam(camKey) {
         maxFront = Math.max(maxFront, v.dot(dir));
       }
       const tanV = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-      const tanH = tanV * Math.max(0.35, asp);
+      const tanH = tanV * Math.max(0.05, asp);
       const pad = asp < 0.85 ? 1.18 : 1.08;
       const reqD = Math.max(halfH / tanV, halfW / tanH) * pad + maxFront;
       dist = Math.max(dist, reqD);
@@ -611,7 +1034,7 @@ window.__setCam = setCam;
 
 function applyWireframe() {
   if (!currentRoot) return;
-  currentRoot.traverse(o => {
+  for(const root of Object.values(revLoaded)) root.traverse(o => {
     if (o.isMesh && o.material) {
       const ms = Array.isArray(o.material) ? o.material : [o.material];
       ms.forEach(m => { m.wireframe = wireOn; });
@@ -637,11 +1060,15 @@ function renderCatalog() {
   const gptN = CATALOG.filter(x => x.source === "GPT").length;
   const sumEl = document.getElementById("src-summary");
   if (sumEl) sumEl.textContent = `AGY ${agyN}종 · GPT ${gptN}종 · Claude ${claudeN}종`;
+  const state=byId('rev-filter').value;
   const filtered = CATALOG.filter(it => {
+    if(state==='chosen'&&!choice(it)||state==='empty'&&choice(it)||state==='removed'&&!removed(it)||['new','old'].includes(state)&&state!==choice(it))return false;
     if (!inFam(it, activeFam)) return false;
     if (!q) return true;
     return (it.name + " " + it.subtitle + " " + it.brand + " " + (it.source || "AGY") + " " + (it.keywords || "")).toLowerCase().includes(q);
   });
+  if(byId('rev-first').checked) filtered.sort((a,b)=>Number(!!choice(b))-Number(!!choice(a)));
+  revRows=filtered;
   document.getElementById("summary-txt").textContent = `검색 결과 ${filtered.length}개 / 전체 ${CATALOG.length}개`;
   list.innerHTML = filtered.length ? filtered.map(it => `
     <li>
@@ -651,6 +1078,7 @@ function renderCatalog() {
           <span class="wf-model" style="display:block">${esc(it.name)}</span>
           <span class="wf-sub" style="display:block">${esc(it.subtitle)}</span>
           <span class="wf-badges">
+            ${choice(it)?'<span class="wf-badge rv-chosen">'+vName(choice(it))+' 우선</span>':''}
             ${(it.badges || []).map(b => {
               const cls = b.kind === "claude" ? "claude" : b.kind === "agy" ? "agy" : (b.kind === "deepseek" ? "deepseek" : (b.label === "GPT" ? "gpt" : (b.gold ? "gold" : "")));
               return `<span class="wf-badge ${cls}">${esc(b.label)}</span>`;
@@ -851,7 +1279,7 @@ function renderAudit(m) {
   `;
 }
 
-function selectModel(m) {
+function selectModel(m,initial=null) {
   currentModel = m;
   cmpSrcIdx = 0;
   cmpMode = "side";
@@ -882,62 +1310,10 @@ function selectModel(m) {
   renderSpecs(m);
   renderAudit(m);
 
-  // Load GLB
-  const token = ++loadToken;
-  loadingPill.hidden = false;
-  loadingPill.textContent = `${m.name} 3D 모델 불러오는 중… (${(m.glbBytes/1024/1024).toFixed(1)} MB)`;
-  if (currentRoot) {
-    scene.remove(currentRoot);
-    currentRoot = null;
-  }
-  loader.load(m.glb, (gltf) => {
-    if (token !== loadToken) return;
-    currentRoot = gltf.scene;
-    currentRoot.traverse(o => {
-      if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; }
-    });
-    applyWireframe();
-    scene.add(currentRoot);
-    // Scale lighting, shadow frustum, ground plane, and clipping planes for tiny (0.2m) to huge (3.2m) models
-    const box = new THREE.Box3().setFromObject(currentRoot);
-    if (!box.isEmpty()) {
-      const sz = new THREE.Vector3();
-      const ct = new THREE.Vector3();
-      box.getSize(sz);
-      box.getCenter(ct);
-      const maxD = Math.max(sz.x, sz.y, sz.z, 0.2);
-      const gScale = Math.max(0.35, maxD * 0.9);
-      ground.scale.set(gScale, gScale, 1);
-      const gy = (typeof m.cams.groundY === "number") ? m.cams.groundY : box.min.y;
-      ground.position.set(ct.x, gy, ct.z);
-      key.position.set(ct.x + maxD * 2.2, ct.y + maxD * 3.1, ct.z + maxD * 2.5);
-      key.target.position.copy(ct);
-      if (!key.target.parent) scene.add(key.target);
-      const fr = maxD * 1.45;
-      key.shadow.camera.left = -fr;
-      key.shadow.camera.right = fr;
-      key.shadow.camera.top = fr;
-      key.shadow.camera.bottom = -fr;
-      key.shadow.camera.near = Math.max(0.05, maxD * 0.2);
-      key.shadow.camera.far = maxD * 12;
-      key.shadow.camera.updateProjectionMatrix();
-      fill.position.set(ct.x - maxD * 2.5, ct.y + maxD * 1.5, ct.z + maxD * 1.2);
-      rim.position.set(ct.x + maxD * 0.3, ct.y + maxD * 2.0, ct.z - maxD * 2.8);
-      camera.near = Math.max(0.004, maxD * 0.012);
-      camera.far = Math.max(24, maxD * 28);
-      camera.updateProjectionMatrix();
-    }
-    setCam(m.cams.presets[0].key);
-    loadingPill.hidden = true;
-    window.__modelReady = true;
-  }, undefined, (err) => {
-    if (token !== loadToken) return;
-    loadingPill.textContent = "3D 모델을 불러오지 못했습니다.";
-    window.__loadErr = String(err);
-    console.error(err);
-  });
+  switchVersion(initial||choice(m)||'old',true);
 }
 
+// Existing tabs continue to use the original reference materials.
 // Wire UI
 document.querySelectorAll(".wf-family").forEach(b => b.addEventListener("click", () => {
   activeFam = b.dataset.fam;
@@ -946,7 +1322,7 @@ document.querySelectorAll(".wf-family").forEach(b => b.addEventListener("click",
 }));
 document.getElementById("search-box").addEventListener("input", renderCatalog);
 document.getElementById("btn-reset-filter").addEventListener("click", () => {
-  activeFam = "all"; document.getElementById("search-box").value = "";
+  activeFam = "all"; document.getElementById("search-box").value = ""; byId("rev-filter").value="all";
   document.querySelectorAll(".wf-family").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.fam === "all")));
   renderCatalog();
 });
@@ -967,7 +1343,9 @@ document.getElementById("dlg-close").addEventListener("click", () => dlg.close()
 
 document.getElementById("btn-copy-link").addEventListener("click", async (e) => {
   try {
-    await navigator.clipboard.writeText(location.href);
+    const url=new URL(location.href);
+    if(revMode==='both')url.searchParams.set('compare','1');else url.searchParams.delete('compare');
+    await navigator.clipboard.writeText(url.href);
     const old = e.target.textContent;
     e.target.textContent = "복사됨!";
     setTimeout(() => e.target.textContent = old, 1400);
@@ -980,6 +1358,7 @@ document.querySelectorAll(".wr-tabs button").forEach(btn => btn.addEventListener
   const tab = btn.dataset.tab;
   document.querySelectorAll(".wr-tabs button").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
   ["3d","cmp","cad","spec","audit"].forEach(t => document.getElementById("tab-" + t).hidden = (t !== tab));
+  updateReview();
   if (tab === "3d") setTimeout(() => window.dispatchEvent(new Event("resize")), 30);
 }));
 
@@ -1001,23 +1380,32 @@ document.getElementById("btn-cam-reset").addEventListener("click", () => {
   if (currentModel) setCam(currentModel.cams.presets[0].key);
 });
 
+controls.addEventListener('change',()=>{needsFrame=true});
+document.addEventListener('click',()=>{needsFrame=true});
+document.addEventListener('visibilitychange',()=>{needsFrame=true});
 function animate() {
   requestAnimationFrame(animate);
   controls.update();
-  renderer.render(scene, camera);
+  if(needsFrame||spinOn){needsFrame=false;revDraw()}
 }
-animate();
+resize();animate();
 
 // Bootstrap catalog
 fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
   .then(r => r.json())
-  .then(data => {
+  .then(async data => {
     CATALOG = data.models || [];
     window.__catalogCount = CATALOG.length;
     if (!CATALOG.length) return;
+    readDecisions();
+    try{
+      const response=await fetch('./versions-r2/manifest.json?v=20261227r2',{cache:'no-cache'});
+      if(response.ok)versionData=await response.json();
+    }catch{}
+    if(!Object.keys(versionData).length)notifyRev('수정 목록을 불러오지 못해 기존 모델을 표시합니다.');
     const hashId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
-    const init = CATALOG.find(x => x.id === hashId) || CATALOG[0];
-    selectModel(init);
+    const init = CATALOG.find(x => x.id === hashId) || CATALOG.find(choice) || CATALOG[0];
+    selectModel(init,reviewOnly&&!removed(init)?'both':null);
     window.addEventListener("hashchange", () => {
       const nextId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
       const next = CATALOG.find(x => x.id === nextId);

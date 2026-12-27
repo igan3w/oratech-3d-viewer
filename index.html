@@ -992,7 +992,7 @@ function attachRebuild(m){
  m.comparisonNotes=['C '+cTitle(c)+' · '+c.limits,'A 기존 · 아래는 기존 제품 자료입니다.',...(m.comparisonNotes||[])];
  if(c.enhanced){
   const d=c.enhanced,baseD='./versions-r3/'+d.folder+'/';
-  m.comparisons.unshift({name:'D '+dTitle(c),key:'d',real:baseD+'real.jpg',agy:baseD+'agy.jpg',ov:baseD+'ov.jpg',realLabel:d.basis||'실물 사진',agyLabel:'D '+dTitle(c)+' · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:d.iou+'%',p95:d.p95+' px',mean:d.mean+' px'});
+  m.comparisons.unshift({name:'D '+dTitle(c),key:'d',real:baseD+(d.photoFile==='real.png'?'real.png':'real.jpg'),agy:baseD+'agy.jpg',ov:baseD+'ov.jpg',realLabel:d.basis||'실물 사진',agyLabel:'D '+dTitle(c)+' · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:d.iou+'%',p95:d.p95+' px',mean:d.mean+' px'});
   m.comparisonLead='C '+cTitle(c)+' 모델과 D '+dTitle(c)+' 모델을 실물 사진과 대조합니다. 각 사진의 촬영 각도와 잘린 부분에 따라 윤곽 일치율이 달라집니다.';
   m.comparisonNotes.unshift('D '+dTitle(c)+' · '+d.limits);
  }

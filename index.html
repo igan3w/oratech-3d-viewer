@@ -1088,7 +1088,7 @@ function setRevCamera(m){
  const maxD=Math.max(sz.x,sz.y,sz.z,.2),gScale=Math.max(.35,maxD*.9);
  ground.scale.set(gScale,gScale,1);
  const supportY = r3[m.id]?.supportY_m ?? m.cams?.groundY;
- const floorY = supportY > 0 && r3[m.id]?.originalOffsetY_m === 0
+ const floorY = (Number.isFinite(r3[m.id]?.supportY_m) || supportY > 0) && r3[m.id]?.originalOffsetY_m === 0
    ? supportY : revBox.min.y;
  ground.position.set(ct.x,floorY-.0001*maxD,ct.z);
  key.position.set(ct.x+maxD*2.2,ct.y+maxD*3.1,ct.z+maxD*2.5);

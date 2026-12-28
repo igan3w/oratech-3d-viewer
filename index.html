@@ -1193,6 +1193,7 @@ async function switchVersion(view,fresh=false){
    revLoaded.old.updateMatrixWorld(true);
   }
   if(revLoaded.rebuilt && Number.isFinite(dOffset)){
+   if(Number.isFinite(r3[m.id].enhanced.previousOffsetX_m)) revLoaded.rebuilt.position.x=(r3[m.id].offset?.[0]||0)+(compareD?r3[m.id].enhanced.previousOffsetX_m:0);
    revLoaded.rebuilt.position.y=(r3[m.id].offset?.[1]||0)+(compareD ? (r3[m.id].enhanced.previousOffsetY_m||0) : 0);
    revLoaded.rebuilt.updateMatrixWorld(true);
   }

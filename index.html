@@ -615,7 +615,7 @@
       </div>
       <div id="rev-bar" class="rv-bar" aria-label="3D 버전 비교">
   <div class="rv-options" aria-label="버전 보기" role="group">
-    <button data-version="old">기존</button><button data-version="both">비교</button><button data-version="new">보완</button><button data-version="rebuilt" hidden>C 재제작</button><button data-version="enhanced" hidden>D 개선</button><button data-version="drawing" hidden>D2 도면 보정</button>
+    <button data-version="old">기존</button><button data-version="both">비교</button><button data-version="new">보완</button><button data-version="rebuilt" hidden>C 재제작</button><button data-version="enhanced" hidden>D 개선</button><button data-version="drawing" hidden>D2 추가 보정</button>
   </div>
   <div id="field-row" hidden role="group" aria-label="실사진 재제작">
     <strong>실사진 재제작</strong>
@@ -737,7 +737,7 @@
   </div>
 </dialog>
 
-<script src="./catalog-index.js?v=19803"></script>
+<script src="./catalog-index.js?v=19804"></script>
 <script type="module">
 import * as THREE from 'three';
 import { GLTFLoader } from 'gltf-loader';
@@ -955,7 +955,8 @@ function remodelStats(){
 }
 const cTitle=c=>freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
 const dTitle=c=>freshD(c)?'재제작':'개선';
-const edition=(v,m)=>isField(v)?(fieldRow(m,v)?.label||'실사진 재제작'):v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
+const d2Title=d=>d?.revision==='pose'?'자세 보정':d?.revision?'추가 보정':'도면 보정';
+const edition=(v,m)=>v==='drawing'?d2Title(r3[m.id]?.drawing):isField(v)?(fieldRow(m,v)?.label||'실사진 재제작'):v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
 function progressMarkup(){
  const {ids,field,products,linked}=remodelStats();
  if(!products)return '';
@@ -1045,6 +1046,7 @@ function pairOptions(m){
  const pairs=[['old','enhanced'],['rebuilt','enhanced'],['new','enhanced'],['old','rebuilt'],['new','rebuilt'],['old','new']];
  const all=versionList(m);
  for(const [i,v] of all.entries())if(isField(v)||v==='drawing')for(const other of all.slice(0,i))pairs.push([other,v]);
+ if(r3[m.id]?.drawing?.revision)pairs.sort((a,b)=>Number(b[1]==='drawing')-Number(a[1]==='drawing'));
  return pairs.filter(p=>p.every(v=>available(m).includes(v)))
 }
 byId('rv-pairs').onchange=e=>{pair=e.target.value.split('/');switchVersion('both')};
@@ -1092,7 +1094,7 @@ function updateReview(){
   b.setAttribute('aria-pressed',String(view===v));b.textContent=edition(view,m)+(view===v?' 선택됨':' 선택');
  });
  if(fieldActive()&&built)byId('hdr-cat').textContent=(both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ '):'실사진 재제작 · '+built.summary)+' · 외관 비교용';
- else if(built)byId('hdr-cat').textContent=both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ ')+' · 동시 회전':revMode==='drawing'?'D2 도면 보정 · '+built.summary:revMode==='enhanced'?'D '+dTitle(r3[m.id])+' · '+built.summary:revMode==='rebuilt'?'C '+cTitle(r3[m.id])+' · '+built.summary:revMode==='new'?'B 이전 세부 보완':m.headerMeta||m.subtitle;
+ else if(built)byId('hdr-cat').textContent=both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ ')+' · 동시 회전':revMode==='drawing'?'D2 '+d2Title(built)+' · '+built.summary:revMode==='enhanced'?'D '+dTitle(r3[m.id])+' · '+built.summary:revMode==='rebuilt'?'C '+cTitle(r3[m.id])+' · '+built.summary:revMode==='new'?'B 이전 세부 보완':m.headerMeta||m.subtitle;
 }
 function useRebuild(){return !!fieldActive()||showD()||revMode==='rebuilt'||(revMode==='both'&&pair.includes('rebuilt'))}
 function nextReview(){
@@ -1106,7 +1108,7 @@ byId('rev-info').onclick=()=>{
  const record=versionData[currentModel.id],c=r3[currentModel.id],d=c?.enhanced;
  const infoD=d?'<div class="rv-block"><h3>D　'+dTitle(c)+'</h3><p><b>'+esc(d.status)+'</b></p><p>'+esc(d.note)+'</p><p>'+esc(d.limits)+'</p><p>실물 사진과의 2D 윤곽 일치율 '+d.iou+'% · '+d.parts+'개 메시</p><button class="rv-btn go" id="go-photos-d">실물 사진과 D 비교</button></div>':'';
  const d2=c?.drawing;
- const infoD2=d2?'<div class="rv-block"><h3>D2　도면 보정</h3><p><b>'+esc(d2.status)+'</b></p><p>'+esc(d2.note)+'</p><p>'+esc(d2.limits)+'</p><p>참고 사진과의 2D 윤곽 일치율 '+d2.iou+'% · '+d2.parts+'개 메시</p><button class="rv-btn go" id="go-photos-d2">참고 사진과 D2 비교</button></div>':'';
+ const infoD2=d2?'<div class="rv-block"><h3>D2　'+d2Title(d2)+'</h3><p><b>'+esc(d2.status)+'</b></p><p>'+esc(d2.note)+'</p><p>'+esc(d2.limits)+'</p><p>참고 사진과의 2D 윤곽 일치율 '+d2.iou+'% · '+d2.parts+'개 메시</p><button class="rv-btn go" id="go-photos-d2">참고 사진과 D2 비교</button></div>':'';
  const fieldInfo=fieldRows(currentModel).map((r,i)=>'<div class="rv-block"><h3>R'+(i+1)+'　실사진 재제작 · '+esc(r.label)+'</h3><p>'+esc(r.note)+'</p><p>'+esc(r.limits)+'</p><button class="rv-btn go" data-open-field="'+fieldKeys[i]+'" '+(available(currentModel).includes(fieldKeys[i])?'':'disabled')+'>3D 보기</button></div>').join('');
  popup(currentModel.id+' · 제작 이력',fieldInfo+infoD2+infoD+(c?'<div class="rv-block"><h3>C　'+cTitle(c)+'</h3><p><b>'+esc(c.status)+'</b></p><p>'+esc(c.note)+'</p><p>'+esc(c.limits)+'</p><p>실물 사진과의 2D 윤곽 일치율 '+c.iou+'% · '+c.parts+'개 메시</p><button class="rv-btn go" id="go-photos">실물 사진과 C 비교</button></div>':'')+
  (c?.independentOfB?'':'<div class="rv-block"><h3>B　'+(record?.full?'1차 재제작':'이전 세부 보완')+'</h3><p>'+esc(record?.note||'수정 자료가 없습니다.')+'</p></div>')+
@@ -1142,8 +1144,8 @@ function attachRebuild(m){
   m.comparisonLead='C '+cTitle(c)+' 모델과 D '+dTitle(c)+' 모델을 실물 사진과 대조합니다. 각 사진의 촬영 각도와 잘린 부분에 따라 윤곽 일치율이 달라집니다.';
   m.comparisonNotes.unshift('D '+dTitle(c)+' · '+d.limits);
   if(c.drawing){const d=c.drawing,baseD='./versions-r3/'+d.folder+'/';
-  m.comparisons.splice(2,0,{name:'D2 도면 보정',key:'drawing',real:baseD+(d.photoFile==='real.png'?'real.png':'real.jpg'),agy:baseD+'agy.jpg',ov:baseD+'ov.jpg',realLabel:d.basis||'실물 사진',agyLabel:'D2 도면 보정'+' · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:d.iou+'%',p95:d.p95+' px',mean:d.mean+' px'});
-  m.comparisonNotes.unshift('D2 도면 보정 · '+d.limits)}
+  m.comparisons.splice(d.revision?0:2,0,{name:'D2 '+d2Title(d),key:'drawing',real:baseD+(d.photoFile==='real.png'?'real.png':'real.jpg'),agy:baseD+'agy.jpg',ov:baseD+'ov.jpg',realLabel:d.basis||'실물 사진',agyLabel:'D2 '+d2Title(d)+' · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:d.iou+'%',p95:d.p95+' px',mean:d.mean+' px'});
+  m.comparisonNotes.unshift('D2 '+d2Title(d)+' · '+d.limits)}
  }
 }
 function renderRebuildQA(m){
@@ -1154,7 +1156,7 @@ function renderRebuildQA(m){
  w.querySelector('h2').textContent='A 기존 · 검수 기록';
  w.insertAdjacentHTML('afterbegin','<div class="card"><h2>C '+cTitle(c)+' · 검수 내역</h2><p><b>'+esc(c.status)+'</b></p><p>'+esc(c.note)+'</p><p>'+esc(c.limits)+'</p><p>사진 기준 2D 윤곽 일치율 '+c.iou+'% · 평균 경계 오차 '+c.mean+' px</p><p>메시 '+c.parts+'개 · 삼각형 '+c.faces.toLocaleString()+'개</p><div class="rv-buttons">'+[['s360','6방향'],['closeup','부품 확대'],['ground','접지']].map(([a,b])=>'<a class="rv-btn" href="'+f+a+'.jpg" target="_blank" rel="noopener">'+b+' ↗</a>').join('')+'</div><p>근거 자료　'+c.sources.map(([a,b])=>'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">'+esc(a)+'</a>').join(' · ')+'</p><p>외관 비교용이며 설치·가공·정격 확인용으로 사용할 수 없습니다.</p></div>');
  if(d){const baseD='./versions-r3/'+d.folder+'/'; w.insertAdjacentHTML('afterbegin','<div class="card"><h2>D '+dTitle(c)+' · 검수 내역</h2><p><b>'+esc(d.status)+'</b></p><p>'+esc(d.note)+'</p><p>'+esc(d.limits)+'</p><p>사진 기준 2D 윤곽 일치율 '+d.iou+'% · 평균 경계 오차 '+d.mean+' px</p><p>메시 '+d.parts+'개 · 삼각형 '+d.faces.toLocaleString()+'개</p><div class="rv-buttons">'+[['s360','6방향'],['closeup','부품 확대'],['ground','접지']].map(([a,b])=>'<a class="rv-btn" href="'+baseD+a+'.jpg" target="_blank" rel="noopener">'+b+' ↗</a>').join('')+'</div><p>근거 자료　'+d.sources.map(([a,b])=>'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">'+esc(a)+'</a>').join(' · ')+'</p><p>외관 비교용이며 설치·가공·정격 확인용으로 사용할 수 없습니다.</p></div>');}
- if(c.drawing){const d=c.drawing,baseD='./versions-r3/'+d.folder+'/'; w.insertAdjacentHTML('afterbegin','<div class="card"><h2>D2 도면 보정 · 검수 내역</h2><p><b>'+esc(d.status)+'</b></p><p>'+esc(d.note)+'</p><p>'+esc(d.limits)+'</p><p>사진 기준 2D 윤곽 일치율 '+d.iou+'% · 평균 경계 오차 '+d.mean+' px</p><p>메시 '+d.parts+'개 · 삼각형 '+d.faces.toLocaleString()+'개</p><div class="rv-buttons">'+[['s360','6방향'],['closeup','부품 확대'],['ground','접지']].map(([a,b])=>'<a class="rv-btn" href="'+baseD+a+'.jpg" target="_blank" rel="noopener">'+b+' ↗</a>').join('')+'</div><p>근거 자료　'+d.sources.map(([a,b])=>'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">'+esc(a)+'</a>').join(' · ')+'</p><p>외관 비교용이며 설치·가공·정격 확인용으로 사용할 수 없습니다.</p></div>');}
+ if(c.drawing){const d=c.drawing,baseD='./versions-r3/'+d.folder+'/'; w.insertAdjacentHTML('afterbegin','<div class="card"><h2>D2 '+d2Title(d)+' · 검수 내역</h2><p><b>'+esc(d.status)+'</b></p><p>'+esc(d.note)+'</p><p>'+esc(d.limits)+'</p><p>사진 기준 2D 윤곽 일치율 '+d.iou+'% · 평균 경계 오차 '+d.mean+' px</p><p>메시 '+d.parts+'개 · 삼각형 '+d.faces.toLocaleString()+'개</p><div class="rv-buttons">'+[['s360','6방향'],['closeup','부품 확대'],['ground','접지']].map(([a,b])=>'<a class="rv-btn" href="'+baseD+a+'.jpg" target="_blank" rel="noopener">'+b+' ↗</a>').join('')+'</div><p>근거 자료　'+d.sources.map(([a,b])=>'<a href="'+esc(b)+'" target="_blank" rel="noopener noreferrer">'+esc(a)+'</a>').join(' · ')+'</p><p>외관 비교용이며 설치·가공·정격 확인용으로 사용할 수 없습니다.</p></div>');}
 }
 
 let versionData=Object.create(null),revMode='old',revLoaded={},revSource=null,revAbort=null,revStack=false,looking=false,returnCam=null;
@@ -1564,7 +1566,7 @@ function renderCatalog(resetScroll=false) {
           <span class="wf-badges">${photoBadge(it)}
             ${specCheck(it.id)?'<span class="wf-badge needs-check">사양 재확인</span>':''}
             ${!hasReview(it)?'<span class="wf-badge">단일 버전</span>':!hasC(it)?'<span class="wf-badge">B 보완</span>':''}
-            ${hasC(it)?'<span class="wf-badge rebuilt">C '+cTitle(r3[it.id])+(hasD(it)?' · D '+dTitle(r3[it.id]):'')+(r3[it.id]?.drawing?' · D2 도면 보정':'')+'</span>':''}
+            ${hasC(it)?'<span class="wf-badge rebuilt">C '+cTitle(r3[it.id])+(hasD(it)?' · D '+dTitle(r3[it.id]):'')+(r3[it.id]?.drawing?' · D2 '+d2Title(r3[it.id].drawing):'')+'</span>':''}
             ${fieldRows(it).length?'<span class="wf-badge field">실사진 재제작 '+fieldRows(it).length+'종</span>':''}
             ${choice(it)?'<span class="wf-badge rv-chosen">'+tags[choice(it)]+' '+edition(choice(it),it)+' 우선</span>':''}
             ${(it.badges || []).map(b => {

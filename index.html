@@ -456,6 +456,64 @@
 @media(max-width:540px){#field-row:has([data-version="photo3"]:not([hidden])) strong{width:100%}#field-row:has([data-version="photo3"]:not([hidden])) #field-limit{order:-1;position:absolute;right:11px;align-self:flex-start}}
 @media(max-width:355px){#field-row .rv-btn{padding:4px 5px}.rv-bar:has(#field-row:not([hidden])) .rv-meta button{font-size:11px}}
 </style>
+<style>
+  #catalog-scope{display:grid;grid-template-columns:1fr 1.15fr;gap:6px;margin-bottom:8px}
+  #catalog-scope button{height:36px;border-radius:8px;background:white;color:#41554e;font-size:13px;font-weight:750;border:1px solid #cedbd6;white-space:nowrap}
+  #catalog-scope button strong{font-variant-numeric:tabular-nums;margin-left:3px}
+  #catalog-scope button[aria-pressed="true"]{background:#183d35;color:#fff;border-color:#183d35}
+  #catalog-scope button[aria-pressed="true"] strong{color:#ffdc72}
+  .wf-families{background:#f1f5f3;margin-bottom:8px;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .wf-family{font-size:12px;gap:1px;line-height:1.22;min-height:42px}
+  .wf-family:hover{background:#dcebe5}
+  .wf-family .wf-num{font-variant-numeric:tabular-nums;font-size:12px}
+  .wf-family[aria-pressed="true"]{background:white;box-shadow:inset 0 0 0 1.5px #167558;color:#075742}
+  .wf-family[aria-pressed="true"] .wf-num{color:#00644a;opacity:1;font-weight:800}
+  .wf-query{height:36px}
+  .wf-search{min-width:0;font-size:13px}
+  #finder .rv-filter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  #finder .rv-filter select{max-width:100%;min-width:0;width:100%;font-size:12px;color:#23483e;border-radius:7px;height:34px;padding:4px 5px;text-overflow:ellipsis}
+  #finder [hidden]{display:none!important}
+  #finder .wf-head{padding:11px 12px 8px;min-width:0}
+  .wf-summary{line-height:1.2;font-size:12px;gap:3px;font-variant-numeric:tabular-nums}
+  .wf-summary a{color:#075e55;white-space:nowrap;padding-left:0}
+  .wf-summary button{padding-right:0}
+  .wf-roadmap{padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:5px 9px;flex-wrap:wrap;font-size:11px}
+  #sort-priority{display:inline-flex;align-items:center;white-space:nowrap;font-size:11.5px;gap:4px;cursor:pointer}
+  #sort-priority input{accent-color:#09664d;margin:0}
+  #src-summary{font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+  .rebuild-progress{padding:8px 10px;min-width:0}
+  .rebuild-progress .rev-line{display:flex;align-items:center;justify-content:space-between;color:#35564e;font-size:11.5px;gap:4px}
+  .rev-line b{color:#075e4b;white-space:nowrap}
+  .wf-card .wf-path,.product-code{display:block;font-size:11px;font-weight:650;color:#407763;margin-bottom:3px;line-height:1.35}
+  .wf-model,.wf-sub,.web-link{overflow-wrap:anywhere}
+  .wf-card .wf-model{font-size:14px}
+  .wf-card .wf-sub{font-size:12px}
+  .wf-card{padding:11px 12px;grid-template-columns:54px minmax(0,1fr);gap:10px}
+  .wf-card .wf-thumb{width:54px;height:54px}
+  .wf-badge.needs-check,.web-warning{background:#fff1dc;color:#864409}
+  .web-warning[hidden]{display:none}
+  .web-warning{display:block;padding:6px 8px;border-radius:6px;font-size:12px;line-height:1.4;word-break:keep-all}
+  .web-product{padding:11px 12px;border-bottom:1px solid #e0e9e6;display:grid;gap:5px;font-size:12px;word-break:keep-all;overflow-wrap:anywhere}
+  .web-product strong{font-size:14px}
+  .web-product .product-code{margin:0}
+  .web-links{display:grid;gap:5px}
+  .web-link{display:flex;align-items:center;text-align:left;gap:8px;border:1px solid #d9e6df;border-radius:7px;background:#f8fbfa;color:#173c34;font-size:12px;padding:5px 8px}
+  .web-link img{width:38px;height:38px;object-fit:contain;border-radius:5px;background:white;flex-shrink:0}
+  .web-link span{flex:1;min-width:0}
+  .web-link b{display:block;color:#075e4b}
+  .web-link[aria-current=true],.web-link:hover{background:#e7f5ed;border-color:#409475}
+  .web-missing{font-weight:700;color:#8a4b14}
+  #rv-dialog .rv-summary-grid{display:grid;gap:7px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  #rv-dialog .rv-summary-grid button{display:flex;justify-content:space-between;text-align:left;align-items:center;gap:5px;background:white;color:#173c34;min-height:43px;font-size:13px}
+  #rv-dialog .rv-summary-grid button:hover{background:#e7f5ed}
+  #rv-dialog .rv-block>.rv-btn[data-filter]{display:flex;gap:8px;justify-content:space-between;align-items:center}
+  #rv-dialog .rv-summary-grid b{color:#07684b;white-space:nowrap;font-variant-numeric:tabular-nums}
+  #rv-dialog .rv-block{min-width:0;overflow-wrap:anywhere}
+  #rv-dialog .rv-content{grid-template-columns:minmax(0,1fr)}
+  @media(max-width:860px){#finder{width:min(360px,91vw)}}
+  @media(max-width:400px){#rv-dialog .rv-summary-grid{grid-template-columns:minmax(0,1fr)}}
+  @media(max-height:610px){#finder{display:block;overflow-y:auto;overscroll-behavior:contain}.wf-results{overflow-y:visible}.wf-roadmap{display:flex}}
+</style>
 </head>
 <body>
 <div id="app">
@@ -478,31 +536,52 @@
     <div class="mob-backdrop" id="mob-backdrop"></div>
     <aside id="finder" aria-label="제품 목록">
       <div class="wf-head">
-        <div class="wf-families" role="group" aria-label="제품군 필터">
-          <button type="button" class="wf-family" data-fam="all" aria-pressed="true">전체<span class="wf-num" id="cnt-all">0</span></button>
-          <button type="button" class="wf-family" data-fam="엔진윈치" aria-pressed="false">엔진윈치<span class="wf-num" id="cnt-eng">0</span></button>
-          <button type="button" class="wf-family" data-fam="전동윈치" aria-pressed="false">전동·수동<span class="wf-num" id="cnt-winch">0</span></button>
-          <button type="button" class="wf-family" data-fam="호이스트기타" aria-pressed="false">호이스트<span class="wf-num" id="cnt-hoist">0</span></button>
+        <div id="catalog-scope" role="group" aria-label="목록 기준">
+          <button type="button" data-scope="models" aria-pressed="true">3D 모델 <strong id="model-total">—</strong></button>
+          <button type="button" data-scope="products" aria-pressed="false">홈페이지 품목 <strong id="product-total">—</strong></button>
         </div>
+        <div class="wf-families" role="group" aria-label="대분류"></div>
         <div class="wf-query">
-          <span aria-hidden="true">🔎</span>
-          <input id="search-box" class="wf-search" type="search" placeholder="모델명·규격·브랜드 검색">
+          <svg width="17" height="17" viewBox="0 0 20 20" stroke="#527168" fill="none" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12.6 12.6 5 5"/></svg>
+          <input id="search-box" aria-label="품목 코드, 모델명, 규격, 브랜드 검색" class="wf-search" type="search" placeholder="품목 코드·모델명·규격·브랜드 검색">
         </div>
         <div class="rv-filter">
-  <select id="rev-filter" aria-label="버전 선택 상태"><option value="all">전체 상태</option><option value="ready" id="filter-c">전체 비교안</option><option value="field" id="filter-field" hidden>실사진 재제작</option><option value="fresh" id="filter-fresh">신규 재제작</option><option value="other" id="filter-other">기타 비교안만</option><option value="has-d" id="filter-d" hidden>D 개선판 보기</option><option value="rebuilt">C 선택</option><option value="enhanced">D 선택</option><option value="drawing">D2 선택</option><option value="empty">미선택</option><option value="chosen">선택 완료</option><option value="old">기존 선택</option><option value="new">B 선택</option><option value="removed">정리 완료</option></select>
-  <label><input type="checkbox" id="rev-first" checked>선택한 제품 먼저</label>
-</div>
-        <button type="button" class="rebuild-progress" hidden id="rebuild-progress" aria-label="3D 재제작 진행 현황 보기"></button>
+          <select id="subcategory" aria-label="세부 분류"><option value="all">세부 분류 전체</option></select>
+          <select id="rev-filter" aria-label="3D 모델 상태">
+            <option value="all">전체 상태</option>
+            <option value="review" id="filter-review">비교 가능</option>
+            <option value="single" id="filter-single">단일 버전</option>
+            <option value="ready" id="filter-c">C 비교안 있음</option>
+            <option value="fresh" id="filter-fresh">C·D·R 재제작</option>
+            <option value="field" id="filter-field">실사진 재제작</option>
+            <option value="other" id="filter-other">그 외 C·D 비교안</option>
+            <option value="b-only" id="filter-b">B 비교안만</option>
+            <option value="has-d" id="filter-d">D 개선판</option>
+            <option value="first" id="filter-first">B 1차 재제작</option>
+            <option value="low" id="filter-low">일치율 90% 이하</option>
+            <option value="na" id="filter-na">일치율 미측정</option>
+            <option value="check" id="filter-check">사양 재확인</option>
+            <option value="chosen">선택 완료</option><option value="empty">미선택</option>
+            <option value="old">A 선택</option><option value="new">B 선택</option><option value="rebuilt">C 선택</option>
+            <option value="enhanced">D 선택</option><option value="drawing">D2 선택</option><option value="photos">R 선택</option>
+            <option value="removed">정리 완료</option>
+          </select>
+          <select id="product-filter" hidden aria-label="홈페이지 품목 연결 상태">
+            <option value="all">전체 상태</option><option value="linked">3D 연결</option><option value="missing">미연결</option>
+            <option value="multi">여러 모델 연결</option><option value="check">사양 재확인</option>
+          </select>
+        </div>
+        <button type="button" class="rebuild-progress" hidden id="rebuild-progress" aria-label="홈페이지 연결 및 3D 재제작 내역 보기"></button>
         <div class="wf-summary">
-          <a class="wf-reset" style="color:#075e55;white-space:nowrap;font-weight:bold" href="./match.html">일치율 표 ↗</a>
-          <span id="summary-txt">검색 결과 0개</span>
+          <a class="wf-reset" href="./match.html">일치율 표 ↗</a>
+          <span id="summary-txt" role="status"></span>
           <button type="button" class="wf-reset" id="btn-reset-filter">초기화</button>
         </div>
       </div>
       <div class="wf-results"><ul class="wf-list" id="catalog-list"></ul></div>
       <div class="wf-roadmap">
-        <strong>오라테크 3D 외관 검토 카탈로그</strong><br>
-        <span id="src-summary">AGY · GPT · Claude 모델 수록</span> · DSS-0.5S GPT 원본은 해당 모델 3자 비교 탭에 포함됩니다.
+        <label id="sort-priority"><input type="checkbox" id="rev-first" checked> 선택 먼저</label>
+        <span id="src-summary"></span>
       </div>
     </aside>
 
@@ -510,6 +589,7 @@
       <div class="wr-header">
         <div class="wr-title-wrap">
           <h1 class="wr-model" id="hdr-model">불러오는 중…</h1>
+          <div class="web-warning" id="model-warning" hidden></div>
           <div class="wr-cat" id="hdr-cat">카탈로그 데이터를 읽고 있습니다.</div>
         </div>
         <div class="wr-meta-right">
@@ -646,6 +726,7 @@
   <div class="dlg-hd"><strong>오라테크 3D 제품 뷰어 안내</strong><button type="button" class="dlg-close" id="dlg-close">닫기</button></div>
   <div class="dlg-bd">
     <ul>
+      <li><b>목록 기준</b>　3D 모델은 모델별 대표 분류로 한 번씩 표시합니다. 홈페이지 품목은 제품소개 페이지의 분류와 품목 코드를 따릅니다. 같은 모델을 쓰는 여러 품목과 여러 모델이 연결된 한 품목을 구분합니다. 사양 재확인 표시는 현행 품목과 차이가 확인된 참고 모델입니다.</li>
       <li><b>버전 비교</b>　3D 화면에서 비교를 누르면 두 버전이 같은 각도로 움직입니다. A 기존과 최신 후보가 먼저 표시됩니다. 비교할 두 버전을 골라 B 보완, C, D 또는 R 실사진 재제작과 대조할 수 있습니다. 실사진 재제작은 같은 계열의 현장 구성을 보여주며 기존 제원과 다를 수 있습니다.</li>
       <li><b>선택 관리</b>　선택한 버전을 이 브라우저에서 먼저 엽니다. 일괄 삭제는 선택을 마친 품번만 대상으로 하며 서버와 다른 기기에는 영향을 주지 않습니다. JSON 백업으로 기기 간에 옮길 수 있습니다.</li>
       <li><strong>PC 조작:</strong> 좌클릭 드래그(회전) · 휠(확대/축소) · 우클릭 드래그(이동)</li>
@@ -656,6 +737,7 @@
   </div>
 </dialog>
 
+<script src="./catalog-index.js?v=197"></script>
 <script type="module">
 import * as THREE from 'three';
 import { GLTFLoader } from 'gltf-loader';
@@ -741,12 +823,46 @@ const tags={old:'A',new:'B',rebuilt:'C',enhanced:'D',drawing:'D2',photo:'R1',pho
 const hasC=m=>!!m&&Object.hasOwn(r3,m.id);
 const hasD=m=>hasC(m)&&!!r3[m.id].enhanced;
 const linkedProducts = {"HW-1200SR":["HW-1200SR"],"SYC-1016":["SYC-1016"],"EDYC-1025":["EDYC-ZDYC"],"JCPT-0807":["JCPT0807AC"],"OM-11":["OM-12"],"OM-23":["OM-22"],"OM-25":["OM-24"],"OM-G02":["OM-G04"],"OM-G03":["OM-G04"],"TC-300-SY":["TC-300"],"TC-600K-SY":["TC-600K"],"JH-TC-300":["TC-300","TC-600"],"JH-FC-1008":["FC-1008"],"SY_RBW1200":["RBW-1200F"],"GXR-252":["GXR-202"],"YT-250":["YT-180"],"YT-300":["YT-180"],"BC":["BC-3"],"SVC":["SVC1HE"],"HLC-SIDE":["HLC1HE"],"HLC-ST":["HLC2S"],"DL":["DL-050"],"WHN":["WNH-025-WNT"],"DU-시리즈":["DU-901A"],"FU-1060S/FU-1100S":["FU-1060S"],"Y2-SERIES":["YII-15","YII-25","YII-50"],"FU-1060~FU-10000":["FU-3000","FU-1060","FU-1100","FU-2000","FU-5000","FU-10000"],"DS-DSA":["DSA-5W","DSA-1S"],"DS-DSS":["DSS-2W","DSS-0.5S"],"ELEPHANT-M3":["YA-160"]};
-const linkedProductId = key => Object.hasOwn(linkedProducts,key) ? linkedProducts[key][0] : key;
-const productNamesById = new Map();
-for(const [code,ids] of Object.entries(linkedProducts)) {
-  for(const id of ids) productNamesById.set(id,(productNamesById.get(id)||"")+" "+code);
+// Leave the 3D reader accessible during a failed index request.
+const directory=window.OratechIndex||{
+  products:[], groups:[],model:()=>null,update:()=>{},caution:()=>null,
+  freshC:c=>c?.buildKind==='from-scratch',freshD:c=>c?.enhanced?.buildKind==='from-scratch',
+  fieldRebuilds:c=>c?.field||[],status:id=>({field:!!r3[id]?.field?.length,first:!!versionData[id]?.full})
+};
+const modelById=new Map(), productByCode=new Map(directory.products.map(p=>[p.code,p]));
+let scope='models',activeSub='all';
+const categoryFor=id=>directory.model(id)||{main:'미분류',sub:'미분류',codes:[]};
+const titleFor=key=>directory.groups.find(([k])=>k===key)?.[1]||key;
+const pathFor=({main,sub})=>titleFor(main)+(main===sub?'':' › '+sub);
+const specCheck=id=>directory.caution(id);
+const productModels=p=>p.ids.filter(id=>modelById.has(id));
+function linkedProductId(key){
+  if(modelById.has(key))return key;
+  const aliases=Object.hasOwn(linkedProducts,key)?linkedProducts[key]:[];
+  return [...aliases,...(productByCode.get(key)?.ids||[])].find(id=>modelById.has(id))||key;
 }
-const initialFieldId=linkedProductId(location.hash.slice(1));
+const modelTerms=new Map(),productTerms=new Map();
+function indexCatalog(){
+  for(const m of CATALOG)modelById.set(m.id,m);
+  for(const m of CATALOG){
+    const a=categoryFor(m.id);
+    const terms=[m.id,m.name,m.subtitle,m.brand,m.source||'AGY',m.keywords,a.main,titleFor(a.main),a.sub,...a.codes];
+    if(fieldRows(m).length)terms.push('실사진 재제작',...fieldRows(m).flatMap(r=>[r.summary,r.label]));
+    if(rebuiltId(m.id))terms.push('재제작');
+    if(specCheck(m.id))terms.push('사양 재확인');
+    modelTerms.set(m.id,terms.filter(Boolean).join(' ').toLowerCase());
+  }
+  for(const p of directory.products){
+    productTerms.set(p.code,[p.code,p.title,p.main,titleFor(p.main),p.sub,...productModels(p).flatMap(id=>[id,modelById.get(id).name])].join(' ').toLowerCase());
+  }
+  byId('model-total').textContent=CATALOG.length;
+  byId('product-total').textContent=directory.products.length;
+  const kinds=new Map();
+  for(const m of CATALOG){const k=m.source||'AGY';kinds.set(k,(kinds.get(k)||0)+1)}
+  byId('src-summary').textContent=Array.from(kinds,([k,n])=>k+' '+n).join(' · ');
+  byId('src-summary').title='제작 출처별 3D 모델 수. DSS-0.5S GPT 원본은 해당 모델의 비교 탭에 포함됩니다.';
+}
+const initialFieldId=()=>linkedProductId(decodeURIComponent(location.hash.slice(1)));
 const fieldKeys=['photo','photo2','photo3'];
 const isField=v=>fieldKeys.includes(v);
 const fieldRows=m=>r3[m?.id]?.field||[];
@@ -756,7 +872,7 @@ const drawn=()=>revMode==='drawing'||(revMode==='both'&&pair.includes('drawing')
 const candidate=(m,v)=>v==='drawing'?r3[m.id]?.drawing:isField(v)?fieldRow(m,v):v==='enhanced'?r3[m.id]?.enhanced:r3[m.id];
 const showD=()=>drawn()||revMode==='enhanced'||(revMode==='both'&&pair.includes('enhanced'));
 const visibleInfo=m=>candidate(m,fieldActive()||(drawn()?'drawing':showD()?'enhanced':'rebuilt'));
-const versionList=m=>r3[m.id]?.independentOfB ? ['old','rebuilt'] : (hasD(m)?['old','new','rebuilt','enhanced']:hasC(m)?['old','new','rebuilt']:['old','new']).concat(m&&r3[m.id]?.drawing?['drawing']:[],fieldKeys.slice(0,fieldRows(m).length));
+const versionList=m=>!hasReview(m)?['old']:r3[m.id]?.independentOfB ? ['old','rebuilt'] : (hasD(m)?['old','new','rebuilt','enhanced']:hasC(m)?['old','new','rebuilt']:['old','new']).concat(m&&r3[m.id]?.drawing?['drawing']:[],fieldKeys.slice(0,fieldRows(m).length));
 const hiddenVersions=m=>decisions.get(m.id)?.hidden||[];
 const available=m=>versionList(m).filter(v=>!hiddenVersions(m).includes(v));
 const removed=m=>hiddenVersions(m).length>0;
@@ -764,7 +880,7 @@ const filteredChoice=m=>choice(m)&&available(m).includes(choice(m))?choice(m):nu
 const revDialog=byId('rv-dialog'),revContent=byId('rv-content');
 let decisions=new Map(),canRemember=true,revRows=[],revTimer,pair=['old','new'];
 const choice=m=>decisions.get(m.id)?.chosen||null;
-const reviewCount=()=>CATALOG.filter(m=>!m.singleEdition).length;
+const reviewCount=()=>CATALOG.filter(hasReview).length;
 const pending=()=>CATALOG.filter(m=>filteredChoice(m)&&available(m).length>1);
 const hasReview=m=>hasC(m)||Object.hasOwn(versionData,m.id);
 const startQuery=new URLSearchParams(location.search),reviewOnly=startQuery.get('compare')==='1',showBuilt=startQuery.get('ready')==='1';
@@ -772,7 +888,7 @@ function exportData(){
  return JSON.stringify({format:revFormat,created:new Date().toISOString(),total:reviewCount(),items:Array.from(decisions,([id,s])=>({id,...s}))},null,2)
 }
 function parseSaved(str){
- const data=JSON.parse(str),next=new Map(),known=new Set(CATALOG.filter(m=>!m.singleEdition).map(m=>m.id));
+ const data=JSON.parse(str),next=new Map(),known=new Set(CATALOG.filter(hasReview).map(m=>m.id));
  const legacy=data.format==='oratech-r2-v1',names=legacy?['old','new']:Object.keys(tags);
  if((!legacy&&data.format!==revFormat)||!Array.isArray(data.items)||data.items.length>reviewCount())throw Error();
  for(const row of data.items){
@@ -820,129 +936,79 @@ function chooseVersion(v){
  else if(available(currentModel).includes(v)&&revLoaded[v]&&window.__modelReady)decisions.set(id,{chosen:v,hidden:hiddenVersions(currentModel)});else return;
  changed(v?id+' · 다음에 '+edition(v,currentModel)+' 모델을 먼저 표시합니다.':id+' · 선택 해제 및 정리한 버전 복원')
 }
-// The first published rebuilds predate buildKind. Identify their exact files,
-// so another revision of the same product is never counted on its ID alone.
-const originalRebuilds=new Set([
- "d3903b653c0c608b62b54a28aa7036e6738b41c0e341706e19b2b901117a5894", // SYP-500SS
- "ceaebc879ee285985f0dccf6678fb2fa7911f9c309ae0744e217b78626ef83cc", // TS-20
- "5732c4c85c33435c5bfa76a67f020c5ca311618f10d38935beb380cd9deb2a61", // PCW-3000
- "0251221e1802de4204cc97a3497444bae048c69e131bc24c810d2beb09c153da", // HANDCAR-PU
- "9602f6634088d154f0251989ec4a01c1118f3333bb96a17555a8ecc184c540c0", // DA-2S
- "66a3ac22ed159266ee17d0c775cc03d0f831121405e4e2582eb51731cb419de0", // PS13RM
- "8f19e54b028b0617848d3929f3d9076f257a59d9fb4f698ab61976c3619a05c3", // CM-270H1
- "f1fa3aa693d0feb3a364fac1680ad158b55f62d34de4cd75e981ee6f2b221764", // RT-16C
- "c8c5748247c98b0c058774f2e1cac1dc994568c8ba087df117c62af343ac2bcf", // OM-E07
- "fe6b47187e8c1955b2b594ee7cb9cf339910ae91ec8c964d26e12c5083488096", // OM-24
- "dde62f1e5282b8faa3ecaf98ca9e14f556f307fc7e10b2f24e4e39d962767090", // PS18T
- "1769571ae5e0a9eaf3f48934783b7437bf0ac6fa95de556b28ca2bee2ce52f29", // PT-20D
- "6ee18b34ffb35fc9c19a1bf4d2ff080f023e9e97ac0c3a4376ced11e05a4f722", // SLS-10
- "0086eda354e12bbb8eb26ab0941d4b19dd412098ffd94628d0107927341a108f", // JHE-35D
- "14e50f7a69f013c5e41190d85aeebb4b80a435c39c2767fbde5c44222493d65f", // DLM-500KG
- "80aed5a96f30246b4c7661c3766d47d3d32ff665ae8e8434e03720961e947fed", // STD-80
- "c5fa835d347829ec605bd7f05293d2caa6eebe0f970afa3e60aac068cf0d0a09", // FP-0412
- "0bc2d83093b083edf6092212cb4ad5b63a14c551f96d09daa0111dfd7aa701f9", // GTWY12-1000
- "80d0a05af4ae756d81d7f0cf7d78c8812cfc38d8f38bf1b7bf61daf30a10b1a4", // BS-50D
- "c69976bd2486fcb0af63a089630d6acfea92679bea546c1cde614180142e6718", // JH-LV100
- "53f77f9a73d39ad064453fdc617cebee2d69814b712567bc87726a3349d3a20c", // JHE-50
- "e3063b11b441c9c2a35050ee674d95ae0bc25937fd2caa956da58fd0bdef7352", // TG-50
- "adf57cadded8cc9608d71b630f70c3f1c3ef9cd8da9a434b86b8cec17c6d7078", // DSS-0.5S
- "51cfba0238736f68548768a5245741b65129dad580f4d5a27ddc29657d95b04d", // ESL-10
- "a08ccf2d7dccc5d5aa5df1efeea7058913a60f965de4b2e55a79e892fec24a0e", // JPT-1000
- "d4215a3b13bf60d34ad71e680c929a6bbf94e8f008a79d636c26413a83468153", // AWP12-1000
- "0adf3e4a7595b2589aaf603bd7419b8611836f63b331b848f1493373cc91456b", // CB050
- "e9d6bb05dc4866fd579337d020ea77072193b285cfb042c876f45d632dd9fe92", // TFD-15S
- "0734c785e01456e250ac96cd132d34c793a3e77762dd2ccfac166ef51fd06db5", // AMWP11.5-8100
- "f0afd3296e62ff760e8b43b61f5b07cc880df46bf0202a115a9e0f9c9921841e", // PS15RM
- "e489756947c85c5c8059ffef3bfe3676176bce98f25dafc5904d05d6dd1eef88", // LOWHEAD-R1-2.8T
- "fe75ad074a44d099fa6eeb30c741666f7b67582baa58450ce4c162186f0acee7", // OM-G06
- "d163fa146842c9391b3c3412006f894d08f5e46a4f4bfb61df7e3ca6ba2bc9dc", // KDW-2-2.8T
- "4861ebba9ade2fb0f39b18669af1c85dfaa4960ab920cb6256895d7fb54c2595", // JHP-150
- "ec6c7a50f9a1cece8d3a0fa2b65cb436d01492ae2a4327caedb9cd3d931b25c4", // SLS-10E
- "eb4bac52e8bec90c5f88782464eef3d8e8a6eda0264e078a21bbf9ad122ce7d3", // CA-400
- "ea5b69c74ddea058a8d5e1c1c0c1e1105e27916c72cf3bec8150efd1970aa979", // JHP-500D
- "8679bcf5dcf1fc482f3da1ccfe193451496bf2cbeda6778229077f1e718701d0", // ETF-50D
- "324199a977f22588993190b481ae53b7220eecb4b973f0e83257bbca90f2f461", // KD-2-15T
- "478b5f30c621d2c25e0a5620dccd4c7059825af22f18b7eb1ab349767aba5d72", // VV-1012
- "badda4d2d61f42be825592b40d66ff4bb734634de7611dc18f7b79b4a5e6df7a", // SGW-600
- "8fd992227e9dd92a817984b772836239b2483b480ba2d7de82ba89f87f005a9c", // PA-300A
- "3b60d12274ba8e3025db874a18671ddc629cbcec326a4f29c01c83304f7d9c27", // WNH-025-WNT
- "9a2dab62213c833292515dca45d2294746bca676444035a5dc30b1e3ecdfaf01", // HT-1000
- "e461a3e8c657bdcac5ed316e706bfe21b426eec40f4592700ecd056632bd1301", // PA-500A
- "f6ab0e12106f7c5c3d4176ca49930eee8f26b53748de01962b3932a7cff75cc9", // RT-15SP
- "bc49a19c0b2a0373783f8eca1088ce012f9e8c0146063cb4ae352abc2e5216f6", // ETF-30
- "d67b895873410bf9beb47e93114bf3ea9a2fd3a0382902f504bb4e50e6898de3", // DF-2.5FC
- "a9821654e6b415e0296e28d5359634db4a2156283d4e27ed5191039df5cae38c", // PSE20C
- "932347f105390dd01254a6cb629d45a3178250007d68c022cc07bb5f0854bb5f", // PSE15C
- "ee24edd4e34e31fff7dfdc9455b85553af405e0f234ddc513da62a8d18bb65a3", // SYP-500
- "77841482a124a91b6b37130bdc52ce02f9b920fd1933aff4e116499ac7d6d086", // RT-16LI
-]);
-const freshC=c=>!!c&&(c.buildKind==='from-scratch'||originalRebuilds.has(c.sha256));
-const freshD=c=>c?.enhanced?.buildKind==='from-scratch';
-const rebuiltCD=id=>freshC(r3[id])||freshD(r3[id]);
-const fieldRebuilds=id=>(r3[id]?.field||[]).filter(r=>r.buildKind==='field-rebuild');
-const rebuiltR=id=>fieldRebuilds(id).length>0;
-const rebuiltId=id=>rebuiltCD(id)||rebuiltR(id);
-// Count products once, even when they have both a C/D rebuild and several R versions.
+const {freshC,freshD}=directory;
+const rebuiltCD=id=>directory.status(id).cd;
+const fieldRebuilds=id=>directory.fieldRebuilds(r3[id]);
+const rebuiltR=id=>directory.status(id).field;
+const rebuiltId=id=>directory.status(id).fresh;
+const remodelOrder=[];
 function remodelStats(){
- const keys=Object.keys(r3),ids=keys.filter(rebuiltId),field=keys.filter(rebuiltR);
- return {ids,field,cd:keys.filter(rebuiltCD).length,overlap:field.filter(rebuiltCD).length,
-  versions:field.reduce((n,id)=>n+fieldRebuilds(id).length,0),other:keys.length-ids.length};
+  const keys=CATALOG.map(m=>m.id),ids=keys.filter(rebuiltId),field=keys.filter(rebuiltR);
+  const cd=keys.filter(rebuiltCD).length, overlap=field.filter(rebuiltCD).length;
+  const products=directory.products.length, linked=directory.products.filter(p=>productModels(p).length);
+  const related=new Set(linked.flatMap(productModels)).size;
+  const cTotal=CATALOG.filter(hasC).length,review=reviewCount(),total=CATALOG.length;
+  return {ids,field,cd,overlap,versions:field.reduce((n,id)=>n+fieldRebuilds(id).length,0),
+    total,products,linked:linked.length,related,review,cTotal,other:cTotal-ids.length,
+    single:total-review,bOnly:review-cTotal,check:keys.filter(specCheck).length,
+    first:keys.filter(id=>directory.status(id).first).length};
 }
 const cTitle=c=>freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
 const dTitle=c=>freshD(c)?'재제작':'개선';
 const edition=(v,m)=>isField(v)?(fieldRow(m,v)?.label||'실사진 재제작'):v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
-const totalRemodels=591,remodelOrder=[];
 function progressMarkup(){
- const total=Object.keys(r3).length;
- if(!total)return '';
- const {ids,field,versions}=remodelStats(),n=ids.length;
- const pct=(100*n/totalRemodels).toFixed(1);
- return '<span class="rv-row-top"><span>3D 재제작 후보 공개율</span><strong>'+pct+'%</strong></span>'+
-  '<progress value="'+n+'" max="'+totalRemodels+'" aria-label="재제작 후보를 공개한 품목"></progress>'+
-  '<span>공개 '+n+' / '+totalRemodels+'개　·　남은 제품 '+(totalRemodels-n)+'개</span>'+
-  (field.length?'<br><span>실사진 재제작 '+field.length+'개 품목 포함 · '+versions+'종</span>':'');
+ const {ids,field,products,linked}=remodelStats();
+ if(!products)return '';
+ return '<span class="rv-row-top"><span>홈페이지 3D 연결　'+linked+' / '+products+'</span><strong>'+(100*linked/products).toFixed(1)+'%</strong></span>'+
+  '<progress value="'+linked+'" max="'+products+'" aria-label="3D 모델이 연결된 홈페이지 품목"></progress>'+
+  '<span class="rev-line"><span>C·D·R 재제작 '+ids.length+'개 · 실사진 '+field.length+'개 포함</span><b>상세 ›</b></span>';
 }
 function showRemodelProgress(){
- const {ids,field,cd,overlap,versions,other}=remodelStats(),n=ids.length;
- if(!remodelOrder.length)return;
+ const {ids,field,cd,overlap,versions,total,products,linked,related,review,cTotal,other,single,bOnly,check,first}=remodelStats();
+ const jump=(id,f,label,n,group='models')=>'<button type="button" id="'+id+'" class="rv-btn" data-scope-target="'+group+'" data-filter="'+f+'">'+label+' <b>'+n+'개 ›</b></button>';
  const buttons=rows=>rows.map(id=>'<button type="button" class="rv-btn" data-show-model="'+esc(id)+'">'+esc(id)+'</button>').join('');
  const recent=remodelOrder.filter(id=>rebuiltCD(id)&&!rebuiltR(id)).slice(-8).reverse();
- const fieldInfo=field.length?'<div class="rv-block"><h3>실사진 재제작 · '+field.length+'개 품목, '+versions+'종</h3>'+
-  '<p>C·D 재제작 '+cd+'개와 겹치는 '+overlap+'개를 한 번만 세고, R로 처음 포함된 '+(field.length-overlap)+'개를 더했습니다. 현장 사진의 외관을 대조한 후보로, 제품 사양은 미확정입니다.</p>'+
-  '<div class="rv-buttons" id="rv-field-products">'+buttons(field)+'</div></div>':'';
- popup('3D 재제작 진행 현황','<div class="rebuild-progress">'+progressMarkup()+'</div>'+
-  '<p>기존 595개 중 별도 작업한 4개를 제외한 '+totalRemodels+'개가 대상입니다. C·D 재제작이나 실사진 재제작 R이 공개된 품목은 버전 수와 관계없이 한 번만 셉니다. 보정이나 자세 변경만 한 품목은 제외합니다.</p>'+
-  fieldInfo+(recent.length?'<div class="rv-block"><h3>그 밖의 최근 재제작 제품</h3><div class="rv-buttons">'+buttons(recent)+'</div></div>':'')+
-  '<p>기타 비교안만 공개한 '+other+'개는 남은 제품에 포함됩니다.</p><div class="rv-buttons">'+
-  (n?'<button class="rv-btn go" id="rv-show-fresh">재제작 '+n+'개</button>':'')+
-  (field.length?'<button class="rv-btn" id="rv-show-field">실사진 재제작 '+field.length+'개</button>':'')+
-  (other?'<button class="rv-btn" id="rv-show-other">기타 비교안 '+other+'개</button>':'')+
-  '<button class="rv-btn" id="rv-show-all">비교 목록 전체 '+remodelOrder.length+'개</button><button class="rv-btn" id="rv-manage-progress">선택 관리</button></div>');
- const reset=(filter='ready')=>{revDialog.close();byId('btn-reset-filter').click();byId('rev-filter').value=filter;renderCatalog()};
- for(const [target,filter] of [['rv-show-fresh','fresh'],['rv-show-field','field'],['rv-show-other','other'],['rv-show-all','ready']]){
-  const button=byId(target);
-  if(button)button.onclick=()=>{reset(filter);if(innerWidth<=860)appEl.classList.add('mob-drawer')};
- }
+ popup('3D 모델과 홈페이지 품목',
+  '<div class="rv-block"><h3>홈페이지 품목 '+products+'개</h3><div class="rv-summary-grid">'+
+  jump('rv-linked','linked','모델 연결',linked,'products')+jump('rv-missing','missing','미연결',products-linked,'products')+'</div>'+
+  '<p>하나의 모델을 여러 품목이 공유하거나 한 품목에 여러 모델이 연결됩니다. 연결된 고유 모델 '+related+'개와 홈페이지 목록 밖 모델 '+(total-related)+'개가 뷰어에 있습니다.</p>'+
+  '<p>연결률에는 대표 사양과 참고 모델도 포함됩니다. 사진 일치율과는 별도로 집계합니다.</p>'+
+  (check?jump('rv-check','check','사양 재확인',check):'')+'</div>'+
+  '<div class="rv-block"><h3>3D 모델 '+total+'개 · 모델당 한 번만 집계</h3><div class="rv-summary-grid">'+
+  jump('rv-show-fresh','fresh','C·D·R 재제작',ids.length)+jump('rv-show-other','other','그 외 C·D 비교안',other)+
+  jump('rv-show-b','b-only','B 비교안만',bOnly)+jump('rv-show-single','single','단일 버전',single)+'</div>'+
+  '<p>두 버전 이상을 비교할 수 있는 모델은 '+review+'개입니다. B 1차 재제작 '+first+'개는 이후 C·D 상태에 따라 위 목록에 포함됩니다.</p>'+
+  '<div class="rv-summary-grid">'+jump('rv-show-all','ready','C 비교안 전체',cTotal)+jump('rv-show-review','review','비교 가능 전체',review)+'</div></div>'+
+  '<div class="rv-block"><h3>재제작한 모델 '+ids.length+'개</h3>'+
+  '<p>C·D 전면 재제작 '+cd+'개와 실사진 재제작 R '+field.length+'개 중 겹치는 '+overlap+'개는 한 번만 셉니다. 보정과 자세 변경은 제외합니다.</p>'+
+  (field.length?jump('rv-show-field','field','실사진 R '+versions+'종',field.length)+'<p>실사진 사양은 미확정이며 외관 비교용입니다.</p><div class="rv-buttons" id="rv-field-products">'+buttons(field)+'</div>':'')+
+  (recent.length?'<h3>최근 C·D 재제작</h3><div class="rv-buttons">'+buttons(recent)+'</div>':'')+
+  '</div><div class="rv-buttons"><button class="rv-btn go" id="rv-manage-progress">선택 관리</button></div>');
+ for(const b of revContent.querySelectorAll('[data-scope-target]'))b.onclick=()=>{
+   revDialog.close();resetCatalog(b.dataset.scopeTarget,b.dataset.filter);
+   if(innerWidth<=860)appEl.classList.add('mob-drawer');
+ };
  byId('rv-manage-progress').onclick=management;
  for(const a of revContent.querySelectorAll('[data-show-model]'))a.onclick=()=>{
-  const m=CATALOG.find(x=>x.id===a.dataset.showModel);if(!m)return;
+   const m=modelById.get(a.dataset.showModel);if(!m)return;
    const field=rebuiltR(m.id);
-   reset(field?'field':'fresh');appEl.classList.remove('mob-drawer');
+   revDialog.close();resetCatalog('models',field?'field':'fresh');appEl.classList.remove('mob-drawer');
    selectModel(m,field?available(m).find(isField)||null:available(m).length>1?'both':null);
  };
 }
 function management(){
  const list=pending(),count=decisions.size,clean=CATALOG.filter(removed).length;
  const counts=Object.keys(tags).map(v=>tags[v]+' '+CATALOG.filter(m=>choice(m)===v).length+'개').join('　');
- popup('선택 관리','<h3>선택 '+count+' / '+reviewCount()+'　·　미선택 '+(reviewCount()-count)+'</h3>'+
-  '<p>'+counts+'</p>'+(progressMarkup()?'<div class="rebuild-progress">'+progressMarkup()+'</div>':'')+'<div class="rv-block"><h3>비교 가능 제품 '+Object.keys(r3).length+'개</h3><p>A 기존과 B 보완을 유지합니다. C와 D는 제품별 재제작 또는 보정안입니다. R은 실사진의 외관을 다시 만든 비교안으로, 기존 등록 사양과 차이가 있습니다.</p><button class="rv-btn go" id="rv-ready">비교 목록 열기</button></div>'+
+ popup('선택 관리','<h3>비교 모델 선택 '+count+' / '+reviewCount()+'　·　미선택 '+(reviewCount()-count)+'</h3>'+
+  '<p>'+counts+'</p>'+(progressMarkup()?'<button type="button" class="rebuild-progress" id="manage-progress">'+progressMarkup()+'</button>':'')+'<div class="rv-block"><h3>비교 가능 모델 '+reviewCount()+'개</h3><p>A 기존과 비교할 수 있는 모델만 선택 대상입니다. C 비교안 '+Object.keys(r3).length+'개에는 재제작과 보정이 포함됩니다. R은 실사진의 외관을 다시 만든 비교안으로, 기존 등록 사양과 차이가 있습니다.</p><button class="rv-btn go" id="rv-ready">비교 목록 열기</button></div>'+
   '<div class="rv-block"><h3>내 선택 기록</h3><p>'+(canRemember?'이 브라우저에 자동으로 저장됩니다.':'현재 브라우저는 자동 저장을 이용할 수 없습니다.')+' 다른 기기에서는 JSON으로 백업한 뒤 불러오세요.</p>'+
   '<div class="rv-buttons"><button class="rv-btn" id="rv-backup">JSON 백업</button><button class="rv-btn" id="rv-import">불러오기</button><button class="rv-btn" id="rv-picked" '+(!count?'disabled':'')+'>선택 목록</button></div></div>'+
   '<div class="rv-block rv-alert"><h3>선택하지 않은 버전 정리</h3><p>선택이 끝난 '+list.length+'개 제품을 정리할 수 있습니다. 미선택 제품은 모두 보관합니다. 이 브라우저에서만 숨김 처리되며 서버의 원본은 유지됩니다.</p>'+
   '<div class="rv-buttons"><button class="rv-btn" id="rv-pending" '+(!list.length?'disabled':'')+'>일괄 삭제 목록 확인</button>'+
   (clean?'<button id="rv-restore" class="rv-btn">정리한 버전 복원</button>':'')+'</div></div>');
+ if(byId('manage-progress'))byId('manage-progress').onclick=showRemodelProgress;
  byId('rv-backup').onclick=saveBackup;byId('rv-import').onclick=()=>byId('rv-file').click();
- for(const [id,f] of [['rv-ready','ready'],['rv-picked','chosen']])byId(id).onclick=()=>{revDialog.close();byId('btn-reset-filter').click();byId('rev-filter').value=f;renderCatalog();if(innerWidth<=860)appEl.classList.add('mob-drawer')};
+ for(const [id,f] of [['rv-ready','review'],['rv-picked','chosen']])byId(id).onclick=()=>{revDialog.close();resetCatalog('models',f);if(innerWidth<=860)appEl.classList.add('mob-drawer')};
  byId('rv-pending').onclick=inspectDeletes;
  if(byId('rv-restore'))byId('rv-restore').onclick=()=>{for(const obj of decisions.values())obj.hidden=[];byId('rev-filter').value='all';changed('정리한 버전을 복원했습니다. 선택은 유지됩니다.',true)}
 }
@@ -974,7 +1040,7 @@ byId('rv-file').onchange=async e=>{
  }catch{popup('불러오기 실패','<p>제품 번호와 선택값을 확인할 수 없습니다. 오라테크 비교 뷰어의 JSON 백업을 사용하세요. 기존 기록은 유지됩니다.</p>')}
 };
 byId('rev-manager').onclick=management;
-byId('rev-filter').onchange=renderCatalog;byId('rev-first').onchange=renderCatalog;
+
 function pairOptions(m){
  const pairs=[['old','enhanced'],['rebuilt','enhanced'],['new','enhanced'],['old','rebuilt'],['new','rebuilt'],['old','new']];
  const all=versionList(m);
@@ -1229,7 +1295,7 @@ async function switchVersion(view,fresh=false){
     pair=opts.find(p=>p[0]==='old'&&isField(p[1]))||pair;
    }
    if(isField(view)||view==='drawing')pair=opts.find(p=>p[1]===view)||opts.find(p=>p.includes(view))||pair;
-   if(fresh&&view==='both'&&startQuery.get('compare')==='1'&&m.id===initialFieldId){
+   if(fresh&&view==='both'&&startQuery.get('compare')==='1'&&m.id===initialFieldId()){
     const requested=startQuery.get('pair');
     pair=opts.find(p=>p.join('/')===requested)||pair;
    }
@@ -1370,54 +1436,134 @@ function applyWireframe() {
   });
 }
 
-function inFam(it, fam) {
-  if (fam === "all") return true;
-  if (fam === "전동윈치" && it.family === "수동제품") return true;
-  if (fam === "호이스트기타") return it.family === "체인호이스트" || it.family === "호이스트·리프트";
-  return it.family === fam;
-}
 
-const basePhotoScores={"SYP-500SS":68.85,"TS-20":73.11,"PCW-3000":null,"HANDCAR-PU":73.87,"DA-2S":82.41,"PS13RM":74.58,"CM-270H1":75.2,"RT-16C":75.4,"OM-E07":75.08,"OM-24":79.42,"PS18T":78.24,"PT-20D":82.63,"SLS-10":55.49,"JHE-35D":68.91,"DLM-500KG":65.89,"STD-80":61.13,"FP-0412":63.64,"GTWY12-1000":72.39,"BS-50D":62.68,"JH-LV100":64.54,"JHE-50":69.17,"TG-50":62.66,"DSS-0.5S":74.1,"ESL-10":66.99,"JPT-1000":67.98,"AWP12-1000":76.46,"CB050":71.45,"TFD-15S":69.49,"AMWP11.5-8100":70.37,"PS15RM":70.06,"LOWHEAD-R1-2.8T":70.9,"OM-G06":76.86,"KDW-2-2.8T":71.87,"JHP-150":68.57,"SLS-10E":69.73,"CA-400":70.81,"JHP-500D":71.15,"ETF-50D":71.92,"KD-2-15T":70.39,"VV-1012":73.28,"SGW-600":71.31,"PA-300A":72.94,"WNH-025-WNT":74.98,"HT-1000":71.99,"PA-500A":76.15,"RT-15SP":74.69,"ETF-30":73.49,"DF-2.5FC":74.24,"SYP-500":74.28,"PSE15C":77.35,"PSE20C":77.35,"RT-16LI":76.78,"OM-E08":79.06,"CME-1020M":75.08,"HTF-U10":74.34,"LB008":74.64,"EPT-20RC":78.21,"ECL-1016M":76.25,"PSE06NCB":77.23,"PS16T":78.54,"OM-G04":81.93,"T-30Q":88.32,"OVS-010":89.69,"EPSN-R1":85.96,"SL-180":87.57,"SYC-1016W":62.59,"SHK-1":73.44,"TF-30S":68.35,"PDJ-10":65.55,"GG-600AC":67.82,"ML-1":67.38,"SYG-1016":67.88,"H-1":70.75,"OM-G07":79.24,"ED10S":67.88,"DF-2.0L":70.87,"DA-5W":52.07,"SMT-S1000":73.21,"DA-2W":43.78,"DA-2.8W":46.12,"DL-250KG":65.59,"OM-14":77.34,"DSHUM-3W":74.99,"GM23":68.41,"SYC-1":70.54,"PRO-15N":73.88,"DS-DG-2T":81.07,"SYG-Y":71.58,"HSE-150B":72.66,"HS-120":73.33,"SB-1000":70.69,"SYG-1030W":73.04,"HP-12R":75.66,"SYC-2":72.45,"DSTFN-1S":76.15,"HLT-15":73.06,"EPS-0412":78.09,"SPN-1016":74.86,"C21-1":75.2,"SYG-1525":74.18,"SYC-1016":74.13,"SYG-1016BS":74.41,"AS018":76.58,"SYF-4120":73.65,"NVT-2500":82.45,"CUPID-RC":74.78,"HC-HO-8":75.47,"SEF-2":77.39,"KT-10":72.84,"JH-1.0HL":75.35,"HC-ISO-6":76.88,"SYC-1025W":75.48,"KIO-80":76.61,"ES-550":80.07,"KG20-3":75.26,"HSE-150A":75.13,"DU500SH":83.07,"JHP-350D":76.99,"EX0150-L":75.97,"HS-476F":77.33,"FC-1008":77.51,"SHB-0.23":78.32,"BHW-1800":80.29,"PS-0412":77.13,"PS12T":79.2,"HD-80A":77.31,"SN-1000H":76.95,"CSMT-4P-1S":77.16,"SYLT-10-080130S":79.07,"DSHM-3W":79.83,"SML-S2000":79.01,"JCPT3025":78.14,"HC-UH2-4":79.19,"SPN-1516":76.39,"PWS-1225S":78.24,"PL3.8":75.88,"OM-22":85.0,"AC300-L":76.9,"EPTK-15":78.08,"DU-903KS":80.53,"JH-2.0LP":77.73,"AVANT-300":78.92,"EPTK-25":79.69,"GT-1":78.02,"LGA-20":77.98,"OM-06":81.24,"SK-250":77.62,"MAIN-R1-10-3T":80.94,"1XFE6":76.51,"RTT-12":82.0,"DA-2.5S":77.61,"MX1":79.16,"KIO-500":77.39,"DL-050":77.15,"SGW-600T":78.98,"JH-2.0ACZ":77.85,"KD-2-2T":80.27,"PS15CB":81.27,"DU-300A":81.67,"CBT-15":80.84,"VC0.5":78.04,"PRO-20N":80.94,"PS-CDDK-W":79.19,"RT-250":78.51,"CS-2P-1S":78.93,"MW-230":78.17,"PSE-06BCB":78.85,"KDSL-2M-5T":82.27,"KT-300":80.1,"YA-80":79.06,"AVANT-150":79.86,"DZ-050":78.21,"SYG-1025W":79.32,"SPN-1016W":80.12,"PS-1529FFL":79.14,"EDGE-20N":81.55,"OM-30":88.04,"HKC-0.5":87.8,"APT15":78.89,"CBD-15JM":79.42,"EPTK-25RA":82.96,"EPT20-15ET2H":83.45,"CWG-30565":84.06,"FU-10000":85.32,"HDGD-500C":83.09,"SB-4000":77.85,"EPTK-30L-35L":81.8,"EDGE-15N":80.22,"JDYC-1516":79.87,"DYT2-2.7":80.27,"OM-20":83.09,"RT20PRO":80.36,"OM-04":85.64,"SR-250":79.17,"ST-200C-2":79.56,"ALC-20-18":79.09,"OPH-01E":81.87,"HTF-G10":82.09,"OM-G01":79.4,"ATOM-15QB":80.38,"SPT-15L":81.1,"SW-181":81.01,"NS-250W":79.75,"SYC-1025":80.53,"CP-500T":80.81,"K-300":83.3,"QDD-10L":82.16,"TWS-200I":83.31,"LTH-1S":80.34,"FU-1050B":83.18,"OM-29":84.9,"GC-300":78.99,"VF150_AUT":83.43,"SMO-S1000-SP":80.91,"AV-260":80.02,"OM-28":81.83,"OM-E06":87.22,"NS-250A":80.2,"KT-1000":83.22,"KT-1000T":83.22,"GA-250":81.68,"OM-10":83.16,"CP-500":81.44,"DU-1000K":81.55,"OM-E04":86.97,"FY-230":81.98,"JH-2.0LT":80.93,"PS12CB":83.22,"SUSPENSION-H":82.33,"AVANT-200":81.63,"OPX-15":81.05,"DU-500":81.3,"TG-250":80.96,"KT-450M":82.04,"LX1.5":81.56,"JH-2500":81.4,"CWL-200LG":86.09,"LTCP-20":80.77,"JCPT1008HD":80.38,"KT-200":82.15,"DS-NDF-1.5T":80.04,"CK-500":80.59,"BX100":81.36,"KW-250-2":80.98,"ST1-GCT":84.24,"1CS-LT":83.57,"KD-1-1T":82.91,"KIO-230":80.1,"KIO-300":80.1,"OM-G08":84.69,"T-30N":88.27,"ATOM-20Q2B":81.36,"NS-300M":81.45,"PTE-15C":81.78,"GXR-300":83.8,"DR-3000":85.98,"ACSW-20L":82.18,"T-E10LI":83.2,"DF-2.5SL":85.98,"PT-27R":83.38,"HC-KERB":81.33,"JH-2.0TWO":82.43,"DOUBLERAIL-R1-2.8T":82.57,"AT-200":80.35,"SCT-1000-IV":83.21,"SEF-1":82.35,"CREEP-R1-2.8T":84.85,"HC-HU-4":86.51,"OM-17":83.05,"OM-26":82.21,"PS16CB":83.97,"PSE15L":81.4,"EDYC-ZDYC":83.83,"PS18CB":83.77,"HC-3500":84.25,"TY-100":81.82,"PAT300A-12M":82.87,"DRH-200":86.79,"SEF-4120":82.62,"SY-2.5L":82.42,"RT-15ST2":83.78,"GXR-200":85.04,"EDGE12NSL":83.57,"SMO-S1000":82.56,"EDGE12BSL":83.45,"KT-500M":84.85,"CWG-10077":85.63,"PAM-250":87.49,"LX-150":83.33,"EPT-20Q":86.0,"VL0.75":83.54,"PW-305":85.77,"ESE-20":82.96,"KLFD-024":82.69,"HC-HSU6-100":87.52,"KT-500":84.98,"KT-500T":84.98,"CWG-30075":84.04,"LM-500":85.19,"JH-SPM-1016":83.45,"FY-250":83.81,"DS-DSSM-2W":87.17,"PU-5003B":86.08,"SY-2.0LP":83.49,"OM-16":87.52,"EX0200-C":82.94,"SPN-1016A":83.44,"MONORAIL-R1-5T":83.2,"OM-02":87.84,"OM-E01":87.18,"PSE10L":82.93,"OWW-3000-02":88.33,"HC-USUS-3":94.56,"FJ-CB-10T":86.53,"DB-0.5S":87.8,"DB-1S":87.8,"EPT-15Q":84.56,"DX15":83.55,"GTD-1200":87.82,"HIW-1000":84.03,"DU-902K":84.67,"FU-5000":88.0,"TOMY-250":84.25,"SRP-20L":85.51,"JH-1200":86.67,"NVT-15000":86.36,"DS-DSTM-1S":89.14,"T-60N":89.19,"PU-200B":85.04,"PU-250B":85.04,"CBD-SERIES":88.38,"FU-2000":88.32,"PU-300B":85.12,"OM-G10":86.86,"RT-15Q-6000":86.06,"PU-3003B":85.49,"DU-2000K":84.95,"HC-IS6-100":87.07,"SCO-1000-EV":84.96,"RKHX-22000YD":87.99,"OM-15":87.73,"DU-800":84.91,"DV-6000S":87.06,"RKEX-10000SG":88.3,"PRS-200":89.23,"EPT-15W":85.74,"1CHMT":85.44,"AH-01":86.59,"OM-E03":90.81,"OM-03":88.84,"ECL-1016":87.31,"CRH-0710":84.08,"SYT1-10-082130M":84.75,"OM-E02":88.64,"GXR-301":88.11,"ECLK-W":86.27,"DB-1.9W":89.03,"DB-2W":89.03,"PU-500B":85.91,"AC0100-C":84.89,"FU-1060":88.69,"OM-G05":89.09,"BM40LL":86.3,"OM-G09":87.2,"PPK-200":88.2,"GG-200B":87.6,"HC-HS6-100":88.36,"EDGE12N":87.0,"BH-020":89.37,"OPL-25N":89.38,"AC1-GCT":89.49,"SEF-4150":86.31,"EC-3M-1T":86.04,"OM-19":87.42,"AC20R700":85.93,"PPE-200":88.64,"OM-05":87.17,"PT-20H":89.01,"DF-20L":86.23,"OM-18":89.77,"FJ-48":85.66,"JH-GT1":88.75,"OM-21":88.98,"OWW-5000-02":90.53,"OWW-1000-02":89.04,"OM-08":89.91,"DB-7.5W":90.27,"TC-300":85.85,"RT-20G":87.53,"CWG-30151":87.5,"RKEX-12500F":90.32,"SWB-130S":87.73,"PW-210":88.2,"X-200":91.38,"RBW-2500":88.39,"SH-903":88.94,"OPH12K-6000":87.37,"DB-5W":90.71,"JH-2.0SR":86.83,"ELF-10A-2448":88.06,"CWG-30375":90.81,"CWG-10151":88.36,"NVH-15000":89.44,"DB-10W":90.61,"PS20N":89.14,"DB-10S":90.67,"ELF-10A-4848":88.56,"BISON-20":89.33,"CB-3":89.64,"OM-27":88.59,"RT16PRO":87.88,"DB-1.5S":90.96,"DS-NDM-1.5T":87.1,"RKED-12500F":92.35,"BC-3":89.15,"DL600A":88.64,"EDGE12B":88.06,"OWW-1000-01":91.2,"RKEP-3500U":90.39,"DB-2.5S":91.09,"OM-E05":92.57,"SB-600S":89.05,"RHW-1200":88.82,"DB-1.9S":91.11,"DB-2S":91.11,"RKHP-22000YD":89.6,"DB-2.8W":91.56,"DB-3W":91.56,"ECLK-HD":90.51,"WALRUS-16.5":89.79,"SY-KPT-2":91.16,"OWW-2000-01":91.12,"TX-1000T":91.6,"NT-250":90.01,"EX1-GCT":90.72,"SCO-D250":88.68,"HLC1HE":89.72,"ECLK-SERIES":88.39,"VG-1":87.95,"SK-2.5L":88.08,"LT-1S":91.15,"DS-DST-1S":91.38,"OM-13":90.54,"PT-20L":89.72,"TC-600":88.28,"DA-1S":91.33,"CWG-30750":91.41,"OM-12":91.63,"VF-150":91.27,"DS-DW-15":88.2,"HP-1000":88.61,"SWB-130":89.9,"DA-0.5S":91.51,"RKHN-16000YD":91.4,"FU-1100":92.09,"PS05F-1300":90.76,"DS-DSM-3W":91.11,"DA-1.9W":91.74,"HC-STRI3":92.65,"TC-600K":88.96,"EDYC-1530":90.27,"CED-500S-10M":90.42,"OM-09":91.32,"HLC1H":90.41,"PP300":93.0,"HV-20000":91.87,"SF-2200":91.28,"OM-01":91.88,"FB-1200":91.15,"DU-700":89.59,"YAK-7":92.94,"HC-SPACE-14":92.5,"PS12L":91.6,"PS12N":91.59,"HV-12":90.55,"MINI-RC":90.55,"JHW-500":91.63,"PS20L":91.69,"PT-20I":90.94,"RKHX-13500YD":92.27,"SY-JPT-2":93.5,"HLC1HERF":91.16,"OWW-5000-01":93.33,"CY-500S":91.41,"JCPT0807AC":90.35,"HW-1200SR":91.75,"HLC2S":92.18,"DA-20W":93.13,"OWW-3000-01":93.47,"X-142":92.95,"HW-1200":91.95,"CP-300":92.3,"NS-250M":92.66,"RKEN-18500U":93.05,"RKHD-11000YD":92.72,"RKHD-13500YD":92.81,"HV-8":92.15,"HC-UH4-4":92.58,"TY-230":93.8,"HC-H-4":92.5,"CEP-1000":92.54,"PS16N":92.53,"HC-I-4":92.9,"PT-20N":92.6,"MHC-5RS":93.53,"PS16L":93.16,"SVC1HERF":93.61,"JCPT1008AC":91.51,"DA-3W":94.42,"DSA-1S":91.38,"DA-15W":93.97,"DS-EXDSN-1T":93.42,"TY-80":95.44,"DS-DSN":93.46,"H-2500":92.42,"CP-250":93.33,"SVC1H":92.73,"CWG-31500":93.35,"DA-10W":94.58,"DA-10S":94.55,"HC-RL4":93.69,"DA-1.5S":94.73,"DA-7.5W":94.54,"CWG-34000":94.05,"DA-1.9S":94.78,"HC-HSU-3":94.13,"HC-HS-4":94.34,"CTA-6":93.85,"SM-1.6":92.67,"HC-IS-4":94.6,"HC-U1-100":94.94,"YAK-5":95.37,"LT-1.9W":94.85,"LT-2W":94.85,"HC-TRL4":94.6,"PULLEY-STD":95.23,"HC-LF19":95.67,"JH-PT1":95.53,"PULLEY-HBEAM":95.68,"DLB1200A":94.57,"CT-8":94.99,"LT-0.5S":95.83,"HC-NR4-TR4":95.91,"JCPT1012AC":94.75,"DS-EXDP-1T":95.53,"MC-4R":95.5,"JCPT1212AC":94.97,"CF-6":96.03,"SVC1E":95.82,"JCPT1412AC":95.91,"BEAM-ROLLER-100":97.12,"HC-N4TRI":97.09,"HC-R4-H4":97.75,"HC-N4RHR":97.58,"DLB1500A":97.01,"D1-0.8T":97.0,"SVC1HE":97.18,"HC-UUR-4":97.48,"HC-4RHR":98.14,"PULLEY-CH":98.25,"HC-4TRI":98.53,"DS-DSDHM-1.5S":null,"DS-DSDHA-1.5S":null,"CP-200":null,"PCW-5000":null,"PCW-5000HS":null,"PCW-4500":null,"PCW-4000":null,"PCW-3000LI":null,"PCH-1000":null,"APW-6000":null,"BHW-2600":null,"DL3500B":null,"CQE-12R":null,"ES12-12CS":null,"PCA-1274":null,"DHC-1600":null,"EWH-100U":null,"RKEX-5000U":null,"RKEX-6000U":null,"RKEXC-10000F":null,"PCA-1290":null,"RBW-1200F":null,"GR2D1":null,"YII-25":null,"PML-600":null,"MT-1":null,"SED-3016":null,"T-E10":null,"TC-1000":null,"JCPT0607DCS":50.6,"SW-181-JH":87.6,"PCA-1213M":85.32,"PCA-1215M":57.56,"FU-300B":92.62,"GG-200AC":97.31,"JH-EDGE12B":92.68,"JH-PPK-200":83.58,"JH-EDGE-15N":70.37,"JH-EDGE12N":93.65,"DU_SERIES":84.98,"HP-1000-SY":89.61,"GC-300-SY196":90.39,"SN-1000H-SY":90.21,"JH-PS13RM":78.1,"SEF-4120-SY46":75.31,"DU-300":86.73,"SY-CK":86.56,"STD-80-SY":90.36,"PML-300":89.02,"PML-1000":91.96,"PML-2000":85.58,"GXR-202":90.37,"HW-2600SR":94.22,"TIL-S15":90.24,"TIL-S30":null,"GG-200AC-W":39.23,"HIW-1000S":88.0,"HIW-3000-JH":86.21,"NVT-10000":77.94,"SYC-2016":82.43,"SYC-1025-04":85.44,"1000_2000":85.53,"3000_4000":85.03,"SB-MANUAL":85.23,"YT-180":73.85,"YT-360":74.44,"YT-500":73.24,"AT-80":74.6,"AT-280":85.38,"CS-2P":91.08,"CSMT-4P":52.06,"JH-PT-20H":82.5,"JH-PPK-200-1439":76.12,"JH-PT-20H-1390":76.17,"KW-250":80.81,"JH-PS12CB":83.04,"JH-PT-20L":81.4,"SKY":76.46,"ORA-245":77.92,"HLC-H":62.37,"DLB-2000":89.93,"JH-20R":73.71,"PARTS02":90.42,"PARTS03":87.89,"ECL-CDD-W":66.2,"LX-075":82.07,"LX-300":79.94,"PULLEY-WIRE":94.41,"PARTS01":91.88,"VF-80":89.89,"PARTS04":67.29,"DYT-D":75.72,"DZ":64.19,"VF-155":86.03,"CP-HOOK":85.14,"MAX-CB":73.11,"SR-SERIES":null,"SRF-SERIES":null,"SY-SDX":85.89,"PCH-2000":85.19,"MINICRANE":65.29,"SY_SERIES":66.33,"PARTS06":77.83,"SY-SHK":61.48,"KIO-160":74.94,"KIO-200":73.76,"GANTRY":null,"JIB":null,"OH_DOUBLE":null,"OH_SINGLE":null,"SUSPENSION-CR":null,"SY-SHB":76.17,"DV-9000":85.2,"PARTS05":96.92,"DU-901A":76.65,"BX":42.04,"STAGE-CONSOL":95.66,"GM23-SY":85.08,"STAGE-ACC":86.76,"FU-1060S":88.79,"CHAIN_TIEDOWN":76.13,"REMOTE":69.88,"DV-15000":82.27,"VICE_CABLE":81.62,"STAGE-MOTOR":86.69,"TRIPOD":85.21,"CP-900T":null,"FU-3000":89.05,"DSA-5W":86.3,"YII-15":67.68,"YII-50":44.23,"FU-500B":92.7,"DU-250":86.36,"DSS-2W":81.52,"YA-160":85.17};
+const basePhotoScores={"SYP-500SS":68.85,"TS-20":73.11,"PCW-3000":null,"HANDCAR-PU":73.87,"DA-2S":82.41,"PS13RM":74.58,"CM-270H1":75.2,"RT-16C":75.4,"OM-E07":75.08,"OM-24":79.42,"PS18T":78.24,"PT-20D":82.63,"SLS-10":55.49,"JHE-35D":68.91,"DLM-500KG":65.89,"STD-80":61.13,"FP-0412":63.64,"GTWY12-1000":72.39,"BS-50D":62.68,"JH-LV100":64.54,"JHE-50":69.17,"TG-50":62.66,"DSS-0.5S":74.1,"ESL-10":66.99,"JPT-1000":67.98,"AWP12-1000":76.46,"CB050":71.45,"TFD-15S":69.49,"AMWP11.5-8100":70.37,"PS15RM":70.06,"LOWHEAD-R1-2.8T":70.9,"OM-G06":76.86,"KDW-2-2.8T":71.87,"JHP-150":68.57,"SLS-10E":69.73,"CA-400":70.81,"JHP-500D":71.15,"ETF-50D":71.92,"KD-2-15T":70.39,"VV-1012":73.28,"SGW-600":71.31,"PA-300A":72.94,"WNH-025-WNT":74.98,"HT-1000":71.99,"PA-500A":76.15,"RT-15SP":74.69,"ETF-30":73.49,"DF-2.5FC":74.24,"SYP-500":74.28,"PSE15C":77.35,"PSE20C":77.35,"RT-16LI":76.78,"OM-E08":79.06,"CME-1020M":75.08,"HTF-U10":74.34,"LB008":74.64,"EPT-20RC":78.21,"ECL-1016M":76.25,"PSE06NCB":77.23,"PS16T":78.54,"OM-G04":81.93,"T-30Q":88.32,"OVS-010":89.69,"EPSN-R1":85.96,"SL-180":87.57,"SYC-1016W":62.59,"SHK-1":73.44,"TF-30S":68.35,"PDJ-10":65.55,"GG-600AC":67.82,"ML-1":67.38,"SYG-1016":67.88,"H-1":70.75,"OM-G07":79.24,"ED10S":67.88,"DF-2.0L":70.87,"DA-5W":52.07,"SMT-S1000":73.21,"DA-2W":43.78,"DA-2.8W":46.12,"DL-250KG":65.59,"OM-14":77.34,"DSHUM-3W":74.99,"GM23":68.41,"SYC-1":70.54,"PRO-15N":73.88,"DS-DG-2T":81.07,"SYG-Y":71.58,"HSE-150B":72.66,"HS-120":73.33,"SB-1000":70.69,"SYG-1030W":73.04,"HP-12R":75.66,"SYC-2":72.45,"DSTFN-1S":76.15,"HLT-15":73.06,"EPS-0412":78.09,"SPN-1016":74.86,"C21-1":75.2,"SYG-1525":74.18,"SYC-1016":74.13,"SYG-1016BS":74.41,"AS018":76.58,"SYF-4120":73.65,"NVT-2500":82.45,"CUPID-RC":74.78,"HC-HO-8":75.47,"SEF-2":77.39,"KT-10":72.84,"JH-1.0HL":75.35,"HC-ISO-6":76.88,"SYC-1025W":75.48,"KIO-80":76.61,"ES-550":80.07,"KG20-3":75.26,"HSE-150A":75.13,"DU500SH":83.07,"JHP-350D":76.99,"EX0150-L":75.97,"HS-476F":77.33,"FC-1008":77.51,"SHB-0.23":78.32,"BHW-1800":80.29,"PS-0412":77.13,"PS12T":79.2,"HD-80A":77.31,"SN-1000H":76.95,"CSMT-4P-1S":77.16,"SYLT-10-080130S":79.07,"DSHM-3W":79.83,"SML-S2000":79.01,"JCPT3025":78.14,"HC-UH2-4":79.19,"SPN-1516":76.39,"PWS-1225S":78.24,"PL3.8":75.88,"OM-22":85.0,"AC300-L":76.9,"EPTK-15":78.08,"DU-903KS":80.53,"JH-2.0LP":77.73,"AVANT-300":78.92,"EPTK-25":79.69,"GT-1":78.02,"LGA-20":77.98,"OM-06":81.24,"SK-250":77.62,"MAIN-R1-10-3T":80.94,"1XFE6":76.51,"RTT-12":82.0,"DA-2.5S":77.61,"MX1":79.16,"KIO-500":77.39,"DL-050":77.15,"SGW-600T":78.98,"JH-2.0ACZ":77.85,"KD-2-2T":80.27,"PS15CB":81.27,"DU-300A":81.67,"CBT-15":80.84,"VC0.5":78.04,"PRO-20N":80.94,"PS-CDDK-W":79.19,"RT-250":78.51,"CS-2P-1S":78.93,"MW-230":78.17,"PSE-06BCB":78.85,"KDSL-2M-5T":82.27,"KT-300":80.1,"YA-80":79.06,"AVANT-150":79.86,"DZ-050":78.21,"SYG-1025W":79.32,"SPN-1016W":80.12,"PS-1529FFL":79.14,"EDGE-20N":81.55,"OM-30":88.04,"HKC-0.5":87.8,"APT15":78.89,"CBD-15JM":79.42,"EPTK-25RA":82.96,"EPT20-15ET2H":83.45,"CWG-30565":84.06,"FU-10000":85.32,"HDGD-500C":83.09,"SB-4000":77.85,"EPTK-30L-35L":81.8,"EDGE-15N":80.22,"JDYC-1516":79.87,"DYT2-2.7":80.27,"OM-20":83.09,"RT20PRO":80.36,"OM-04":85.64,"SR-250":79.17,"ST-200C-2":79.56,"ALC-20-18":79.09,"OPH-01E":81.87,"HTF-G10":82.09,"OM-G01":79.4,"ATOM-15QB":80.38,"SPT-15L":81.1,"SW-181":81.01,"NS-250W":79.75,"SYC-1025":80.53,"CP-500T":80.81,"K-300":83.3,"QDD-10L":82.16,"TWS-200I":83.31,"LTH-1S":80.34,"FU-1050B":83.18,"OM-29":84.9,"GC-300":78.99,"VF150_AUT":83.43,"SMO-S1000-SP":80.91,"AV-260":80.02,"OM-28":81.83,"OM-E06":87.22,"NS-250A":80.2,"KT-1000":83.22,"KT-1000T":83.22,"GA-250":81.68,"OM-10":83.16,"CP-500":81.44,"DU-1000K":81.55,"OM-E04":86.97,"FY-230":81.98,"JH-2.0LT":80.93,"PS12CB":83.22,"SUSPENSION-H":82.33,"AVANT-200":81.63,"OPX-15":81.05,"DU-500":81.3,"TG-250":80.96,"KT-450M":82.04,"LX1.5":81.56,"JH-2500":81.4,"CWL-200LG":86.09,"LTCP-20":80.77,"JCPT1008HD":80.38,"KT-200":82.15,"DS-NDF-1.5T":80.04,"CK-500":80.59,"BX100":81.36,"KW-250-2":80.98,"ST1-GCT":84.24,"1CS-LT":83.57,"KD-1-1T":82.91,"KIO-230":80.1,"KIO-300":80.1,"OM-G08":84.69,"T-30N":88.27,"ATOM-20Q2B":81.36,"NS-300M":81.45,"PTE-15C":81.78,"GXR-300":83.8,"DR-3000":85.98,"ACSW-20L":82.18,"T-E10LI":83.2,"DF-2.5SL":85.98,"PT-27R":83.38,"HC-KERB":81.33,"JH-2.0TWO":82.43,"DOUBLERAIL-R1-2.8T":82.57,"AT-200":80.35,"SCT-1000-IV":83.21,"SEF-1":82.35,"CREEP-R1-2.8T":84.85,"HC-HU-4":86.51,"OM-17":83.05,"OM-26":82.21,"PS16CB":83.97,"PSE15L":81.4,"EDYC-ZDYC":83.83,"PS18CB":83.77,"HC-3500":84.25,"TY-100":81.82,"PAT300A-12M":82.87,"DRH-200":86.79,"SEF-4120":82.62,"SY-2.5L":82.42,"RT-15ST2":83.78,"GXR-200":85.04,"EDGE12NSL":83.57,"SMO-S1000":82.56,"EDGE12BSL":83.45,"KT-500M":84.85,"CWG-10077":85.63,"PAM-250":87.49,"LX-150":83.33,"EPT-20Q":86.0,"VL0.75":83.54,"PW-305":85.77,"ESE-20":82.96,"KLFD-024":82.69,"HC-HSU6-100":87.52,"KT-500":84.98,"KT-500T":84.98,"CWG-30075":84.04,"LM-500":85.19,"JH-SPM-1016":83.45,"FY-250":83.81,"DS-DSSM-2W":87.17,"PU-5003B":86.08,"SY-2.0LP":83.49,"OM-16":87.52,"EX0200-C":82.94,"SPN-1016A":83.44,"MONORAIL-R1-5T":83.2,"OM-02":87.84,"OM-E01":87.18,"PSE10L":82.93,"OWW-3000-02":88.33,"HC-USUS-3":94.56,"FJ-CB-10T":86.53,"DB-0.5S":87.8,"DB-1S":87.8,"EPT-15Q":84.56,"DX15":83.55,"GTD-1200":87.82,"HIW-1000":84.03,"DU-902K":84.67,"FU-5000":88.0,"TOMY-250":84.25,"SRP-20L":85.51,"JH-1200":86.67,"NVT-15000":86.36,"DS-DSTM-1S":89.14,"T-60N":89.19,"PU-200B":85.04,"PU-250B":85.04,"CBD-SERIES":88.38,"FU-2000":88.32,"PU-300B":85.12,"OM-G10":86.86,"RT-15Q-6000":86.06,"PU-3003B":85.49,"DU-2000K":84.95,"HC-IS6-100":87.07,"SCO-1000-EV":84.96,"RKHX-22000YD":87.99,"OM-15":87.73,"DU-800":84.91,"DV-6000S":87.06,"RKEX-10000SG":88.3,"PRS-200":89.23,"EPT-15W":85.74,"1CHMT":85.44,"AH-01":86.59,"OM-E03":90.81,"OM-03":88.84,"ECL-1016":87.31,"CRH-0710":84.08,"SYT1-10-082130M":84.75,"OM-E02":88.64,"GXR-301":88.11,"ECLK-W":86.27,"DB-1.9W":89.03,"DB-2W":89.03,"PU-500B":85.91,"AC0100-C":84.89,"FU-1060":88.69,"OM-G05":89.09,"BM40LL":86.3,"OM-G09":87.2,"PPK-200":88.2,"GG-200B":87.6,"HC-HS6-100":88.36,"EDGE12N":87.0,"BH-020":89.37,"OPL-25N":89.38,"AC1-GCT":89.49,"SEF-4150":86.31,"EC-3M-1T":86.04,"OM-19":87.42,"AC20R700":85.93,"PPE-200":88.64,"OM-05":87.17,"PT-20H":89.01,"DF-20L":86.23,"OM-18":89.77,"FJ-48":85.66,"JH-GT1":88.75,"OM-21":88.98,"OWW-5000-02":90.53,"OWW-1000-02":89.04,"OM-08":89.91,"DB-7.5W":90.27,"TC-300":85.85,"RT-20G":87.53,"CWG-30151":87.5,"RKEX-12500F":90.32,"SWB-130S":87.73,"PW-210":88.2,"X-200":91.38,"RBW-2500":88.39,"SH-903":88.94,"OPH12K-6000":87.37,"DB-5W":90.71,"JH-2.0SR":86.83,"ELF-10A-2448":88.06,"CWG-30375":90.81,"CWG-10151":88.36,"NVH-15000":89.44,"DB-10W":90.61,"PS20N":89.14,"DB-10S":90.67,"ELF-10A-4848":88.56,"BISON-20":89.33,"CB-3":89.64,"OM-27":88.59,"RT16PRO":87.88,"DB-1.5S":90.96,"DS-NDM-1.5T":87.1,"RKED-12500F":92.35,"BC-3":89.15,"DL600A":88.64,"EDGE12B":88.06,"OWW-1000-01":91.2,"RKEP-3500U":90.39,"DB-2.5S":91.09,"OM-E05":92.57,"SB-600S":89.05,"RHW-1200":88.82,"DB-1.9S":91.11,"DB-2S":91.11,"RKHP-22000YD":89.6,"DB-2.8W":91.56,"DB-3W":91.56,"ECLK-HD":90.51,"WALRUS-16.5":89.79,"SY-KPT-2":91.16,"OWW-2000-01":91.12,"TX-1000T":91.6,"NT-250":90.01,"EX1-GCT":90.72,"SCO-D250":88.68,"HLC1HE":89.72,"ECLK-SERIES":88.39,"VG-1":87.95,"SK-2.5L":88.08,"LT-1S":91.15,"DS-DST-1S":91.38,"OM-13":90.54,"PT-20L":89.72,"TC-600":88.28,"DA-1S":91.33,"CWG-30750":91.41,"OM-12":91.63,"VF-150":91.27,"DS-DW-15":88.2,"HP-1000":88.61,"SWB-130":89.9,"DA-0.5S":91.51,"RKHN-16000YD":91.4,"FU-1100":92.09,"PS05F-1300":90.76,"DS-DSM-3W":91.11,"DA-1.9W":91.74,"HC-STRI3":92.65,"TC-600K":88.96,"EDYC-1530":90.27,"CED-500S-10M":90.42,"OM-09":91.32,"HLC1H":90.41,"PP300":93.0,"HV-20000":91.87,"SF-2200":91.28,"OM-01":91.88,"FB-1200":91.15,"DU-700":89.59,"YAK-7":92.94,"HC-SPACE-14":92.5,"PS12L":91.6,"PS12N":91.59,"HV-12":90.55,"MINI-RC":90.55,"JHW-500":91.63,"PS20L":91.69,"PT-20I":90.94,"RKHX-13500YD":92.27,"SY-JPT-2":93.5,"HLC1HERF":91.16,"OWW-5000-01":93.33,"CY-500S":91.41,"JCPT0807AC":90.35,"HW-1200SR":91.75,"HLC2S":92.18,"DA-20W":93.13,"OWW-3000-01":93.47,"X-142":92.95,"HW-1200":91.95,"CP-300":92.3,"NS-250M":92.66,"RKEN-18500U":93.05,"RKHD-11000YD":92.72,"RKHD-13500YD":92.81,"HV-8":92.15,"HC-UH4-4":92.58,"TY-230":93.8,"HC-H-4":92.5,"CEP-1000":92.54,"PS16N":92.53,"HC-I-4":92.9,"PT-20N":92.6,"MHC-5RS":93.53,"PS16L":93.16,"SVC1HERF":93.61,"JCPT1008AC":91.51,"DA-3W":94.42,"DSA-1S":91.38,"DA-15W":93.97,"DS-EXDSN-1T":93.42,"TY-80":95.44,"DS-DSN":93.46,"H-2500":92.42,"CP-250":93.33,"SVC1H":92.73,"CWG-31500":93.35,"DA-10W":94.58,"DA-10S":94.55,"HC-RL4":93.69,"DA-1.5S":94.73,"DA-7.5W":94.54,"CWG-34000":94.05,"DA-1.9S":94.78,"HC-HSU-3":94.13,"HC-HS-4":94.34,"CTA-6":93.85,"SM-1.6":92.67,"HC-IS-4":94.6,"HC-U1-100":94.94,"YAK-5":95.37,"LT-1.9W":94.85,"LT-2W":94.85,"HC-TRL4":94.6,"PULLEY-STD":95.23,"HC-LF19":95.67,"JH-PT1":95.53,"PULLEY-HBEAM":95.68,"DLB1200A":94.57,"CT-8":94.99,"LT-0.5S":95.83,"HC-NR4-TR4":95.91,"JCPT1012AC":94.75,"DS-EXDP-1T":95.53,"MC-4R":95.5,"JCPT1212AC":94.97,"CF-6":96.03,"SVC1E":95.82,"JCPT1412AC":95.91,"BEAM-ROLLER-100":97.12,"HC-N4TRI":97.09,"HC-R4-H4":97.75,"HC-N4RHR":97.58,"DLB1500A":97.01,"D1-0.8T":97.0,"SVC1HE":97.18,"HC-UUR-4":97.48,"HC-4RHR":98.14,"PULLEY-CH":98.25,"HC-4TRI":98.53,"DS-DSDHM-1.5S":null,"DS-DSDHA-1.5S":null,"CP-200":null,"PCW-5000":null,"PCW-5000HS":null,"PCW-4500":null,"PCW-4000":null,"PCW-3000LI":null,"PCH-1000":null,"APW-6000":null,"BHW-2600":null,"DL3500B":null,"CQE-12R":null,"ES12-12CS":null,"PCA-1274":null,"DHC-1600":null,"EWH-100U":null,"RKEX-5000U":null,"RKEX-6000U":null,"RKEXC-10000F":null,"PCA-1290":null,"RBW-1200F":null,"GR2D1":null,"YII-25":null,"PML-600":null,"MT-1":null,"SED-3016":null,"T-E10":null,"TC-1000":null,"JCPT0607DCS":50.6,"SW-181-JH":87.6,"PCA-1213M":85.32,"PCA-1215M":57.56,"FU-300B":92.62,"GG-200AC":97.31,"JH-EDGE12B":92.68,"JH-PPK-200":83.58,"JH-EDGE-15N":70.37,"JH-EDGE12N":93.65,"DU_SERIES":84.98,"HP-1000-SY":89.61,"GC-300-SY196":90.39,"SN-1000H-SY":90.21,"JH-PS13RM":78.1,"SEF-4120-SY46":75.31,"DU-300":86.73,"SY-CK":86.56,"STD-80-SY":90.36,"PML-300":89.02,"PML-1000":91.96,"PML-2000":85.58,"GXR-202":90.37,"HW-2600SR":94.22,"TIL-S15":90.24,"TIL-S30":null,"GG-200AC-W":39.23,"HIW-1000S":88.0,"HIW-3000-JH":86.21,"NVT-10000":77.94,"SYC-2016":82.43,"SYC-1025-04":85.44,"1000_2000":85.53,"3000_4000":85.03,"SB-MANUAL":85.23,"YT-180":73.85,"YT-360":74.44,"YT-500":73.24,"AT-80":74.6,"AT-280":85.38,"CS-2P":91.08,"CSMT-4P":52.06,"JH-PT-20H":82.5,"JH-PPK-200-1439":76.12,"JH-PT-20H-1390":76.17,"KW-250":80.81,"JH-PS12CB":83.04,"JH-PT-20L":81.4,"SKY":76.46,"ORA-245":77.92,"HLC-H":62.37,"DLB-2000":89.93,"JH-20R":73.71,"PARTS02":90.42,"PARTS03":87.89,"ECL-CDD-W":66.2,"LX-075":82.07,"LX-300":79.94,"PULLEY-WIRE":94.41,"PARTS01":91.88,"VF-80":89.89,"PARTS04":67.29,"DYT-D":75.72,"DZ":64.19,"VF-155":86.03,"CP-HOOK":85.14,"MAX-CB":73.11,"SR-SERIES":null,"SRF-SERIES":null,"SY-SDX":85.89,"PCH-2000":85.19,"MINICRANE":65.29,"SY_SERIES":66.33,"PARTS06":77.83,"SY-SHK":61.48,"KIO-160":74.94,"KIO-200":73.76,"GANTRY":null,"JIB":null,"OH_DOUBLE":null,"OH_SINGLE":null,"SUSPENSION-CR":null,"SY-SHB":76.17,"DV-9000":85.2,"PARTS05":96.92,"DU-901A":76.65,"BX":42.04,"STAGE-CONSOL":95.66,"GM23-SY":85.08,"STAGE-ACC":86.76,"FU-1060S":88.79,"CHAIN_TIEDOWN":76.13,"REMOTE":69.88,"DV-15000":82.27,"VICE_CABLE":81.62,"STAGE-MOTOR":86.69,"TRIPOD":85.21,"CP-900T":null,"FU-3000":89.05,"DSA-5W":86.3,"YII-15":67.68,"YII-50":44.23,"FU-500B":92.7,"DU-250":86.36,"DSS-2W":81.52,"YA-160":85.17,"FJ-PT-1T":null,"CRT-2510":59.76,"OM-07":97.27,"SL-450":77.17,"HD-1000":67.34};
+function scoreFor(id) {
+  const c=r3[id];
+  return c?.drawing?.iou??c?.enhanced?.iou??c?.iou??basePhotoScores[id]??null;
+}
 function photoBadge(it){
- if(!Object.hasOwn(basePhotoScores,it.id))return '';
- const c=r3[it.id],n=c?.drawing?.iou??c?.enhanced?.iou??c?.iou??basePhotoScores[it.id];
- const ref=['DA-2W','DA-2.8W','DA-5W','JCPT0607DCS'].includes(it.id)&&!c;
+ const n=scoreFor(it.id);
+ const ref=['DA-2W','DA-2.8W','DA-5W','JCPT0607DCS'].includes(it.id)&&!hasC(it);
  const label=n==null?'미측정':(ref?'참고 ':'일치율 ')+Number(n).toFixed(2)+'%';
  return '<span class="wf-badge" style="background:#edf5f6;color:#184c50">'+label+'</span>';
 }
-function renderCatalog() {
-  const q = document.getElementById("search-box").value.trim().toLowerCase();
-  const list = document.getElementById("catalog-list");
-  document.getElementById("cnt-all").textContent = CATALOG.length;
-  document.getElementById("cnt-eng").textContent = CATALOG.filter(x => inFam(x, "엔진윈치")).length;
-  document.getElementById("cnt-winch").textContent = CATALOG.filter(x => inFam(x, "전동윈치")).length;
-  document.getElementById("cnt-hoist").textContent = CATALOG.filter(x => inFam(x, "호이스트기타")).length;
-  const agyN = CATALOG.filter(x => x.source !== "GPT" && x.source !== "Claude").length;
-  const claudeN = CATALOG.filter(x => x.source === "Claude").length;
-  const gptN = CATALOG.filter(x => x.source === "GPT").length;
-  const sumEl = document.getElementById("src-summary");
-  if (sumEl) sumEl.textContent = `AGY ${agyN}종 · GPT ${gptN}종 · Claude ${claudeN}종`;
-  const state=byId('rev-filter').value;
-  const filtered = CATALOG.filter(it => {
-    if(state==='field'&&!fieldRows(it).length)return false;
-    if(state==='fresh'&&!rebuiltId(it.id)||state==='other'&&(!hasC(it)||rebuiltId(it.id)))return false;
-    if((state==='ready'&&!hasC(it))||(state==='has-d'&&!hasD(it)))return false;
-    if(state==='chosen'&&!choice(it)||state==='empty'&&(it.singleEdition||choice(it))||state==='removed'&&!removed(it)||['new','old','rebuilt','enhanced','drawing'].includes(state)&&state!==choice(it))return false;
-    if (!inFam(it, activeFam)) return false;
-    if (!q) return true;
-    return (it.name + " " + it.subtitle + " " + it.brand + " " + (it.source || "AGY") + " " + (it.keywords || "") + (productNamesById.get(it.id) || "") + (fieldRows(it).length?" 실사진 재제작 "+fieldRows(it).map(r=>r.summary+" "+r.label).join(" "):"")).toLowerCase().includes(q);
+function modelMatches(m,state){
+ const id=m.id, c=choice(m);
+ switch(state){
+  case 'all':return true;
+  case 'field':return rebuiltR(id);
+  case 'fresh':return rebuiltId(id);
+  case 'other':return hasC(m)&&!rebuiltId(id);
+  case 'ready':return hasC(m);
+  case 'has-d':return hasD(m);
+  case 'review':return hasReview(m);
+  case 'single':return !hasReview(m);
+  case 'b-only':return hasReview(m)&&!hasC(m);
+  case 'first':return !!versionData[id]?.full;
+  case 'check':return !!specCheck(id);
+  case 'low':return scoreFor(id)!=null&&scoreFor(id)<=90;
+  case 'na':return scoreFor(id)==null;
+  case 'chosen':return !!c;
+  case 'empty':return hasReview(m)&&!c;
+  case 'photos':return isField(c);
+  case 'removed':return removed(m);
+  default:return c===state;
+ }
+}
+function productMatches(p,state){
+ const ids=productModels(p);
+ switch(state){
+  case 'linked':return ids.length>0;
+  case 'missing':return !ids.length;
+  case 'multi':return ids.length>1;
+  case 'check':return ids.some(specCheck);
+  default:return true;
+ }
+}
+function setupFilters(){
+ for(const [list,items,match] of [['rev-filter',CATALOG,modelMatches],['product-filter',directory.products,productMatches]]){
+   for(const option of byId(list).options){
+     if(list==='rev-filter'&&option.value!=='all'&&!option.id)continue;
+     const n=items.filter(m=>match(m,option.value)).length;
+     option.textContent=option.textContent+' ('+n+')';
+   }
+ }
+ document.querySelector('.wf-families').innerHTML=[['all','전체'],...directory.groups].map(([key,label])=>
+   '<button type="button" class="wf-family" data-fam="'+esc(key)+'" aria-pressed="false">'+esc(label)+'<span class="wf-num" '+(key==='all'?'id="cnt-all"':'')+'></span></button>').join('');
+}
+function setScope(next){
+ scope=next;
+ const web=scope==='products';
+ for(const b of document.querySelectorAll('[data-scope]'))b.setAttribute('aria-pressed',String(b.dataset.scope===scope));
+ byId('rev-filter').hidden=web;byId('product-filter').hidden=!web;
+ byId('sort-priority').hidden=web;byId('src-summary').hidden=web;
+ document.querySelector('.wf-roadmap').hidden=web;
+ byId('search-box').placeholder=web?'홈페이지 품목 코드·품명·연결 모델 검색':'품목 코드·모델명·규격·브랜드 검색';
+ const rows=web?directory.products:CATALOG.map(m=>categoryFor(m.id));
+ for(const b of document.querySelectorAll('.wf-family')){
+   b.querySelector('.wf-num').textContent=b.dataset.fam==='all'?rows.length:rows.filter(t=>t.main===b.dataset.fam).length;
+ }
+ setFamily('all');
+}
+function setFamily(key){
+ activeFam=key;activeSub='all';
+ for(const b of document.querySelectorAll('.wf-family'))b.setAttribute('aria-pressed',String(b.dataset.fam===key));
+ const select=byId('subcategory');
+ select.replaceChildren(new Option('세부 분류 전체','all'));
+ const rows=scope==='products'?directory.products:CATALOG.map(m=>categoryFor(m.id));
+ for(const [main,label] of directory.groups){
+   if(key!=='all'&&main!==key)continue;
+   const subCounts=new Map();
+   for(const item of rows)if(item.main===main)subCounts.set(item.sub,(subCounts.get(item.sub)||0)+1);
+   const group=document.createElement('optgroup');group.label=label;
+   for(const [sub,n] of [...subCounts].sort(([a],[b])=>a.localeCompare(b,'ko')))group.append(new Option(sub+' ('+n+')',main+'|'+sub));
+   if(group.childElementCount)select.append(group);
+ }
+}
+function resetCatalog(next='models',state='all'){
+ byId('search-box').value='';byId('rev-filter').value='all';byId('product-filter').value='all';
+ setScope(next);
+ byId(next==='products'?'product-filter':'rev-filter').value=state;
+ renderCatalog(true);
+}
+function productCard(p){
+ const models=productModels(p).map(id=>modelById.get(id));
+ const warn=models.map(m=>specCheck(m.id)).find(Boolean);
+ const markup=models.map(m=>'<button type="button" class="web-link" data-id="'+esc(m.id)+'" aria-current="'+(currentModel?.id===m.id)+'">'+
+   '<img loading="lazy" alt="" src="'+esc(m.thumb)+'"><span><b>'+esc(m.id)+'</b>'+esc(m.name===m.id?'3D 보기':m.name)+'</span>›</button>').join('');
+ return '<li class="web-product" data-code="'+esc(p.code)+'"><span class="product-code">'+esc(pathFor(p))+'</span>'+
+  '<strong>'+esc(p.code)+'</strong><span>'+esc(p.title)+'</span>'+
+  (warn?'<span class="web-warning">사양 재확인 · '+esc(warn)+'</span>':'')+
+  (markup?'<div class="web-links">'+markup+'</div>':'<span class="web-missing">3D 미연결</span>')+'</li>';
+}
+function renderCatalog(resetScroll=false) {
+  const web=scope==='products',list=byId('catalog-list'),q=byId('search-box').value.trim().toLowerCase();
+  const rows=web?directory.products:CATALOG;
+  const state=byId(web?'product-filter':'rev-filter').value;
+  const filtered=rows.filter(it=>{
+    const a=web?it:categoryFor(it.id);
+    if(activeFam!=='all'&&activeFam!==a.main)return false;
+    if(activeSub!=='all'&&activeSub!==a.main+'|'+a.sub)return false;
+    if(web?!productMatches(it,state):!modelMatches(it,state))return false;
+    return !q||(web?productTerms.get(it.code):modelTerms.get(it.id)).includes(q);
   });
-  if(byId('rev-first').checked) filtered.sort((a,b)=>Number(!!choice(b))-Number(!!choice(a)));
-  revRows=filtered;
-  document.getElementById("summary-txt").textContent = `검색 결과 ${filtered.length}개 / 전체 ${CATALOG.length}개`;
+  if(!web&&byId('rev-first').checked)filtered.sort((a,b)=>Number(!!choice(b))-Number(!!choice(a)));
+  revRows=web?[...new Set(filtered.flatMap(productModels))].map(id=>modelById.get(id)):filtered;
+  byId('summary-txt').textContent=(web?'품목 ':'모델 ')+filtered.length+' / '+rows.length+'개';
+  if(resetScroll===true)list.parentElement.scrollTop=0;
+  if(web&&filtered.length){list.innerHTML=filtered.map(productCard).join('');return}
   list.innerHTML = filtered.length ? filtered.map(it => `
     <li>
       <button type="button" class="wf-card" data-id="${esc(it.id)}" aria-current="${currentModel && currentModel.id === it.id}">
         <span class="wf-thumb"><img src="${esc(it.thumb)}" alt="${esc(it.name)}" loading="lazy"></span>
         <span style="min-width:0;display:block">
+          <span class="wf-path">${esc(pathFor(categoryFor(it.id)))}</span>
           <span class="wf-model" style="display:block">${esc(it.name)}</span>
-          <span class="wf-sub" style="display:block">${esc(it.subtitle)}</span>
+          <span class="wf-sub" style="display:block">${esc(specCheck(it.id)?it.id+' · 참고 모델':it.subtitle)}</span>
           <span class="wf-badges">${photoBadge(it)}
+            ${specCheck(it.id)?'<span class="wf-badge needs-check">사양 재확인</span>':''}
+            ${!hasReview(it)?'<span class="wf-badge">단일 버전</span>':!hasC(it)?'<span class="wf-badge">B 보완</span>':''}
             ${hasC(it)?'<span class="wf-badge rebuilt">C '+cTitle(r3[it.id])+(hasD(it)?' · D '+dTitle(r3[it.id]):'')+(r3[it.id]?.drawing?' · D2 도면 보정':'')+'</span>':''}
             ${fieldRows(it).length?'<span class="wf-badge field">실사진 재제작 '+fieldRows(it).length+'종</span>':''}
             ${choice(it)?'<span class="wf-badge rv-chosen">'+tags[choice(it)]+' '+edition(choice(it),it)+' 우선</span>':''}
@@ -1430,13 +1576,6 @@ function renderCatalog() {
       </button>
     </li>`).join("") : `<li style="padding:26px 14px;text-align:center;color:#5c6c6a;font-size:.85rem">조건에 맞는 모델이 없습니다.</li>`;
 
-  list.querySelectorAll(".wf-card").forEach(btn => btn.addEventListener("click", () => {
-    const target = CATALOG.find(x => x.id === btn.dataset.id);
-    if (target) {
-      selectModel(target);
-      appEl.classList.remove("mob-drawer");
-    }
-  }));
 }
 
 function renderComparisons(m) {
@@ -1655,6 +1794,12 @@ function selectModel(m,initial=null) {
   if(hasC(m))for(const el of byId('tab-cad').querySelectorAll('h2'))el.textContent='A 기존 · '+el.textContent.replace(/^A 기존 · /,'');
   renderSpecs(m);
   renderAudit(m);
+  const caution=specCheck(m.id);
+  byId('model-warning').hidden=!caution;
+  byId('model-warning').textContent=caution?'사양 재확인 · '+caution:'';
+  if(caution)for(const id of ['spec-wrap','audit-wrap']){
+    byId(id).insertAdjacentHTML('afterbegin','<p class="web-warning"><strong>사양 재확인</strong> · '+esc(caution)+' 기존 모델의 수치는 외관 비교용입니다.</p>');
+  }
   if (m.singleEdition) {
     const cards=byId('audit-wrap').querySelectorAll('.card');
     cards[0].querySelector('h2').textContent='모델 제작 및 확인 내역';
@@ -1673,16 +1818,24 @@ function selectModel(m,initial=null) {
 
 // Existing tabs continue to use the original reference materials.
 // Wire UI
-document.querySelectorAll(".wf-family").forEach(b => b.addEventListener("click", () => {
-  activeFam = b.dataset.fam;
-  document.querySelectorAll(".wf-family").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-  renderCatalog();
-}));
-document.getElementById("search-box").addEventListener("input", renderCatalog);
-document.getElementById("btn-reset-filter").addEventListener("click", () => {
-  activeFam = "all"; document.getElementById("search-box").value = ""; byId("rev-filter").value="all";
-  document.querySelectorAll(".wf-family").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.fam === "all")));
-  renderCatalog();
+byId('catalog-scope').addEventListener('click',event=>{
+ const b=event.target.closest('[data-scope]');
+ if(!b||scope===b.dataset.scope)return;
+ byId('rev-filter').value=byId('product-filter').value='all';
+ setScope(b.dataset.scope);renderCatalog(true);
+});
+document.querySelector('.wf-families').addEventListener('click',event=>{
+ const b=event.target.closest('[data-fam]');if(!b)return;
+ setFamily(b.dataset.fam);renderCatalog(true);
+});
+byId('subcategory').onchange=e=>{activeSub=e.target.value;renderCatalog(true)};
+byId('product-filter').onchange=byId('rev-filter').onchange=byId('rev-first').onchange=()=>renderCatalog(true);
+byId('search-box').oninput=()=>renderCatalog(true);
+byId('btn-reset-filter').onclick=()=>resetCatalog(scope);
+byId('catalog-list').addEventListener('click',event=>{
+ const btn=event.target.closest('button[data-id]');
+ const target=modelById.get(btn?.dataset.id);if(!target)return;
+ selectModel(target);appEl.classList.remove('mob-drawer');
 });
 document.getElementById("cmp-range").addEventListener("input", () => { if (currentModel) renderComparisons(currentModel); });
 
@@ -1758,7 +1911,6 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
     CATALOG = data.models || [];
     window.__catalogCount = CATALOG.length;
     if (!CATALOG.length) return;
-    readDecisions();
     try{
       const response=await fetch('./versions-r2/manifest.json?v=20261227r2',{cache:'no-cache'});
       if(response.ok)versionData=await response.json();
@@ -1774,25 +1926,27 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
        r3[m.id]=data[m.id];attachRebuild(m);
       }
     }catch{notifyRev('재제작 목록 연결 실패 · 기존 두 버전을 표시합니다.')}
-    if(Object.keys(r3).length){const btn=byId('rebuild-progress');btn.innerHTML=progressMarkup();btn.hidden=false;btn.onclick=showRemodelProgress}
-    const totalC=Object.keys(r3).length, rebuiltCount=remodelStats().ids.length;
-    byId('filter-c').textContent='전체 비교안 ('+totalC+')';
-    byId('filter-fresh').textContent='전체 재제작 ('+rebuiltCount+')';
-    byId('filter-other').textContent='기타 비교안만 ('+(totalC-rebuiltCount)+')';
-    const dCount=CATALOG.filter(hasD).length;
-    byId('filter-d').hidden=!dCount;
-    byId('filter-d').textContent='D 후보 보기 ('+dCount+')';
-    const fieldCount=CATALOG.filter(m=>fieldRows(m).length).length;
-    byId('filter-field').hidden=!fieldCount;
-    byId('filter-field').textContent='실사진 재제작 ('+fieldCount+')';
+    directory.update(versionData,r3);
+    indexCatalog();
+    readDecisions();
+    setupFilters();
+    if(!window.OratechIndex){
+      byId('catalog-scope').hidden=true;document.querySelector('.wf-families').hidden=true;byId('subcategory').hidden=true;
+      for(const id of ['filter-fresh','filter-other','filter-check'])byId(id).hidden=true;
+      notifyRev('분류 정보를 읽지 못했습니다. 새로고침해 주세요.');
+    }
+    const btn=byId('rebuild-progress');
+    btn.innerHTML=progressMarkup();btn.hidden=!btn.innerHTML;btn.onclick=showRemodelProgress;
     const group=startQuery.get('group');
-    const subset=group==='field'&&fieldCount?'field':group==='fresh'||group==='other'?group:showBuilt?'ready':'all';
-    if(subset!=='all')byId('rev-filter').value=subset;
-    if(['fresh','other','field'].includes(subset))renderCatalog();
-    const hashId = decodeURIComponent((location.hash || "").replace(/^#/, ""));
-    const init = CATALOG.find(x => x.id === linkedProductId(hashId)) || (subset==='field'?revRows[0]:subset==='fresh'||subset==='other'?revRows.find(filteredChoice)||revRows[0]:showBuilt?CATALOG.find(hasC):CATALOG.find(filteredChoice)) || CATALOG[0];
+    const initialScope=startQuery.get('scope')==='products'&&directory.products.length?'products':'models';
+    const options=byId(initialScope==='products'?'product-filter':'rev-filter').options;
+    const subset=group&&Array.from(options).some(o=>o.value===group)?group:showBuilt&&initialScope==='models'?'ready':'all';
+    resetCatalog(initialScope,subset);
+    const hashId=decodeURIComponent((location.hash||'').replace(/^#/,''));
+    const init=modelById.get(linkedProductId(hashId))||revRows.find(filteredChoice)||revRows[0]||CATALOG[0];
     const initialField=startQuery.get('v');
     selectModel(init,reviewOnly&&available(init).length>1?'both':(isField(initialField)||initialField==='drawing')&&available(init).includes(initialField)?initialField:null);
+    if(innerWidth<=860&&startQuery.get('list')==='1')appEl.classList.add('mob-drawer');
     if(new URLSearchParams(location.search).get('progress')==='1')showRemodelProgress();
     window.addEventListener("hashchange", () => {
       const nextId = decodeURIComponent((location.hash || "").replace(/^#/, ""));

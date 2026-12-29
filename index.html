@@ -871,7 +871,16 @@ const originalRebuilds=new Set([
 ]);
 const freshC=c=>!!c&&(c.buildKind==='from-scratch'||originalRebuilds.has(c.sha256));
 const freshD=c=>c?.enhanced?.buildKind==='from-scratch';
-const rebuiltId=id=>freshC(r3[id])||freshD(r3[id]);
+const rebuiltCD=id=>freshC(r3[id])||freshD(r3[id]);
+const fieldRebuilds=id=>(r3[id]?.field||[]).filter(r=>r.buildKind==='field-rebuild');
+const rebuiltR=id=>fieldRebuilds(id).length>0;
+const rebuiltId=id=>rebuiltCD(id)||rebuiltR(id);
+// Count products once, even when they have both a C/D rebuild and several R versions.
+function remodelStats(){
+ const keys=Object.keys(r3),ids=keys.filter(rebuiltId),field=keys.filter(rebuiltR);
+ return {ids,field,cd:keys.filter(rebuiltCD).length,overlap:field.filter(rebuiltCD).length,
+  versions:field.reduce((n,id)=>n+fieldRebuilds(id).length,0),other:keys.length-ids.length};
+}
 const cTitle=c=>freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
 const dTitle=c=>freshD(c)?'재제작':'개선';
 const edition=(v,m)=>isField(v)?(fieldRow(m,v)?.label||'실사진 재제작'):v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
@@ -879,26 +888,40 @@ const totalRemodels=591,remodelOrder=[];
 function progressMarkup(){
  const total=Object.keys(r3).length;
  if(!total)return '';
- const n=Object.keys(r3).filter(rebuiltId).length;
+ const {ids,field,versions}=remodelStats(),n=ids.length;
  const pct=(100*n/totalRemodels).toFixed(1);
- return '<span class="rv-row-top"><span>3D 재제작 후보 공개율</span><strong>'+pct+'%</strong></span><progress value="'+n+'" max="'+totalRemodels+'" aria-label="처음부터 다시 제작한 품목"></progress><span>신규 제작 '+n+' / '+totalRemodels+'개　·　남은 제품 '+(totalRemodels-n)+'개</span>'+(total>n?'<br><span>기타 비교안만 공개한 '+(total-n)+'개는 남은 제품에 포함</span>':'');
+ return '<span class="rv-row-top"><span>3D 재제작 후보 공개율</span><strong>'+pct+'%</strong></span>'+
+  '<progress value="'+n+'" max="'+totalRemodels+'" aria-label="재제작 후보를 공개한 품목"></progress>'+
+  '<span>공개 '+n+' / '+totalRemodels+'개　·　남은 제품 '+(totalRemodels-n)+'개</span>'+
+  (field.length?'<br><span>실사진 재제작 '+field.length+'개 품목 포함 · '+versions+'종</span>':'');
 }
 function showRemodelProgress(){
- const ids=remodelOrder.filter(rebuiltId),n=ids.length,other=remodelOrder.length-n;
+ const {ids,field,cd,overlap,versions,other}=remodelStats(),n=ids.length;
  if(!remodelOrder.length)return;
- const recent=ids.slice(-8).reverse().map(id=>'<button type="button" class="rv-btn" data-show-model="'+esc(id)+'">'+esc(id)+'</button>').join('');
- popup('3D 재제작 진행 현황','<div class="rebuild-progress">'+progressMarkup()+'</div><p>기존 595개 중 별도 작업한 4개를 제외한 591개가 대상입니다. 처음부터 새로 만든 모델이 공개된 제품을 한 번씩 셉니다. 기존 모델 보정이나 자세 변경만 한 제품은 제외합니다.</p><p>공개 후에도 사진과 다른 부분을 검수하고 있습니다. 제품별 차이는 제작·검수에서 확인하세요.</p>'+
- (n?'<div class="rv-block"><h3>최근 재제작한 제품</h3><div class="rv-buttons">'+recent+'</div></div>':'')+
- '<div class="rv-buttons">'+(n?'<button class="rv-btn go" id="rv-show-fresh">재제작 '+n+'개</button>':'')+(other?'<button class="rv-btn" id="rv-show-other">기타 비교안 '+other+'개</button>':'')+'<button class="rv-btn" id="rv-show-all">비교 목록 전체 '+remodelOrder.length+'개</button><button class="rv-btn" id="rv-manage-progress">선택 관리</button></div>');
+ const buttons=rows=>rows.map(id=>'<button type="button" class="rv-btn" data-show-model="'+esc(id)+'">'+esc(id)+'</button>').join('');
+ const recent=remodelOrder.filter(id=>rebuiltCD(id)&&!rebuiltR(id)).slice(-8).reverse();
+ const fieldInfo=field.length?'<div class="rv-block"><h3>실사진 재제작 · '+field.length+'개 품목, '+versions+'종</h3>'+
+  '<p>C·D 재제작 '+cd+'개와 겹치는 '+overlap+'개를 한 번만 세고, R로 처음 포함된 '+(field.length-overlap)+'개를 더했습니다. 현장 사진의 외관을 대조한 후보로, 제품 사양은 미확정입니다.</p>'+
+  '<div class="rv-buttons" id="rv-field-products">'+buttons(field)+'</div></div>':'';
+ popup('3D 재제작 진행 현황','<div class="rebuild-progress">'+progressMarkup()+'</div>'+
+  '<p>기존 595개 중 별도 작업한 4개를 제외한 '+totalRemodels+'개가 대상입니다. C·D 재제작이나 실사진 재제작 R이 공개된 품목은 버전 수와 관계없이 한 번만 셉니다. 보정이나 자세 변경만 한 품목은 제외합니다.</p>'+
+  fieldInfo+(recent.length?'<div class="rv-block"><h3>그 밖의 최근 재제작 제품</h3><div class="rv-buttons">'+buttons(recent)+'</div></div>':'')+
+  '<p>기타 비교안만 공개한 '+other+'개는 남은 제품에 포함됩니다.</p><div class="rv-buttons">'+
+  (n?'<button class="rv-btn go" id="rv-show-fresh">재제작 '+n+'개</button>':'')+
+  (field.length?'<button class="rv-btn" id="rv-show-field">실사진 재제작 '+field.length+'개</button>':'')+
+  (other?'<button class="rv-btn" id="rv-show-other">기타 비교안 '+other+'개</button>':'')+
+  '<button class="rv-btn" id="rv-show-all">비교 목록 전체 '+remodelOrder.length+'개</button><button class="rv-btn" id="rv-manage-progress">선택 관리</button></div>');
  const reset=(filter='ready')=>{revDialog.close();byId('btn-reset-filter').click();byId('rev-filter').value=filter;renderCatalog()};
- for(const [target,filter] of [['rv-show-fresh','fresh'],['rv-show-other','other'],['rv-show-all','ready']]){
+ for(const [target,filter] of [['rv-show-fresh','fresh'],['rv-show-field','field'],['rv-show-other','other'],['rv-show-all','ready']]){
   const button=byId(target);
   if(button)button.onclick=()=>{reset(filter);if(innerWidth<=860)appEl.classList.add('mob-drawer')};
  }
  byId('rv-manage-progress').onclick=management;
  for(const a of revContent.querySelectorAll('[data-show-model]'))a.onclick=()=>{
   const m=CATALOG.find(x=>x.id===a.dataset.showModel);if(!m)return;
-  reset('fresh');appEl.classList.remove('mob-drawer');selectModel(m,available(m).length>1?'both':null);
+   const field=rebuiltR(m.id);
+   reset(field?'field':'fresh');appEl.classList.remove('mob-drawer');
+   selectModel(m,field?available(m).find(isField)||null:available(m).length>1?'both':null);
  };
 }
 function management(){
@@ -1188,6 +1211,9 @@ async function switchVersion(view,fresh=false){
  else{
    const opts=pairOptions(m);
    if(fresh||!opts.some(p=>pair.join()===p.join()))pair=opts[0]||['old','new'];
+   if(fresh&&view==='both'&&byId('rev-filter').value==='fresh'&&rebuiltR(m.id)&&!rebuiltCD(m.id)){
+    pair=opts.find(p=>p[0]==='old'&&isField(p[1]))||pair;
+   }
    if(isField(view))pair=opts.find(p=>p[1]===view)||opts.find(p=>p.includes(view))||pair;
    if(fresh&&view==='both'&&startQuery.get('compare')==='1'&&m.id===initialFieldId){
     const requested=startQuery.get('pair');
@@ -1733,9 +1759,9 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
       }
     }catch{notifyRev('재제작 목록 연결 실패 · 기존 두 버전을 표시합니다.')}
     if(Object.keys(r3).length){const btn=byId('rebuild-progress');btn.innerHTML=progressMarkup();btn.hidden=false;btn.onclick=showRemodelProgress}
-    const totalC=Object.keys(r3).length, rebuiltCount=Object.keys(r3).filter(rebuiltId).length;
+    const totalC=Object.keys(r3).length, rebuiltCount=remodelStats().ids.length;
     byId('filter-c').textContent='전체 비교안 ('+totalC+')';
-    byId('filter-fresh').textContent='신규 재제작 ('+rebuiltCount+')';
+    byId('filter-fresh').textContent='전체 재제작 ('+rebuiltCount+')';
     byId('filter-other').textContent='기타 비교안만 ('+(totalC-rebuiltCount)+')';
     const dCount=CATALOG.filter(hasD).length;
     byId('filter-d').hidden=!dCount;

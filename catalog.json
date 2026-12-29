@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 17:53:07 KST",
+  "updatedAt": "2026-12-29 18:11:46 KST",
   "note": "외관 비교 전용 카탈로그 · 설치/가공용 CAD 아님 · 2D 픽셀 비교 ≠ 3D 물리 계측",
   "models": [
     {
@@ -253554,9 +253554,9 @@
         }
       ],
       "keywords": "YT-180 미니윈치 YT-180 · YT-250 · YT-300 야마가타 야마가타 YAMAGATA 미니윈치 YT-180 YT-250 YT-300 YT180 YT250 YT300 파세오 GPT",
-      "thumb": "assets/YT-180/thumb.jpg?v=9da1c1bc",
-      "glb": "models/YT-180.glb",
-      "glbBytes": 6485608,
+      "thumb": "assets/YT-180-label2/thumb.jpg?v=c5561ab6",
+      "glb": "models/YT-180-label2.glb",
+      "glbBytes": 6494260,
       "cams": {
         "presets": [
           {
@@ -253667,15 +253667,15 @@
           "realLabel": "YT 180~300형 대표 전신",
           "agyLabel": "미니윈치 YT-180 · YT-250 · YT-300 3D",
           "ovLabel": "사진과 3D 윤곽 오차",
-          "real": "assets/YT-180/real.jpg?v=351629ac",
-          "agy": "assets/YT-180/agy.jpg?v=8c4bbf3c",
-          "ov": "assets/YT-180/ov.jpg?v=281d8546"
+          "real": "assets/YT-180-label2/real.jpg?v=351629ac",
+          "agy": "assets/YT-180-label2/agy.jpg?v=73bd57f9",
+          "ov": "assets/YT-180-label2/ov.jpg?v=281d8546"
         },
         {
           "key": "pair",
           "name": "사진과 모델",
           "sheetOnly": true,
-          "real": "assets/YT-180/pair.jpg?v=21fee50b",
+          "real": "assets/YT-180-label2/pair.jpg?v=774a86f7",
           "realLabel": "미니윈치 YT-180 · YT-250 · YT-300 · YT 180~300형 대표 전신 · 사진 윤곽 73.85% · P95 53.25 px · 평균 10.74 px"
         }
       ],
@@ -253687,10 +253687,10 @@
         "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/YT-180/cad_overlay.jpg?v=4522e1fc",
+        "overlay": "assets/YT-180-label2/cad_overlay.jpg?v=6d25e0a2",
         "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
-        "s360": "assets/YT-180/s360.jpg?v=0a9e34ea",
-        "closeup": "assets/YT-180/closeup.jpg?v=7c4cf455",
+        "s360": "assets/YT-180-label2/s360.jpg?v=e3c33c87",
+        "closeup": "assets/YT-180-label2/closeup.jpg?v=ced2f871",
         "dimRows": [
           [
             "측면 폭",
@@ -253726,7 +253726,7 @@
         "extraSheets": [
           {
             "title": "바닥 접지",
-            "src": "assets/YT-180/ground.jpg?v=ff40c921"
+            "src": "assets/YT-180-label2/ground.jpg?v=244a5671"
           }
         ]
       },
@@ -253830,6 +253830,12 @@
             "확인",
             "pass",
             "230,214 삼각형 · 82 메시 · 17 재질 · 3 텍스처"
+          ],
+          [
+            "명판",
+            "확인",
+            "pass",
+            "명판 방향과 글자를 수정했습니다. 형상 및 원본 비교 시점 동일."
           ]
         ],
         "reviews": [],
@@ -253840,7 +253846,7 @@
           "시리즈 전신 https://www.orawinch.co.kr/ora_assets/official/mini_yamagata.jpg",
           "비교 도면과 형식별 사진 https://www.orawinch.co.kr/ora_assets/details_hq/dt_7cc65cdf57d4.jpg",
           "툴스팜 시리즈표 https://www.toolsfarm.co.kr/goods/view?no=17688",
-          "GLB SHA-256 31077a343266707bb53cafac40574715e63bf470d2a75bca3c7ae416b8df962e",
+          "GLB SHA-256 69d514db688427e7577540b8540054d51e4f7ec784fd2a1b8b072b8c3dd7d77e",
           "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
         ]
       }
@@ -253865,9 +253871,9 @@
         }
       ],
       "keywords": "YT-360 미니윈치 YT-360 야마가타 야마가타 YAMAGATA 미니윈치 YT-360 YT360 파세오 GPT",
-      "thumb": "assets/YT-360/thumb.jpg?v=d284bd23",
-      "glb": "models/YT-360.glb",
-      "glbBytes": 6461636,
+      "thumb": "assets/YT-360-label2/thumb.jpg?v=7bbb7c82",
+      "glb": "models/YT-360-label2.glb",
+      "glbBytes": 6470284,
       "cams": {
         "presets": [
           {
@@ -253978,15 +253984,15 @@
           "realLabel": "YT 360·500형 상세 전신",
           "agyLabel": "미니윈치 YT-360 3D",
           "ovLabel": "사진과 3D 윤곽 오차",
-          "real": "assets/YT-360/real.jpg?v=d7045930",
-          "agy": "assets/YT-360/agy.jpg?v=66771466",
-          "ov": "assets/YT-360/ov.jpg?v=1eca2680"
+          "real": "assets/YT-360-label2/real.jpg?v=d7045930",
+          "agy": "assets/YT-360-label2/agy.jpg?v=9ed34a3a",
+          "ov": "assets/YT-360-label2/ov.jpg?v=1eca2680"
         },
         {
           "key": "pair",
           "name": "사진과 모델",
           "sheetOnly": true,
-          "real": "assets/YT-360/pair.jpg?v=838b2ff2",
+          "real": "assets/YT-360-label2/pair.jpg?v=43126507",
           "realLabel": "미니윈치 YT-360 · YT 360·500형 상세 전신 · 사진 윤곽 74.44% · P95 60.17 px · 평균 13.06 px"
         }
       ],
@@ -253998,10 +254004,10 @@
         "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/YT-360/cad_overlay.jpg?v=47c39d91",
+        "overlay": "assets/YT-360-label2/cad_overlay.jpg?v=7180c5b3",
         "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
-        "s360": "assets/YT-360/s360.jpg?v=07dada3d",
-        "closeup": "assets/YT-360/closeup.jpg?v=f507382c",
+        "s360": "assets/YT-360-label2/s360.jpg?v=48f5f86e",
+        "closeup": "assets/YT-360-label2/closeup.jpg?v=27477230",
         "dimRows": [
           [
             "측면 폭",
@@ -254037,7 +254043,7 @@
         "extraSheets": [
           {
             "title": "바닥 접지",
-            "src": "assets/YT-360/ground.jpg?v=e697603b"
+            "src": "assets/YT-360-label2/ground.jpg?v=ddd526af"
           }
         ]
       },
@@ -254129,6 +254135,12 @@
             "확인",
             "pass",
             "228,124 삼각형 · 80 메시 · 17 재질 · 3 텍스처"
+          ],
+          [
+            "명판",
+            "확인",
+            "pass",
+            "명판 방향과 글자를 수정했습니다. 형상 및 원본 비교 시점 동일."
           ]
         ],
         "reviews": [],
@@ -254137,7 +254149,7 @@
           "시리즈 전신 https://www.orawinch.co.kr/ora_assets/official/mini_yamagata.jpg",
           "비교 도면과 형식별 사진 https://www.orawinch.co.kr/ora_assets/details_hq/dt_7cc65cdf57d4.jpg",
           "툴스팜 시리즈표 https://www.toolsfarm.co.kr/goods/view?no=17688",
-          "GLB SHA-256 2f0c62a1781963fe741dcf2453fd508e3ab85b5e3c1a416593df9ba64e65cd19",
+          "GLB SHA-256 45cf54d7e9afe897422148dd3b87ff7ac13a7e71be4789028f5e51037b968175",
           "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
         ]
       }
@@ -254162,9 +254174,9 @@
         }
       ],
       "keywords": "YT-500 미니윈치 YT-500 야마가타 야마가타 YAMAGATA 미니윈치 YT-500 YT500 파세오 GPT",
-      "thumb": "assets/YT-500/thumb.jpg?v=c0bf7c38",
-      "glb": "models/YT-500.glb",
-      "glbBytes": 5371168,
+      "thumb": "assets/YT-500-label2/thumb.jpg?v=b92a3d57",
+      "glb": "models/YT-500-label2.glb",
+      "glbBytes": 5379816,
       "cams": {
         "presets": [
           {
@@ -254275,15 +254287,15 @@
           "realLabel": "YT 360·500형 상세 전신",
           "agyLabel": "미니윈치 YT-500 3D",
           "ovLabel": "사진과 3D 윤곽 오차",
-          "real": "assets/YT-500/real.jpg?v=d7045930",
-          "agy": "assets/YT-500/agy.jpg?v=00174784",
-          "ov": "assets/YT-500/ov.jpg?v=935bbad8"
+          "real": "assets/YT-500-label2/real.jpg?v=d7045930",
+          "agy": "assets/YT-500-label2/agy.jpg?v=6a65c579",
+          "ov": "assets/YT-500-label2/ov.jpg?v=935bbad8"
         },
         {
           "key": "pair",
           "name": "사진과 모델",
           "sheetOnly": true,
-          "real": "assets/YT-500/pair.jpg?v=0e6b5b3f",
+          "real": "assets/YT-500-label2/pair.jpg?v=0c79f845",
           "realLabel": "미니윈치 YT-500 · YT 360·500형 상세 전신 · 사진 윤곽 73.24% · P95 58.89 px · 평균 13.44 px"
         }
       ],
@@ -254295,10 +254307,10 @@
         "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
       ],
       "cad": {
-        "overlay": "assets/YT-500/cad_overlay.jpg?v=8e53dc8e",
+        "overlay": "assets/YT-500-label2/cad_overlay.jpg?v=bb846681",
         "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
-        "s360": "assets/YT-500/s360.jpg?v=f86a249a",
-        "closeup": "assets/YT-500/closeup.jpg?v=0acd9f5f",
+        "s360": "assets/YT-500-label2/s360.jpg?v=ed2c5b3c",
+        "closeup": "assets/YT-500-label2/closeup.jpg?v=5257bd8e",
         "dimRows": [
           [
             "측면 폭",
@@ -254334,7 +254346,7 @@
         "extraSheets": [
           {
             "title": "바닥 접지",
-            "src": "assets/YT-500/ground.jpg?v=2cf797e5"
+            "src": "assets/YT-500-label2/ground.jpg?v=9deba7cf"
           }
         ]
       },
@@ -254426,6 +254438,12 @@
             "확인",
             "pass",
             "215,500 삼각형 · 80 메시 · 17 재질 · 3 텍스처"
+          ],
+          [
+            "명판",
+            "확인",
+            "pass",
+            "명판 방향과 글자를 수정했습니다. 형상 및 원본 비교 시점 동일."
           ]
         ],
         "reviews": [],
@@ -254434,7 +254452,7 @@
           "시리즈 전신 https://www.orawinch.co.kr/ora_assets/official/mini_yamagata.jpg",
           "비교 도면과 형식별 사진 https://www.orawinch.co.kr/ora_assets/details_hq/dt_7cc65cdf57d4.jpg",
           "툴스팜 시리즈표 https://www.toolsfarm.co.kr/goods/view?no=17688",
-          "GLB SHA-256 bf8f852b9ff01fc189fe2f350720b1dd2e9a599b21fac226af42bca74fa549ed",
+          "GLB SHA-256 b1bd6fcce8e0bcc2ed6632c695bef0729815f06414ace16f393e926a2b71bc23",
           "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
         ]
       }
@@ -255695,6 +255713,2775 @@
           "쌍용리프트 제품선택·치수표 https://sylift.net/product/253",
           "오라테크 공용 사진 https://www.orawinch.co.kr/product/CSMT-4P/",
           "GLB SHA-256 588c089ac4a2ca3f59dab6838ab076420215acb734a576c7c7275beda91d925e",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "JH-PT-20H",
+      "source": "GPT",
+      "brand": "종혁산업",
+      "name": "탑승형 전동 파레트트럭 PT-20H",
+      "subtitle": "2,000 kg · 옆쪽 + 발판 고정식 · 주황색",
+      "headerMeta": "파세오 제작 · 종혁 옵션 ② · 주황색 옆쪽 + 발판 고정식 · IoU 82.50%",
+      "cadMini": "전장 2,383 mm · 포크 외폭 685 mm · 24 V 150 Ah",
+      "family": "운반·하역유압",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "JH-PT-20H 탑승형 전동 파레트트럭 PT-20H 종혁산업 PT-20H JH-PT-20H 옆쪽 + 발판 고정식 2톤 리튬 전동핸드파레트 파세오 GPT",
+      "thumb": "assets/JH-PT-20H/thumb.jpg?v=05c9e575",
+      "glb": "models/JH-PT-20H.glb",
+      "glbBytes": 3551272,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              4.923304364852684,
+              1.0117657911014974,
+              -2.359633896342726
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.191499948501587
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.0,
+              0.9786039078922795,
+              7.2632941918863025
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.191499948501587
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              6.0572973005110775,
+              1.220315922197777,
+              1.191499948501587
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.191499948501587
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -6.0572973005110775,
+              1.220315922197777,
+              1.191499948501587
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.191499948501587
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.0,
+              1.3403813862119973,
+              -4.8549925320494784
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.191499948501587
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              0.006076634545790719,
+              6.81236668394761,
+              1.2036532175931685
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.191499948501587
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.26212998867034915,
+        "maxDist": 19.06399917602539,
+        "groundY": 0
+      },
+      "hudDims": [
+        "전장 2,383 mm · 포크 외폭 685 mm · 24 V 150 Ah",
+        "표시 자세 X × Y × Z 790.0 × 1,471.5 × 2,383.0 mm",
+        "107,774 삼각형 · 268 메시 · 23 재질 · 0 텍스처",
+        "사진 윤곽 82.50%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "종혁 옵션 ② · 주황색 옆쪽 + 발판 고정식",
+          "iou": "82.50%",
+          "p95": "408.00 px",
+          "mean": "99.69 px",
+          "realLabel": "종혁 옵션 ② · 주황색 옆쪽 + 발판 고정식",
+          "agyLabel": "탑승형 전동 파레트트럭 PT-20H 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/JH-PT-20H/real.jpg?v=b846e326",
+          "agy": "assets/JH-PT-20H/agy.jpg?v=3dd7b592",
+          "ov": "assets/JH-PT-20H/ov.jpg?v=e03791e7"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/JH-PT-20H/pair.jpg?v=a1f50142",
+          "realLabel": "탑승형 전동 파레트트럭 PT-20H · 종혁 옵션 ② · 주황색 옆쪽 + 발판 고정식 · 사진 윤곽 82.50% · P95 408.00 px · 평균 99.69 px"
+        }
+      ],
+      "comparisonTitle": "탑승형 전동 파레트트럭 PT-20H · 종혁 옵션 ② · 주황색 옆쪽 + 발판 고정식 · 사진 윤곽 82.50% · P95 408.00 px · 평균 99.69 px",
+      "comparisonLead": "종혁 옵션 ② · 주황색 옆쪽 + 발판 고정식 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "주황색 측벽과 양쪽 고정 손잡이, 내벽 완충판과 뒷부분이 열린 바닥 고정 발판을 구성했습니다.",
+        "원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 93.09%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/JH-PT-20H/cad_overlay.jpg?v=d587ecde",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/JH-PT-20H/s360.jpg?v=10dcecd4",
+        "closeup": "assets/JH-PT-20H/closeup.jpg?v=45451e57",
+        "dimRows": [
+          [
+            "전장",
+            "2383",
+            "2383",
+            "mm"
+          ],
+          [
+            "차체 길이",
+            "1233",
+            "1233",
+            "mm"
+          ],
+          [
+            "전폭",
+            "790",
+            "790",
+            "mm"
+          ],
+          [
+            "포크 길이",
+            "1150",
+            "1150",
+            "mm"
+          ],
+          [
+            "포크 외폭",
+            "685",
+            "685",
+            "mm"
+          ],
+          [
+            "휠베이스",
+            "1502",
+            "1502",
+            "mm"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/JH-PT-20H/ground.jpg?v=8fdbeca4"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "탑승형 전동 파레트트럭 PT-20H 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "JH-PT-20H"
+            ],
+            [
+              "형식",
+              "PT-20H"
+            ],
+            [
+              "발판",
+              "옆쪽 + 발판 고정식"
+            ],
+            [
+              "표기 하중",
+              "2,000 kg"
+            ],
+            [
+              "하중 중심",
+              "600 mm"
+            ],
+            [
+              "배터리",
+              "리튬 인산철 24 V 150 Ah"
+            ],
+            [
+              "배터리 포함 자중",
+              "830 kg"
+            ],
+            [
+              "포크 높이",
+              "85~205 mm"
+            ],
+            [
+              "포크",
+              "60 × 180 × 1,150 mm"
+            ],
+            [
+              "포크 내폭",
+              "325 mm"
+            ],
+            [
+              "휠베이스",
+              "1,502 mm"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "790.0 × 1,471.5 × 2,383.0 mm"
+            ],
+            [
+              "자료 대조",
+              "주황색 측벽과 양쪽 고정 손잡이, 내벽 완충판과 뒷부분이 열린 바닥 고정 발판을 구성했습니다."
+            ],
+            [
+              "확인 한계",
+              "원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 93.09%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 82.50% · P95 408.00 px · 평균 99.69 px · 원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 93.09%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "주황색 측벽과 양쪽 고정 손잡이, 내벽 완충판과 뒷부분이 열린 바닥 고정 발판을 구성했습니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "틸러 위 적색 버튼과 녹색 레버, 비상 정지 버튼과 키, 포크 개구와 이중 롤러, 중앙 구동륜 및 양쪽 보조륜을 대조했습니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "107,774 삼각형 · 268 메시 · 23 재질 · 0 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "대표 사진 https://www.orawinch.co.kr/ora_assets/catalog_ext/jh_75d86119bac7.jpg",
+          "종혁 전용 전신 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/jonghyuk_handpallet_pt20hseries_d_01_02.jpg",
+          "판매 옵션 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/jonghyuk_handpallet_pt20hseries_d_03.jpg",
+          "제원표 및 치수도 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/jonghyuk_handpallet_pt20hseries_d_07.jpg",
+          "구동부와 보조 바퀴 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/noblelift_handpallet_pt20hseries_d_05_07.jpg",
+          "GLB SHA-256 ce50ec3df4bdb4e57d13958006683492d25238977a8f2b93feeb2440f9f93bab",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "JH-PPK-200-1439",
+      "source": "GPT",
+      "brand": "종혁산업",
+      "name": "탑승형 전동 파레트트럭 PPK-200",
+      "subtitle": "2,000 kg · 발판 고정식 · 청록색",
+      "headerMeta": "파세오 제작 · 종혁 옵션 ③ · 청록색 발판 고정식 · IoU 76.12%",
+      "cadMini": "전장 2,443 mm · 포크 외폭 685 mm · 24 V 150 Ah",
+      "family": "운반·하역유압",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "JH-PPK-200-1439 탑승형 전동 파레트트럭 PPK-200 종혁산업 PPK-200 JH-PPK-200-1439 발판 고정식 2톤 리튬 전동핸드파레트 파세오 GPT",
+      "thumb": "assets/JH-PPK-200-1439/thumb.jpg?v=6d327f8d",
+      "glb": "models/JH-PPK-200-1439.glb",
+      "glbBytes": 4006236,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              5.394816281759446,
+              1.7134551685375392,
+              -1.736295858012038
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.0,
+              0.984719036227097,
+              7.446172490855802
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              6.2098104987107945,
+              1.2325169780537544,
+              1.221500039100647
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -6.2098104987107945,
+              1.2325169780537544,
+              1.221500039100647
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.0,
+              1.3556055011984216,
+              -4.977233591314661
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              0.006229634625346204,
+              6.965366763503096,
+              1.2339593083513394
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.26873000860214236,
+        "maxDist": 19.54400062561035,
+        "groundY": 0
+      },
+      "hudDims": [
+        "전장 2,443 mm · 포크 외폭 685 mm · 24 V 150 Ah",
+        "표시 자세 X × Y × Z 790.0 × 1,471.5 × 2,443.0 mm",
+        "129,060 삼각형 · 286 메시 · 26 재질 · 0 텍스처",
+        "사진 윤곽 76.12%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "종혁 옵션 ③ · 청록색 발판 고정식",
+          "iou": "76.12%",
+          "p95": "403.25 px",
+          "mean": "94.93 px",
+          "realLabel": "종혁 옵션 ③ · 청록색 발판 고정식",
+          "agyLabel": "탑승형 전동 파레트트럭 PPK-200 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/JH-PPK-200-1439/real.jpg?v=37d14d7b",
+          "agy": "assets/JH-PPK-200-1439/agy.jpg?v=66d39b58",
+          "ov": "assets/JH-PPK-200-1439/ov.jpg?v=d6ab8a67"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/JH-PPK-200-1439/pair.jpg?v=e613f75f",
+          "realLabel": "탑승형 전동 파레트트럭 PPK-200 · 종혁 옵션 ③ · 청록색 발판 고정식 · 사진 윤곽 76.12% · P95 403.25 px · 평균 94.93 px"
+        }
+      ],
+      "comparisonTitle": "탑승형 전동 파레트트럭 PPK-200 · 종혁 옵션 ③ · 청록색 발판 고정식 · 사진 윤곽 76.12% · P95 403.25 px · 평균 94.93 px",
+      "comparisonLead": "종혁 옵션 ③ · 청록색 발판 고정식 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "청록색 본체에 접이식 가드 두 개를 아래로 내리고, 오목한 검은 고정 발판과 요철, 리브가 있는 긴 패드를 구성했습니다.",
+        "원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 89.24%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다. 조작대 윗면과 외판의 도장 경계에 차이가 남습니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/JH-PPK-200-1439/cad_overlay.jpg?v=8d50d7e8",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/JH-PPK-200-1439/s360.jpg?v=5b8e67c4",
+        "closeup": "assets/JH-PPK-200-1439/closeup.jpg?v=66ca12d9",
+        "dimRows": [
+          [
+            "전장",
+            "2443",
+            "2443",
+            "mm"
+          ],
+          [
+            "차체 길이",
+            "1293",
+            "1293",
+            "mm"
+          ],
+          [
+            "전폭",
+            "790",
+            "790",
+            "mm"
+          ],
+          [
+            "포크 길이",
+            "1150",
+            "1150",
+            "mm"
+          ],
+          [
+            "포크 외폭",
+            "685",
+            "685",
+            "mm"
+          ],
+          [
+            "휠베이스",
+            "1502",
+            "1502",
+            "mm"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/JH-PPK-200-1439/ground.jpg?v=8548d92e"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "탑승형 전동 파레트트럭 PPK-200 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "JH-PPK-200-1439"
+            ],
+            [
+              "형식",
+              "PPK-200"
+            ],
+            [
+              "발판",
+              "발판 고정식"
+            ],
+            [
+              "표기 하중",
+              "2,000 kg"
+            ],
+            [
+              "하중 중심",
+              "600 mm"
+            ],
+            [
+              "배터리",
+              "리튬 24 V 150 Ah"
+            ],
+            [
+              "배터리 포함 자중",
+              "750 kg"
+            ],
+            [
+              "포크 높이",
+              "85~205 mm"
+            ],
+            [
+              "포크",
+              "60 × 180 × 1,150 mm"
+            ],
+            [
+              "포크 내폭",
+              "325 mm"
+            ],
+            [
+              "휠베이스",
+              "1,502 mm"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "790.0 × 1,471.5 × 2,443.0 mm"
+            ],
+            [
+              "자료 대조",
+              "청록색 본체에 접이식 가드 두 개를 아래로 내리고, 오목한 검은 고정 발판과 요철, 리브가 있는 긴 패드를 구성했습니다."
+            ],
+            [
+              "확인 한계",
+              "원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 89.24%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다. 조작대 윗면과 외판의 도장 경계에 차이가 남습니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 76.12% · P95 403.25 px · 평균 94.93 px · 원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 89.24%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다. 조작대 윗면과 외판의 도장 경계에 차이가 남습니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "청록색 본체에 접이식 가드 두 개를 아래로 내리고, 오목한 검은 고정 발판과 요철, 리브가 있는 긴 패드를 구성했습니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "틸러 위 적색 버튼과 녹색 레버, 비상 정지 버튼과 키, 포크 개구와 이중 롤러, 중앙 구동륜 및 양쪽 보조륜을 대조했습니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "129,060 삼각형 · 286 메시 · 26 재질 · 0 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "대표 사진 https://www.orawinch.co.kr/ora_assets/catalog_ext/jh_a103397f519a.jpg",
+          "종혁 전용 전신 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/35/jonghyuk_handpallet_ppk200_d_01.jpg",
+          "판매 옵션 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/35/jonghyuk_handpallet_ppk200_d_03.jpg",
+          "제원표 및 치수도 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/35/jonghyuk_handpallet_ppk200_d_07.jpg",
+          "구동부와 보조 바퀴 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/noblelift_handpallet_pt20hseries_d_05_07.jpg",
+          "GLB SHA-256 7454500016f0cfa582d5cc37696078a75fcfdbab6f0c1d8c9f6289c1c9caf3d1",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "JH-PT-20H-1390",
+      "source": "GPT",
+      "brand": "종혁산업",
+      "name": "탑승형 전동 파레트트럭 PT-20H",
+      "subtitle": "2,000 kg · 발판 고정식 · 주황색",
+      "headerMeta": "파세오 제작 · 종혁 옵션 ③ · 주황색 발판 고정식 · IoU 76.17%",
+      "cadMini": "전장 2,443 mm · 포크 외폭 685 mm · 24 V 150 Ah",
+      "family": "운반·하역유압",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "JH-PT-20H-1390 탑승형 전동 파레트트럭 PT-20H 종혁산업 PT-20H JH-PT-20H-1390 발판 고정식 2톤 리튬 전동핸드파레트 파세오 GPT",
+      "thumb": "assets/JH-PT-20H-1390/thumb.jpg?v=baf7b485",
+      "glb": "models/JH-PT-20H-1390.glb",
+      "glbBytes": 4006224,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              5.394816281759446,
+              1.7134551685375392,
+              -1.736295858012038
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.0,
+              0.984719036227097,
+              7.446172490855802
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              6.2098104987107945,
+              1.2325169780537544,
+              1.221500039100647
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -6.2098104987107945,
+              1.2325169780537544,
+              1.221500039100647
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.0,
+              1.3556055011984216,
+              -4.977233591314661
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              0.006229634625346204,
+              6.965366763503096,
+              1.2339593083513394
+            ],
+            "t": [
+              0.0,
+              0.7357321381568909,
+              1.221500039100647
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.26873000860214236,
+        "maxDist": 19.54400062561035,
+        "groundY": 0
+      },
+      "hudDims": [
+        "전장 2,443 mm · 포크 외폭 685 mm · 24 V 150 Ah",
+        "표시 자세 X × Y × Z 790.0 × 1,471.5 × 2,443.0 mm",
+        "129,060 삼각형 · 286 메시 · 26 재질 · 0 텍스처",
+        "사진 윤곽 76.17%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "종혁 옵션 ③ · 주황색 발판 고정식",
+          "iou": "76.17%",
+          "p95": "403.42 px",
+          "mean": "94.99 px",
+          "realLabel": "종혁 옵션 ③ · 주황색 발판 고정식",
+          "agyLabel": "탑승형 전동 파레트트럭 PT-20H 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/JH-PT-20H-1390/real.jpg?v=f4b95afb",
+          "agy": "assets/JH-PT-20H-1390/agy.jpg?v=4bacfaec",
+          "ov": "assets/JH-PT-20H-1390/ov.jpg?v=79848d88"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/JH-PT-20H-1390/pair.jpg?v=4071c939",
+          "realLabel": "탑승형 전동 파레트트럭 PT-20H · 종혁 옵션 ③ · 주황색 발판 고정식 · 사진 윤곽 76.17% · P95 403.42 px · 평균 94.99 px"
+        }
+      ],
+      "comparisonTitle": "탑승형 전동 파레트트럭 PT-20H · 종혁 옵션 ③ · 주황색 발판 고정식 · 사진 윤곽 76.17% · P95 403.42 px · 평균 94.99 px",
+      "comparisonLead": "종혁 옵션 ③ · 주황색 발판 고정식 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "주황색 본체에 접이식 가드 두 개를 아래로 내리고, 오목한 검은 고정 발판과 요철, 리브가 있는 긴 패드를 구성했습니다.",
+        "원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 89.25%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다. 조작대 윗면과 외판의 도장 경계에 차이가 남습니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/JH-PT-20H-1390/cad_overlay.jpg?v=6c4ef66d",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/JH-PT-20H-1390/s360.jpg?v=4c05f604",
+        "closeup": "assets/JH-PT-20H-1390/closeup.jpg?v=b1c1f405",
+        "dimRows": [
+          [
+            "전장",
+            "2443",
+            "2443",
+            "mm"
+          ],
+          [
+            "차체 길이",
+            "1293",
+            "1293",
+            "mm"
+          ],
+          [
+            "전폭",
+            "790",
+            "790",
+            "mm"
+          ],
+          [
+            "포크 길이",
+            "1150",
+            "1150",
+            "mm"
+          ],
+          [
+            "포크 외폭",
+            "685",
+            "685",
+            "mm"
+          ],
+          [
+            "휠베이스",
+            "1502",
+            "1502",
+            "mm"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/JH-PT-20H-1390/ground.jpg?v=4a0d2ca3"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "탑승형 전동 파레트트럭 PT-20H 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "JH-PT-20H-1390"
+            ],
+            [
+              "형식",
+              "PT-20H"
+            ],
+            [
+              "발판",
+              "발판 고정식"
+            ],
+            [
+              "표기 하중",
+              "2,000 kg"
+            ],
+            [
+              "하중 중심",
+              "600 mm"
+            ],
+            [
+              "배터리",
+              "리튬 인산철 24 V 150 Ah"
+            ],
+            [
+              "배터리 포함 자중",
+              "750 kg"
+            ],
+            [
+              "포크 높이",
+              "85~205 mm"
+            ],
+            [
+              "포크",
+              "60 × 180 × 1,150 mm"
+            ],
+            [
+              "포크 내폭",
+              "325 mm"
+            ],
+            [
+              "휠베이스",
+              "1,502 mm"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "790.0 × 1,471.5 × 2,443.0 mm"
+            ],
+            [
+              "자료 대조",
+              "주황색 본체에 접이식 가드 두 개를 아래로 내리고, 오목한 검은 고정 발판과 요철, 리브가 있는 긴 패드를 구성했습니다."
+            ],
+            [
+              "확인 한계",
+              "원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 89.25%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다. 조작대 윗면과 외판의 도장 경계에 차이가 남습니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 76.17% · P95 403.42 px · 평균 94.99 px · 원본은 설명 띠와 Li 그림을 포함합니다. 외부 설명만 제외한 제품 보조 IoU는 89.25%입니다. 배터리 내부와 배선은 생략했고 손잡이, 패드와 링크는 사진 추정입니다. 도면의 1,375 mm는 조향 그립 기준으로 해석해 보호 버튼 끝은 약 1,471 mm입니다. 조작대 윗면과 외판의 도장 경계에 차이가 남습니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "주황색 본체에 접이식 가드 두 개를 아래로 내리고, 오목한 검은 고정 발판과 요철, 리브가 있는 긴 패드를 구성했습니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "틸러 위 적색 버튼과 녹색 레버, 비상 정지 버튼과 키, 포크 개구와 이중 롤러, 중앙 구동륜 및 양쪽 보조륜을 대조했습니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "129,060 삼각형 · 286 메시 · 26 재질 · 0 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "대표 사진 https://www.orawinch.co.kr/ora_assets/catalog_ext/jh_7ef370151fb2.jpg",
+          "종혁 전용 전신 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/jonghyuk_handpallet_pt20hseries_d_01_03.jpg",
+          "판매 옵션 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/jonghyuk_handpallet_pt20hseries_d_03.jpg",
+          "제원표 및 치수도 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/jonghyuk_handpallet_pt20hseries_d_07.jpg",
+          "구동부와 보조 바퀴 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/27/noblelift_handpallet_pt20hseries_d_05_07.jpg",
+          "GLB SHA-256 72c74bdeae76cdefca818ac43b0b6abbc0d5b49639645ca2aa43f5a593f39d08",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "KW-250",
+      "source": "GPT",
+      "brand": "KUMAMOTO",
+      "name": "쿠마모토 미니윈치 KW-250",
+      "subtitle": "1홀 · 250 kg · 단상 220 V · 1,300 W",
+      "headerMeta": "파세오 제작 · 노란 본체와 적색 단일 소켓 측판 · IoU 80.81%",
+      "cadMini": "Ø5 mm × 30 m · 스위치선 7 m · 전원선 4.7 m",
+      "family": "미니윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "KW-250 쿠마모토 미니윈치 KW-250 KUMAMOTO 쿠마모토 KUMAMOTO KW250 KW-250 1홀 250kg 단상 파세오 GPT",
+      "thumb": "assets/KW-250/thumb.jpg?v=00ca2d82",
+      "glb": "models/KW-250.glb",
+      "glbBytes": 10842148,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              0.887210730474482,
+              0.45771959788144334,
+              1.3892787741976744
+            ],
+            "t": [
+              -0.0019405707716941833,
+              0.3249940276145935,
+              -0.0032007284462451935
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              -0.0019405707716941833,
+              0.39123983378475047,
+              1.6529444258076778
+            ],
+            "t": [
+              -0.0019405707716941833,
+              0.3249940276145935,
+              -0.0032007284462451935
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              1.650250391240318,
+              0.4571693045755545,
+              -0.0032007284462451935
+            ],
+            "t": [
+              -0.0019405707716941833,
+              0.3249940276145935,
+              -0.0032007284462451935
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -1.6541315327837063,
+              0.4571693045755545,
+              -0.0032007284462451935
+            ],
+            "t": [
+              -0.0019405707716941833,
+              0.3249940276145935,
+              -0.0032007284462451935
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              -0.0019405707716941833,
+              0.4899184110916464,
+              -1.6524445632167741
+            ],
+            "t": [
+              -0.0019405707716941833,
+              0.3249940276145935,
+              -0.0032007284462451935
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              -0.00028310537451806984,
+              1.982459424790707,
+              0.00011420234810703353
+            ],
+            "t": [
+              -0.0019405707716941833,
+              0.3249940276145935,
+              -0.0032007284462451935
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.07149868607521057,
+        "maxDist": 5.199904441833496,
+        "groundY": 0
+      },
+      "hudDims": [
+        "Ø5 mm × 30 m · 스위치선 7 m · 전원선 4.7 m",
+        "표시 자세 X × Y × Z 188.5 × 650.0 × 175.4 mm",
+        "211,440 삼각형 · 143 메시 · 16 재질 · 7 텍스처",
+        "사진 윤곽 80.81%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "노란 본체와 적색 단일 소켓 측판",
+          "iou": "80.81%",
+          "p95": "127.88 px",
+          "mean": "25.42 px",
+          "realLabel": "노란 본체와 적색 단일 소켓 측판",
+          "agyLabel": "쿠마모토 미니윈치 KW-250 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/KW-250/real.jpg?v=710d08c7",
+          "agy": "assets/KW-250/agy.jpg?v=5e584783",
+          "ov": "assets/KW-250/ov.jpg?v=97292fbd"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/KW-250/pair.jpg?v=305888d1",
+          "realLabel": "쿠마모토 미니윈치 KW-250 · 노란 본체와 적색 단일 소켓 측판 · 사진 윤곽 80.81% · P95 127.88 px · 평균 25.42 px"
+        }
+      ],
+      "comparisonTitle": "쿠마모토 미니윈치 KW-250 · 노란 본체와 적색 단일 소켓 측판 · 사진 윤곽 80.81% · P95 127.88 px · 평균 25.42 px",
+      "comparisonLead": "노란 본체와 적색 단일 소켓 측판 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "적색 우측 덮개에 캡을 닫은 소켓 한 개와 구슬줄을 구성했습니다. KW-250-2의 분리형 두 소켓과 전원선 7 m 사양을 구분했습니다.",
+        "도면을 확인하지 못해 외곽 치수는 사진 기준 추정입니다. 닫힌 소켓 안쪽의 핀 수와 내부 결선은 미확정입니다. 설치용 파이프와 설명선이 포함된 사진에서 전체 외곽은 85%에 미달합니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/KW-250/cad_overlay.jpg?v=2f27574b",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/KW-250/s360.jpg?v=fcaecdcd",
+        "closeup": "assets/KW-250/closeup.jpg?v=c96f7b35",
+        "dimRows": [
+          [
+            "와이어 선경",
+            "5",
+            "5",
+            "mm"
+          ],
+          [
+            "측판 소켓",
+            "1",
+            "1",
+            "개"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/KW-250/ground.jpg?v=a14187bc"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "쿠마모토 미니윈치 KW-250 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "KW-250"
+            ],
+            [
+              "모델",
+              "KW-250 · 1홀"
+            ],
+            [
+              "표기 용량",
+              "250 kg"
+            ],
+            [
+              "전원",
+              "단상 220 V · 60 Hz"
+            ],
+            [
+              "모터",
+              "1,300 W"
+            ],
+            [
+              "속도",
+              "14 m/분"
+            ],
+            [
+              "자중",
+              "15 kg"
+            ],
+            [
+              "와이어",
+              "Ø5 mm × 30 m"
+            ],
+            [
+              "스위치선",
+              "7 m"
+            ],
+            [
+              "전원선",
+              "4.7 m"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "188.5 × 650.0 × 175.4 mm"
+            ],
+            [
+              "자료 대조",
+              "적색 우측 덮개에 캡을 닫은 소켓 한 개와 구슬줄을 구성했습니다. KW-250-2의 분리형 두 소켓과 전원선 7 m 사양을 구분했습니다."
+            ],
+            [
+              "확인 한계",
+              "도면을 확인하지 못해 외곽 치수는 사진 기준 추정입니다. 닫힌 소켓 안쪽의 핀 수와 내부 결선은 미확정입니다. 설치용 파이프와 설명선이 포함된 사진에서 전체 외곽은 85%에 미달합니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 80.81% · P95 127.88 px · 평균 25.42 px · 도면을 확인하지 못해 외곽 치수는 사진 기준 추정입니다. 닫힌 소켓 안쪽의 핀 수와 내부 결선은 미확정입니다. 설치용 파이프와 설명선이 포함된 사진에서 전체 외곽은 85%에 미달합니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "적색 우측 덮개에 캡을 닫은 소켓 한 개와 구슬줄을 구성했습니다. KW-250-2의 분리형 두 소켓과 전원선 7 m 사양을 구분했습니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "상부 걸이와 안전 훅, 리미트 바의 두 굽힘, 권선과 인출선, 원반 및 회전 훅을 대조했습니다. 본체에 연결되지 않은 별도 조작기는 제외했습니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "211,440 삼각형 · 143 메시 · 16 재질 · 7 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "오라 ORA-026 http://www.orawinch.co.kr/products/winch/mini/kumamoto/r01.htm",
+          "1홀 외관 https://www.orawinch.co.kr/ora_assets/details_hq/dt_4f9e94cf9dab.jpg",
+          "2홀과 분리선 https://www.orawinch.co.kr/ora_assets/details_hq/dt_911460002815.jpg",
+          "대표 공용 사진 https://www.orawinch.co.kr/ora_assets/official/mini_kumamoto.jpg",
+          "GLB SHA-256 a6902caf027a471dc246da750884990abeb2a8273efbfa9aa0e669c528c95087",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "JH-PS12CB",
+      "source": "GPT",
+      "brand": "종혁산업",
+      "name": "카운터밸런스 스태커 PS12CB-C 3000",
+      "subtitle": "보행식 · 1,200 kg · 이단 마스트",
+      "headerMeta": "파세오 제작 · 오라테크 JH-1406 종혁 승강 옵션 공용 원본 · IoU 83.04%",
+      "cadMini": "24 V 210 Ah · 전장 2,790 mm",
+      "family": "호이스트·리프트",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "JH-PS12CB 카운터밸런스 스태커 PS12CB-C 3000 종혁산업 JH-PS12CB PS12CB-C3000 종혁산업 PS12CB 전동지게차 리치 스태커 1.2톤 1200kg 210Ah JH-1406 파세오 GPT",
+      "thumb": "assets/JH-PS12CB/thumb.jpg?v=3b4c9d21",
+      "glb": "models/JH-PS12CB.glb",
+      "glbBytes": 10160676,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              -5.089267948693838,
+              1.8963406316323281,
+              -5.322649144384988
+            ],
+            "t": [
+              -0.445000022649765,
+              1.0499999523162842,
+              0.0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              -0.445000022649765,
+              1.3343525633362647,
+              7.108815275499512
+            ],
+            "t": [
+              -0.445000022649765,
+              1.0499999523162842,
+              0.0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              6.646842331038301,
+              1.6173473406113295,
+              0.0
+            ],
+            "t": [
+              -0.445000022649765,
+              1.0499999523162842,
+              0.0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -7.536842376337831,
+              1.6173473406113295,
+              0.0
+            ],
+            "t": [
+              -0.445000022649765,
+              1.0499999523162842,
+              0.0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              -0.445000022649765,
+              1.7579191667357323,
+              -7.079192144194481
+            ],
+            "t": [
+              -0.445000022649765,
+              1.0499999523162842,
+              0.0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              -0.4378855403812314,
+              8.16448222084991,
+              0.014228964537067254
+            ],
+            "t": [
+              -0.445000022649765,
+              1.0499999523162842,
+              0.0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.3069000023603439,
+        "maxDist": 22.320000171661377,
+        "groundY": 0
+      },
+      "hudDims": [
+        "24 V 210 Ah · 전장 2,790 mm",
+        "표시 자세 X × Y × Z 2,790.0 × 2,100.0 × 1,090.0 mm",
+        "277,544 삼각형 · 195 메시 · 19 재질 · 1 텍스처",
+        "사진 윤곽 83.04%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "오라테크 JH-1406 종혁 승강 옵션 공용 원본",
+          "iou": "83.04%",
+          "p95": "146.00 px",
+          "mean": "21.41 px",
+          "realLabel": "오라테크 JH-1406 종혁 승강 옵션 공용 원본",
+          "agyLabel": "카운터밸런스 스태커 PS12CB-C 3000 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/JH-PS12CB/real.jpg?v=56ebba01",
+          "agy": "assets/JH-PS12CB/agy.jpg?v=008d452d",
+          "ov": "assets/JH-PS12CB/ov.jpg?v=d0dd1a09"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/JH-PS12CB/pair.jpg?v=be37ff07",
+          "realLabel": "카운터밸런스 스태커 PS12CB-C 3000 · 오라테크 JH-1406 종혁 승강 옵션 공용 원본 · 사진 윤곽 83.04% · P95 146.00 px · 평균 21.41 px"
+        }
+      ],
+      "comparisonTitle": "카운터밸런스 스태커 PS12CB-C 3000 · 오라테크 JH-1406 종혁 승강 옵션 공용 원본 · 사진 윤곽 83.04% · P95 146.00 px · 평균 21.41 px",
+      "comparisonLead": "오라테크 JH-1406 종혁 승강 옵션 공용 원본 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "종혁 210 Ah 보행형 전장 2,790 mm입니다. 등록된 270 Ah 사양의 전장은 2,690 mm입니다.",
+        "종혁의 8개 승강 옵션은 같은 사진을 씁니다. 이중 마스트 비례에 맞춰 3,000 mm 옵션을 택했습니다. 버튼·후방 보호대와 가려진 구동부, 체인의 피치와 고정점, 도장과 스티커는 추정입니다. 원본 안내문은 전체 비교에 포함했습니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/JH-PS12CB/cad_overlay.jpg?v=bbe78baa",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/JH-PS12CB/s360.jpg?v=53c9ff3a",
+        "closeup": "assets/JH-PS12CB/closeup.jpg?v=22e738c8",
+        "dimRows": [
+          [
+            "전장",
+            "2,790",
+            "2,790",
+            "mm"
+          ],
+          [
+            "전폭",
+            "1,090",
+            "1,090",
+            "mm"
+          ],
+          [
+            "마스트 최저 높이",
+            "2,100",
+            "2,100",
+            "mm"
+          ],
+          [
+            "축간거리",
+            "1,410",
+            "1,410",
+            "mm"
+          ],
+          [
+            "포크 외폭",
+            "220~760",
+            "472",
+            "mm"
+          ],
+          [
+            "포크 상면",
+            "40~3,040",
+            "98",
+            "mm"
+          ],
+          [
+            "조작기 높이",
+            "923~1,358",
+            "1,358",
+            "mm"
+          ],
+          [
+            "전륜 지름",
+            "230",
+            "230",
+            "mm"
+          ],
+          [
+            "구동륜 지름",
+            "230",
+            "230",
+            "mm"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/JH-PS12CB/ground.jpg?v=4821b6cd"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "카운터밸런스 스태커 PS12CB-C 3000 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "JH-PS12CB"
+            ],
+            [
+              "표기 모델",
+              "PS12CB-C 3000"
+            ],
+            [
+              "표기 용량",
+              "1,200 kg"
+            ],
+            [
+              "표기 자중",
+              "1,850 kg"
+            ],
+            [
+              "배터리",
+              "납산 24 V 210 Ah"
+            ],
+            [
+              "구동·상승",
+              "1.6 / 2.2 kW"
+            ],
+            [
+              "승강 높이",
+              "3,000 mm"
+            ],
+            [
+              "포크 상면",
+              "40~3,040 mm"
+            ],
+            [
+              "포크 규격",
+              "35 × 100 × 950 mm"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "2,790.0 × 2,100.0 × 1,090.0 mm"
+            ],
+            [
+              "자료 대조",
+              "종혁 210 Ah 보행형 전장 2,790 mm입니다. 등록된 270 Ah 사양의 전장은 2,690 mm입니다."
+            ],
+            [
+              "확인 한계",
+              "종혁의 8개 승강 옵션은 같은 사진을 씁니다. 이중 마스트 비례에 맞춰 3,000 mm 옵션을 택했습니다. 버튼·후방 보호대와 가려진 구동부, 체인의 피치와 고정점, 도장과 스티커는 추정입니다. 원본 안내문은 전체 비교에 포함했습니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 83.04% · P95 146.00 px · 평균 21.41 px · 종혁의 8개 승강 옵션은 같은 사진을 씁니다. 이중 마스트 비례에 맞춰 3,000 mm 옵션을 택했습니다. 버튼·후방 보호대와 가려진 구동부, 체인의 피치와 고정점, 도장과 스티커는 추정입니다. 원본 안내문은 전체 비교에 포함했습니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "종혁 210 Ah 보행형 전장 2,790 mm입니다. 등록된 270 Ah 사양의 전장은 2,690 mm입니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "Ø230 mm 차륜 세 곳의 접지, 전륜 보호판, 포크와 마스트 안팎 레일, 양측 풀리와 체인, 유압봉과 접힌 조작부를 확인했습니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "277,544 삼각형 · 195 메시 · 19 재질 · 1 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "오라테크 JH-1406 전신 https://www.orawinch.co.kr/ora_assets/catalog_ext/jh_d074687d275c.jpg",
+          "종혁산업 제원과 도면 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/03_reach/16/jonghyuk_forklift_ps12cb_c_d_07.jpg",
+          "종혁산업 옵션 사진 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/03_reach/16/noblelift_forklift_ps12cb_c_d_03.jpg",
+          "CAN 조작기 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/03_reach/16/noblelift_forklift_ps12cb_c_d_05_01.jpg",
+          "차륜과 가이드 사진 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/05_forkstacker/03_reach/16/noblelift_forklift_ps12cb_c_d_05_05.jpg",
+          "GLB SHA-256 d95f9ce5f18b1b3ee585112588bec4fc3168736301266d10fdc36df45d601b0f",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "JH-PT-20L",
+      "source": "GPT",
+      "brand": "종혁산업",
+      "name": "완전전동 핸드파레트 PT 20L",
+      "subtitle": "AC 보행형 · 2,000 kg · 24 V 210 Ah",
+      "headerMeta": "파세오 제작 · 오라테크 JH-1419 PT L 옵션 공용 원본 · IoU 81.40%",
+      "cadMini": "전장 1,735 mm · 포크 1,150 mm",
+      "family": "운반·하역유압",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "JH-PT-20L 완전전동 핸드파레트 PT 20L 종혁산업 JH-PT-20L PT-20L 종혁산업 전동 핸드파레트 핸드팔레트 PT20L 2톤 2000kg 210Ah JH-1419 파세오 GPT",
+      "thumb": "assets/JH-PT-20L/thumb.jpg?v=e3581928",
+      "glb": "models/JH-PT-20L.glb",
+      "glbBytes": 3089312,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              -2.83230919039923,
+              1.2767453723312157,
+              -3.082332048099422
+            ],
+            "t": [
+              0.2824999988079071,
+              0.6675000190734863,
+              0.0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.2824999988079071,
+              0.8443286081216214,
+              4.420714726203374
+            ],
+            "t": [
+              0.2824999988079071,
+              0.6675000190734863,
+              0.0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              4.692659879725435,
+              1.0203128095468887,
+              0.0
+            ],
+            "t": [
+              0.2824999988079071,
+              0.6675000190734863,
+              0.0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -4.12765988210962,
+              1.0203128095468887,
+              0.0
+            ],
+            "t": [
+              0.2824999988079071,
+              0.6675000190734863,
+              0.0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.2824999988079071,
+              1.107729336458088,
+              -4.402293173846015
+            ],
+            "t": [
+              0.2824999988079071,
+              0.6675000190734863,
+              0.0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              0.2869242376318101,
+              5.091738842976451,
+              0.00884847764780593
+            ],
+            "t": [
+              0.2824999988079071,
+              0.6675000190734863,
+              0.0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.1908499950170517,
+        "maxDist": 13.87999963760376,
+        "groundY": 0
+      },
+      "hudDims": [
+        "전장 1,735 mm · 포크 1,150 mm",
+        "표시 자세 X × Y × Z 1,735.0 × 1,335.0 × 729.0 mm",
+        "109,620 삼각형 · 153 메시 · 27 재질 · 0 텍스처",
+        "사진 윤곽 81.40%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "오라테크 JH-1419 PT L 옵션 공용 원본",
+          "iou": "81.40%",
+          "p95": "435.43 px",
+          "mean": "116.36 px",
+          "realLabel": "오라테크 JH-1419 PT L 옵션 공용 원본",
+          "agyLabel": "완전전동 핸드파레트 PT 20L 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/JH-PT-20L/real.jpg?v=5f08d51e",
+          "agy": "assets/JH-PT-20L/agy.jpg?v=b5287ab3",
+          "ov": "assets/JH-PT-20L/ov.jpg?v=790f8956"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/JH-PT-20L/pair.jpg?v=1339f711",
+          "realLabel": "완전전동 핸드파레트 PT 20L · 오라테크 JH-1419 PT L 옵션 공용 원본 · 사진 윤곽 81.40% · P95 435.43 px · 평균 116.36 px"
+        }
+      ],
+      "comparisonTitle": "완전전동 핸드파레트 PT 20L · 오라테크 JH-1419 PT L 옵션 공용 원본 · 사진 윤곽 81.40% · P95 435.43 px · 평균 116.36 px",
+      "comparisonLead": "오라테크 JH-1419 PT L 옵션 공용 원본 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "종혁 210 Ah형은 전장 1,735 mm, 포크 1,150 mm입니다. 기등록 PT-20L의 150 Ah형과 구분합니다.",
+        "종혁 PT L 시리즈의 전신 사진은 여러 용량에 공통입니다. 2톤 형식의 제원과 도면을 따랐습니다. 원본 띠 문구는 비교에 포함했습니다. 화면과 표지의 세부 글자, 가려진 축과 감속기 단면 및 내부 유압 경로는 미확인입니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/JH-PT-20L/cad_overlay.jpg?v=5b5db00d",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/JH-PT-20L/s360.jpg?v=5a5e5ef2",
+        "closeup": "assets/JH-PT-20L/closeup.jpg?v=17ff596c",
+        "dimRows": [
+          [
+            "전장",
+            "1,735",
+            "1,735",
+            "mm"
+          ],
+          [
+            "전폭",
+            "729",
+            "729",
+            "mm"
+          ],
+          [
+            "구동측 몸체",
+            "595",
+            "595",
+            "mm"
+          ],
+          [
+            "축간거리",
+            "1,327",
+            "1,327",
+            "mm"
+          ],
+          [
+            "포크 외폭",
+            "685",
+            "685",
+            "mm"
+          ],
+          [
+            "포크 상면",
+            "85~205",
+            "85",
+            "mm"
+          ],
+          [
+            "조작기 높이",
+            "800~1,335",
+            "1,335",
+            "mm"
+          ],
+          [
+            "하중륜 지름",
+            "84",
+            "84",
+            "mm"
+          ],
+          [
+            "구동륜 지름",
+            "230",
+            "230",
+            "mm"
+          ],
+          [
+            "보조륜 지름",
+            "100",
+            "100",
+            "mm"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/JH-PT-20L/ground.jpg?v=31fe9baa"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "완전전동 핸드파레트 PT 20L 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "JH-PT-20L"
+            ],
+            [
+              "표기 모델",
+              "PT 20L"
+            ],
+            [
+              "표기 용량",
+              "2,000 kg"
+            ],
+            [
+              "표기 자중",
+              "535 kg"
+            ],
+            [
+              "배터리",
+              "납산 24 V 210 Ah"
+            ],
+            [
+              "주행 방식",
+              "AC 보행식"
+            ],
+            [
+              "구동·상승",
+              "1.3 / 0.8 kW"
+            ],
+            [
+              "포크 규격",
+              "60 × 173 × 1,150 mm"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "1,735.0 × 1,335.0 × 729.0 mm"
+            ],
+            [
+              "자료 대조",
+              "종혁 210 Ah형은 전장 1,735 mm, 포크 1,150 mm입니다. 기등록 PT-20L의 150 Ah형과 구분합니다."
+            ],
+            [
+              "확인 한계",
+              "종혁 PT L 시리즈의 전신 사진은 여러 용량에 공통입니다. 2톤 형식의 제원과 도면을 따랐습니다. 원본 띠 문구는 비교에 포함했습니다. 화면과 표지의 세부 글자, 가려진 축과 감속기 단면 및 내부 유압 경로는 미확인입니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 81.40% · P95 435.43 px · 평균 116.36 px · 종혁 PT L 시리즈의 전신 사진은 여러 용량에 공통입니다. 2톤 형식의 제원과 도면을 따랐습니다. 원본 띠 문구는 비교에 포함했습니다. 화면과 표지의 세부 글자, 가려진 축과 감속기 단면 및 내부 유압 경로는 미확인입니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "종혁 210 Ah형은 전장 1,735 mm, 포크 1,150 mm입니다. 기등록 PT-20L의 150 Ah형과 구분합니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "구동륜과 보조륜 두 개, 포크 아래 복렬 하중륜 네 개의 접지, 푸시로드와 링크, 조작 레버와 좌우 그립을 확인했습니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "109,620 삼각형 · 153 메시 · 27 재질 · 0 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "오라테크 JH-1419 전신 https://www.orawinch.co.kr/ora_assets/catalog_ext/jh_bacd98c078c8.jpg",
+          "종혁산업 PT 20L 제원과 도면 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/07/jonghyuk_handpallet_pt20_25lseries_d_07.jpg",
+          "종혁산업 공용 옵션별 사진 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/07/jonghyuk_handpallet_pt20_25lseries_d_03.jpg",
+          "CAN 조작기 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/07/noblelift_handpallet_pt20_25lseries_d_05_02.gif",
+          "구동륜과 보조륜 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/07/noblelift_handpallet_pt20_25lseries_d_05_05.jpg",
+          "하중륜 https://ai.esmplus.com/noblelift100/web/aaa_noblestore/04_handpallettruck/02_electric/07/noblelift_handpallet_pt20_25lseries_d_05_06.gif",
+          "GLB SHA-256 55fd5085d3f2aaf53ee758ccf6d6a8b27269b90f7b5a742c6d06504123bfa2ad",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "SKY",
+      "source": "GPT",
+      "brand": "SKY",
+      "name": "스카이 미니윈치 SKY",
+      "subtitle": "SK-180 · SK-250 공용 외관",
+      "headerMeta": "파세오 제작 · 2형식 공통 걸이식 윈치 · IoU 76.46%",
+      "cadMini": "180 kg / 250 kg · Ø4.8 × 31 m",
+      "family": "미니윈치",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "SKY 스카이 미니윈치 SKY SKY 스카이 SKY SK180 SK-180 SK250 SK-250 단상 미니 윈치 파세오 GPT",
+      "thumb": "assets/SKY/thumb.jpg?v=58bd7c24",
+      "glb": "models/SKY.glb",
+      "glbBytes": 11033004,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              -0.760493012113257,
+              1.109171399366633,
+              1.558007289643559
+            ],
+            "t": [
+              0.0065000019967556,
+              0.36615681648254395,
+              0.026069652289152145
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.0065000019967556,
+              0.4407931218652067,
+              1.8919772868557205
+            ],
+            "t": [
+              0.0065000019967556,
+              0.36615681648254395,
+              0.026069652289152145
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              1.8679526179474895,
+              0.5150730257586027,
+              0.026069652289152145
+            ],
+            "t": [
+              0.0065000019967556,
+              0.36615681648254395,
+              0.026069652289152145
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -1.8549526139539783,
+              0.5150730257586027,
+              0.026069652289152145
+            ],
+            "t": [
+              0.0065000019967556,
+              0.36615681648254395,
+              0.026069652289152145
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.0065000019967556,
+              0.5519700379055468,
+              -1.8320625619408764
+            ],
+            "t": [
+              0.0065000019967556,
+              0.36615681648254395,
+              0.026069652289152145
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              0.008367397092334672,
+              2.233551912061615,
+              0.02980444248031029
+            ],
+            "t": [
+              0.0065000019967556,
+              0.36615681648254395,
+              0.026069652289152145
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.08055449962615967,
+        "maxDist": 5.858509063720703,
+        "groundY": 0
+      },
+      "hudDims": [
+        "180 kg / 250 kg · Ø4.8 × 31 m",
+        "표시 자세 X × Y × Z 239.0 × 732.3 × 232.1 mm",
+        "396,400 삼각형 · 105 메시 · 13 재질 · 1 텍스처",
+        "사진 윤곽 76.46%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "2형식 공통 걸이식 윈치",
+          "iou": "76.46%",
+          "p95": "118.61 px",
+          "mean": "22.31 px",
+          "realLabel": "2형식 공통 걸이식 윈치",
+          "agyLabel": "스카이 미니윈치 SKY 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/SKY/real.jpg?v=1089e151",
+          "agy": "assets/SKY/agy.jpg?v=be5c8b5c",
+          "ov": "assets/SKY/ov.jpg?v=48160787"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/SKY/pair.jpg?v=01e8e547",
+          "realLabel": "스카이 미니윈치 SKY · 2형식 공통 걸이식 윈치 · 사진 윤곽 76.46% · P95 118.61 px · 평균 22.31 px"
+        }
+      ],
+      "comparisonTitle": "스카이 미니윈치 SKY · 2형식 공통 걸이식 윈치 · 사진 윤곽 76.46% · P95 118.61 px · 평균 22.31 px",
+      "comparisonLead": "2형식 공통 걸이식 윈치 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "오라와 쌍용리프트 공용 도면 및 제품표 기준입니다. 천장 장착판형 SL-180과 별도 SK 계열의 1,250 W SK-250을 구분했습니다.",
+        "쌍용 제품표의 자중은 와이어와 훅을 제외합니다. 별첨 매뉴얼의 자중 12/13 kg과 SK-180 속도 21 m/분은 제품표와 다릅니다. 실사 배치의 하부 훅과 원반은 기준 자세와 차이가 있습니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/SKY/cad_overlay.jpg?v=be98a761",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/SKY/s360.jpg?v=a65f4b3e",
+        "closeup": "assets/SKY/closeup.jpg?v=7b0a08f7",
+        "dimRows": [
+          [
+            "하우징 가로",
+            "239",
+            "239",
+            "mm"
+          ],
+          [
+            "좌측 덮개 쪽",
+            "113",
+            "113",
+            "mm"
+          ],
+          [
+            "우측 덮개 쪽",
+            "126",
+            "126",
+            "mm"
+          ],
+          [
+            "걸이와 드럼 축 간격",
+            "280",
+            "280",
+            "mm"
+          ],
+          [
+            "걸이 중심 앞뒤 편차",
+            "38",
+            "38",
+            "mm"
+          ],
+          [
+            "로프 지름",
+            "4.8",
+            "4.8",
+            "mm"
+          ],
+          [
+            "로프 길이",
+            "31",
+            "31",
+            "m"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/SKY/ground.jpg?v=1a7503bb"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "스카이 미니윈치 SKY 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "SKY"
+            ],
+            [
+              "형식",
+              "SK-180 · SK-250"
+            ],
+            [
+              "전원",
+              "단상 220 V"
+            ],
+            [
+              "와이어",
+              "Ø4.8 mm × 31 m"
+            ],
+            [
+              "SK-180 제품표",
+              "180 kg · 1,200 W · 23 m/분 · 15 kg"
+            ],
+            [
+              "SK-250 제품표",
+              "250 kg · 1,300 W · 14 m/분 · 16 kg"
+            ],
+            [
+              "도면",
+              "가로 239 mm · 측면 229 mm · 기준 거리 640 mm"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "239.0 × 732.3 × 232.1 mm"
+            ],
+            [
+              "자료 대조",
+              "오라와 쌍용리프트 공용 도면 및 제품표 기준입니다. 천장 장착판형 SL-180과 별도 SK 계열의 1,250 W SK-250을 구분했습니다."
+            ],
+            [
+              "확인 한계",
+              "쌍용 제품표의 자중은 와이어와 훅을 제외합니다. 별첨 매뉴얼의 자중 12/13 kg과 SK-180 속도 21 m/분은 제품표와 다릅니다. 실사 배치의 하부 훅과 원반은 기준 자세와 차이가 있습니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 76.46% · P95 118.61 px · 평균 22.31 px · 쌍용 제품표의 자중은 와이어와 훅을 제외합니다. 별첨 매뉴얼의 자중 12/13 kg과 SK-180 속도 21 m/분은 제품표와 다릅니다. 실사 배치의 하부 훅과 원반은 기준 자세와 차이가 있습니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "오라와 쌍용리프트 공용 도면 및 제품표 기준입니다. 천장 장착판형 SL-180과 별도 SK 계열의 1,250 W SK-250을 구분했습니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "상부 걸이와 안전 훅, 좌측 리브, 우측 커넥터, 권선 전장, 리미트 바, 2중 원반과 훅을 대조했습니다. 표찰은 두 형식의 사양을 나란히 적은 재구성본입니다. 설치용 가로 파이프와 분리형 조작기는 제외했습니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "396,400 삼각형 · 105 메시 · 13 재질 · 1 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "오라 SKY http://www.orawinch.co.kr/products/winch/mini/sky/r01.htm",
+          "오라 전신 https://www.orawinch.co.kr/ora_assets/details_hq/dt_88ee96fb6348.jpg",
+          "오라 공식 도면 https://www.orawinch.co.kr/ora_assets/details_hq/dt_90771d878d60.jpg",
+          "쌍용리프트 제품과 매뉴얼 https://sylift.net/product/216",
+          "쌍용리프트 형식 표와 부품별 실사 https://sylift.net/data/file/product/9bd6503979b738769ee0cf8abfa54b24_q7vf835u_467cd53b7128dd9b5ab6d7390a5ff357c3502628.png",
+          "GLB SHA-256 3f8a20a2ab008469a13be7955749ec810f595a6557ded81e5128fb1ea59b8ff2",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "ORA-245",
+      "source": "GPT",
+      "brand": "쌍용리프트",
+      "name": "철판용 수직 클램프 E3",
+      "subtitle": "3 t · 0~35 mm",
+      "headerMeta": "파세오 제작 · E3 상세 사진 · IoU 77.92%",
+      "cadMini": "측판 폭 175 · 전고 353 mm",
+      "family": "클램프",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "ORA-245 철판용 수직 클램프 E3 쌍용리프트 철판용 수직 클램프 E3 쌍용 SSANGYONG LIFT 하카 파세오 GPT",
+      "thumb": "assets/ORA-245/thumb.jpg?v=e8933538",
+      "glb": "models/ORA-245.glb",
+      "glbBytes": 1332056,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              0.5884480406524195,
+              -0.004077639347301543,
+              0.7140135620368586
+            ],
+            "t": [
+              0.06699999794363976,
+              0.17649999260902405,
+              0.002849999815225601
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.06699999794363976,
+              0.21247722082220646,
+              0.9022807051447859
+            ],
+            "t": [
+              0.06699999794363976,
+              0.17649999260902405,
+              0.002849999815225601
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              0.9642832333440001,
+              0.24828265144105288,
+              0.002849999815225601
+            ],
+            "t": [
+              0.06699999794363976,
+              0.17649999260902405,
+              0.002849999815225601
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -0.8302832374567206,
+              0.24828265144105288,
+              0.002849999815225601
+            ],
+            "t": [
+              0.06699999794363976,
+              0.17649999260902405,
+              0.002849999815225601
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.06699999794363976,
+              0.26606826153508534,
+              -0.8928326894453869
+            ],
+            "t": [
+              0.06699999794363976,
+              0.17649999260902405,
+              0.002849999815225601
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              0.06790014565557931,
+              1.0766477045485798,
+              0.004650295239104713
+            ],
+            "t": [
+              0.06699999794363976,
+              0.17649999260902405,
+              0.002849999815225601
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.03882999837398529,
+        "maxDist": 2.8239998817443848,
+        "groundY": 0
+      },
+      "hudDims": [
+        "측판 폭 175 · 전고 353 mm",
+        "표시 자세 X × Y × Z 216.0 × 353.0 × 87.2 mm",
+        "42,784 삼각형 · 42 메시 · 14 재질 · 1 텍스처",
+        "사진 윤곽 77.92%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "E3 상세 사진",
+          "iou": "77.92%",
+          "p95": "279.26 px",
+          "mean": "53.00 px",
+          "realLabel": "E3 상세 사진",
+          "agyLabel": "철판용 수직 클램프 E3 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/ORA-245/real.jpg?v=225588c1",
+          "agy": "assets/ORA-245/agy.jpg?v=5e3730d2",
+          "ov": "assets/ORA-245/ov.jpg?v=ea4e8f2f"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/ORA-245/pair.jpg?v=7e6984b6",
+          "realLabel": "철판용 수직 클램프 E3 · E3 상세 사진 · 사진 윤곽 77.92% · P95 279.26 px · 평균 53.00 px"
+        }
+      ],
+      "comparisonTitle": "철판용 수직 클램프 E3 · E3 상세 사진 · 사진 윤곽 77.92% · P95 279.26 px · 평균 53.00 px",
+      "comparisonLead": "E3 상세 사진 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "E1·E2와 구분해 E3 전용 표와 우측 사진을 사용했습니다. 최대 전고를 기준으로 두었고 검은 캠과 잠금 고리를 따로 만들었습니다.",
+        "글자와 그림자를 포함한 원본은 77.92%로 85% 미만입니다. 실물 외곽과 관통부를 직접 표시한 보조 윤곽은 86.05%입니다. 3Ton 표시의 서체와 위치, 이면·핀 치수는 추정입니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/ORA-245/cad_overlay.jpg?v=763f10dc",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/ORA-245/s360.jpg?v=36eed87d",
+        "closeup": "assets/ORA-245/closeup.jpg?v=282f052b",
+        "dimRows": [
+          [
+            "측판 폭 C",
+            "175",
+            "174.79",
+            "mm"
+          ],
+          [
+            "측판 높이 H",
+            "226",
+            "225.95",
+            "mm"
+          ],
+          [
+            "눈 내경 D",
+            "60",
+            "60",
+            "mm"
+          ],
+          [
+            "눈 두께 J",
+            "19",
+            "19",
+            "mm"
+          ],
+          [
+            "측판 바깥 폭 I",
+            "68",
+            "68",
+            "mm"
+          ],
+          [
+            "최장 전고 F",
+            "353",
+            "353.0",
+            "mm"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/ORA-245/ground.jpg?v=09d3529f"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "철판용 수직 클램프 E3 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "ORA-245"
+            ],
+            [
+              "대표 형식",
+              "E3"
+            ],
+            [
+              "정격 표기",
+              "3 t"
+            ],
+            [
+              "사용 두께 표기",
+              "0~35 mm"
+            ],
+            [
+              "도면 중량 표기",
+              "9.3 kg"
+            ],
+            [
+              "제품만 수동 추적",
+              "86.05% · 보조값"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "216.0 × 353.0 × 87.2 mm"
+            ],
+            [
+              "자료 대조",
+              "E1·E2와 구분해 E3 전용 표와 우측 사진을 사용했습니다. 최대 전고를 기준으로 두었고 검은 캠과 잠금 고리를 따로 만들었습니다."
+            ],
+            [
+              "확인 한계",
+              "글자와 그림자를 포함한 원본은 77.92%로 85% 미만입니다. 실물 외곽과 관통부를 직접 표시한 보조 윤곽은 86.05%입니다. 3Ton 표시의 서체와 위치, 이면·핀 치수는 추정입니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 77.92% · P95 279.26 px · 평균 53.00 px · 글자와 그림자를 포함한 원본은 77.92%로 85% 미만입니다. 실물 외곽과 관통부를 직접 표시한 보조 윤곽은 86.05%입니다. 3Ton 표시의 서체와 위치, 이면·핀 치수는 추정입니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "E1·E2와 구분해 E3 전용 표와 우측 사진을 사용했습니다. 최대 전고를 기준으로 두었고 검은 캠과 잠금 고리를 따로 만들었습니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "양쪽 연두색 측판과 보강부, 회전 눈, 편심 톱니, 잠금 레버와 고리를 대조했습니다. 돌출 고리와 핀을 포함하면 치수가 커집니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "42,784 삼각형 · 42 메시 · 14 재질 · 1 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "오라테크 https://www.orawinch.co.kr/product/ORA-245/",
+          "쌍용리프트 시리즈 https://www.orawinch.co.kr/ora_assets/details_hq/dt_5981e123014e.jpg",
+          "E3 치수도 https://www.orawinch.co.kr/ora_assets/details_hq/dt_4b9f5a678a32.jpg",
+          "GLB SHA-256 25d31b1ec26d13d3d6481757f22065ef0bf2247dbb7c9034394150cdea844100",
+          "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        ]
+      }
+    },
+    {
+      "id": "HLC-H",
+      "source": "GPT",
+      "brand": "쌍용리프트",
+      "name": "형강용 수평 클램프 HLC1",
+      "subtitle": "1 t · 1~13 mm",
+      "headerMeta": "파세오 제작 · HLC1 상세 사진 · IoU 62.37%",
+      "cadMini": "측판 108 × 104 mm 추정",
+      "family": "클램프",
+      "badges": [
+        {
+          "label": "GPT",
+          "kind": "gpt"
+        },
+        {
+          "label": "3D",
+          "gold": true
+        }
+      ],
+      "keywords": "HLC-H 형강용 수평 클램프 HLC1 쌍용리프트 형강용 수평 클램프 HLC1 쌍용 SSANGYONG LIFT 하카 파세오 GPT",
+      "thumb": "assets/HLC-H/thumb.jpg?v=8d1d729a",
+      "glb": "models/HLC-H.glb",
+      "glbBytes": 1238608,
+      "cams": {
+        "presets": [
+          {
+            "key": "iso",
+            "label": "기본",
+            "p": [
+              0.15364133725445916,
+              -0.10503066669069741,
+              0.37325281123371346
+            ],
+            "t": [
+              0.08289209192207636,
+              0.0801326334476471,
+              0.0
+            ]
+          },
+          {
+            "key": "front",
+            "label": "정면",
+            "p": [
+              0.08289209192207636,
+              0.09702396837802435,
+              0.4222833732594313
+            ],
+            "t": [
+              0.08289209192207636,
+              0.0801326334476471,
+              0.0
+            ]
+          },
+          {
+            "key": "right",
+            "label": "우측",
+            "p": [
+              0.504167226480847,
+              0.11383464421234875,
+              0.0
+            ],
+            "t": [
+              0.08289209192207636,
+              0.0801326334476471,
+              0.0
+            ]
+          },
+          {
+            "key": "left",
+            "label": "좌측",
+            "p": [
+              -0.33838304263669433,
+              0.11383464421234875,
+              0.0
+            ],
+            "t": [
+              0.08289209192207636,
+              0.0801326334476471,
+              0.0
+            ]
+          },
+          {
+            "key": "rear",
+            "label": "후면",
+            "p": [
+              0.08289209192207636,
+              0.1221850011453301,
+              -0.4205236769768301
+            ],
+            "t": [
+              0.08289209192207636,
+              0.0801326334476471,
+              0.0
+            ]
+          },
+          {
+            "key": "top",
+            "label": "평면",
+            "p": [
+              0.08331471193046301,
+              0.5027526418343029,
+              0.0008452400167733117
+            ],
+            "t": [
+              0.08289209192207636,
+              0.0801326334476471,
+              0.0
+            ]
+          }
+        ],
+        "focus": [],
+        "fov": 28,
+        "minDist": 0.01823071260505458,
+        "maxDist": 1.325870007640333,
+        "groundY": 0
+      },
+      "hudDims": [
+        "측판 108 × 104 mm 추정",
+        "표시 자세 X × Y × Z 165.7 × 160.3 × 52.0 mm",
+        "44,348 삼각형 · 43 메시 · 13 재질 · 0 텍스처",
+        "사진 윤곽 62.37%",
+        "파세오 제작"
+      ],
+      "comparisons": [
+        {
+          "key": "official",
+          "name": "HLC1 상세 사진",
+          "iou": "62.37%",
+          "p95": "238.03 px",
+          "mean": "66.49 px",
+          "realLabel": "HLC1 상세 사진",
+          "agyLabel": "형강용 수평 클램프 HLC1 3D",
+          "ovLabel": "사진과 3D 윤곽 오차",
+          "real": "assets/HLC-H/real.jpg?v=450be4dc",
+          "agy": "assets/HLC-H/agy.jpg?v=b686fba3",
+          "ov": "assets/HLC-H/ov.jpg?v=65a1e15f"
+        },
+        {
+          "key": "pair",
+          "name": "사진과 모델",
+          "sheetOnly": true,
+          "real": "assets/HLC-H/pair.jpg?v=e001e0f8",
+          "realLabel": "형강용 수평 클램프 HLC1 · HLC1 상세 사진 · 사진 윤곽 62.37% · P95 238.03 px · 평균 66.49 px"
+        }
+      ],
+      "comparisonTitle": "형강용 수평 클램프 HLC1 · HLC1 상세 사진 · 사진 윤곽 62.37% · P95 238.03 px · 평균 66.49 px",
+      "comparisonLead": "HLC1 상세 사진 원본 전체 1000×1000 · RGB 최솟값 < 233 · 윤곽 IoU",
+      "comparisonNotes": [
+        "HLC 2S·3S와 구분해 왼쪽 HLC1을 사용했습니다. 동일 명칭을 쓰는 별도 HLC-ST 자료의 치수를 보조 기준으로 삼아 추정했습니다. 사진과 같은 기울기로 눈을 28° 내렸습니다.",
+        "글자와 그림자를 포함한 원본은 62.37%로 85% 미만입니다. 실물 외곽과 관통부를 직접 표시한 보조 윤곽은 90.12%입니다. 전용 치수도는 확보하지 못했습니다. 이면과 안쪽 구조, 핀 위치도 추정입니다.",
+        "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+      ],
+      "cad": {
+        "overlay": "assets/HLC-H/cad_overlay.jpg?v=d7a4242a",
+        "overlayLead": "현재 모델의 정면·우측·평면 직교 투영입니다. 사진에서 추정한 부위가 포함됩니다.",
+        "s360": "assets/HLC-H/s360.jpg?v=02d94266",
+        "closeup": "assets/HLC-H/closeup.jpg?v=63b3774e",
+        "dimRows": [
+          [
+            "측판 길이 추정",
+            "108",
+            "107.59",
+            "mm"
+          ],
+          [
+            "측판 높이 추정",
+            "104",
+            "103.92",
+            "mm"
+          ],
+          [
+            "전체 폭 추정",
+            "52",
+            "52.0",
+            "mm"
+          ],
+          [
+            "눈 내경 추정",
+            "46",
+            "46",
+            "mm"
+          ]
+        ],
+        "extraSheets": [
+          {
+            "title": "바닥 접지",
+            "src": "assets/HLC-H/ground.jpg?v=b9efc937"
+          }
+        ]
+      },
+      "specTables": [
+        {
+          "title": "형강용 수평 클램프 HLC1 제원",
+          "headers": null,
+          "rows": [
+            [
+              "품목 코드",
+              "HLC-H"
+            ],
+            [
+              "대표 형식",
+              "HLC1"
+            ],
+            [
+              "정격 표기",
+              "1 t"
+            ],
+            [
+              "사용 두께 표기",
+              "1~13 mm"
+            ],
+            [
+              "제품만 수동 추적",
+              "90.12% · 보조값"
+            ],
+            [
+              "표시 상태의 외형 X × Y × Z",
+              "165.7 × 160.3 × 52.0 mm"
+            ],
+            [
+              "자료 대조",
+              "HLC 2S·3S와 구분해 왼쪽 HLC1을 사용했습니다. 동일 명칭을 쓰는 별도 HLC-ST 자료의 치수를 보조 기준으로 삼아 추정했습니다. 사진과 같은 기울기로 눈을 28° 내렸습니다."
+            ],
+            [
+              "확인 한계",
+              "글자와 그림자를 포함한 원본은 62.37%로 85% 미만입니다. 실물 외곽과 관통부를 직접 표시한 보조 윤곽은 90.12%입니다. 전용 치수도는 확보하지 못했습니다. 이면과 안쪽 구조, 핀 위치도 추정입니다."
+            ],
+            [
+              "제작",
+              "파세오 · GPT · 2026-12-29"
+            ]
+          ],
+          "note": "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
+        }
+      ],
+      "audit": {
+        "checks": [
+          [
+            "사진 대조",
+            "참고",
+            "hold",
+            "사진 윤곽 62.37% · P95 238.03 px · 평균 66.49 px · 글자와 그림자를 포함한 원본은 62.37%로 85% 미만입니다. 실물 외곽과 관통부를 직접 표시한 보조 윤곽은 90.12%입니다. 전용 치수도는 확보하지 못했습니다. 이면과 안쪽 구조, 핀 위치도 추정입니다. "
+          ],
+          [
+            "추정 범위",
+            "참고",
+            "hold",
+            "HLC 2S·3S와 구분해 왼쪽 HLC1을 사용했습니다. 동일 명칭을 쓰는 별도 HLC-ST 자료의 치수를 보조 기준으로 삼아 추정했습니다. 사진과 같은 기울기로 눈을 28° 내렸습니다."
+          ],
+          [
+            "형상 검사",
+            "확인",
+            "pass",
+            "양체적 · 자체교차와 조립체 내부 이탈 0 · 바닥 Y = 0 · 44방향 뒷면 0 px"
+          ],
+          [
+            "세부 형상",
+            "확인",
+            "pass",
+            "은색 측판, 육각 홈이 있는 회전핀, 적색 눈, 톱니와 주황 받침을 확인했습니다. 기준 자세와 실제 사진의 볼트 위치와 턱 각도에 차이가 있습니다."
+          ],
+          [
+            "그래픽",
+            "확인",
+            "pass",
+            "44,348 삼각형 · 43 메시 · 13 재질 · 0 텍스처"
+          ]
+        ],
+        "reviews": [],
+        "sources": [
+          "오라테크 https://www.orawinch.co.kr/product/HLC-H/",
+          "쌍용리프트 시리즈 https://www.orawinch.co.kr/ora_assets/details_hq/dt_7af7d82d6ee7.jpg",
+          "보조 자료 HLC-ST 치수와 도면 https://www.orawinch.co.kr/ora_assets/details_hq/dt_2e2eec63ea0d.jpg",
+          "보조 자료 HLC-ST 치수와 도면 https://www.orawinch.co.kr/ora_assets/details_hq/dt_4644477b07ae.jpg",
+          "GLB SHA-256 3bcd234cb293aeada6ef2cd8803fdf5aa6764aea4a92aa249e8c05c7ab3821a3",
           "외관 비교용입니다. 설치·가공·허용 하중이나 운전 조건 판단에 사용할 수 없습니다."
         ]
       }

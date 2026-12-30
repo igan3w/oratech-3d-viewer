@@ -738,7 +738,7 @@
   </div>
 </dialog>
 
-<script src="./catalog-index.js?v=123030"></script>
+<script src="./catalog-index.js?v=1983004"></script>
 <script src="./review-178.js?v=12301781"></script>
 <script type="module">
 import * as THREE from 'three';
@@ -821,7 +821,7 @@ function badgeCls(v) {
 const byId=id=>document.getElementById(id), r3=Object.create(null);
 const revKey='Oratech.595.compare-R3', revFormat='oratech-r3-v1';
 const legacyKey='Oratech.595.compare-R2';
-const tags={old:'A',new:'B',rebuilt:'C',enhanced:'D',drawing:'D2',prior:'이전',photo:'R1',photo2:'R2',photo3:'R3'},vName=v=>({old:'기존',new:'보완',rebuilt:'재제작',enhanced:'개선',drawing:'도면 보정'})[v]||'비교';
+const tags={old:'A',new:'B',rebuilt:'C',enhanced:'D',drawing:'D2',prior:'이전',firstD2:'최초 D2',photo:'R1',photo2:'R2',photo3:'R3'},vName=v=>({old:'기존',new:'보완',rebuilt:'재제작',enhanced:'개선',drawing:'도면 보정'})[v]||'비교';
 const hasC=m=>!!m&&Object.hasOwn(r3,m.id);
 const hasD=m=>hasC(m)&&!!r3[m.id].enhanced;
 const linkedProducts = {"HW-1200SR":["HW-1200SR"],"SYC-1016":["SYC-1016"],"EDYC-1025":["EDYC-ZDYC"],"JCPT-0807":["JCPT0807AC"],"OM-11":["OM-12"],"OM-23":["OM-22"],"OM-25":["OM-24"],"OM-G02":["OM-G04"],"OM-G03":["OM-G04"],"TC-300-SY":["TC-300"],"TC-600K-SY":["TC-600K"],"JH-TC-300":["TC-300","TC-600"],"JH-FC-1008":["FC-1008"],"SY_RBW1200":["RBW-1200F"],"GXR-252":["GXR-202"],"YT-250":["YT-180"],"YT-300":["YT-180"],"BC":["BC-3"],"SVC":["SVC1HE"],"HLC-SIDE":["HLC1HE"],"HLC-ST":["HLC2S"],"DL":["DL-050"],"WHN":["WNH-025-WNT"],"DU-시리즈":["DU-901A"],"FU-1060S/FU-1100S":["FU-1060S"],"Y2-SERIES":["YII-15","YII-25","YII-50"],"FU-1060~FU-10000":["FU-3000","FU-1060","FU-1100","FU-2000","FU-5000","FU-10000"],"DS-DSA":["DSA-5W","DSA-1S"],"DS-DSS":["DSS-2W","DSS-0.5S"],"ELEPHANT-M3":["YA-160"]};
@@ -871,7 +871,7 @@ const fieldRows=m=>r3[m?.id]?.field||[];
 const fieldRow=(m,v)=>fieldRows(m)[fieldKeys.indexOf(v)];
 const fieldActive=()=>revMode==='both'?pair.slice().reverse().find(isField):isField(revMode)?revMode:null;
 const drawn=()=>revMode==='drawing'||(revMode==='both'&&pair.includes('drawing'));
-const candidate=(m,v)=>v==='prior'?r3[m.id]?.drawing?.prior:v==='drawing'?r3[m.id]?.drawing:isField(v)?fieldRow(m,v):v==='enhanced'?r3[m.id]?.enhanced:r3[m.id];
+const candidate=(m,v)=>v==='firstD2'?r3[m.id]?.drawing?.prior?.prior:v==='prior'?r3[m.id]?.drawing?.prior:v==='drawing'?r3[m.id]?.drawing:isField(v)?fieldRow(m,v):v==='enhanced'?r3[m.id]?.enhanced:r3[m.id];
 const showD=()=>drawn()||revMode==='enhanced'||(revMode==='both'&&pair.includes('enhanced'));
 const visibleInfo=m=>candidate(m,fieldActive()||(drawn()?'drawing':showD()?'enhanced':'rebuilt'));
 const versionList=m=>!hasReview(m)?['old']:r3[m.id]?.independentOfB ? ['old','rebuilt'] : (hasD(m)?['old','new','rebuilt','enhanced']:hasC(m)?['old','new','rebuilt']:['old','new']).concat(m&&r3[m.id]?.drawing?['drawing']:[],fieldKeys.slice(0,fieldRows(m).length));
@@ -958,7 +958,7 @@ function remodelStats(){
 const cTitle=c=>freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
 const dTitle=c=>freshD(c)?'재제작':'개선';
 const d2Title=d=>d?.revision==='dimension'?'도면 자세':d?.revision==='pose'?'자세 보정':d?.revision?'추가 보정':'도면 보정';
-const edition=(v,m)=>v==='prior'?'수정 전':v==='drawing'?d2Title(r3[m.id]?.drawing):isField(v)?(fieldRow(m,v)?.label||'실사진 재제작'):v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
+const edition=(v,m)=>v==='firstD2'?'최초 D2':v==='prior'?'수정 전':v==='drawing'?d2Title(r3[m.id]?.drawing):isField(v)?(fieldRow(m,v)?.label||'실사진 재제작'):v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
 function progressMarkup(){
  const {ids,field,products,linked}=remodelStats();
  if(!products)return '';
@@ -1051,6 +1051,7 @@ function pairOptions(m){
  if(r3[m.id]?.drawing?.revision)pairs.sort((a,b)=>Number(b[1]==='drawing')-Number(a[1]==='drawing'));
  const choices=pairs.filter(p=>p.every(v=>available(m).includes(v)));
  if(r3[m.id]?.drawing?.prior&&available(m).includes('drawing'))choices.push(['prior','drawing']);
+ if(r3[m.id]?.drawing?.prior?.prior&&available(m).includes('drawing'))choices.push(['firstD2','drawing']);
  return choices
 }
 byId('rv-pairs').onchange=e=>{pair=e.target.value.split('/');switchVersion('both')};
@@ -1094,8 +1095,8 @@ function updateReview(){
  document.querySelectorAll('.rv-pill').forEach((slot,i)=>{
   const view=pair[i],b=slot.querySelector('button');
   slot.querySelector('.rv-tag').textContent=tags[view]+'　'+(view==='new'&&meta?.full?'1차':edition(view,m));
-  b.dataset.pick=view;b.disabled=view==='prior'||view===v||!window.__modelReady;
-  b.setAttribute('aria-pressed',String(view===v));b.textContent=view==='prior'?'비교 전용':edition(view,m)+(view===v?' 선택됨':' 선택');
+  b.dataset.pick=view;b.disabled=view==='prior'||view==='firstD2'||view===v||!window.__modelReady;
+  b.setAttribute('aria-pressed',String(view===v));b.textContent=(view==='prior'||view==='firstD2')?'비교 전용':edition(view,m)+(view===v?' 선택됨':' 선택');
  });
  if(fieldActive()&&built)byId('hdr-cat').textContent=(both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ '):'실사진 재제작 · '+built.summary)+' · 외관 비교용';
  else if(built)byId('hdr-cat').textContent=both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ ')+' · 동시 회전':revMode==='drawing'?'D2 '+d2Title(built)+' · '+built.summary:revMode==='enhanced'?'D '+dTitle(r3[m.id])+' · '+built.summary:revMode==='rebuilt'?'C '+cTitle(r3[m.id])+' · '+built.summary:revMode==='new'?'B 이전 세부 보완':m.headerMeta||m.subtitle;
@@ -1336,12 +1337,12 @@ async function switchVersion(view,fresh=false){
   }
   for(const v of needed){
    if(revLoaded[v])continue;
-   const bytes=v==='old'?revSource:(v==='rebuilt'||v==='enhanced'||v==='drawing'||v==='prior'||isField(v))?await readNew(candidate(m,v),signal):await getRevision(m,rec,revSource,signal);
+   const bytes=v==='old'?revSource:(v==='rebuilt'||v==='enhanced'||v==='drawing'||v==='prior'||v==='firstD2'||isField(v))?await readNew(candidate(m,v),signal):await getRevision(m,rec,revSource,signal);
    if(token!==loadToken)return;
    const gltf=await loader.parseAsync(bytes.buffer,'');
    if(token!==loadToken){disposeModel(gltf.scene);return}
    const root=gltf.scene;
-   if(v==='rebuilt'||v==='enhanced'||v==='drawing'||v==='prior'||isField(v)){
+   if(v==='rebuilt'||v==='enhanced'||v==='drawing'||v==='prior'||v==='firstD2'||isField(v)){
     const transform=candidate(m,v);root.rotation.y=transform.yaw*Math.PI/180;
     if(isField(v))root.scale.multiplyScalar(transform.scale);
      root.position.set(...transform.offset);root.updateMatrixWorld(true);
@@ -1389,7 +1390,7 @@ function setCam(camKey) {
   let c = all.find(x => x.key === camKey) || currentModel.cams.presets[0];
   if(useRebuild()&&hasC(currentModel)&&camKey===currentModel.cams.presets[0].key){
     const info=visibleInfo(currentModel);
-    const before=revMode==='both'&&pair[0]==='prior';
+    const before=revMode==='both'&&(pair[0]==='prior'||pair[0]==='firstD2');
     c={p:before&&info.priorEye?info.priorEye:info.eye,t:[0,0,0],key:camKey};
   }
   camera.fov = currentModel.cams.fov || 28;

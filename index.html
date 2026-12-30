@@ -513,6 +513,40 @@
   @media(max-width:860px){#finder{width:min(360px,91vw)}}
   @media(max-width:400px){#rv-dialog .rv-summary-grid{grid-template-columns:minmax(0,1fr)}}
   @media(max-height:610px){#finder{display:block;overflow-y:auto;overscroll-behavior:contain}.wf-results{overflow-y:visible}.wf-roadmap{display:flex}}
+  /* AI 3-model consensus filter & bar */
+  .ai-filter-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:6px}
+  .ai-filter-row button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:5px 2px;border-radius:7px;border:1px solid #d2ddd9;background:#fff;color:#334a44;font-size:11.5px;font-weight:750;line-height:1.2;cursor:pointer;transition:background .12s,border-color .12s,color .12s}
+  .ai-filter-row button .ai-num{font-size:11px;font-variant-numeric:tabular-nums;opacity:.82}
+  .ai-filter-row button[data-ai="unanimous"]{background:#f0fdf4;border-color:#bbf7d0;color:#166534}
+  .ai-filter-row button[data-ai="majority"]{background:#fffbeb;border-color:#fde68a;color:#92400e}
+  .ai-filter-row button[data-ai="conflict"]{background:#fef2f2;border-color:#fecaca;color:#991b1b}
+  .ai-filter-row button[aria-pressed="true"][data-ai="all"]{background:#183d35;border-color:#183d35;color:#fff}
+  .ai-filter-row button[aria-pressed="true"][data-ai="unanimous"]{background:#15803d;border-color:#15803d;color:#fff}
+  .ai-filter-row button[aria-pressed="true"][data-ai="majority"]{background:#d97706;border-color:#d97706;color:#fff}
+  .ai-filter-row button[aria-pressed="true"][data-ai="conflict"]{background:#dc2626;border-color:#dc2626;color:#fff}
+  .ai-filter-row button[aria-pressed="true"] .ai-num{opacity:1;color:#fff}
+  .wf-badge.ai-unanimous{background:#dcfce7;color:#166534}
+  .wf-badge.ai-majority{background:#fef3c7;color:#92400e}
+  .wf-badge.ai-conflict{background:#fee2e2;color:#b91c1c}
+  .ai-bar{padding:6px 14px;background:#f8faf9;border-bottom:1px solid var(--line);display:grid;gap:6px;font-size:12px}
+  .ai-bar[hidden]{display:none}
+  .ai-bar-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .ai-pill{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:800;white-space:nowrap}
+  .ai-pill.unanimous{background:#dcfce7;color:#166534}
+  .ai-pill.majority{background:#fef3c7;color:#92400e}
+  .ai-pill.conflict{background:#fee2e2;color:#b91c1c}
+  .ai-rec{font-size:12px;font-weight:750;color:#183d35;white-space:nowrap}
+  .ai-votes{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+  .ai-vote-chip{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:6px;border:1px solid #cbd9d4;background:#fff;color:#1e3a34;font-size:11.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+  .ai-vote-chip:hover{background:#e7f5ed;border-color:#167558}
+  .ai-vote-chip b{font-weight:800;color:#0b5d47}
+  .ai-vote-chip.is-rec{border-color:#86efac;background:#f0fdf4}
+  .ai-reason-btn{margin-left:auto;padding:4px 9px!important;font-size:11.5px!important}
+  .ai-reasons{display:grid;gap:4px;padding:7px 10px;border-radius:8px;background:#fff;border:1px solid #dbe5e1;font-size:12px;line-height:1.45;color:#273e39}
+  .ai-reasons[hidden]{display:none}
+  .ai-reason-row{display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;align-items:baseline}
+  .ai-reason-row strong{font-size:11.5px;color:#0e4f3f;white-space:nowrap}
+  @media(max-width:660px){.ai-bar{padding:5px 10px}.ai-reason-row{grid-template-columns:72px minmax(0,1fr);gap:5px;font-size:11.5px}}
 </style>
 </head>
 <body>
@@ -570,6 +604,12 @@
             <option value="all">전체 상태</option><option value="linked">3D 연결</option><option value="missing">미연결</option>
             <option value="multi">여러 모델 연결</option><option value="check">사양 재확인</option>
           </select>
+        </div>
+        <div id="ai-filter-row" class="ai-filter-row" role="group" aria-label="AI 3사 검증 분류" hidden>
+          <button type="button" data-ai="all" aria-pressed="true">AI 전체<span class="ai-num"></span></button>
+          <button type="button" data-ai="unanimous" aria-pressed="false">만장일치<span class="ai-num"></span></button>
+          <button type="button" data-ai="majority" aria-pressed="false">다수결<span class="ai-num"></span></button>
+          <button type="button" data-ai="conflict" aria-pressed="false">불일치<span class="ai-num"></span></button>
         </div>
         <button type="button" class="rebuild-progress" hidden id="rebuild-progress" aria-label="홈페이지 연결 및 3D 재제작 내역 보기"></button>
         <div class="wf-summary">
@@ -637,6 +677,15 @@
   <div class="rv-vertical"></div>
   <div class="rv-steps"><button id="rev-next" class="rv-btn">다음 미선택 →</button></div>
 </div>
+      <div id="ai-bar" class="ai-bar" hidden aria-label="AI 3사 검증 결과">
+        <div class="ai-bar-top">
+          <span id="ai-status-badge" class="ai-pill"></span>
+          <span id="ai-rec-label" class="ai-rec"></span>
+          <div id="ai-votes" class="ai-votes" role="group" aria-label="AI별 선택 버전 바로 보기"></div>
+          <button type="button" id="ai-toggle-reasons" class="rv-btn ai-reason-btn" aria-expanded="false">3사 근거 ▾</button>
+        </div>
+        <div id="ai-reasons" class="ai-reasons" hidden></div>
+      </div>
 
       <div class="wr-body">
         <section class="panel viewport-panel" id="tab-3d">
@@ -740,6 +789,7 @@
 
 <script src="./catalog-index.js?v=1983004"></script>
 <script src="./review-178.js?v=12301781"></script>
+<script src="./ai-consensus.js?v=20261230"></script>
 <script type="module">
 import * as THREE from 'three';
 import { GLTFLoader } from 'gltf-loader';
@@ -797,6 +847,48 @@ window.addEventListener("resize",resize);
 
 let CATALOG = [];
 let activeFam = "all";
+let activeAi = "all";
+let aiReasonsOpen = false;
+const AI_CODE_TO_VER = { A: "old", B: "new", C: "rebuilt", D: "enhanced", D2: "drawing", D2_prior: "prior", R1: "photo", R2: "photo2", R3: "photo3" };
+const AI_STATUS_TEXT = { unanimous: "만장일치 3:0", majority: "다수결 2:1", conflict: "불일치 1:1:1" };
+function aiInfo(id){ return window.OratechAIConsensus?.[id] || null; }
+function aiBadge(it){
+  const a = aiInfo(it.id);
+  if(!a) return "";
+  if(a.s === "unanimous") return `<span class="wf-badge ai-unanimous">만장일치 · ${esc(a.r)}</span>`;
+  if(a.s === "majority") return `<span class="wf-badge ai-majority">다수결 · ${esc(a.r)}</span>`;
+  return `<span class="wf-badge ai-conflict">불일치 · ${esc(a.g)}/${esc(a.c)}/${esc(a.p)}</span>`;
+}
+function setAiFilter(next){
+  activeAi = ["all","unanimous","majority","conflict"].includes(next) ? next : "all";
+  for(const b of document.querySelectorAll("#ai-filter-row button")) b.setAttribute("aria-pressed", String(b.dataset.ai === activeAi));
+}
+function renderAiBar(m){
+  const bar = byId("ai-bar");
+  const a = m && aiInfo(m.id);
+  if(!a){ bar.hidden = true; return; }
+  bar.hidden = false;
+  const badge = byId("ai-status-badge");
+  badge.className = "ai-pill " + a.s;
+  badge.textContent = AI_STATUS_TEXT[a.s] || a.s;
+  const recEl = byId("ai-rec-label");
+  recEl.textContent = a.r ? `추천: ${a.r}` : "직접 확인 필요";
+  const entries = [
+    { label: "제미나이", code: a.g, reason: a.gr },
+    { label: "클로드", code: a.c, reason: a.cr },
+    { label: "GPT", code: a.p, reason: a.pr },
+  ];
+  byId("ai-votes").innerHTML = entries.map(e => {
+    const isRec = a.r && e.code === a.r;
+    return `<button type="button" class="ai-vote-chip${isRec ? " is-rec" : ""}" data-ai-code="${esc(e.code)}" title="${esc(e.label + " 근거: " + e.reason)}">${esc(e.label)} <b>${esc(e.code)}</b></button>`;
+  }).join("");
+  const btn = byId("ai-toggle-reasons");
+  const box = byId("ai-reasons");
+  btn.setAttribute("aria-expanded", String(aiReasonsOpen));
+  btn.textContent = aiReasonsOpen ? "3사 근거 ▴" : "3사 근거 ▾";
+  box.hidden = !aiReasonsOpen;
+  box.innerHTML = entries.map(e => `<div class="ai-reason-row"><strong>${esc(e.label)} (${esc(e.code)})</strong><span>${esc(e.reason)}</span></div>`).join("");
+}
 let currentModel = null;
 let currentRoot = null;
 let wireOn = false;
@@ -1501,12 +1593,20 @@ function setupFilters(){
  }
  document.querySelector('.wf-families').innerHTML=[['all','전체'],...directory.groups].map(([key,label])=>
    '<button type="button" class="wf-family" data-fam="'+esc(key)+'" aria-pressed="false">'+esc(label)+'<span class="wf-num" '+(key==='all'?'id="cnt-all"':'')+'></span></button>').join('');
+ if(window.OratechAIConsensus){
+   const row=byId('ai-filter-row');
+   row.hidden=false;
+   const cnt={all:CATALOG.length,unanimous:0,majority:0,conflict:0};
+   for(const m of CATALOG){const st=aiInfo(m.id)?.s;if(st&&Object.hasOwn(cnt,st))cnt[st]++}
+   for(const b of row.querySelectorAll('button'))b.querySelector('.ai-num').textContent=cnt[b.dataset.ai]??0;
+ }
 }
 function setScope(next){
  scope=next;
  const web=scope==='products';
  for(const b of document.querySelectorAll('[data-scope]'))b.setAttribute('aria-pressed',String(b.dataset.scope===scope));
  byId('rev-filter').hidden=web;byId('product-filter').hidden=!web;
+ if(byId('ai-filter-row'))byId('ai-filter-row').hidden=web||!window.OratechAIConsensus;
  byId('sort-priority').hidden=web;byId('src-summary').hidden=web;
  document.querySelector('.wf-roadmap').hidden=web;
  byId('search-box').placeholder=web?'홈페이지 품목 코드·품명·연결 모델 검색':'품목 코드·모델명·규격·브랜드 검색';
@@ -1531,8 +1631,9 @@ function setFamily(key){
    if(group.childElementCount)select.append(group);
  }
 }
-function resetCatalog(next='models',state='all'){
+function resetCatalog(next='models',state='all',ai='all'){
  byId('search-box').value='';byId('rev-filter').value='all';byId('product-filter').value='all';
+ setAiFilter(ai);
  setScope(next);
  byId(next==='products'?'product-filter':'rev-filter').value=state;
  renderCatalog(true);
@@ -1555,6 +1656,7 @@ function renderCatalog(resetScroll=false) {
     const a=web?it:categoryFor(it.id);
     if(activeFam!=='all'&&activeFam!==a.main)return false;
     if(activeSub!=='all'&&activeSub!==a.main+'|'+a.sub)return false;
+    if(!web&&activeAi!=='all'&&aiInfo(it.id)?.s!==activeAi)return false;
     if(web?!productMatches(it,state):!modelMatches(it,state))return false;
     return !q||(web?productTerms.get(it.code):modelTerms.get(it.id)).includes(q);
   });
@@ -1571,7 +1673,7 @@ function renderCatalog(resetScroll=false) {
           <span class="wf-path">${esc(pathFor(categoryFor(it.id)))}</span>
           <span class="wf-model" style="display:block">${esc(it.name)}</span>
           <span class="wf-sub" style="display:block">${esc(specCheck(it.id)?it.id+' · 참고 모델':it.subtitle)}</span>
-          <span class="wf-badges">${photoBadge(it)}
+          <span class="wf-badges">${aiBadge(it)}${photoBadge(it)}
             ${specCheck(it.id)?'<span class="wf-badge needs-check">사양 재확인</span>':''}
             ${!hasReview(it)?'<span class="wf-badge">단일 버전</span>':!hasC(it)?'<span class="wf-badge">B 보완</span>':''}
             ${hasC(it)?'<span class="wf-badge rebuilt">C '+cTitle(r3[it.id])+(hasD(it)?' · D '+dTitle(r3[it.id]):'')+(r3[it.id]?.drawing?' · D2 '+d2Title(r3[it.id].drawing):'')+'</span>':''}
@@ -1831,6 +1933,7 @@ function selectModel(m,initial=null) {
   }
 
   renderRebuildQA(m);
+  renderAiBar(m);
   if(fieldRows(m).length){
     const cards=fieldRows(m).map((r,i)=>'<h3>R'+(i+1)+' · '+esc(r.summary)+'</h3><p>'+esc(r.note)+'</p><p>삼각형 '+r.faces.toLocaleString()+'개 · 양체적 '+r.solids.toLocaleString()+'개 · 44방향 뒷면 노출 0픽셀</p>').join('');
     byId('audit-wrap').insertAdjacentHTML('afterbegin','<div class="card"><h2>실사진 재제작</h2><p>'+esc(fieldRows(m)[0].limits)+' 이 화면의 도면과 정격, 일치율은 기존 등록 자료에 해당합니다.</p>'+cards+'</div>')
@@ -1852,6 +1955,23 @@ document.querySelector('.wf-families').addEventListener('click',event=>{
  setFamily(b.dataset.fam);renderCatalog(true);
 });
 byId('subcategory').onchange=e=>{activeSub=e.target.value;renderCatalog(true)};
+byId('ai-filter-row').addEventListener('click',event=>{
+ const b=event.target.closest('button[data-ai]');if(!b)return;
+ setAiFilter(b.dataset.ai);renderCatalog(true);
+});
+byId('ai-toggle-reasons').addEventListener('click',()=>{
+ aiReasonsOpen=!aiReasonsOpen;
+ if(currentModel)renderAiBar(currentModel);
+});
+byId('ai-votes').addEventListener('click',event=>{
+ const b=event.target.closest('button[data-ai-code]');
+ if(!b||!currentModel)return;
+ const ver=AI_CODE_TO_VER[b.dataset.aiCode];
+ if(!ver)return;
+ if(!available(currentModel).includes(ver)){notifyRev(b.dataset.aiCode+' 버전은 이 모델에서 사용할 수 없습니다.');return;}
+ if(byId('tab-3d').hidden)document.querySelector('.wr-tabs button[data-tab="3d"]').click();
+ switchVersion(ver);
+});
 byId('product-filter').onchange=byId('rev-filter').onchange=byId('rev-first').onchange=()=>renderCatalog(true);
 byId('search-box').oninput=()=>renderCatalog(true);
 byId('btn-reset-filter').onclick=()=>resetCatalog(scope);
@@ -1882,6 +2002,7 @@ document.getElementById("btn-copy-link").addEventListener("click", async (e) => 
     if(revMode==='both'&&(fieldActive()||drawn()))url.searchParams.set('pair',pair.join('/'));
     if(isField(revMode)||revMode==='drawing')url.searchParams.set('v',revMode);
     if(!fieldRows(currentModel).length&&url.searchParams.get('group')==='field')url.searchParams.delete('group');
+    if(activeAi!=='all')url.searchParams.set('ai',activeAi);else url.searchParams.delete('ai');
     await navigator.clipboard.writeText(url.href);
     const old = e.target.textContent;
     e.target.textContent = "복사됨!";
@@ -1964,7 +2085,8 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
     const initialScope=startQuery.get('scope')==='products'&&directory.products.length?'products':'models';
     const options=byId(initialScope==='products'?'product-filter':'rev-filter').options;
     const subset=group&&Array.from(options).some(o=>o.value===group)?group:showBuilt&&initialScope==='models'?'ready':'all';
-    resetCatalog(initialScope,subset);
+    const initialAi=startQuery.get('ai')||'all';
+    resetCatalog(initialScope,subset,initialAi);
     const hashId=decodeURIComponent((location.hash||'').replace(/^#/,''));
     const init=modelById.get(linkedProductId(hashId))||revRows.find(filteredChoice)||revRows[0]||CATALOG[0];
     const initialField=startQuery.get('v');

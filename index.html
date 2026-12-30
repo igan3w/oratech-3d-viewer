@@ -668,6 +668,7 @@
         <section class="panel" id="tab-cmp" hidden>
           <div class="sheet-wrap">
             <div class="card">
+              <div id="evidence178" hidden style="margin:0 0 16px;border-left:4px solid #297c62;padding:12px 14px;background:#f0f7f4;color:#213d36;line-height:1.6;overflow-wrap:anywhere"></div>
               <h2 id="cmp-title">실물 사진 vs 3D 잠금 카메라 비교</h2>
               <div class="notice-box" style="margin-bottom:10px">
                 <strong>안내:</strong> 아래 실물 사진과 기존 등록 모델의 비교 자료는 <strong>2D 시각/실루엣 참고</strong>이며 3D 물리 계측 결과가 아닙니다. 외관 검수 참고용이며 설치·가공용 CAD로 사용할 수 없습니다.
@@ -738,6 +739,7 @@
 </dialog>
 
 <script src="./catalog-index.js?v=1981904"></script>
+<script src="./review-178.js?v=123010"></script>
 <script type="module">
 import * as THREE from 'three';
 import { GLTFLoader } from 'gltf-loader';
@@ -1451,7 +1453,8 @@ function scoreFor(id) {
 function photoBadge(it){
  const n=scoreFor(it.id);
  const ref=['DA-2W','DA-2.8W','DA-5W','JCPT0607DCS'].includes(it.id)&&!hasC(it);
- const label=n==null?'미측정':(ref?'참고 ':'일치율 ')+Number(n).toFixed(2)+'%';
+ const checked=window.OratechReview178?.[it.id];
+ const label=checked?.after!=null?'전신 '+checked.after.toFixed(2)+'%':n==null?'미측정':(checked?'이력 ':ref?'참고 ':'일치율 ')+Number(n).toFixed(2)+'%';
  return '<span class="wf-badge" style="background:#edf5f6;color:#184c50">'+label+'</span>';
 }
 function modelMatches(m,state){
@@ -1767,6 +1770,19 @@ function renderAudit(m) {
 }
 
 function selectModel(m,initial=null) {
+  const review=window.OratechReview178?.[m.id],box178=byId('evidence178');
+  box178.hidden=!review;
+  box178.replaceChildren();
+  if(review){
+    const title=document.createElement('strong');
+    title.textContent='전용 전신 사진 '+(review.after==null?'미측정':review.after.toFixed(2)+'%')+' · '+review.status;
+    const a=document.createElement('a');
+    a.href='./match.html?filter=checked&q='+encodeURIComponent(m.id);
+    a.textContent='근거와 측정 이력 ↗';
+    const text=document.createElement('div');
+    text.textContent=[review.drawing,review.change,review.reason].filter(Boolean).join(' ');
+    box178.append(title,text,a);
+  }
   currentModel = m;
   cmpSrcIdx = 0;
   cmpMode = "side";

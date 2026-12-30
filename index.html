@@ -513,6 +513,22 @@
   @media(max-width:860px){#finder{width:min(360px,91vw)}}
   @media(max-width:400px){#rv-dialog .rv-summary-grid{grid-template-columns:minmax(0,1fr)}}
   @media(max-height:610px){#finder{display:block;overflow-y:auto;overscroll-behavior:contain}.wf-results{overflow-y:visible}.wf-roadmap{display:flex}}
+  .wr-tabs .qa-tab:not([aria-pressed="true"]){display:none}
+  #finder .rv-filter{grid-template-columns:minmax(0,1fr)!important}
+  .wf-badge.photo-score{display:none}
+  .show-kept .wf-badge.photo-score{display:inline-flex}
+  #mgmt-dlg{width:min(480px,calc(100vw - 24px));max-height:90dvh;overflow:auto}
+  #mgmt-dlg .dlg-hd{position:sticky;top:0;z-index:1}
+  #mgmt-dlg section+section{margin-top:16px;padding-top:14px;border-top:1px solid #dfe7e4}
+  #mgmt-dlg h3{margin:0 0 8px;font-size:14px}
+  #mgmt-model{font-weight:500;color:#526a64}
+  #mgmt-dlg .mgmt-select select{width:100%;margin-top:6px;height:38px;border:1px solid #ccd6d3;border-radius:7px;background:#fff;padding:4px 7px;font-size:13px}
+  #mgmt-dlg .mgmt-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:6px;margin-top:8px}
+  #mgmt-dlg .mgmt-links>*{display:flex;align-items:center;justify-content:center;min-height:38px;border:1px solid #cfdad6;border-radius:7px;background:#fff;color:#173c34;font-size:12.5px;font-weight:700;text-decoration:none}
+  #mgmt-dlg .mgmt-links>[hidden]{display:none}
+  #mgmt-dlg .wr-cad-mini{display:block;margin-top:9px;font-size:12px}
+  #mgmt-dlg .hud-dim{color:#425752;font-size:12px}
+  #mgmt-dlg #src-summary{margin:8px 0 0;font-size:12px;color:#526a64}
   .main-tag{display:inline-block;margin:2px 0 3px;padding:3px 11px;border-radius:999px;background:#0f6b4d;color:#fff;font-size:12.5px;font-weight:800;white-space:nowrap}
   .main-tag[hidden]{display:none}
   .main-tag.other{background:#8a5a00}
@@ -564,8 +580,8 @@
       <span class="brand-sub">3D 제품 뷰어</span>
     </div>
     <div class="mast-actions">
-      <button type="button" id="rev-manager" class="mast-btn">선택 관리<span id="rev-count"></span></button>
       <button type="button" class="mast-btn" id="btn-copy-link">주소 복사</button>
+      <button type="button" class="mast-btn" id="btn-mgmt">관리 자료</button>
       <button type="button" class="mast-btn" id="btn-help">안내</button>
     </div>
   </header>
@@ -585,48 +601,13 @@
         </div>
         <div class="rv-filter">
           <select id="subcategory" aria-label="세부 분류"><option value="all">세부 분류 전체</option></select>
-          <select id="rev-filter" aria-label="3D 모델 상태">
-            <option value="all">전체 상태</option>
-            <option value="review" id="filter-review">비교 가능</option>
-            <option value="single" id="filter-single">단일 버전</option>
-            <option value="ready" id="filter-c">C 비교안 있음</option>
-            <option value="fresh" id="filter-fresh">C·D·R 재제작</option>
-            <option value="field" id="filter-field">실사진 재제작</option>
-            <option value="other" id="filter-other">그 외 C·D 비교안</option>
-            <option value="b-only" id="filter-b">B 비교안만</option>
-            <option value="has-d" id="filter-d">D 개선판</option>
-            <option value="first" id="filter-first">B 1차 재제작</option>
-            <option value="low" id="filter-low">일치율 90% 이하</option>
-            <option value="na" id="filter-na">일치율 미측정</option>
-            <option value="check" id="filter-check">사양 재확인</option>
-            <option value="chosen">선택 완료</option><option value="empty">미선택</option>
-            <option value="old">메인 A</option><option value="new">메인 B</option><option value="rebuilt">메인 C</option>
-            <option value="enhanced">메인 D</option><option value="drawing">메인 D2</option><option value="photos">R 선택</option>
-            <option value="removed">정리 완료</option>
-          </select>
-          <select id="product-filter" hidden aria-label="홈페이지 품목 연결 상태">
-            <option value="all">전체 상태</option><option value="linked">3D 연결</option><option value="missing">미연결</option>
-            <option value="multi">여러 모델 연결</option><option value="check">사양 재확인</option>
-          </select>
         </div>
-        <div id="ai-filter-row" class="ai-filter-row" role="group" aria-label="AI 3사 검증 분류" hidden>
-          <button type="button" data-ai="all" aria-pressed="true">AI 전체<span class="ai-num"></span></button>
-          <button type="button" data-ai="unanimous" aria-pressed="false">만장일치<span class="ai-num"></span></button>
-          <button type="button" data-ai="majority" aria-pressed="false">다수결<span class="ai-num"></span></button>
-          <button type="button" data-ai="conflict" aria-pressed="false">불일치<span class="ai-num"></span></button>
-        </div>
-        <button type="button" class="rebuild-progress" hidden id="rebuild-progress" aria-label="홈페이지 연결 및 3D 재제작 내역 보기"></button>
         <div class="wf-summary">
-          <a class="wf-reset" href="./match.html">일치율 표 ↗</a>
           <span id="summary-txt" role="status"></span>
           <button type="button" class="wf-reset" id="btn-reset-filter">초기화</button>
         </div>
       </div>
       <div class="wf-results"><ul class="wf-list" id="catalog-list"></ul></div>
-      <div class="wf-roadmap">
-        <label id="sort-priority"><input type="checkbox" id="rev-first" checked> 선택 먼저</label>
-        <span id="src-summary"></span>
-      </div>
     </aside>
 
     <main id="reader">
@@ -637,20 +618,18 @@
           <div class="wr-cat" id="hdr-cat">카탈로그 데이터를 읽고 있습니다.</div>
         </div>
         <div class="wr-meta-right">
-          <span class="warn-chip">외관 비교 전용 · 설치/가공용 CAD 아님</span>
           <button type="button" class="wr-btn-icon" id="btn-focus">목록 숨기기</button>
         </div>
       </div>
 
       <div class="wr-toolbar">
         <div class="wr-tabs" role="tablist" aria-label="뷰어 탭">
-          <button type="button" data-tab="3d" aria-pressed="true">3D 회전 뷰어</button>
-          <button type="button" data-tab="cmp" aria-pressed="false">실물·오차 비교</button>
-          <button type="button" data-tab="cad" aria-pressed="false">도면·CAD 검증</button>
+          <button type="button" data-tab="3d" aria-pressed="true">3D 보기</button>
+          <button type="button" class="qa-tab" data-tab="cmp" aria-pressed="false">실물·오차 비교</button>
+          <button type="button" class="qa-tab" data-tab="cad" aria-pressed="false">도면·CAD 검증</button>
           <button type="button" data-tab="spec" aria-pressed="false">치수·제원표</button>
-          <button type="button" data-tab="audit" aria-pressed="false">검수·자료출처</button>
+          <button type="button" class="qa-tab" data-tab="audit" aria-pressed="false">검수·자료출처</button>
         </div>
-        <div class="wr-cad-mini" id="hdr-cad-mini"></div>
       </div>
 
       <div class="rv-bar" id="pt-single" hidden style="justify-content:space-between">
@@ -713,7 +692,6 @@
               <button type="button" class="hud-btn" id="tog-bg">어두운 배경</button>
               <button type="button" class="hud-btn" id="btn-cam-reset">시점 초기화</button>
             </div>
-            <div class="hud-dim" id="hud-dim"></div>
           </aside>
           <div class="hud-hint">드래그: 회전 · 휠: 확대/축소 · 우클릭 드래그: 이동</div>
         </section>
@@ -770,19 +748,78 @@
 
   <footer class="foot">
     <span>오라테크 | 대표 김향래 | 사업자등록번호 104-05-66181 | 대표전화 1600-5157 | 서울특별시 중구 청계천로 110, 1층 | https://www.orawinch.co.kr/</span>
-    <span class="foot-right">외관 비교 전용 · 검색엔진 비공개(noindex)</span>
+    <span class="foot-right">외관 확인용 · 설치·가공용 CAD 아님</span>
   </footer>
 </div>
 
 <dialog id="rv-dialog" aria-labelledby="rv-title"><div class="rv-head"><strong id="rv-title"></strong><button id="rv-close" class="rv-btn">닫기</button></div><div id="rv-content" class="rv-content"></div></dialog>
 <input id="rv-file" type="file" accept=".json,application/json" hidden>
+<dialog class="help-dlg" id="mgmt-dlg" aria-labelledby="mgmt-title">
+  <div class="dlg-hd"><strong id="mgmt-title">관리 자료</strong><button type="button" class="dlg-close" id="mgmt-close">닫기</button></div>
+  <div class="dlg-bd">
+    <section>
+      <h3>목록 골라 보기</h3>
+    <div id="ai-filter-row" class="ai-filter-row" role="group" aria-label="AI 3사 검증 분류" hidden>
+      <button type="button" data-ai="all" aria-pressed="true">AI 전체<span class="ai-num"></span></button>
+      <button type="button" data-ai="unanimous" aria-pressed="false">만장일치<span class="ai-num"></span></button>
+      <button type="button" data-ai="majority" aria-pressed="false">다수결<span class="ai-num"></span></button>
+      <button type="button" data-ai="conflict" aria-pressed="false">불일치<span class="ai-num"></span></button>
+    </div>
+      <div class="mgmt-select">
+          <select id="rev-filter" aria-label="3D 모델 상태">
+            <option value="all">전체 상태</option>
+            <option value="review" id="filter-review">비교 가능</option>
+            <option value="single" id="filter-single">단일 버전</option>
+            <option value="ready" id="filter-c">C 비교안 있음</option>
+            <option value="fresh" id="filter-fresh">C·D·R 재제작</option>
+            <option value="field" id="filter-field">실사진 재제작</option>
+            <option value="other" id="filter-other">그 외 C·D 비교안</option>
+            <option value="b-only" id="filter-b">B 비교안만</option>
+            <option value="has-d" id="filter-d">D 개선판</option>
+            <option value="first" id="filter-first">B 1차 재제작</option>
+            <option value="low" id="filter-low">일치율 90% 이하</option>
+            <option value="na" id="filter-na">일치율 미측정</option>
+            <option value="check" id="filter-check">사양 재확인</option>
+            <option value="chosen">선택 완료</option><option value="empty">미선택</option>
+            <option value="old">메인 A</option><option value="new">메인 B</option><option value="rebuilt">메인 C</option>
+            <option value="enhanced">메인 D</option><option value="drawing">메인 D2</option><option value="photos">R 선택</option>
+            <option value="removed">정리 완료</option>
+          </select>
+          <select id="product-filter" hidden aria-label="홈페이지 품목 연결 상태">
+            <option value="all">전체 상태</option><option value="linked">3D 연결</option><option value="missing">미연결</option>
+            <option value="multi">여러 모델 연결</option><option value="check">사양 재확인</option>
+          </select>
+      </div>
+    </section>
+    <section>
+      <h3>지금 보는 모델 <span id="mgmt-model"></span></h3>
+      <div class="mgmt-links">
+        <button type="button" data-qa="cmp">실물·오차 비교</button>
+        <button type="button" data-qa="cad">도면·CAD 검증</button>
+        <button type="button" data-qa="audit">검수·자료출처</button>
+      </div>
+        <div class="wr-cad-mini" id="hdr-cad-mini"></div>
+            <div class="hud-dim" id="hud-dim"></div>
+    </section>
+    <section>
+      <h3>제작 현황</h3>
+        <button type="button" class="rebuild-progress" hidden id="rebuild-progress" aria-label="홈페이지 연결 및 3D 재제작 내역 보기"></button>
+      <p id="src-summary"></p>
+      <label id="sort-priority"><input type="checkbox" id="rev-first" checked> 선택 먼저</label>
+      <div class="mgmt-links">
+        <a href="./match.html">일치율 표 ↗</a>
+        <a id="mgmt-kept" href="./?keep=1">보관한 후보 보기</a>
+      <button type="button" id="rev-manager" class="mgmt-btn">선택 관리<span id="rev-count"></span></button>
+      </div>
+    </section>
+  </div>
+</dialog>
 <dialog class="help-dlg" id="help-dlg">
   <div class="dlg-hd"><strong>오라테크 3D 제품 뷰어 안내</strong><button type="button" class="dlg-close" id="dlg-close">닫기</button></div>
   <div class="dlg-bd">
     <ul>
-      <li><b>목록 기준</b>　3D 모델은 모델별 대표 분류로 한 번씩 표시합니다. 홈페이지 품목은 제품소개 페이지의 분류와 품목 코드를 따릅니다. 같은 모델을 쓰는 여러 품목과 여러 모델이 연결된 한 품목을 구분합니다. 사양 재확인 표시는 현행 품목과 차이가 확인된 참고 모델입니다.</li>
-      <li><b>버전 비교</b>　3D 화면에서 비교를 누르면 두 버전이 같은 각도로 움직입니다. A 기존과 최신 후보가 먼저 표시됩니다. 비교할 두 버전을 골라 B 보완, C, D 또는 R 실사진 재제작과 대조할 수 있습니다. 실사진 재제작은 같은 계열의 현장 구성을 보여주며 기존 제원과 다를 수 있습니다.</li>
-      <li><b>선택 관리</b>　선택한 버전을 이 브라우저에서 먼저 엽니다. 일괄 삭제는 선택을 마친 품번만 대상으로 하며 서버와 다른 기기에는 영향을 주지 않습니다. JSON 백업으로 기기 간에 옮길 수 있습니다.</li>
+      <li><b>목록</b>　3D 모델은 모델마다 메인 버전 하나를 보여줍니다. 홈페이지 품목은 홈페이지 제품 코드로 찾을 때 사용합니다.</li>
+      <li><b>관리 자료</b>　AI 판정, 재제작 진행률, 일치율, 검수 자료와 보관한 후보를 모아 두었습니다.</li>
       <li><strong>PC 조작:</strong> 좌클릭 드래그(회전) · 휠(확대/축소) · 우클릭 드래그(이동)</li>
       <li><strong>모바일 조작:</strong> 한 손가락(회전) · 두 손가락 핀치(확대/축소) · 상단 <b>목록</b> 버튼으로 다른 모델 선택</li>
       <li><strong>비공개 보호:</strong> 검색엔진 수집 차단(<code>noindex, nofollow</code>)이 적용된 공유 링크입니다.</li>
@@ -976,6 +1013,7 @@ const MAIN=window.OratechMain||{}, showKept=new URLSearchParams(location.search)
 const mainOf=m=>m&&Object.hasOwn(MAIN,m.id)?MAIN[m.id]:null;
 const mainVer=m=>mainOf(m)?AI_CODE_TO_VER[mainOf(m).m]:null;
 const keptVers=m=>(showKept?mainOf(m).k:[mainOf(m).m]).map(c=>AI_CODE_TO_VER[c]);
+const plain=s=>String(s||'').split(' · ').filter(x=>!/^규칙 \d+/.test(x)).join(' · ');
 const mainOnly=m=>!!mainOf(m)&&!showKept;
 const versionList=m=>mainOf(m)?allVersions(m).filter(v=>keptVers(m).includes(v)):allVersions(m);
 const allVersions=m=>!hasReview(m)?['old']:r3[m.id]?.independentOfB ? ['old','rebuilt'] : (hasD(m)?['old','new','rebuilt','enhanced']:hasC(m)?['old','new','rebuilt']:['old','new']).concat(m&&r3[m.id]?.drawing?['drawing']:[],fieldKeys.slice(0,fieldRows(m).length));
@@ -1084,13 +1122,13 @@ function showRemodelProgress(){
   '<div class="rv-block"><h3>3D 모델 '+total+'개 · 모델당 한 번만 집계</h3><div class="rv-summary-grid">'+
   jump('rv-show-fresh','fresh','C·D·R 재제작',ids.length)+jump('rv-show-other','other','그 외 C·D 비교안',other)+
   jump('rv-show-b','b-only','B 비교안만',bOnly)+jump('rv-show-single','single','단일 버전',single)+'</div>'+
-  '<p>두 버전 이상을 비교할 수 있는 모델은 '+review+'개입니다. B 1차 재제작 '+first+'개는 이후 C·D 상태에 따라 위 목록에 포함됩니다.</p>'+
-  '<div class="rv-summary-grid">'+jump('rv-show-all','ready','C 비교안 전체',cTotal)+jump('rv-show-review','review','비교 가능 전체',review)+'</div></div>'+
+  (!showKept?'</div>':'<p>두 버전 이상을 비교할 수 있는 모델은 '+review+'개입니다. B 1차 재제작 '+first+'개는 이후 C·D 상태에 따라 위 목록에 포함됩니다.</p>'+
+  '<div class="rv-summary-grid">'+jump('rv-show-all','ready','C 비교안 전체',cTotal)+jump('rv-show-review','review','비교 가능 전체',review)+'</div></div>')+
   '<div class="rv-block"><h3>재제작한 모델 '+ids.length+'개</h3>'+
   '<p>C·D 전면 재제작 '+cd+'개와 실사진 재제작 R '+field.length+'개 중 겹치는 '+overlap+'개는 한 번만 셉니다. 보정과 자세 변경은 제외합니다.</p>'+
   (field.length?jump('rv-show-field','field','실사진 R '+versions+'종',field.length)+'<p>실사진 사양은 미확정이며 외관 비교용입니다.</p><div class="rv-buttons" id="rv-field-products">'+buttons(field)+'</div>':'')+
   (recent.length?'<h3>최근 C·D 재제작</h3><div class="rv-buttons">'+buttons(recent)+'</div>':'')+
-  '</div><div class="rv-buttons"><button class="rv-btn go" id="rv-manage-progress">선택 관리</button></div>');
+  '</div><div class="rv-buttons"><button class="rv-btn go" id="rv-manage-progress" '+(showKept?'':'hidden')+'>선택 관리</button></div>');
  for(const b of revContent.querySelectorAll('[data-scope-target]'))b.onclick=()=>{
    revDialog.close();resetCatalog(b.dataset.scopeTarget,b.dataset.filter);
    if(innerWidth<=860)appEl.classList.add('mob-drawer');
@@ -1210,7 +1248,8 @@ function updateReview(){
   byId('rev-state').textContent='';
   for(const id of ['rev-bar'])if(mainOnly(m))byId(id).hidden=true;
  }
- if(fieldActive()&&built)byId('hdr-cat').textContent=(both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ '):'실사진 재제작 · '+built.summary)+' · 외관 비교용';
+ if(mainOnly(m))byId('hdr-cat').textContent=plain(m.subtitle);
+ else if(fieldActive()&&built)byId('hdr-cat').textContent=(both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ '):'실사진 재제작 · '+built.summary)+' · 외관 비교용';
  else if(built)byId('hdr-cat').textContent=both?pair.map(x=>tags[x]+' '+edition(x,m)).join(' ↔ ')+' · 동시 회전':revMode==='drawing'?'D2 '+d2Title(built)+' · '+built.summary:revMode==='enhanced'?'D '+dTitle(r3[m.id])+' · '+built.summary:revMode==='rebuilt'?'C '+cTitle(r3[m.id])+' · '+built.summary:revMode==='new'?'B 이전 세부 보완':m.headerMeta||m.subtitle;
 }
 function useRebuild(){return !!fieldActive()||showD()||revMode==='rebuilt'||(revMode==='both'&&pair.includes('rebuilt'))}
@@ -1569,7 +1608,7 @@ function photoBadge(it){
  const ref=['DA-2W','DA-2.8W','DA-5W','JCPT0607DCS'].includes(it.id)&&!hasC(it);
  const checked=window.OratechReview178?.[it.id];
  const label=checked?.after!=null?'전신 '+checked.after.toFixed(2)+'%':n==null?'미측정':(checked?'이력 ':ref?'참고 ':'일치율 ')+Number(n).toFixed(2)+'%';
- return '<span class="wf-badge" style="background:#edf5f6;color:#184c50">'+label+'</span>';
+ return '<span class="wf-badge photo-score" style="background:#edf5f6;color:#184c50">'+label+'</span>';
 }
 function modelMatches(m,state){
  const id=m.id, c=choice(m);
@@ -1606,7 +1645,7 @@ function productMatches(p,state){
 }
 function setupFilters(){
  if(window.OratechMain&&!showKept){
-   for(const o of [...byId('rev-filter').options])if(!['all','low','na','check','old','new','rebuilt','enhanced','drawing'].includes(o.value))o.remove();
+   for(const o of [...byId('rev-filter').options])if(['review','ready','chosen','empty','photos','removed'].includes(o.value))o.remove();
    byId('rev-manager').hidden=true;byId('sort-priority').hidden=true;byId('rev-first').checked=false;
  }
  for(const [list,items,match] of [['rev-filter',CATALOG,modelMatches],['product-filter',directory.products,productMatches]]){
@@ -1633,7 +1672,6 @@ function setScope(next){
  byId('rev-filter').hidden=web;byId('product-filter').hidden=!web;
  if(byId('ai-filter-row'))byId('ai-filter-row').hidden=web||!window.OratechAIConsensus;
  byId('sort-priority').hidden=web||(!!window.OratechMain&&!showKept);byId('src-summary').hidden=web;
- document.querySelector('.wf-roadmap').hidden=web;
  byId('search-box').placeholder=web?'홈페이지 품목 코드·품명·연결 모델 검색':'품목 코드·모델명·규격·브랜드 검색';
  const rows=web?directory.products:CATALOG.map(m=>categoryFor(m.id));
  for(const b of document.querySelectorAll('.wf-family')){
@@ -1676,7 +1714,7 @@ function productCard(p){
 function renderCatalog(resetScroll=false) {
   const web=scope==='products',list=byId('catalog-list'),q=byId('search-box').value.trim().toLowerCase();
   const rows=web?directory.products:CATALOG;
-  const state=byId(web?'product-filter':'rev-filter').value;
+  const state=byId(web?'product-filter':'rev-filter').value||'all';
   const filtered=rows.filter(it=>{
     const a=web?it:categoryFor(it.id);
     if(activeFam!=='all'&&activeFam!==a.main)return false;
@@ -1687,7 +1725,9 @@ function renderCatalog(resetScroll=false) {
   });
   if(!web&&byId('rev-first').checked)filtered.sort((a,b)=>Number(!!choice(b))-Number(!!choice(a)));
   revRows=web?[...new Set(filtered.flatMap(productModels))].map(id=>modelById.get(id)):filtered;
-  byId('summary-txt').textContent=(web?'품목 ':'모델 ')+filtered.length+' / '+rows.length+'개';
+  const picked=[!web&&activeAi!=='all'?{unanimous:'만장일치',majority:'다수결',conflict:'불일치'}[activeAi]:'',state!=='all'?byId(web?'product-filter':'rev-filter').selectedOptions[0]?.textContent.replace(/ \(\d+\)$/,''):''].filter(Boolean);
+  byId('summary-txt').textContent=(web?'품목 ':'모델 ')+filtered.length+' / '+rows.length+'개'+(picked.length?' · '+picked.join(' · '):'');
+  byId('btn-reset-filter').hidden=!picked.length&&!q&&activeFam==='all'&&activeSub==='all';
   if(resetScroll===true)list.parentElement.scrollTop=0;
   if(web&&filtered.length){list.innerHTML=filtered.map(productCard).join('');return}
   list.innerHTML = filtered.length ? filtered.map(it => `
@@ -1697,7 +1737,7 @@ function renderCatalog(resetScroll=false) {
         <span style="min-width:0;display:block">
           <span class="wf-path">${esc(pathFor(categoryFor(it.id)))}</span>
           <span class="wf-model" style="display:block">${esc(it.name)}</span>
-          <span class="wf-sub" style="display:block">${esc(specCheck(it.id)?it.id+' · 참고 모델':it.subtitle)}</span>
+          <span class="wf-sub" style="display:block">${esc(specCheck(it.id)?it.id+' · 참고 모델':plain(it.subtitle))}</span>
           <span class="wf-badges">${mainOf(it)?'<span class="wf-badge main-badge">메인 '+mainOf(it).m+'</span>':aiBadge(it)}${photoBadge(it)}
             ${specCheck(it.id)?'<span class="wf-badge needs-check">사양 재확인</span>':''}
             ${mainOnly(it)?'':!hasReview(it)?'<span class="wf-badge">단일 버전</span>':!hasC(it)?'<span class="wf-badge">B 보완</span>':''}
@@ -2027,6 +2067,20 @@ document.getElementById("btn-mob-menu").addEventListener("click", () => appEl.cl
 document.getElementById("mob-backdrop").addEventListener("click", () => appEl.classList.remove("mob-drawer"));
 document.getElementById("btn-mob-hud").addEventListener("click", () => appEl.classList.toggle("mob-hud"));
 
+const mgmtDlg=byId('mgmt-dlg');
+appEl.classList.toggle('show-kept',showKept);
+byId('btn-mgmt').onclick=()=>{byId('mgmt-model').textContent=currentModel?'· '+currentModel.id:'';mgmtDlg.showModal();mgmtDlg.scrollTop=0};
+byId('mgmt-close').onclick=()=>mgmtDlg.close();
+mgmtDlg.addEventListener('click',event=>{
+ if(event.target===mgmtDlg)return mgmtDlg.close();
+ const qa=event.target.closest('[data-qa]');
+ if(qa){mgmtDlg.close();document.querySelector('.wr-tabs [data-tab="'+qa.dataset.qa+'"]').click()}
+ else if(event.target.closest('#rebuild-progress,#rev-manager'))mgmtDlg.close();
+ else if(event.target.closest('[data-ai]'))showList();
+});
+mgmtDlg.addEventListener('change',event=>{if(event.target.matches('select'))showList()});
+function showList(){mgmtDlg.close();appEl.classList.remove('focus');byId('btn-focus').textContent='목록 숨기기';if(innerWidth<=860)appEl.classList.add('mob-drawer')}
+if(showKept){byId('mgmt-kept').textContent='메인만 보기';byId('mgmt-kept').href='./'}
 const dlg = document.getElementById("help-dlg");
 document.getElementById("btn-help").addEventListener("click", () => dlg.showModal());
 document.getElementById("dlg-close").addEventListener("click", () => dlg.close());

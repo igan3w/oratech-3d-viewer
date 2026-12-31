@@ -615,6 +615,7 @@
         <div class="wr-title-wrap">
           <h1 class="wr-model" id="hdr-model">불러오는 중…</h1><span id="main-tag" class="main-tag" hidden></span>
           <div class="web-warning" id="model-warning" hidden></div>
+          <div hidden id="model-variant" style="font-size:13px;line-height:1.5;color:#115849;overflow-wrap:anywhere;margin:4px 0"></div>
           <div class="wr-cat" id="hdr-cat">카탈로그 데이터를 읽고 있습니다.</div>
           <a id="motion-link" hidden target="_blank" rel="noopener" style="color:#175948;font-size:13px;font-weight:750;line-height:1.9;text-underline-offset:3px">▶ 3D 작동 시연 ↗</a>
         </div>
@@ -834,6 +835,7 @@
 <script src="./review-178.js?v=12301781"></script>
 <script src="./ai-consensus.js?v=20261230"></script>
 <script src="./main-selection.js?v=20261230m1"></script>
+<script src="./qa-20270101.js"></script>
 <script type="module">
 import * as THREE from 'three';
 import { GLTFLoader } from 'gltf-loader';
@@ -1448,6 +1450,8 @@ async function checked(bytes,length,hash){
  return bytes;
 }
 async function getRevision(m,rec,base,signal){
+ const fix=window.OratechVariants?.patch(m.id,rec);
+ if(fix)return readNew(fix,signal);
  const end=rec.offset+rec.length;
  const r=await fetch('./versions-r2/'+rec.file,{headers:{Range:'bytes='+rec.offset+'-'+(end-1)},signal});
  if(!r.ok)throw Error('수정 데이터를 불러올 수 없습니다.');
@@ -1510,7 +1514,7 @@ async function switchVersion(view,fresh=false){
   for(const k of Object.keys(revLoaded))if(!needed.includes(k)&&Object.keys(revLoaded).length>=2){
    disposeModel(revLoaded[k]);delete revLoaded[k]
   }
-  if(!revSource&&needed.some(v=>!revLoaded[v]&&(v==='old'||(v==='new'&&!rec?.full)))){
+  if(!revSource&&needed.some(v=>!revLoaded[v]&&(v==='old'||(v==='new'&&!rec?.full&&!window.OratechVariants?.patch(m.id,rec))))){
    const r=await fetch(m.glb,{signal});if(!r.ok)throw Error('기존 모델을 불러올 수 없습니다.');
    const src=new Uint8Array(await r.arrayBuffer());
    if(token!==loadToken)return;revSource=src;
@@ -2015,6 +2019,7 @@ function renderAudit(m) {
 }
 
 function selectModel(m,initial=null) {
+  window.OratechVariants?.prepare(m);
   const review=window.OratechReview178?.[m.id],box178=byId('evidence178');
   box178.hidden=!review;
   box178.replaceChildren();
@@ -2065,6 +2070,7 @@ function selectModel(m,initial=null) {
   renderCad(m);
   if(hasC(m))for(const el of byId('tab-cad').querySelectorAll('h2'))el.textContent='A 기존 · '+el.textContent.replace(/^A 기존 · /,'');
   renderSpecs(m);
+  window.OratechVariants?.show(m,versionData[m.id]);
   renderAudit(m);
   const caution=specCheck(m.id);
   byId('model-warning').hidden=!caution;

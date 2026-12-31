@@ -1097,9 +1097,9 @@ function remodelStats(){
     single:total-review,bOnly:review-cTotal,check:keys.filter(specCheck).length,
     first:keys.filter(id=>directory.status(id).first).length};
 }
-const cTitle=c=>freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
+const cTitle=c=>c?.videoRefs?'영상 보정':freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
 const dTitle=c=>freshD(c)?'재제작':'개선';
-const d2Title=d=>d?.revision==='dimension'?'도면 자세':d?.revision==='pose'?'자세 보정':d?.revision?'추가 보정':'도면 보정';
+const d2Title=d=>d?.videoRefs?'영상 보정':d?.revision==='dimension'?'도면 자세':d?.revision==='pose'?'자세 보정':d?.revision?'추가 보정':'도면 보정';
 const edition=(v,m)=>v==='firstD2'?'최초 D2':v==='prior'?'수정 전':v==='drawing'?d2Title(r3[m.id]?.drawing):isField(v)?(fieldRow(m,v)?.label||'실사진 재제작'):v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
 function progressMarkup(){
  const {ids,field,products,linked}=remodelStats();
@@ -1772,6 +1772,20 @@ function renderComparisons(m) {
     leadEl.textContent = '메인 ' + mainOf(m).m + ' 모델과 실물 사진의 비교입니다.' + (mainOf(m).m === 'B' ? ' 비교 이미지는 외형이 거의 같은 A 기준입니다.' : '');
     leadEl.hidden = false;
   }
+  const edition=mainKey==='drawing'?r3[m.id]?.drawing:r3[m.id];
+  if (own.length && edition?.videoRefs) {
+    const old=edition.preVideo;
+    const wrap=document.createElement('span');wrap.className='video-proof';wrap.style.cssText='display:flex;flex-wrap:wrap;gap:6px 12px;margin:7px 0';
+    const link=(t,url)=>{const a=document.createElement('a');a.textContent=t+' ↗';a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.style.cssText='font-weight:700;color:#215c4b';wrap.append(a)};
+    leadEl.textContent=edition.note+' ';
+    for(const [name,url] of edition.videoRefs)link('영상 '+name,url);
+    link('수정 전 3D','?beforeVideo=1#'+encodeURIComponent(m.id));
+    leadEl.append(wrap);
+    const now=own[0];
+    comps.push({...now,name:'수정 전',agy:'./versions-r3/'+edition.folder+'/before.jpg',
+      ov:'./versions-r3/'+old.folder+'/ov.jpg',agyLabel:'수정 전 · 동일 시점',
+      iou:old.iou+'%',mean:old.mean+' px',p95:old.p95+' px'});
+  }
   if (!comps.length) {
     bar.innerHTML = "";
     document.getElementById("cmp-kpi").innerHTML = "";
@@ -1963,7 +1977,10 @@ function selectModel(m,initial=null) {
   cmpMode = "side";
   window.__modelReady = false;
   history.replaceState(null, "", "#" + encodeURIComponent(m.id));
-  document.querySelector('[data-tab="cmp"]').textContent=m.singleEdition?'제품 렌더링':'실물·오차 비교';
+  const cmpTab=document.querySelector('[data-tab="cmp"]');
+  const videoMain=mainOnly(m)&&(mainVer(m)==='drawing'?r3[m.id]?.drawing:r3[m.id])?.videoRefs;
+  cmpTab.classList.toggle('qa-tab',!videoMain);
+  cmpTab.textContent=videoMain?'실물·영상':m.singleEdition?'제품 렌더링':'실물·오차 비교';
   document.querySelector('[data-tab="cad"]').textContent=m.singleEdition?'모델 치수':'도면·CAD 검증';
   document.title = `오라테크 | ${m.name} 3D 뷰어`;
   document.getElementById("hdr-model").textContent = m.name;
@@ -2157,7 +2174,14 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
       const canAttach=m=>Object.hasOwn(data,m.id)&&(hasReview(m)||data[m.id].independentOfB===true);
       remodelOrder.push(...Object.keys(data).filter(id=>CATALOG.some(m=>m.id===id&&canAttach(m))));
       for(const m of CATALOG)if(canAttach(m)){
-       r3[m.id]=data[m.id];attachRebuild(m);
+       r3[m.id]=data[m.id];
+       const info=r3[m.id], live=mainOf(m)?.m==='D2'?info.drawing:info;
+       if(live?.videoRefs){
+         if(startQuery.get('beforeVideo')==='1'){
+           Object.assign(live,live.preVideo);delete live.videoRefs;
+         }else m.thumb='./versions-r3/'+live.folder+'/thumb.jpg';
+       }
+       attachRebuild(m);
       }
     }catch{notifyRev('재제작 목록 연결 실패 · 기존 두 버전을 표시합니다.')}
     directory.update(versionData,r3);

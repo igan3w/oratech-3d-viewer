@@ -616,6 +616,7 @@
           <h1 class="wr-model" id="hdr-model">불러오는 중…</h1><span id="main-tag" class="main-tag" hidden></span>
           <div class="web-warning" id="model-warning" hidden></div>
           <div class="wr-cat" id="hdr-cat">카탈로그 데이터를 읽고 있습니다.</div>
+          <a id="motion-link" hidden target="_blank" rel="noopener" style="color:#175948;font-size:13px;font-weight:750;line-height:1.9;text-underline-offset:3px">▶ 3D 작동 시연 ↗</a>
         </div>
         <div class="wr-meta-right">
           <button type="button" class="wr-btn-icon" id="btn-focus">목록 숨기기</button>
@@ -689,6 +690,7 @@
             <div class="hud-grid">
               <button type="button" class="hud-btn" id="tog-spin">자동 회전</button>
               <button type="button" class="hud-btn" id="tog-wire">와이어프레임</button>
+              <button type="button" class="hud-btn active" style="grid-column:1/-1" id="tog-studio" aria-pressed="true" title="재질과 조명 전환">실물 재질 켜짐</button>
               <button type="button" class="hud-btn" id="tog-bg">어두운 배경</button>
               <button type="button" class="hud-btn" id="btn-cam-reset">시점 초기화</button>
             </div>
@@ -837,6 +839,8 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'gltf-loader';
 import { OrbitControls } from 'orbit-controls';
 import { RoomEnvironment } from 'room-env';
+import { createStudio } from './surface/studio.js';
+import { createContact } from './surface/occlusion.js';
 
 const appEl = document.getElementById("app");
 const wrap = document.getElementById("canvas-wrap");
@@ -878,6 +882,20 @@ const ground = new THREE.Mesh(
 ground.rotation.x = -Math.PI / 2;
 ground.receiveShadow = true;
 scene.add(ground);
+const studio=createStudio({renderer,pmrem,scene,key,fill,rim,ground});
+const contact=createContact(renderer,scene,ground);
+const finishButton=document.getElementById('tog-studio');
+function switchStudio(on,models){
+ const active=studio.set(on,models);
+ finishButton.classList.toggle('active',active);
+ finishButton.setAttribute('aria-pressed',String(active));
+ finishButton.textContent=active?'실물 재질 켜짐':'실물 재질 꺼짐';
+}
+switchStudio(new URLSearchParams(location.search).get('studio')!=='0');
+finishButton.addEventListener('click',()=>{
+ switchStudio(!studio.active,Object.values(revLoaded));
+ contact.set(studio.active&&!wireOn&&revMode!=='both');needsFrame=true;
+});
 
 const camera = new THREE.PerspectiveCamera(28, 1, 0.02, 24);
 const controls = new OrbitControls(camera, renderer.domElement);
@@ -1097,9 +1115,9 @@ function remodelStats(){
     single:total-review,bOnly:review-cTotal,check:keys.filter(specCheck).length,
     first:keys.filter(id=>directory.status(id).first).length};
 }
-const cTitle=c=>c?.videoRefs?'영상 보정':freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
-const dTitle=c=>c?.enhanced?.videoRefs?'영상 보정':freshD(c)?'재제작':'개선';
-const d2Title=d=>d?.videoRefs?'영상 보정':d?.revision==='dimension'?'도면 자세':d?.revision==='pose'?'자세 보정':d?.revision?'추가 보정':'도면 보정';
+const cTitle=c=>c?.prePrecision?'정밀 보정':c?.videoRefs?'영상 보정':freshC(c)?'재제작':Number.isFinite(c?.baselineIou)?'보정':'비교안';
+const dTitle=c=>c?.enhanced?.prePrecision?'정밀 보정':c?.enhanced?.videoRefs?'영상 보정':freshD(c)?'재제작':'개선';
+const d2Title=d=>d?.prePrecision?'정밀 보정':d?.videoRefs?'영상 보정':d?.revision==='dimension'?'도면 자세':d?.revision==='pose'?'자세 보정':d?.revision?'추가 보정':'도면 보정';
 const edition=(v,m)=>v==='firstD2'?'최초 D2':v==='prior'?'수정 전':v==='drawing'?d2Title(r3[m.id]?.drawing):isField(v)?(fieldRow(m,v)?.label||'실사진 재제작'):v==='rebuilt'?cTitle(r3[m.id]):v==='enhanced'?dTitle(r3[m.id]):vName(v);
 function progressMarkup(){
  const {ids,field,products,linked}=remodelStats();
@@ -1240,6 +1258,10 @@ function updateReview(){
   b.dataset.pick=view;b.disabled=view==='prior'||view==='firstD2'||view===v||!window.__modelReady;
   b.setAttribute('aria-pressed',String(view===v));b.hidden=!!mainOf(m);b.textContent=(view==='prior'||view==='firstD2')?'비교 전용':edition(view,m)+(view===v?' 선택됨':' 선택');
  });
+ const motionModel=['GTD-1200','EPT-15W','SEF-1','SWB-130','SPN-1016'].includes(m.id);
+ const motionLink=byId('motion-link');
+ motionLink.hidden=!motionModel;
+ if(motionModel)motionLink.href='motion/#'+encodeURIComponent(m.id);
  const mainTag=byId('main-tag');mainTag.hidden=!mainOf(m);
  if(mainOf(m)){
   mainTag.textContent='메인 '+mainOf(m).m;
@@ -1342,7 +1364,7 @@ function revLayout(){
  }
 }
 function disposeModel(root){
- if(!root)return;scene.remove(root);
+ if(!root)return;if(root===currentRoot)contact.set(false);studio.release(root);scene.remove(root);
  const resources=new Set();
  root.traverse(o=>{if(!o.isMesh)return;
   resources.add(o.geometry);
@@ -1400,6 +1422,12 @@ function setRevCamera(m){
  const floorY = (Number.isFinite(videoSupport) || Number.isFinite(r3[m.id]?.supportY_m) || supportY > 0) && r3[m.id]?.originalOffsetY_m === 0
    ? supportY : revBox.min.y;
  ground.position.set(ct.x,floorY-.0001*maxD,ct.z);
+ contact.set(false);
+ if(currentRoot && revMode!=='both'){
+   currentRoot.updateMatrixWorld(true);
+   contact.update(currentRoot,ground.position.y,maxD);
+   contact.set(studio.active&&!wireOn);
+ }
  key.position.set(ct.x+maxD*2.2,ct.y+maxD*3.1,ct.z+maxD*2.5);
  key.target.position.copy(ct);if(!key.target.parent)scene.add(key.target);
  const fr=maxD*1.45;
@@ -1500,7 +1528,7 @@ async function switchVersion(view,fresh=false){
      root.position.set(...transform.offset);root.updateMatrixWorld(true);
    }
    root.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
-   root.visible=false;scene.add(root);revLoaded[v]=root;
+   studio.apply(root);root.visible=false;scene.add(root);revLoaded[v]=root;
   }
   if(revLoaded.new&&revLoaded.old||!available(m).includes('new'))revSource=null;
   const mountOffset=r3[m.id]?.originalOffsetY_m;
@@ -1773,8 +1801,26 @@ function renderComparisons(m) {
     leadEl.textContent = '메인 ' + mainOf(m).m + ' 모델과 실물 사진의 비교입니다.' + (mainOf(m).m === 'B' ? ' 비교 이미지는 외형이 거의 같은 A 기준입니다.' : '');
     leadEl.hidden = false;
   }
-  const edition=mainKey==='d'&&r3[m.id]?.enhanced?.videoRefs?r3[m.id].enhanced:mainKey==='drawing'?r3[m.id]?.drawing:r3[m.id];
-  if(own.length && edition?.optionalVideo && mainKey!=='c'){
+  const edition=mainKey==='d'&&(r3[m.id]?.enhanced?.videoRefs||r3[m.id]?.enhanced?.prePrecision)?r3[m.id].enhanced:mainKey==='drawing'?r3[m.id]?.drawing:r3[m.id];
+  if(own.length && edition?.prePrecision){
+    const old=edition.prePrecision, now=own[0];
+    const link=(text,url)=>{const a=document.createElement('a');a.href=url;a.textContent=text+' ↗';a.target='_blank';a.rel='noopener noreferrer';a.style.cssText='font-weight:700;color:#215c4b';wrap.append(a)};
+    const wrap=document.createElement('span');wrap.className='precision-proof';wrap.style.cssText='display:flex;flex-wrap:wrap;gap:6px 12px;margin:7px 0';
+    leadEl.textContent=edition.precisionNote;
+    const tail=document.createElement('small');tail.style.display='block';tail.textContent=edition.precisionLimit;leadEl.append(tail);
+    link('직전 3D','?beforePrecision=1#'+encodeURIComponent(m.id));
+    for(const [name,url] of edition.videoRefs||[])link('영상 '+name,url);
+    if(edition.videoRefs)link('영상 보정 전 3D','?beforeVideo=1#'+encodeURIComponent(m.id));
+    leadEl.append(wrap);
+    comps.push({...now,name:'직전 모델',agy:'./versions-r3/'+edition.folder+'/before.jpg',
+       ov:'./versions-r3/'+old.folder+'/ov.jpg',agyLabel:'직전 모델 · 동일 시점',
+       iou:old.iou+'%',mean:old.mean+' px',p95:old.p95+' px'});
+    if(edition.videoRefs && edition.preVideo?.folder){
+      const v=edition.preVideo, path='./versions-r3/'+v.folder+'/';
+      comps.push({...now,name:'영상 보정 전',agy:path+'agy.jpg',ov:path+'ov.jpg',agyLabel:'영상 보정 전',
+        iou:v.iou+'%',mean:v.mean+' px',p95:v.p95+' px'});
+    }
+  } else if(own.length && edition?.optionalVideo && mainKey!=='c'){
     const a=document.createElement('a');a.textContent='영상으로 보정한 C와 비교 ↗';a.href='?video=1#'+encodeURIComponent(m.id);a.style.marginLeft='8px';leadEl.append(a);
   } else if (own.length && edition?.videoRefs && !(edition.preVideo?.sourceVersion==='A'&&!mainKey)) {
     const old=edition.preVideo;
@@ -1982,8 +2028,10 @@ function selectModel(m,initial=null) {
   history.replaceState(null, "", "#" + encodeURIComponent(m.id));
   const cmpTab=document.querySelector('[data-tab="cmp"]');
   const videoMain=mainOnly(m)&&(mainVer(m)==='enhanced'&&r3[m.id]?.enhanced?.videoRefs?r3[m.id].enhanced:mainVer(m)==='drawing'?r3[m.id]?.drawing:r3[m.id])?.videoRefs;
-  cmpTab.classList.toggle('qa-tab',!videoMain);
-  cmpTab.textContent=videoMain?'실물·영상':m.singleEdition?'제품 렌더링':'실물·오차 비교';
+  const primary=mainVer(m)==='enhanced'?r3[m.id]?.enhanced:mainVer(m)==='drawing'?r3[m.id]?.drawing:r3[m.id];
+  const precisionMain=mainOnly(m)&&primary?.prePrecision;
+  cmpTab.classList.toggle('qa-tab',!(videoMain||precisionMain));
+  cmpTab.textContent=videoMain?'실물·영상':precisionMain?'실물·보정 전후':m.singleEdition?'제품 렌더링':'실물·오차 비교';
   document.querySelector('[data-tab="cad"]').textContent=m.singleEdition?'모델 치수':'도면·CAD 검증';
   document.title = `오라테크 | ${m.name} 3D 뷰어`;
   document.getElementById("hdr-model").textContent = m.name;
@@ -2135,7 +2183,7 @@ document.getElementById("tog-spin").addEventListener("click", (e) => {
   e.target.classList.toggle("active", spinOn);
 });
 document.getElementById("tog-wire").addEventListener("click", (e) => {
-  wireOn = !wireOn; applyWireframe();
+  wireOn = !wireOn; applyWireframe();contact.set(studio.active&&!wireOn&&revMode!=='both');needsFrame=true;
   e.target.classList.toggle("active", wireOn);
 });
 document.getElementById("tog-bg").addEventListener("click", (e) => {
@@ -2184,7 +2232,14 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
          MAIN[m.id]={...MAIN[m.id],k:[...new Set([...MAIN[m.id].k,'C'])],m:startQuery.get('beforeVideo')==='1'?'A':'C'};
        }
        if(info.optionalVideo && startQuery.get('video')==='1')MAIN[m.id]={...MAIN[m.id],m:'C'};
-       const live=mainOf(m)?.m==='D2'?info.drawing:mainOf(m)?.m==='D'&&info.enhanced?.videoRefs?info.enhanced:info.optionalVideo&&mainOf(m)?.m!=='C'?null:info;
+       const live=mainOf(m)?.m==='D2'?info.drawing:mainOf(m)?.m==='D'&&(info.enhanced?.videoRefs||info.enhanced?.prePrecision)?info.enhanced:info.optionalVideo&&mainOf(m)?.m!=='C'?null:info;
+       if(live?.prePrecision){
+         if(startQuery.get('beforePrecision')==='1'||startQuery.get('beforeVideo')==='1'){
+           Object.assign(live,live.prePrecision);
+           delete live.prePrecision;delete live.precisionNote;delete live.precisionLimit;
+         }
+         m.thumb='./versions-r3/'+live.folder+'/thumb.jpg';
+       }
        if(live?.videoRefs){
          if(startQuery.get('beforeVideo')==='1' && live.preVideo.sourceVersion!=='A'){
            Object.assign(live,live.preVideo);delete live.videoRefs;

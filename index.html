@@ -1793,8 +1793,14 @@ function renderComparisons(m) {
     if (m.comparisonLead) { leadEl.textContent = m.comparisonLead; leadEl.hidden = false; }
     else { leadEl.textContent = ""; leadEl.hidden = true; }
   }
+  const photoPrior = mainOnly(m)&&r3[m.id]?.fromExistingB&&mainVer(m)==='new';
   const mainKey = {rebuilt:'c',enhanced:'d',drawing:'drawing'}[mainVer(m)];
   const own = mainOnly(m) ? (m.comparisons || []).filter(c => mainKey ? c.key === mainKey : !['c','d','drawing'].includes(c.key)) : [];
+  if(photoPrior){
+    const c=r3[m.id],o=c.prePrecision,f='./versions-r3/'+c.folder+'/';
+    own.splice(0,own.length,{key:'b',name:'B · 보정 전',real:f+c.photoFile,agy:f+'before.jpg',ov:f+'before-ov.jpg',
+       realLabel:c.basis,agyLabel:'보정 전 · 동일 시점',ovLabel:'사진만 빨강 · 모델만 파랑',iou:o.iou+'%',mean:o.mean+' px',p95:o.p95+' px'});
+  }
   const comps = own.length ? own : m.comparisons || [];
   if (own.length) {
     titleEl.textContent = m.id + ' · 실물 사진과 메인 모델 비교';
@@ -1802,7 +1808,8 @@ function renderComparisons(m) {
     leadEl.hidden = false;
   }
   const edition=mainKey==='d'&&(r3[m.id]?.enhanced?.videoRefs||r3[m.id]?.enhanced?.prePrecision)?r3[m.id].enhanced:mainKey==='drawing'?r3[m.id]?.drawing:r3[m.id];
-  if(own.length && edition?.prePrecision){
+  if(photoPrior)leadEl.textContent='직전 B 모델을 같은 사진과 시점에서 비교했습니다.';
+  else if(own.length && edition?.prePrecision){
     const old=edition.prePrecision, now=own[0];
     const link=(text,url)=>{const a=document.createElement('a');a.href=url;a.textContent=text+' ↗';a.target='_blank';a.rel='noopener noreferrer';a.style.cssText='font-weight:700;color:#215c4b';wrap.append(a)};
     const wrap=document.createElement('span');wrap.className='precision-proof';wrap.style.cssText='display:flex;flex-wrap:wrap;gap:6px 12px;margin:7px 0';
@@ -1813,7 +1820,7 @@ function renderComparisons(m) {
     if(edition.videoRefs)link('영상 보정 전 3D','?beforeVideo=1#'+encodeURIComponent(m.id));
     leadEl.append(wrap);
     comps.push({...now,name:'직전 모델',agy:'./versions-r3/'+edition.folder+'/before.jpg',
-       ov:'./versions-r3/'+old.folder+'/ov.jpg',agyLabel:'직전 모델 · 동일 시점',
+       ov:edition.fromExistingB?'./versions-r3/'+edition.folder+'/before-ov.jpg':'./versions-r3/'+old.folder+'/ov.jpg',agyLabel:'직전 모델 · 동일 시점',
        iou:old.iou+'%',mean:old.mean+' px',p95:old.p95+' px'});
     if(edition.videoRefs && edition.preVideo?.folder){
       const v=edition.preVideo, path='./versions-r3/'+v.folder+'/';
@@ -2232,13 +2239,17 @@ fetch("./catalog.json?t=" + Date.now(), { cache: "no-store" })
          MAIN[m.id]={...MAIN[m.id],k:[...new Set([...MAIN[m.id].k,'C'])],m:startQuery.get('beforeVideo')==='1'?'A':'C'};
        }
        if(info.optionalVideo && startQuery.get('video')==='1')MAIN[m.id]={...MAIN[m.id],m:'C'};
+       if(info.fromExistingB && mainOf(m)?.m==='B'){
+         const kept=new Set([...mainOf(m).k,'C']);
+         MAIN[m.id]={...MAIN[m.id],k:[...kept],m:startQuery.get('beforePrecision')==='1'?'B':'C'};
+       }
        const live=mainOf(m)?.m==='D2'?info.drawing:mainOf(m)?.m==='D'&&(info.enhanced?.videoRefs||info.enhanced?.prePrecision)?info.enhanced:info.optionalVideo&&mainOf(m)?.m!=='C'?null:info;
        if(live?.prePrecision){
-         if(startQuery.get('beforePrecision')==='1'||startQuery.get('beforeVideo')==='1'){
+         if(!live.fromExistingB&&(startQuery.get('beforePrecision')==='1'||startQuery.get('beforeVideo')==='1')){
            Object.assign(live,live.prePrecision);
            delete live.prePrecision;delete live.precisionNote;delete live.precisionLimit;
          }
-         m.thumb='./versions-r3/'+live.folder+'/thumb.jpg';
+         if(!live.fromExistingB||mainOf(m)?.m==='C')m.thumb='./versions-r3/'+live.folder+'/thumb.jpg';
        }
        if(live?.videoRefs){
          if(startQuery.get('beforeVideo')==='1' && live.preVideo.sourceVersion!=='A'){
